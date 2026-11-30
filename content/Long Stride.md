@@ -3,9 +3,7 @@
 
 _Flavour text_.
 
-Increase your [[Walking Speed]] by 1 metre.
-
-This [[Talent]] can be taken once.
+Increase your [[Walking Speed]] by 2 metres.
 
 **Tree**:: [[Human Ancestry]] & [[Elven Ancestry]]
 **Group**:: [[Ancestry Talent]]

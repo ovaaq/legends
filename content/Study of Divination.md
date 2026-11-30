@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #arcane #divination
+#talent #arcane #divination #spellcasting
 [[Talent]]

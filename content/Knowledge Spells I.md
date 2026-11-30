@@ -30,5 +30,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #knowledge
+#talent #divine #knowledge #spellcasting
 [[Talent]] [[Talent]] [[Divine Talent]]

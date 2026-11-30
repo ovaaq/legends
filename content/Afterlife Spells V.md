@@ -18,5 +18,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent
+#talent #spellcasting
 [[Talent]]

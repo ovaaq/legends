@@ -11,5 +11,5 @@ You can prepare two additional [[Prepared Arcane Spells]].
 
 ---
 
-#talent #arcane
+#talent #arcane #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

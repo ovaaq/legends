@@ -11,6 +11,6 @@ _You have practised the basics of weaponry. Now, your path to martial excellence
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

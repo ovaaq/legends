@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #spellcasting
 [[Talent]] [[Innate Talent]]

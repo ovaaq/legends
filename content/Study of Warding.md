@@ -11,5 +11,5 @@ _Warding is the branch of arcane study dedicated to protection and the mitigatio
 
 ---
 
-#talent #arcane #warding
+#talent #arcane #warding #spellcasting
 [[Talent]] [[Arcane Talent]]

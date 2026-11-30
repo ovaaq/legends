@@ -11,6 +11,8 @@ _Flavour text_.
 - You shall always shine your light on those who need it.
 - You shall not kill innocent creatures.
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Light Talent Tree]]
 **Group**:: [[Divine Talent]]
 **Following**:: [[Light Spellcasting]], [[Warding Flare]], [[Blazing Eyes]], [[Inner Glow]]

@@ -11,5 +11,5 @@ yes
 
 ---
 
-#talent
+#talent #spellcasting
 [[Talent]]

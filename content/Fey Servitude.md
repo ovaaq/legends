@@ -15,6 +15,8 @@ When any of your pact talents requires a [[Creature]] to make a [[Saving Throw]]
 
 ![[Pact Save DC]]
 
+This [[Talent]] can be taken once, and you can't form a pact with any other entity.
+
 **Tree**:: [[Fey Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**:: [[fey1]], [[Fey Spells I]]

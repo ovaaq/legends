@@ -11,5 +11,5 @@ x
 
 ---
 
-#talent #pact #demon
+#talent #pact #demon #spellcasting
 [[Talent]] [[Pact Talent]][[Root Talent]]

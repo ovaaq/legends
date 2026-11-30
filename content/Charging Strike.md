@@ -16,3 +16,5 @@ _\*When you make an [[Attack]] against a [[Creature]]._
 
 #martial_technique #1st\
 [[Martial Technique]]
+
+As a Bonus Action, you can expend one Superiority Die and take the Dash action. If you move at least 5 feet in a straight line immediately before hitting with a melee attack as part of the Attack action on this turn, you can add the Superiority Die to the attack’s damage roll.

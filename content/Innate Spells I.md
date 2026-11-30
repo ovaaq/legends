@@ -58,5 +58,5 @@ These spells are added to your [[Innate Spell List]]:
 
 ---
 
-#talent #innate
+#talent #innate #spellcasting
 [[Talent]] [[Talent]] [[Innate Talent]]

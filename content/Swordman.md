@@ -11,5 +11,5 @@ When you hit a [[Creature]] with a [[Sword]], you have [[Advantage]] on the next
 
 ---
 
-#talent #martial #weapon
+#talent #martial #weapon #offensive
 [[Talent]][[Martial Talent]]

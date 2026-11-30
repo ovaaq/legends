@@ -4,6 +4,7 @@
 _Flavour text_.
 
 Summon one extra pair of weapons that levitate near you and strike as you do.
+WIP
 
 **Tree**:: [[Spellblade Talent Tree]]
 **Group**:: [[Arcane Talent]]
@@ -11,5 +12,5 @@ Summon one extra pair of weapons that levitate near you and strike as you do.
 
 ---
 
-#talent #arcane #spellblade
+#talent #arcane #spellblade #spellcasting
 [[Talent]] [[Arcane Talent]]

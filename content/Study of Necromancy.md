@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #arcane #necromancy\
+#talent #arcane #necromancy #spellcasting
 [[Talent]]

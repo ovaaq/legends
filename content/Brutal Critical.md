@@ -11,6 +11,6 @@ When you score a [[Critical Hit]] with a [[Weapon Attack]] or [[Unarmed Strike]]
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

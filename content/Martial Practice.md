@@ -11,6 +11,6 @@ Increase your [[Martial]] [[Rank]] by 1.
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

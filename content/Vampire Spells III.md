@@ -13,4 +13,4 @@ Benefit.
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #spellcasting

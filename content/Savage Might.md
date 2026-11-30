@@ -5,7 +5,7 @@ _Flavour text_.
 
 You gain 1 additional [[Rage Point]].
 
-**Savage Might.** While raging, your [[Strength]] is increased by 2.
+**Savage Might.** +1 bonus while you rage.
 
 **Tree**:: [[Rage Talent Tree]]
 **Group**:: [[Martial Talent]]

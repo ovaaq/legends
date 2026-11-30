@@ -32,6 +32,6 @@ Choose two [[Martial Technique|Martial Techniques]] from the following list and 
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

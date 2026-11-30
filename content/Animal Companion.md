@@ -17,6 +17,8 @@ If you are incapacitated or absent, the beast acts on its own, focusing on prote
 
 If the beast dies, you can obtain another one by spending 8 hours magically bonding with another beast that isn’t hostile to you, either the same type of beast as before or a different one.
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Beast Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Beast Bond]]

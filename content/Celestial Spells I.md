@@ -19,5 +19,5 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #celestial #ancestry [[Talent]]
+#talent #celestial #ancestry [[Talent]] #spellcasting
 [[Talent]][[Ancestry Talent]]

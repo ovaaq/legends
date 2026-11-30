@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #divine #knowledge
+#talent #divine #knowledge #spellcasting
 [[Talent]] [[Talent]] [[Divine Talent]]

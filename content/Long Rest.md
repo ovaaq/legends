@@ -1,5 +1,7 @@
 While resting 8 hours, which 2 hours can be spent doing [[Camp Action]]. Rest of it must be sleeping.
 
+Each time you [[Long Rest]] you gain [[Hit Point|Hit Points]] equal to [[Hit Point Maximum]] / 3 + [[Constitution]].
+
 While doing this you gain benefits:
 
 - You gain MAX HP / 3 + [[Constitution]] amount of [[Hit Point]]

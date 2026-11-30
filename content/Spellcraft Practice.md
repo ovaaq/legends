@@ -11,5 +11,5 @@ Increase your [[Spellcraft]] [[Rank]] by 1.
 
 ---
 
-#talent #arcane
+#talent #arcane #spellcasting
 [[Talent]] [[Arcane Talent]]

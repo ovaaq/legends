@@ -18,6 +18,8 @@ When any of your divine talents requires a [[Creature]] to make a [[Saving Throw
 
 ![[Divine Save DC]]
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Divine Talent Tree]]
 **Group**:: [[Divine Talent]]
 **Following**:: [[Prayer Practice]], [[Divine Spellcasting]], [[Cure Sickness]], [[Faithful Strike]], [[Turn Unholy]], [[Divine Blessing]]

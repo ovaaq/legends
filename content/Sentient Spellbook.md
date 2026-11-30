@@ -13,5 +13,5 @@ _Using specially prepared inks and ancient incantations passed down by your wiza
 
 ---
 
-#talent #arcane
+#talent #arcane #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

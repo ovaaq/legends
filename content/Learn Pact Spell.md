@@ -1,5 +1,5 @@
 **Requirements**:: [[Pact Spellcasting]]
-**Cost**: 1 Hero Point
+**Cost**: 1 LP
 
 _Flavour text_.
 
@@ -11,5 +11,5 @@ Choose one [[Spell]] from the [[Pact Spell List]] and add it to your [[Learned S
 
 ---
 
-#talent #pact
+#talent #pact #spellcasting
 [[Talent]] [[Pact Talent]]

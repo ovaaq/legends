@@ -1,5 +1,5 @@
 **Requirements**::
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _The faster you go, the slower everyone else gets._
 

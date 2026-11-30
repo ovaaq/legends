@@ -11,6 +11,6 @@ When you take the [[Attack]] action to make a [[Weapon Attack]] or [[Unarmed Str
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

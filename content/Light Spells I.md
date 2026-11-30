@@ -1,5 +1,5 @@
 **Requirements**:: [[Follower of Light]]
-**Cost**:: 1 LP
+**Cost**:: 4 LP
 
 _Flavour text_.
 
@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #divine #light
+#talent #divine #light #spellcasting
 [[Talent]]

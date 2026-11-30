@@ -5,6 +5,8 @@ _Flavour text_.
 
 extra attack for the beast
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Beast Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Share Spells]]

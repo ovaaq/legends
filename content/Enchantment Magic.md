@@ -22,6 +22,7 @@ _Strand of magic that x._
 | [[Hex.md\|Hex]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Influence Emotion.md\|Influence Emotion]]         | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 20 metres | 1 hour                                                                        |
 | [[Longstrider.md\|Longstrider]]                     | [[Action.md\|Action]]               | F, V, S     | 1    | Touch     | 1 hour                                                                        |
+| [[Sleep.md\|Sleep]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 10 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Unearthly Chorus.md\|Unearthly Chorus]]           | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Animal Messenger.md\|Animal Messenger]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres | Instant                                                                       |
 | [[Calm Emotions.md\|Calm Emotions]]                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres | Instant                                                                       |

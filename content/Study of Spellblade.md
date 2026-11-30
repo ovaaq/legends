@@ -31,5 +31,5 @@ After the attack, the weapon immediately returns to your hand, whether the attac
 
 ---
 
-#talent #arcane #spellblade
+#talent #arcane #spellblade #spellcasting
 [[Talent]] [[Talent]]

@@ -1,5 +1,5 @@
 **Requirements**:: [[Nature Spells V]] and [[Channelling]] [[Rank]] 6+
-**Cost**:: 1 LP
+**Cost**:: 4 LP
 
 _Flavour text_.
 
@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #spiritual #nature
+#talent #spiritual #nature #spellcasting
 [[Talent]] [[Spiritual Talent]]

@@ -15,5 +15,5 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #halfling #ancestry [[Talent]]
+#talent #halfling #ancestry [[Talent]] #spellcasting
 [[Talent]][[Ancestry Talent]]

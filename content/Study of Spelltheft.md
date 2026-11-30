@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #arcane #spelltheft
+#talent #arcane #spelltheft #spellcasting
 [[Talent]]

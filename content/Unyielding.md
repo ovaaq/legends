@@ -1,5 +1,5 @@
 **Requirements**:: [[Defensive Brace]]
-**Cost**:: 4 LP
+**Cost**:: 3 LP
 
 _Flavour text_.
 

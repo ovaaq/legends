@@ -17,6 +17,8 @@ Turtle's Resilience
 | **Monkey's Agility**    | Gain a **Climbing Speed equal to your Walking Speed** and a bonus to checks involving climbing or acrobatics. |
 | **Turtle's Resilience** | Gain **+1 Armour Class** while not wearing Heavy Armour.                                                      |
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Beast Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Totem of Soul]]

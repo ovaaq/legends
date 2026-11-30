@@ -11,5 +11,5 @@ Choose one [[Strand of Magic]] ([[Creation Magic]], [[Destruction Magic]], [[Pre
 
 ---
 
-#talent #arcane
+#talent #arcane #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

@@ -18,5 +18,5 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #dwarven #ancestry
+#talent #dwarven #ancestry #spellcasting
 [[Talent]][[Ancestry Talent]]

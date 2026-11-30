@@ -5,6 +5,8 @@ _Flavour text_.
 
 Benefit.
 
+This [[Talent]] can be taken once.
+
 **Tree**::
 **Group**::
 **Following**::

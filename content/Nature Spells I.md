@@ -1,5 +1,5 @@
 **Requirements**:: [[Path of Nature]], [[Spiritual Spellcasting]]
-**Cost**:: 1 LP
+**Cost**:: 4 LP
 
 _Flavour text_.
 
@@ -31,5 +31,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #nature
+#talent #spiritual #nature #spellcasting
 [[Talent]] [[Spiritual Talent]]

@@ -1,4 +1,4 @@
-Root Talents are starting Talents that have no prerequisites. At the beginning of character creation, you may purchase only these Talents and Ancestry Talents. Each Root Talent makes additional Talents available for purchase, as shown in the table below.
+Root Talents are starting Talents that have no prerequisites. Each [[Root Talent]] opens additional [[Talent|Talent]] available for purchase, as shown in the table below.
 
 ### Arcane Talent
 
@@ -29,7 +29,7 @@ Root Talents are starting Talents that have no prerequisites. At the beginning o
 |[[Increased Attribute\|Increased Attribute]]|[[Capability Talent Tree\|Capability Talent Tree]]|3 LP|—|
 |[[Increased Health\|Increased Health]]|[[Vitality Talent Tree\|Vitality Talent Tree]]|1 LP|• [[Second Wind\|Second Wind]]  <br>• [[Survival Instinct\|Survival Instinct]]  <br>• [[Healthy Body\|Healthy Body]]|
 |[[Increased Resilience\|Increased Resilience]]|[[Resistance Talent Tree\|Resistance Talent Tree]]|2 LP|• [[Defensive Brace\|Defensive Brace]]|
-|[[Increased Speed\|Increased Speed]]|[[Mobility Talent Tree\|Mobility Talent Tree]]|2 LP|• [[Fancy Footwork\|Fancy Footwork]]  <br>• [[Slip Through\|Slip Through]]  <br>• [[Explosive Dash\|Explosive Dash]]|
+|[[Increased Speed\|Increased Speed]]|[[Mobility Talent Tree\|Mobility Talent Tree]]|1 LP|• [[Fancy Footwork\|Fancy Footwork]]  <br>• [[Slip Through\|Slip Through]]  <br>• [[Explosive Dash\|Explosive Dash]]|
 |[[Lucky\|Lucky]]|[[Luck Talent Tree\|Luck Talent Tree]]|4 LP|• [[Shared Luck\|Shared Luck]]|
 |[[Skill Practice\|Skill Practice]]|[[Capability Talent Tree\|Capability Talent Tree]]|1 LP|• [[Reliable Talent\|Reliable Talent]]|
 
@@ -65,3 +65,9 @@ Root Talents are starting Talents that have no prerequisites. At the beginning o
 |Root Talent1|Tree|Cost|Unlocks|
 |---|---|---|---|
 |[[Spiritual Connection\|Spiritual Connection]]|[[Spiritual Talent Tree\|Spiritual Talent Tree]]|1 LP|• [[Channelling Practice\|Channelling Practice]]  <br>• [[Spiritual Spellcasting\|Spiritual Spellcasting]]  <br>• [[Spirit Guide\|Spirit Guide]]  <br>• [[Ethereal Sight\|Ethereal Sight]]  <br>• [[Essence Flow\|Essence Flow]]  <br>• [[Turn Spirits\|Turn Spirits]]|
+
+### General
+
+|Root Talent1|Tree|Cost|Unlocks|
+|---|---|---|---|
+|[[00 - Inbox/Untitled 3\|Untitled 3]]|||—|

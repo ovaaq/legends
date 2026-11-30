@@ -13,6 +13,6 @@ Once gained, this increase to your [[Stamina Maximum]] does not change if your [
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

@@ -11,5 +11,5 @@ Choose two [[Spell|Spells]] from your [[Arcane Spell List]] and add them to your
 
 ---
 
-#talent #arcane
+#talent #arcane #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

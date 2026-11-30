@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: You vanish into a silvery mist and teleport up to 4 meters to an unoccupied space you can see.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each 1 additional mana spent, increase the range by 4 metres.
 
 **Type**:: [[Distortion Magic]]
 

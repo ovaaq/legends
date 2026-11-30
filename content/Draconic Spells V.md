@@ -11,5 +11,5 @@ x
 
 ---
 
-#talent #pact #draconic
+#talent #pact #draconic #spellcasting
 [[Talent]] [[Pact Talent]]

@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Minimum roll for a [[Skill]] [[Check]] equals twice your [[Skill]] [[Rank]] for that skill.
+Minimum roll for a [[Skill Check]] equals 5 + [[Skill]] [[Rank]] for that skill.
 
 **Tree**:: [[Capability Talent Tree]]
 **Group**:: [[General Talent]]

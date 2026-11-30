@@ -3,7 +3,7 @@
 
 _Your abnormal powers have started to manifest._
 
-x
+When you cast spells you do not ever need [[Somatic Component]] as its fulfilled.
 
 **Tree**:: [[Psionic Talent Tree]]
 **Group**:: [[Innate Talent]]

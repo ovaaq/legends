@@ -35,5 +35,5 @@ These spells are added to your [[Pact Spell List]]:
 
 ---
 
-#talent #pact #draconic
+#talent #pact #draconic #spellcasting
 [[Talent]] [[Pact Talent]]

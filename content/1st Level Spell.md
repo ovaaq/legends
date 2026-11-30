@@ -9,7 +9,7 @@
 | [[Animal Friendship.md\|Animal Friendship]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 day                                                                         |
 | [[Animate Rope.md\|Animate Rope]]                       | [[Double Action.md\|Double Action]] | F, V, S, M\* | 1    | 10 metres | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Anti Teleport Aura.md\|Anti Teleport Aura]]           | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres | Instant                                                                       |
-| [[Aurora Burst.md\|Aurora Burst]]                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 20 metres | Instant                                                                       |
+| [[Aurora Burst.md\|Aurora Burst]]                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres | Instant                                                                       |
 | [[Bane.md\|Bane]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Bark Armour.md\|Bark Armour]]                         | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | 1 minute                                                                      |
 | [[Bless.md\|Bless]]                                     | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 10 metres | [[Concentration.md\|Concentration]], 1 minute   |
@@ -68,6 +68,7 @@
 | [[Shield of Faith.md\|Shield of Faith]]                 | [[Double Action.md\|Double Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Silent Image.md\|Silent Image]]                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 10 minutes                                                                    |
 | [[Skywrite.md\|Skywrite]]                               | 10 minutes                                                        | F, S        | 1    | Sight     | 1 day                                                                         |
+| [[Sleep.md\|Sleep]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 10 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Speak with Animals.md\|Speak with Animals]]           | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres | Instant                                                                       |
 | [[Spider Climb.md\|Spider Climb]]                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 20 metres | Instant                                                                       |
 | [[Summon Familiar.md\|Summon Familiar]]                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 2 metres  | Instant                                                                       |

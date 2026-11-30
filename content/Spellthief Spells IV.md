@@ -1,5 +1,5 @@
 **Requirements**:: [[Spellthief Spells III]] and [[Spellcraft]] [[Rank]] 4+
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _Flavour text_.
 
@@ -15,5 +15,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spelltheft
+#talent #arcane #spelltheft #spellcasting
 [[Talent]]

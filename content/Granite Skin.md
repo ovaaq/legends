@@ -5,6 +5,8 @@ _Flavour text_.
 
 Your skin becomes as hard as stone. You gain a +1 bonus to [[Armour Class]].
 
+This [[Talent]] can be taken twice.
+
 **Group**:: [[Ancestry Talent]]
 **Following**::
 
