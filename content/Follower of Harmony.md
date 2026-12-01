@@ -21,5 +21,5 @@ This [[Talent]] can be taken once.
 
 ---
 
-#talent #divine #harmony
+#talent #divine #harmony #magical #utility
 [[Talent]] [[Talent]] [[Divine Talent]]

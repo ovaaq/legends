@@ -15,7 +15,7 @@ Increase your [[Instinct]] [[Rank]] by 1.
 
 **Tree**:: [[Innate Talent Tree]]
 **Group**:: [[Innate Talent]]
-**Following**:: [[Instinct Practice]], [[Learn Innate Spell]], [[Innate Spells I]], [[Metamagic]], [[Increased Mana]]
+**Following**:: [[Learn Innate Spell]], [[Innate Spells I]], [[Metamagic]], [[Increased Mana]]
 
 ---
 

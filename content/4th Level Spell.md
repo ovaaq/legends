@@ -9,6 +9,7 @@
 | [[Frailty.md\|Frailty]]                                                                         | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 4    | 20 metres | Instant  |
 | [[Greater Restoration.md\|Greater Restoration]]                                                 | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 4    | 20 metres | Instant  |
 | [[Healing Wave.md\|Healing Wave]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 4 metres  | Instant  |
+| [[Hypnotic Pattern.md\|Hypnotic Pattern]]                                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres | Instant  |
 | [[Living Flame.md\|Living Flame]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres | Instant  |
 | [[Magic Contract.md\|Magic Contract]]                                                           | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres | Instant  |
 | [[Mass Healing Word.md\|Mass Healing Word]]                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres | Instant  |

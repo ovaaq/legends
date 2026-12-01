@@ -3,7 +3,9 @@
 
 _Flavour text_.
 
-Once per day, you can choose to gain [[Advantage]] on a roll before you roll [[Check]].
+Once per day, you can choose to gain [[Advantage]] on a roll before you roll [[Skill Check]].
+
+This [[Talent]] can be taken once.
 
 **Tree**:: [[Human Ancestry]]
 **Group**:: [[Ancestry Talent]]
@@ -11,5 +13,5 @@ Once per day, you can choose to gain [[Advantage]] on a roll before you roll [[C
 
 ---
 
-#talent #human  #ancestry
+#talent #human  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

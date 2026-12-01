@@ -61,5 +61,5 @@ These [[Spell|Spells]] are added to your [[Arcane Spell List]].
 
 ---
 
-#talent #arcane #spellcasting
+#talent #arcane #spellcasting #offensive #defensive #support #utility
 [[Talent]][[Root Talent]]

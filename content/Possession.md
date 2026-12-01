@@ -1,4 +1,4 @@
-**Requirements**:: [[Wraithform]]
+**Requirements**:: [[Wraithform]] and [[Channelling]] [[Rank]] 4+
 **Cost**:: 4 LP
 
 _Flavour text_.

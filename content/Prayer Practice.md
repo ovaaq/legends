@@ -11,5 +11,5 @@ Increase your [[Prayer]] [[Rank]] by 1.
 
 ---
 
-#talent #divine
+#talent #divine #spellcasting #magical
 [[Talent]][[Divine Talent]]

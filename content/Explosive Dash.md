@@ -5,6 +5,8 @@ _You have mastered the basics of weaponry. Now, your path to martial excellence 
 
 one extra movement per turn
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Mobility Talent Tree]]
 **Group**:: [[General Talent]]
 **Following**:: [[Juggernaut]]

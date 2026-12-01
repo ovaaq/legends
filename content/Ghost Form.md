@@ -14,6 +14,8 @@ While [[Ghost Form]] is active:
 - You are [[Immunity]] to being [[Stuck]], [[Restrained]], or otherwise physically bound.
 - You have disadvantage to any [[Strength]], [[Agility]], [[Precision]] based [[Attack|Attacks]], [[Check|Checks]] and [[Saving Throw|Saving Throws]].
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Ghostwalk]]

@@ -9,6 +9,8 @@ You gain 2 additional [[Spirit Point|Spirit Points]].
 
 While fleeing, the [[Spirit]] must use its movement to travel as far from you as possible and cannot willingly move within 10 meters of you. It cannot take [[Reaction|Reactions]], and its action can only be used to [[Dash]] or escape a movement-restricting effect. If unable to move, it must use the [[Dodge]] action.
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Spiritual Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[s5]]

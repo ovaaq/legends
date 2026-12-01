@@ -23,5 +23,5 @@ This increase to your [[Hit Point Maximum]] and your [[Hit Die]] does not change
 
 ---
 
-#talent #general #vitality
+#talent #general #vitality #defensive
 [[Talent]][[General Talent]][[Root Talent]]

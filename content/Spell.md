@@ -9,11 +9,11 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 
 | Spell Level                                                           | Spell Count |
 | --------------------------------------------------------------------- | ----------- |
-| [[Cantrip.md\|Cantrip]]                 | 49          |
-| [[1st Level Spell.md\|1st Level Spell]] | 80          |
+| [[Cantrip.md\|Cantrip]]                 | 50          |
+| [[1st Level Spell.md\|1st Level Spell]] | 82          |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 73          |
-| [[3rd Level Spell.md\|3rd Level Spell]] | 52          |
-| [[4th Level Spell.md\|4th Level Spell]] | 23          |
+| [[3rd Level Spell.md\|3rd Level Spell]] | 54          |
+| [[4th Level Spell.md\|4th Level Spell]] | 24          |
 | [[5th Level Spell.md\|5th Level Spell]] | 8           |
 | [[6th Level Spell.md\|6th Level Spell]] | 4           |
 
@@ -21,14 +21,14 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 
 | Type                                                                      | Spell Count |
 | ------------------------------------------------------------------------- | ----------- |
-| [[Conjuration Magic.md\|Conjuration Magic]] | 50          |
+| [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
 | [[Enchantment Magic.md\|Enchantment Magic]] | 37          |
+| [[Evocation Magic.md\|Evocation Magic]]     | 29          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 26          |
-| [[Evocation Magic.md\|Evocation Magic]]     | 26          |
-| [[Warding Magic.md\|Warding Magic]]         | 23          |
+| [[Warding Magic.md\|Warding Magic]]         | 24          |
 | [[Summon Magic.md\|Summon Magic]]           | 17          |
+| [[Restoration Magic.md\|Restoration Magic]] | 15          |
 | [[Decay Magic.md\|Decay Magic]]             | 14          |
-| [[Restoration Magic.md\|Restoration Magic]] | 14          |
 | [[Revelation Magic.md\|Revelation Magic]]   | 14          |
 | [[Projection Magic.md\|Projection Magic]]   | 13          |
 | [[Alteration Magic.md\|Alteration Magic]]   | 12          |
@@ -139,6 +139,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Ethereal Blade.md\|Ethereal Blade]]                                                           | [[Action.md\|Action]]               | S           | 0    | Self                | 1 hour                                                                        |
 | [[Extract Memory.md\|Extract Memory]]                                                           | [[Double Action.md\|Double Action]] | F, V, S, M\* | 3    | 20 metres           | Instant                                                                       |
 | [[Faerie Fire.md\|Faerie Fire]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Fast Friends.md\|Fast Friends]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 20 metres           | Instant                                                                       |
 | [[Fear.md\|Fear]]                                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Feather Fall.md\|Feather Fall]]                                                               | [[Reaction]]\*                                                     | F, V        | 1    | 20 metres           | 10 minutes                                                                    |
 | [[Feral Claw.md\|Feral Claw]]                                                                   | [[Double Action.md\|Double Action]] | S           | 0    | Melee               | Instant                                                                       |
@@ -170,6 +171,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Hail of Thorns.md\|Hail of Thorns]]                                                           | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 2 metres            | Instant                                                                       |
 | [[Healing Spirit.md\|Healing Spirit]]                                                           | [[Double Action.md\|Double Action]] | F, V, S     | 2    | 10 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Healing Wave.md\|Healing Wave]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 4 metres            | Instant                                                                       |
+| [[Healing Word.md\|Healing Word]]                                                               | [[Action.md\|Action]]               | V           | 1    | 20 metres           | Instant                                                                       |
 | [[Heat Metal.md\|Heat Metal]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                                       |
 | [[Hellish rebuke.md\|Hellish rebuke]]                                                           | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 1    | 20 metres           | Instant                                                                       |
 | [[Heroism.md\|Heroism]]                                                                         | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Touch               | [[Concentration.md\|Concentration]], 1 minute   |
@@ -177,6 +179,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Hold Beast.md\|Hold Beast]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Hold Humanoid.md\|Hold Humanoid]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Hunter's Mark.md\|Hunter's Mark]]                                                             | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
+| [[Hypnotic Pattern.md\|Hypnotic Pattern]]                                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
 | [[Ice Spear.md\|Ice Spear]]                                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 20 metres           | Instant                                                                       |
 | [[Icewind.md\|Icewind]]                                                                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | Instant                                                                       |
 | [[Ignite.md\|Ignite]]                                                                           | [[Double Action.md\|Double Action]] | F, V, S, M\* | 0    | 40 metres           | Instant                                                                       |
@@ -276,6 +279,8 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Silent Image.md\|Silent Image]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | 10 minutes                                                                    |
 | [[Skywrite.md\|Skywrite]]                                                                       | 10 minutes                                                        | F, S        | 1    | Sight               | 1 day                                                                         |
 | [[Sleep.md\|Sleep]]                                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 10 metres           | [[Concentration.md\|Concentration]], 1 hour     |
+| [[Slow.md\|Slow]]                                                                               | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
+| [[Solar Flare.md\|Solar Flare]]                                                                 | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 4 metres            | Instant                                                                       |
 | [[Speak Through Fire.md\|Speak Through Fire]]                                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                                       |
 | [[Speak with Animals.md\|Speak with Animals]]                                                   | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
 | [[Speak with Dead.md\|Speak with Dead]]                                                         | [[Triple Action.md\|Triple Action]] | V, S        | 3    | 2 metres            | Instant                                                                       |
@@ -301,6 +306,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Telekinetic Throw.md\|Telekinetic Throw]]                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 10 metres           | Instant                                                                       |
 | [[Telepathy.md\|Telepathy]]                                                                     | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
 | [[Teleport.md\|Teleport]]                                                                       | 1 minute                                                          | F, V, S, M\* | 5    | 1000 kilometres     | Instant                                                                       |
+| [[Temporal Life.md\|Temporal Life]]                                                             | [[Action.md\|Action]]               | V, S        | 1    | Self                | 1 hour                                                                        |
 | [[Thaumaturgy.md\|Thaumaturgy]]                                                                 | [[Double Action.md\|Double Action]] | V           | 0    | 10 metres           | 1 minute                                                                      |
 | [[Thunder Step.md\|Thunder Step]]                                                               | [[Double Action.md\|Double Action]] | V, S        | 3    | 20 metres           | Instant                                                                       |
 | [[Thunderbolt.md\|Thunderbolt]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                                       |
@@ -369,7 +375,6 @@ Eruption
 | [[Everfire.md\|Everfire]]                                         | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Explosion.md\|Explosion]]                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Fabricate.md\|Fabricate]]                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
-| [[Fast Friends.md\|Fast Friends]]                                 | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Fiery Resurrect.md\|Fiery Resurrect]]                           | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Fire Blast.md\|Fire Blast]]                                     | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Flash Heal.md\|Flash Heal]]                                     | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
@@ -382,7 +387,6 @@ Eruption
 | [[Healing Rain.md\|Healing Rain]]                                 | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Heroes’ Feast.md\|Heroes’ Feast]]                               | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Holy Light.md\|Holy Light]]                                     | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
-| [[Hypnotic Pattern.md\|Hypnotic Pattern]]                         | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Identify Magic learn objects.md\|Identify Magic learn objects]] | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Lightning Steed.md\|Lightning Steed]]                           | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Mana Siphon.md\|Mana Siphon]]                                   | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
@@ -406,8 +410,6 @@ Eruption
 | [[Shocking Grasp.md\|Shocking Grasp]]                             | [[Double Action.md\|Double Action]] | V, S,                                             | 0                             | Touch                                         | Instant                     |
 | [[Shockwave.md\|Shockwave]]                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Sky Projection.md\|Sky Projection]]                             | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
-| [[Slow.md\|Slow]]                                                 | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
-| [[Solar Flare.md\|Solar Flare]]                                   | [[Triple Action.md\|Triple Action]] | V, S                                              | 0                             | 4 metres                                      | Instant                     |
 | [[Speak with Spirit.md\|Speak with Spirit]]                       | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[98 - Meta/Templates/Spell Template.md\|Spell Template]]                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Stone Form.md\|Stone Form]]                                     | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
@@ -425,8 +427,6 @@ Eruption
 | [[True Seeing.md\|True Seeing]]                                   | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Wall of Stone.md\|Wall of Stone]]                               | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Guiding Bolt.md\|Guiding Bolt]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S                                           | 1                             | 40 meters                                     | Instant                     |
-| [[Healing Word.md\|Healing Word]]                                 | [[Action.md\|Action]]               | V                                                 | 1                             | 20 metres                                     | Instant                     |
-| [[Temporal Life.md\|Temporal Life]]                               | [[Action.md\|Action]]               | V, S                                              | 1                             | Self                                          | 1 hour                      |
 | [[Transposition.md\|Transposition]]                               | [[Double Action.md\|Double Action]] | F, V, S                                           | 2                             | 10 metres                                     | Instant                     |
 | [[Nearest Summoning Stone.md\|Nearest Summoning Stone]]           | 1 minute                                                          | F, V, S, M\*                                       | 3                             | 20 metres                                     | Instant                     |
 | [[Ray of Enfeeblement.md\|Ray of Enfeeblement]]                   | [[Double Action.md\|Double Action]] | F, V, S                                           | 3                             | 10 metres                                     | Instant                     |

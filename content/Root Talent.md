@@ -35,8 +35,9 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 ### Innate Talent
 
-|Root Talent4|Tree|Cost|Unlocks|
+|Root Talent5|Tree|Cost|Unlocks|
 |---|---|---|---|
+|[[Instinct Practice\|Instinct Practice]]|[[Innate Talent Tree\|Innate Talent Tree]]|2 LP|—|
 |[[Mutant Gift\|Mutant Gift]]|[[Mutant Talent Tree\|Mutant Talent Tree]]|1 LP|• [[mm1\|mm1]]  <br>• [[ma2\|ma2]]  <br>• [[mz1\|mz1]]  <br>• [[Innate Spellcasting\|Innate Spellcasting]]  <br>• [[Mutant Spells I\|Mutant Spells I]]|
 |[[Psionic Gift\|Psionic Gift]]|[[Psionic Talent Tree\|Psionic Talent Tree]]|1 LP|• [[mm1\|mm1]]  <br>• [[ma2\|ma2]]  <br>• [[mz1\|mz1]]  <br>• [[Innate Spellcasting\|Innate Spellcasting]]  <br>• [[Psionic Spells I\|Psionic Spells I]]|
 |[[Vampiric Gift\|Vampiric Gift]]|[[Vampire Talent Tree\|Vampire Talent Tree]]|1 LP|• [[Vampiric Bite\|Vampiric Bite]]  <br>• [[Heightened Senses\|Heightened Senses]]  <br>• [[Vampiric Shapeshift\|Vampiric Shapeshift]]  <br>• [[Innate Spellcasting\|Innate Spellcasting]]  <br>• [[Vampire Spells I\|Vampire Spells I]]|

@@ -11,5 +11,5 @@ Increase your [[Channelling]] [[Rank]] by 1.
 
 ---
 
-#talent #spiritual
+#talent #spiritual #magical
 [[Talent]] [[Spiritual Talent]]

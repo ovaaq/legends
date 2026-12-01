@@ -9,6 +9,8 @@ You gain 1 additional [[Spirit Point]].
 
 When you cast the spell in this way, the familiar is [[Fey]] and disappears when you finish a [[Long Rest]].
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Beast Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**::

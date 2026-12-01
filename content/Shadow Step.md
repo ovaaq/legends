@@ -11,4 +11,4 @@ You can cast [[Misty Step]] once per [[Long Rest]] without spending [[Mana]]. Yo
 
 ---
 
-#talent #fiend #ancestry
+#talent #fiend #ancestry #mobility #magical

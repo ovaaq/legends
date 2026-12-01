@@ -11,5 +11,5 @@ You gain [[Advantage]] when trying to blend into a culture, mimic behaviour, or 
 
 ---
 
-#talent #human  #ancestry
+#talent #human  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

@@ -5,6 +5,8 @@ _Flavour text_.
 
 Your [[Unarmed Strike|Unarmed Strikes]] deal additional 1d4 [[Shadow Damage]].
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Fiendish Ancestry]]
 **Group**:: [[Ancestry Talent]]
 **Following**::

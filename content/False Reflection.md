@@ -11,4 +11,4 @@ You can cast [[Disguise Self]] at will, without expending [[Mana]].
 
 ---
 
-#talent #fiend #ancestry
+#talent #fiend #ancestry #utility #magical

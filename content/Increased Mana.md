@@ -1,4 +1,4 @@
-**Requirements**:: [[Spellcasting]] [[Rank]] 1+
+**Requirements**:: Any [[Spellcasting]] [[Rank]] 1+
 **Cost**:: 2 LP
 
 _Flavour text_.

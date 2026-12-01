@@ -6,7 +6,6 @@
   - [[Heightened Senses|Heightened Senses]]
   - [[Vampiric Shapeshift|Vampiric Shapeshift]]
   - [[Innate Spellcasting|Innate Spellcasting]]
-    - [[Instinct Practice|Instinct Practice]]
     - [[Learn Innate Spell|Learn Innate Spell]]
     - [[Innate Spells I|Innate Spells I]]
       - [[Innate Spells II|Innate Spells II]]

@@ -5,7 +5,9 @@ _Flavour text_.
 
 You gain 1 additional [[Spirit Point]].
 
-x
+any wooden stick works [[Spellcasting Focus]] for you.
+
+This [[Talent]] can be taken once.
 
 **Tree**:: [[Nature Talent Tree]]
 **Group**:: [[Spiritual Talent]]

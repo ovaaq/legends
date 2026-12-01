@@ -38,5 +38,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine
+#talent #divine #spellcasting #support #offensive #utility
 [[Talent]][[Divine Talent]]

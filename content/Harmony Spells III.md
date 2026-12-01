@@ -12,7 +12,6 @@ These spells are added to your [[Divine Spell List]].
 - [[Reflecting damage back spell]]
 - [[Dispel Magic]]
 - [[Fast Friends]]
-- [[Hypnotic Pattern]]
 - [[Life Transference]]
 - [[Mass Healing Word]]
 - [[Motivational Speech]]

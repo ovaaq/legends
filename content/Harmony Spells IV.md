@@ -19,6 +19,7 @@ These spells are added to your [[Divine Spell List]].
 - [[Guardian of Faith]]
 - [[Fire Shield]]
 - [[Ray of Enfeeblement]]
+- [[Hypnotic Pattern]]
 
 **Tree**:: [[Harmony Talent Tree]]
 **Group**:: [[Divine Talent]]

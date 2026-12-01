@@ -11,5 +11,5 @@ Wearing [[Light Armour]] will not impose [[Untrained Armour Penalty]].
 
 ---
 
-#talent #martial #defence
+#talent #martial #defensive
 [[Talent]][[Martial Talent]][[Root Talent]]

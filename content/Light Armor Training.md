@@ -7,6 +7,10 @@ You gain [[Light Armour Proficiency]].
 
 ---
 
-Following Abilities: [[Light Armour Master]], [[Medium Armour Training]]
+#martial #defensive
+
+F
+
+ollowing Abilities: [[Light Armour Master]], [[Medium Armour Training]]
 
 Part of [[Armour Talent Tree]]

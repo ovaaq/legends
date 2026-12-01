@@ -13,5 +13,5 @@ This [[Talent]] can be taken once.
 
 ---
 
-#talent #human  #ancestry
+#talent #human  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

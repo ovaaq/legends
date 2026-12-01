@@ -21,6 +21,8 @@ Select two [[Ki Technique|Ki Techniques]] from the following list and add them t
 
 ![[Ki Attack Modifier]]
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Ki Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Increased Ki]], [[Learn Ki Techniques]], [[Rapid Punches]], [[Enduring Body]], [[Ki Techniques I]]

@@ -1,4 +1,4 @@
-_[[X Level Spell]]_
+_[[4th Level Spell]]_
 
 **Casting**:: **▶▶▶⚡〇**
 **Components**:: F, V, S, M\*
@@ -14,10 +14,10 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
-| [[Harmony Spells III.md\|Harmony Spells III]] |
+| Related Talents                                                           |
+| ------------------------------------------------------------------------- |
+| [[Harmony Spells IV.md\|Harmony Spells IV]] |
 
 ---
 
-#spell #template [[Spell]]
+#spell #4th

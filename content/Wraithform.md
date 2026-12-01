@@ -1,4 +1,4 @@
-**Requirements**:: [[Ghostwalk]]
+**Requirements**:: [[Ghostwalk]] and [[Channelling]] [[Rank]] 3+
 **Cost**:: 3 LP
 
 _Flavour text_.

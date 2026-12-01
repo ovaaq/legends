@@ -21,5 +21,5 @@ This [[Talent]] can be taken once.
 
 ---
 
-#talent #spiritual
+#talent #spiritual #utility #magical
 [[Talent]] [[Spiritual Talent]][[Root Talent]]
