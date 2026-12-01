@@ -1,7 +1,6 @@
 ---
 publish: true
 title: Character Creator
-description: Build a level 1 Legends RPG character step by step and export it as an Obsidian note.
 ---
 
 This form builds a level 1 character by following [[2 Character Creation]]. It reads talents, ancestries, skills, spells and equipment from the published site, so it always matches the current rules.
@@ -54,6 +53,25 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
 #lcc-app .lcc-rank{display:grid;grid-template-columns:1fr auto 2.6rem;gap:.4rem;align-items:center;padding:.15rem 0;border-bottom:1px solid var(--lightgray)}
 #lcc-app .lcc-rank.on{font-weight:600}
 #lcc-app .lcc-rank .n{text-align:right;white-space:nowrap}
+#lcc-app .lcc-pick{border:1px solid var(--lightgray);border-radius:8px;padding:.75rem .9rem .85rem;margin:.7rem 0}
+#lcc-app .lcc-pick-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+#lcc-app .lcc-pick-text{margin:.2rem 0 .3rem 0}
+#lcc-app .lcc-group-h{display:flex;justify-content:space-between;align-items:center;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--gray);margin:.8rem 0 .4rem 0;padding-bottom:.2rem;border-bottom:1px solid var(--lightgray)}
+#lcc-app .lcc-group-h .lcc-pill{text-transform:none;letter-spacing:0;margin:0}
+#lcc-app .lcc-chips{display:flex;flex-wrap:wrap;gap:.4rem}
+#lcc-app .lcc-chip{display:inline-flex;align-items:center;border:1px solid var(--lightgray);border-radius:999px;background:var(--light);line-height:1.2}
+#lcc-app .lcc-chip button{border:0;margin:0;border-radius:999px 0 0 999px;background:transparent;padding:.3rem .2rem .3rem .75rem;font-size:.88rem;color:var(--darkgray)}
+#lcc-app .lcc-chip a{padding:.3rem .65rem .3rem .3rem;font-size:.72rem;color:var(--gray);text-decoration:none;background:transparent}
+#lcc-app .lcc-chip:hover{border-color:var(--secondary)}
+#lcc-app .lcc-chip.on{background:var(--secondary);border-color:var(--secondary)}
+#lcc-app .lcc-chip.on button,#lcc-app .lcc-chip.on button:hover,#lcc-app .lcc-chip.on a{color:var(--light)}
+#lcc-app .lcc-chip.off{opacity:.4}
+#lcc-app .lcc-chip.off:hover{border-color:var(--lightgray)}
+#lcc-app .lcc-seg{display:inline-flex;border:1px solid var(--lightgray);border-radius:6px;overflow:hidden;margin:.4rem 0 .1rem 0}
+#lcc-app .lcc-seg label{margin:0;padding:.25rem .8rem;font-size:.85rem;color:var(--darkgray);cursor:pointer}
+#lcc-app .lcc-seg label+label{border-left:1px solid var(--lightgray)}
+#lcc-app .lcc-seg label.on{background:var(--lightgray);font-weight:600}
+#lcc-app .lcc-seg input{display:none}
 </style>
 
 <script>
@@ -642,17 +660,12 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
     function card(id, title) { return '<div class="lcc-card" id="lcc-' + id + '"><h3>' + title + '<small id="lcc-' + id + '-sub"></small></h3><div id="lcc-' + id + '-body"></div></div>'; }
     function skeleton() {
       root.innerHTML =
-        '<div class="lcc-card"><h3>Legends RPG Character Creator<small>' + D.talents.length + " talents · " + D.ancestries.length + " ancestries · " + D.items.length + ' items, read from this site</small></h3>' +
-        '<p class="lcc-muted">Work through the steps from top to bottom. Your progress is saved in this browser. Talents whose requirements you don’t meet are locked, with the reason shown.</p>' +
-        '<div class="lcc-grid">' +
-        txt("name", "Character name") + txt("player", "Player") + txt("concept", "Concept (2.1)", "e.g. a mage in full plate armour") +
-        "</div>" + '<div id="lcc-notice"></div><button data-act="reset">Start over</button>' +
-        (D.issues.length ? '<details style="margin-top:.6rem"><summary class="lcc-muted" style="font-weight:normal">Rules data notes (' + D.issues.length + ')</summary><ul class="lcc-list lcc-muted">' + D.issues.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></details>" : "") + "</div>" +
+        '<div class="lcc-card"><div class="lcc-grid">' + txt("name", "Character name") + txt("player", "Player") + '</div><div id="lcc-notice"></div></div>' +
         card("attr", "1 · Attributes") + card("anc", "2 · Ancestry") + card("bg", "3 · Background") +
         card("tal", "4 · Talents") + card("abil", "5 · Spells, formulas & techniques") + card("gear", "6 · Starting equipment") +
         card("stats", "7 · Calculated stats") +
-        '<div class="lcc-card"><h3>8 · Story</h3><div class="lcc-grid">' + area("appearance", "Appearance") + area("personality", "Personality") + "</div>" + area("history", "Personal history") + "</div>" +
-        '<div class="lcc-card"><h3>Export</h3><div id="lcc-check"></div><button class="lcc-primary" data-act="export">Export character as .md file</button> <span class="lcc-muted">Downloads an Obsidian note with links to every talent, spell and item.</span></div>';
+        '<div class="lcc-card"><h3>Export</h3><div id="lcc-check"></div><div class="lcc-bar"><button class="lcc-primary" data-act="export">Export character as .md file</button><span class="lcc-muted" style="flex:1">Downloads an Obsidian note with links to every talent, spell and item.</span><button data-act="reset">Start over</button></div>' +
+        (D.issues.length ? '<details style="margin-top:.4rem"><summary class="lcc-muted" style="font-weight:normal">Rules data notes (' + D.issues.length + ')</summary><ul class="lcc-list lcc-muted">' + D.issues.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></details>" : "") + "</div>";
       var tb = document.getElementById("lcc-tal-body");
       tb.innerHTML = '<div id="lcc-lp"></div><div id="lcc-mine"></div><h4>Add talents</h4><div class="lcc-bar"><input type="search" id="lcc-q" placeholder="Search talents, trees or text…" style="flex:1 1 220px" value="' + esc(S.ui.q) + '"><select id="lcc-group" style="flex:0 1 220px"></select><label style="margin:0;display:flex;gap:.3rem;align-items:center"><input type="checkbox" id="lcc-blocked"' + (S.ui.showBlocked ? " checked" : "") + "> show locked</label></div><div id=\"lcc-browser\"></div>";
       var gb = document.getElementById("lcc-gear-body");
@@ -664,7 +677,6 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
       root.addEventListener("input", onInput);
     }
     function txt(k, label, ph) { return "<div><label>" + label + '</label><input type="text" data-text="' + k + '" value="' + esc(S[k]) + '" placeholder="' + esc(ph || "") + '"></div>'; }
-    function area(k, label) { return "<div><label>" + label + '</label><textarea data-text="' + k + '">' + esc(S[k]) + "<" + "/textarea></div>"; }
     function setSub(id, html) { var el = document.getElementById("lcc-" + id + "-sub"); if (el) el.innerHTML = html; }
     function body(id, html) { var el = document.getElementById("lcc-" + id + "-body"); if (el) el.innerHTML = html; }
     function renderAll() {
@@ -711,7 +723,7 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
         D.ancestries.filter(function (x) { return x.title !== S.primary; }).map(function (x) { return "<option" + (S.extra === x.title ? " selected" : "") + (!canExtra && S.extra !== x.title ? " disabled" : "") + ">" + esc(x.title) + (x.primary ? "" : " (rare)") + "</option>"; }).join("") + "</select></div></div>";
       var p = anc(S.primary), e = anc(S.extra);
       if (p) {
-        h += '<p>Size <b>' + esc(C.size) + "</b> · Walking speed <b>" + C.speed + " m</b>" + (p.lifespan ? " · Lifespan " + esc(p.lifespan) : "") + " · " + a(p.slug, "read " + p.title) + (e ? " · " + a(e.slug, "read " + e.title) : "") + "</p>";
+        h += '<p>Size <b>' + esc(C.size) + "</b> · Walking speed <b>" + C.speed + " m</b>" + (p.lifespan ? " · Lifespan " + esc(p.lifespan) : "") + "</p>";
         var sz = C.adj; var parts = Object.keys(sz).map(function (k) { return ABBR[k] + " " + sgn(sz[k]); });
         if (parts.length) h += '<p class="lcc-muted">Size adjustments (already applied above): ' + parts.join(", ") + ". Limits move by the same amount.</p>";
       } else h += '<p class="lcc-muted">Pick a primary ancestry to unlock its ancestry talents.</p>';
@@ -730,16 +742,8 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
       });
       return h + "</div>";
     }
-    function linguistic() { return (S.expertise.Linguistic || 0) + (C.skillBonus.Linguistic || 0); }
     function renderBg() {
-      var nx = linguistic();
-      while (S.langX.length < nx) S.langX.push("");
-      var dl = '<datalist id="lcc-langs">' + D.languages.map(function (l) { return '<option value="' + esc(l) + '">'; }).join("") + "</datalist>";
-      var h = '<div class="lcc-grid"><div><label>Culture (choose with your GM)</label><input type="text" data-text="culture" value="' + esc(S.culture) + '"></div>' +
-        '<div><label>Languages: ' + a("Common") + ' + one more</label><input type="text" list="lcc-langs" data-text="lang1" value="' + esc(S.lang1) + '" placeholder="Language"></div>';
-      for (var i = 0; i < nx; i++) h += "<div><label>Extra language (" + a("Linguistic") + " rank " + (i + 1) + ')</label><input type="text" list="lcc-langs" data-lang="' + i + '" value="' + esc(S.langX[i] || "") + '"></div>';
-      h += "</div>" + dl;
-      h += "<h4>" + a("Saving Throw", "Saving throws") + "</h4>" + rankTable("saves", D.saves, 0, RULES.saveRanks);
+      var h = "<h4>" + a("Saving Throw", "Saving throws") + "</h4>" + rankTable("saves", D.saves, 0, RULES.saveRanks);
       h += "<h4>" + a("General Skill", "General skills") + "</h4>" + rankTable("skills", D.skills, RULES.skillCap, RULES.skillRanks);
       h += "<h4>" + a("Expertise") + "</h4>" + rankTable("expertise", D.experts, RULES.expCap, RULES.expRanks);
       body("bg", h);
@@ -824,6 +828,28 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
     function describe(t) {
       return t.entry.text().split("\n").filter(function (l) { return l.trim() && !/^\s*(Requirements?|Cost|Tree|Group|Following(?: Talents)?):{2}/i.test(l) && !/^-{3,}$/.test(l.trim()); }).slice(0, 14).join("\n").slice(0, 900);
     }
+    function itemGroup(s) {
+      var e = D.bySlug[s]; if (!e) return { key: "z", label: "Other" };
+      if (e.has("spell")) {
+        if (e.has("cantrip")) return { key: "0", label: "Cantrips" };
+        for (var lv = 1; lv <= 9; lv++) if (e.has(ordinalTag(lv))) return { key: String(lv), label: ordinalTag(lv) + " Level Spells" };
+        return { key: "9z", label: "Spells" };
+      }
+      var lab = e.tags.filter(function (t) { return PICK_TAGS.indexOf(t) >= 0; })[0] || "";
+      var names = { alchemical_formula: "Alchemical Formulas", rune: "Runes", schema: "Schemas", martial_technique: "Martial Techniques", ki_technique: "Ki Techniques", fighting_stance: "Fighting Stances" };
+      return { key: "m" + lab, label: names[lab] || "Options" };
+    }
+    function grouped(list) {
+      var g = {}, order = [];
+      list.forEach(function (s) { var k = itemGroup(s); if (!g[k.key]) { g[k.key] = { label: k.label, items: [] }; order.push(k.key); } g[k.key].items.push(s); });
+      order.sort();
+      return order.map(function (k) { var x = g[k]; x.items.sort(function (p, q) { return D.bySlug[p].title.localeCompare(D.bySlug[q].title); }); return x; });
+    }
+    function chip(s, on, disabled, kind, key, tip) {
+      var e = D.bySlug[s];
+      return '<span class="lcc-chip' + (on ? " on" : "") + (disabled ? " off" : "") + '"' + (tip ? ' title="' + esc(tip) + '"' : "") + '><button type="button" data-act="chip" data-kind="' + kind + '" data-key="' + esc(key) + '" data-s="' + esc(s) + '"' + (disabled ? " disabled" : "") + ">" + (on ? "✓ " : "") + esc(e.title) + '</button><a  href="' + esc(href(s)) + '" title="Open ' + esc(e.title) + '">↗</a></span>';
+    }
+    function countPill(n, max, label) { return '<span class="lcc-pill ' + (n === max ? "lcc-ok" : n > max ? "lcc-bad" : "") + '">' + n + " / " + max + (label ? " " + esc(label) : "") + "</span>"; }
     function renderAbilities() {
       var h = "";
       S.talents.forEach(function (x) {
@@ -837,29 +863,42 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
           var taken = destTaken(spec.dest, key);
           var counts = alt.map(function (p) { return st.items.filter(function (s) { return matchKind(s, p.kind); }).length; });
           var done = counts.every(function (n, i) { return n === alt[i].n; }) && st.items.length === sum(alt.map(function (p) { return p.n; }));
-          h += '<div class="lcc-chosen"><b>' + a(t.slug) + "</b> → " + esc(spec.dest) + " " + (done ? '<span class="lcc-pill lcc-ok">done</span>' : '<span class="lcc-pill lcc-warn">to choose</span>') + '<div class="lcc-muted">' + esc(spec.text) + "</div>";
-          if (spec.alts.length > 1) h += '<div class="lcc-bar">' + spec.alts.map(function (al, i) { return '<label style="margin:0"><input type="radio" name="alt-' + key + '" data-alt="' + key + '" value="' + i + '"' + (st.alt === i ? " checked" : "") + "> " + al.map(function (p) { return plural(p.n, p.kind.label); }).join(" + ") + "</label>"; }).join("") + "</div>";
-          h += '<div class="lcc-bar">' + alt.map(function (p, i) { return '<span class="lcc-pill ' + (counts[i] === p.n ? "lcc-ok" : "") + '">' + counts[i] + " / " + p.n + " " + esc(p.kind.label) + (p.n === 1 ? "" : "s") + "</span>"; }).join("") + "</div>";
           var opts = pool.filter(function (s) { return alt.some(function (p) { return matchKind(s, p.kind); }); });
+          var groups = grouped(opts);
+          var partGroups = alt.map(function (p) { return groups.filter(function (g) { return g.items.some(function (s) { return matchKind(s, p.kind); }); }).length; });
+          h += '<div class="lcc-pick"><div class="lcc-pick-head"><span><b>' + a(t.slug) + '</b> <span class="lcc-muted">→ ' + esc(spec.dest) + "</span></span>" + (done ? '<span class="lcc-pill lcc-ok">done</span>' : '<span class="lcc-pill lcc-warn">to choose</span>') + "</div>";
+          h += '<div class="lcc-muted lcc-pick-text">' + esc(spec.text) + "</div>";
+          if (spec.alts.length > 1) h += '<div class="lcc-seg">' + spec.alts.map(function (al, i) { return '<label class="' + (st.alt === i ? "on" : "") + '"><input type="radio" name="alt-' + key + '" data-alt="' + key + '" value="' + i + '"' + (st.alt === i ? " checked" : "") + "> " + al.map(function (p) { return plural(p.n, p.kind.label); }).join(" + ") + "</label>"; }).join("") + "</div>";
+          var loose = alt.map(function (p, i) { return partGroups[i] === 1 ? "" : countPill(counts[i], p.n, p.kind.label + (p.n === 1 ? "" : "s")); }).join("");
+          if (loose) h += '<div class="lcc-bar">' + loose + "</div>";
           if (!opts.length) h += '<p class="lcc-muted">Nothing to choose from yet' + (spec.pool.list ? " (your " + esc(spec.pool.list) + " is empty)" : "") + ".</p>";
-          h += '<div class="lcc-picks">' + opts.map(function (s) {
-            var on = st.items.indexOf(s) >= 0;
-            var full = !on && !alt.some(function (p, i) { return matchKind(s, p.kind) && counts[i] < p.n; });
-            var dup = !on && taken[s];
-            return '<label title="' + (dup ? "Already in your " + esc(spec.dest) : "") + '"><input type="checkbox" data-pick="' + key + '" value="' + esc(s) + '"' + (on ? " checked" : "") + (full || dup ? " disabled" : "") + "> " + a(s) + (D.bySlug[s].has("cantrip") && alt.length > 1 ? ' <span class="lcc-muted">cantrip</span>' : "") + "</label>";
-          }).join("") + "</div></div>";
+          groups.forEach(function (g) {
+            var pi = -1;
+            alt.forEach(function (p, i) { if (partGroups[i] === 1 && g.items.some(function (s) { return matchKind(s, p.kind); })) pi = i; });
+            h += '<div class="lcc-group-h"><span>' + esc(g.label) + "</span>" + (pi >= 0 ? countPill(counts[pi], alt[pi].n) : "") + '</div><div class="lcc-chips">' + g.items.map(function (s) {
+              var on = st.items.indexOf(s) >= 0;
+              var full = !on && !alt.some(function (p, i) { return matchKind(s, p.kind) && counts[i] < p.n; });
+              var dup = !on && taken[s];
+              return chip(s, on, full || dup, "pick", key, dup ? "Already in your " + spec.dest : "");
+            }).join("") + "</div>";
+          });
+          h += "</div>";
         });
       });
       preparedSpecs().forEach(function (ps) {
         var list = S.prepared[ps.dest] = S.prepared[ps.dest] || [];
         var max = preparedMax(ps), used = preparedUsed(ps, list), pool = preparedPool(ps);
-        h += '<div class="lcc-chosen"><b>' + esc(ps.dest) + '</b> <span class="lcc-pill ' + (used === max ? "lcc-ok" : used > max ? "lcc-bad" : "lcc-warn") + '">' + used + " / " + max + "</span>" +
-          '<div class="lcc-muted">From your ' + esc(ps.from) + ": " + ps.base + " + " + esc(ps.attr) + " (" + sgn(C.attr[ps.attr] || 0) + ") + " + esc(ps.rank) + " Rank (" + (C.ranks[ps.rank] || 0) + ")" + (max - ps.base - (C.attr[ps.attr] || 0) - (C.ranks[ps.rank] || 0) ? " + " + (max - ps.base - (C.attr[ps.attr] || 0) - (C.ranks[ps.rank] || 0)) + " from talents" : "") + (ps.cantripHalf ? ". Two cantrips count as one spell." : ".") + " You can change these after each Long Rest.</div>";
+        var extra = max - ps.base - (C.attr[ps.attr] || 0) - (C.ranks[ps.rank] || 0);
+        h += '<div class="lcc-pick"><div class="lcc-pick-head"><span><b>' + esc(ps.dest) + "</b></span>" + countPill(used, max) + "</div>" +
+          '<div class="lcc-muted lcc-pick-text">From your ' + esc(ps.from) + ": " + ps.base + " + " + esc(ps.attr) + " (" + sgn(C.attr[ps.attr] || 0) + ") + " + esc(ps.rank) + " Rank (" + (C.ranks[ps.rank] || 0) + ")" + (extra ? " + " + extra + " from talents" : "") + (ps.cantripHalf ? ". Two cantrips count as one spell." : ".") + " You can change these after each Long Rest.</div>";
         if (!pool.length) h += '<p class="lcc-muted">Choose spells above first.</p>';
-        h += '<div class="lcc-picks">' + pool.map(function (s) {
-          var on = list.indexOf(s) >= 0, w = ps.cantripHalf && D.bySlug[s].has("cantrip") ? 0.5 : 1;
-          return '<label><input type="checkbox" data-prep="' + esc(ps.dest) + '" value="' + esc(s) + '"' + (on ? " checked" : "") + (!on && used + w > max ? " disabled" : "") + "> " + a(s) + (D.bySlug[s].has("cantrip") ? ' <span class="lcc-muted">cantrip</span>' : "") + "</label>";
-        }).join("") + "</div></div>";
+        grouped(pool).forEach(function (g) {
+          h += '<div class="lcc-group-h"><span>' + esc(g.label) + '</span></div><div class="lcc-chips">' + g.items.map(function (s) {
+            var on = list.indexOf(s) >= 0, w = ps.cantripHalf && D.bySlug[s].has("cantrip") ? 0.5 : 1;
+            return chip(s, on, !on && used + w > max, "prep", ps.dest, "");
+          }).join("") + "</div>";
+        });
+        h += "</div>";
       });
       body("abil", h || '<p class="lcc-muted">None of your talents ask you to choose spells, formulas or techniques.</p>');
     }
@@ -975,7 +1014,6 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
       if (S.method === "pb") { var spent = sum(ATTRS.map(function (x) { return RULES.pbCost[String(S.pb[x] || 0)] || 0; })); if (spent < RULES.pbBudget) p.push((RULES.pbBudget - spent) + " attribute points unspent."); }
       else if (!S.saName || ATTRS.some(function (x) { return S.sa[x] === "" || S.sa[x] == null; })) p.push("Assign every value of your standard array.");
       if (!S.primary) p.push("Choose a primary ancestry.");
-      if (!S.lang1.trim()) p.push("Choose a second language.");
       [ ["saves", RULES.saveRanks, "saving throw"], ["skills", RULES.skillRanks, "general skill"], ["expertise", RULES.expRanks, "expertise"] ].forEach(function (r) {
         var used = sum(Object.keys(S[r[0] ]).map(function (k) { return S[r[0] ][k] || 0; }));
         if (used < r[1]) p.push((r[1] - used) + " " + r[2] + " ranks unassigned.");
@@ -1015,7 +1053,6 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
       out.push("tags:", "  - character", "  - legends");
       out.push("---", "");
       out.push("# " + name, "");
-      if (S.concept) out.push("*" + S.concept.trim() + "*", "");
       var anc1 = anc(S.primary);
       out.push("**Ancestry:** " + (S.primary ? link(S.primary) : "—") + (S.extra ? " + " + link(S.extra) : "") + " (" + link(C.size) + ", " + C.speed + " m" + (anc1 && anc1.lifespan ? ", lifespan " + anc1.lifespan : "") + ")", "");
       out.push("## Attributes", "");
@@ -1024,8 +1061,6 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
       out.push("| " + ATTRS.map(function (x) { return sgn(A[x]); }).join(" | ") + " |", "");
       out.push("Method: " + (S.method === "pb" ? link("Point Buy") : link("Standard Array") + " (" + S.saName + ")") + ". Size adjustments and talents are included.", "");
       out.push("## Background", "");
-      if (S.culture) out.push("**Culture:** " + S.culture.trim());
-      out.push("**Languages:** " + [link("Common"), S.lang1].concat(S.langX).filter(function (x) { return x && String(x).trim(); }).map(function (x) { return x.indexOf(OB) === 0 ? x : (D.byTitle[x.toLowerCase()] ? link(D.byTitle[x.toLowerCase()].title) : x); }).join(", "), "");
       out.push("**Saving throws:** " + D.saves.map(function (s) { return link(s.title) + " " + sgn((A[s.attr] || 0) + (S.saves[s.title] || 0)) + (S.saves[s.title] ? " (rank " + S.saves[s.title] + ")" : ""); }).join(", "), "");
       var sk = D.skills.filter(function (s) { return S.skills[s.title] || C.skillBonus[s.title]; }).map(function (s) { var r = (S.skills[s.title] || 0) + (C.skillBonus[s.title] || 0); return link(s.title) + " " + sgn((s.attr ? A[s.attr] : 0) + r) + " (rank " + r + ")"; });
       out.push("**General skills:** " + (sk.join(", ") || "—"), "");
@@ -1080,12 +1115,6 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
         out.push("- " + lk(s) + (S.gear[s] > 1 ? " ×" + S.gear[s] : "") + (it.price != null ? " (" + Math.round(it.price * S.gear[s] * 100) / 100 + " gp)" : " (no price)") + (S.armour === s ? " — worn" : "") + (S.shield === s ? " — carried" : ""));
       });
       out.push("- Coins: " + Math.round((RULES.gold - C.gold) * 100) / 100 + " gp", "");
-      if (S.appearance || S.personality || S.history) {
-        out.push("## Story", "");
-        if (S.appearance) out.push("**Appearance:** " + S.appearance.trim(), "");
-        if (S.personality) out.push("**Personality:** " + S.personality.trim(), "");
-        if (S.history) out.push("**History:** " + S.history.trim(), "");
-      }
       var p = problems();
       if (p.length) { out.push("> [!warning] Unfinished"); p.forEach(function (x) { out.push("> - " + x); }); out.push(""); }
       out.push("*Created with the Legends RPG character creator. Rules: " + link("2 Character Creation") + ".*", "");
@@ -1112,6 +1141,12 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
         S[kind][key] = Math.max(0, (S[kind][key] || 0) + d); if (!S[kind][key]) delete S[kind][key]; commit();
       }
       else if (act === "qty") { var s = b.getAttribute("data-s"); S.gear[s] = Math.max(0, (S.gear[s] || 0) + (+b.getAttribute("data-d"))); if (!S.gear[s]) delete S.gear[s]; commit(); }
+      else if (act === "chip") {
+        var ck = b.getAttribute("data-key"), cs = b.getAttribute("data-s");
+        var arr = b.getAttribute("data-kind") === "prep" ? (S.prepared[ck] = S.prepared[ck] || []) : ((S.picks[ck] = S.picks[ck] || { alt: 0, items: [] }).items);
+        var ix = arr.indexOf(cs); if (ix >= 0) arr.splice(ix, 1); else arr.push(cs);
+        commit();
+      }
       else if (act === "export") doExport();
       else if (act === "reset") {
         if (b.getAttribute("data-armed")) { S = freshState(); saveState(S); skeletonReset(); }
@@ -1148,7 +1183,6 @@ This form builds a level 1 character by following [[2 Character Creation]]. It r
     function onInput(ev) {
       var el = ev.target, k;
       if ((k = el.getAttribute("data-text"))) { S[k] = el.value; saveState(S); C = compute(); renderCheck(); }
-      else if ((k = el.getAttribute("data-lang"))) { S.langX[+k] = el.value; saveState(S); }
       else if (el.id === "lcc-q") { S.ui.q = el.value; clearTimeout(qTimer); qTimer = setTimeout(function () { saveState(S); renderBrowser(); }, 150); }
       else if (el.id === "lcc-shopq") { S.ui.shopQ = el.value; clearTimeout(qTimer); qTimer = setTimeout(function () { saveState(S); renderShop(); }, 150); }
     }
