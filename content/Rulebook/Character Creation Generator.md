@@ -1,0 +1,1778 @@
+---
+publish: true
+title: Character Creator
+---
+
+This form builds a character of level 1–30 by following [[2 Character Creation]].
+
+<div id="lcc-app"><p><em>Loading the character creator… If nothing appears, reload the page. (Inside Obsidian you only see this note’s source; the form runs on the published site.)</em></p></div>
+
+<style>
+#lcc-app{--lcc-muted:color-mix(in srgb,var(--darkgray) 80%,var(--light));--lcc-ok:#2e6b34;--lcc-bad:#a3231b;--lcc-warn:#8a5a00;--lcc-line:color-mix(in srgb,var(--darkgray) 14%,transparent);--lcc-soft:color-mix(in srgb,var(--secondary) 6%,var(--light));--lcc-r:10px;font-size:.95rem;line-height:1.45;margin:1rem 0;color:var(--darkgray);accent-color:var(--secondary)}
+#lcc-app *{box-sizing:border-box}
+#lcc-app :focus-visible{outline:2px solid var(--secondary);outline-offset:2px}
+#lcc-app .lcc-card{border:1px solid var(--lcc-line);border-radius:var(--lcc-r);padding:1.1rem 1.2rem 1.2rem;margin:0 0 1rem 0;background:var(--light);scroll-margin-top:4.2rem}
+#lcc-app .lcc-card>h3{margin:0 0 .8rem 0;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;font-size:1.15rem}
+#lcc-app .lcc-card>h3>span{display:inline-flex;align-items:center;gap:.55rem}
+#lcc-app .lcc-num{display:inline-flex;align-items:center;justify-content:center;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--secondary);color:var(--light);font-size:.85rem;font-weight:700}
+#lcc-app .lcc-status{font-size:.8rem;font-weight:600;padding:.15rem .6rem;border-radius:999px;white-space:nowrap}
+#lcc-app .lcc-status.ok{color:var(--lcc-ok);background:color-mix(in srgb,var(--lcc-ok) 10%,transparent)}
+#lcc-app .lcc-status.opt{color:var(--lcc-muted);background:color-mix(in srgb,var(--darkgray) 7%,transparent)}
+#lcc-app .lcc-status.todo{color:var(--lcc-warn);background:color-mix(in srgb,var(--lcc-warn) 11%,transparent)}
+#lcc-app h4{margin:1.2rem 0 .5rem 0;font-size:1rem}
+#lcc-app h4:first-child{margin-top:0}
+#lcc-app label{display:block;font-size:.82rem;font-weight:600;color:var(--darkgray);margin:.5rem 0 .25rem 0}
+#lcc-app input[type=text],#lcc-app input[type=search],#lcc-app select{width:100%;min-height:2.4rem;padding:.4rem .6rem;border:1px solid color-mix(in srgb,var(--darkgray) 25%,transparent);border-radius:7px;background:var(--light);color:var(--darkgray);font:inherit}
+#lcc-app input:focus,#lcc-app select:focus{outline:none;border-color:var(--secondary);box-shadow:0 0 0 3px color-mix(in srgb,var(--secondary) 18%,transparent)}
+#lcc-app select.lcc-auto,#lcc-app .lcc-auto{width:auto;max-width:100%}
+#lcc-app .lcc-grow{flex:1 1 220px}
+#lcc-app .lcc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.2rem 1rem}
+#lcc-app .lcc-grid label{margin-top:0}
+#lcc-app .lcc-top{display:flex;gap:1rem;align-items:flex-end;flex-wrap:wrap}
+#lcc-app button{font:inherit;cursor:pointer;border:1px solid color-mix(in srgb,var(--darkgray) 25%,transparent);background:var(--light);color:var(--darkgray);border-radius:7px;padding:.3rem .7rem;margin:0}
+#lcc-app button:hover:not(:disabled){border-color:var(--secondary);color:var(--secondary)}
+#lcc-app button:disabled{opacity:.5;cursor:not-allowed}
+#lcc-app .lcc-reset{min-height:2.4rem}
+#lcc-app button.lcc-primary{background:var(--secondary);color:var(--light);border-color:var(--secondary);padding:.65rem 1.2rem;font-weight:700}
+#lcc-app button.lcc-primary:hover{filter:brightness(1.1);color:var(--light)}
+#lcc-app .lcc-linkbtn{border:0;background:none;padding:0;color:var(--secondary);font-weight:normal;text-decoration:underline;text-underline-offset:2px;font-size:inherit}
+#lcc-app a.lcc-link{color:inherit;text-decoration:none}
+#lcc-app a.lcc-link.lcc-rules{font-size:.78rem;font-weight:normal;color:var(--lcc-muted);text-decoration:underline;text-underline-offset:2px;margin-left:.3rem}
+#lcc-app a.lcc-link:hover{color:var(--secondary);text-decoration:underline;text-underline-offset:3px}
+#lcc-app .lcc-pill{display:inline-block;line-height:1.5;padding:.12rem .6rem;border-radius:999px;border:1px solid var(--lcc-line);font-size:.8rem;white-space:nowrap;background:var(--light)}
+#lcc-app .lcc-pill.lcc-ok{color:var(--lcc-ok);border-color:color-mix(in srgb,var(--lcc-ok) 35%,transparent)}
+#lcc-app .lcc-pill.lcc-warn{color:var(--lcc-warn);border-color:color-mix(in srgb,var(--lcc-warn) 35%,transparent)}
+#lcc-app .lcc-pill.lcc-bad{color:var(--lcc-bad);border-color:var(--lcc-bad)}
+#lcc-app .lcc-ok{color:var(--lcc-ok)}
+#lcc-app .lcc-bad{color:var(--lcc-bad)}
+#lcc-app .lcc-warn{color:var(--lcc-warn)}
+#lcc-app .lcc-muted{color:var(--lcc-muted);font-weight:normal}
+#lcc-app .lcc-hint{color:var(--lcc-muted);font-size:.84rem;margin:.35rem 0 .2rem 0;line-height:1.4}
+#lcc-app .lcc-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.2rem 0 .6rem 0}
+#lcc-app .lcc-subhead{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 .4rem 0}
+#lcc-app .lcc-check{display:inline-flex;align-items:center;gap:.35rem;margin:0;font-weight:normal;font-size:.88rem;white-space:nowrap}
+#lcc-app .lcc-msg{border-radius:8px;padding:.6rem .85rem;margin:.5rem 0;background:color-mix(in srgb,#c98a00 7%,var(--light));border:1px solid color-mix(in srgb,#c98a00 30%,transparent);font-size:.88rem}
+#lcc-app .lcc-msg.lcc-warn{color:var(--lcc-warn);background:color-mix(in srgb,var(--lcc-warn) 8%,var(--light));border-color:color-mix(in srgb,var(--lcc-warn) 25%,transparent)}
+#lcc-app .lcc-okmsg{color:var(--lcc-ok);background:color-mix(in srgb,var(--lcc-ok) 7%,var(--light));border-color:color-mix(in srgb,var(--lcc-ok) 25%,transparent)}
+#lcc-app ul.lcc-list,#lcc-app ul.lcc-todo{margin:.3rem 0 .4rem 0;padding-left:1.1rem}
+#lcc-app ul.lcc-todo li{margin:.15rem 0}
+#lcc-app .lcc-notes{margin-top:.6rem;font-size:.82rem;color:var(--lcc-muted)}
+#lcc-app .lcc-notes summary{cursor:pointer}
+/* sticky progress */
+/* segmented control */
+#lcc-app .lcc-seg{display:inline-flex;border:1px solid color-mix(in srgb,var(--darkgray) 25%,transparent);border-radius:8px;overflow:hidden}
+#lcc-app .lcc-seg label{margin:0;padding:.4rem .9rem;font-size:.86rem;font-weight:600;color:var(--lcc-muted);cursor:pointer}
+#lcc-app .lcc-seg label+label{border-left:1px solid color-mix(in srgb,var(--darkgray) 25%,transparent)}
+#lcc-app .lcc-seg label.on{background:var(--secondary);color:var(--light)}
+#lcc-app .lcc-seg input{position:absolute;opacity:0;pointer-events:none}
+/* steppers */
+#lcc-app .lcc-stepper{display:inline-flex;align-items:center;gap:.15rem}
+#lcc-app .lcc-stepper b{min-width:2.1rem;text-align:center;font-variant-numeric:tabular-nums}
+#lcc-app .lcc-sbtn{width:2.1rem;height:2.1rem;padding:0;border-radius:50%;font-size:1.05rem;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+/* attributes */
+#lcc-app .lcc-attrs{display:grid;gap:0}
+#lcc-app .lcc-arow{display:grid;grid-template-columns:minmax(8rem,1fr) 9.5rem 3.6rem 4.6rem 3.6rem;gap:.5rem;align-items:center;padding:.35rem 0;border-bottom:1px solid var(--lcc-line)}
+#lcc-app .lcc-ahead{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--lcc-muted);padding-top:0}
+#lcc-app .lcc-acell{display:flex;flex-direction:column;align-items:center}
+#lcc-app .lcc-ahead span:not(:first-child),#lcc-app .lcc-atotal,#lcc-app .lcc-alimit{text-align:center}
+#lcc-app .lcc-atotal b{font-size:1.1rem}
+#lcc-app .lcc-atotal small,#lcc-app .lcc-cost{display:block;font-size:.76rem;color:var(--lcc-muted);line-height:1.2}
+#lcc-app .lcc-alimit{color:var(--lcc-muted)}
+/* ancestry facts */
+#lcc-app .lcc-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:.8rem 0 .2rem 0}
+#lcc-app .lcc-facts span{border:1px solid var(--lcc-line);border-radius:8px;padding:.35rem .7rem;min-width:0}
+#lcc-app .lcc-facts small{display:block;font-size:.76rem;color:var(--lcc-muted);text-transform:uppercase;letter-spacing:.04em}
+/* rank lists */
+#lcc-app .lcc-ranks{display:grid;grid-template-columns:1fr;gap:0 1.6rem}
+#lcc-app .lcc-ranks.two{grid-template-columns:1fr 1fr}
+#lcc-app .lcc-rank{display:grid;grid-template-columns:1fr auto 2.8rem;gap:.4rem;align-items:center;padding:.2rem 0;border-bottom:1px solid var(--lcc-line);min-height:2.6rem}
+#lcc-app .lcc-rank.on .lcc-rname{font-weight:600}
+#lcc-app .lcc-rtotal{text-align:right;font-variant-numeric:tabular-nums}
+/* talents */
+#lcc-app .lcc-mylist{display:grid;gap:.5rem;margin:.4rem 0 .8rem 0}
+#lcc-app .lcc-mytalent{border:1px solid var(--lcc-line);border-radius:8px;padding:.55rem .75rem;background:var(--light)}
+#lcc-app .lcc-mthead{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+#lcc-app .lcc-mtright{display:inline-flex;gap:.5rem;align-items:center}
+#lcc-app .lcc-times{font-size:.78rem;font-weight:700;color:var(--darkgray);background:color-mix(in srgb,var(--darkgray) 9%,transparent);border-radius:999px;padding:.05rem .45rem;margin-left:.2rem;vertical-align:1px}
+#lcc-app .lcc-tgroup{border-top:1px solid var(--lcc-line);padding:.2rem 0}
+#lcc-app .lcc-tgroup>summary{cursor:pointer;font-weight:700;padding:.45rem 0}
+#lcc-app .lcc-talent{display:grid;grid-template-columns:2.2rem 1fr auto;gap:.6rem;align-items:start;padding:.5rem 0;border-top:1px dashed var(--lcc-line)}
+#lcc-app .lcc-talent.blocked .lcc-tname{opacity:.7}
+#lcc-app .lcc-add{width:2.2rem;height:2.2rem;padding:0;border-radius:50%;font-size:1.1rem;font-weight:700;color:var(--secondary);border-color:color-mix(in srgb,var(--secondary) 45%,transparent)}
+#lcc-app .lcc-tname{font-weight:600}
+#lcc-app .lcc-req{font-size:.8rem;color:var(--lcc-muted)}
+#lcc-app .lcc-why{font-size:.8rem;color:var(--lcc-bad)}
+#lcc-app .lcc-more summary{cursor:pointer;font-size:.8rem;color:var(--lcc-muted);margin-top:.1rem}
+#lcc-app .lcc-desc{white-space:pre-wrap;font-size:.83rem;background:var(--lcc-soft);border-radius:6px;padding:.5rem .7rem;margin:.3rem 0}
+/* picks */
+#lcc-app .lcc-pick{border:1px solid var(--lcc-line);border-radius:8px;padding:.8rem .95rem .9rem;margin:.7rem 0}
+#lcc-app .lcc-pick:first-child{margin-top:0}
+#lcc-app .lcc-pick-head{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+#lcc-app .lcc-pick-text{color:var(--lcc-muted);font-size:.84rem;margin:.2rem 0 .3rem 0}
+#lcc-app .lcc-pick-math{font-size:.84rem;margin:.2rem 0}
+#lcc-app .lcc-group-h{display:flex;justify-content:space-between;align-items:center;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--lcc-muted);margin:.8rem 0 .45rem 0;padding-bottom:.2rem;border-bottom:1px solid var(--lcc-line)}
+#lcc-app .lcc-group-h .lcc-pill{text-transform:none;letter-spacing:0}
+#lcc-app .lcc-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+#lcc-app button.lcc-chip{border:1px solid color-mix(in srgb,var(--darkgray) 30%,transparent);border-radius:999px;background:var(--light);color:var(--darkgray);padding:.35rem .85rem;font-size:.88rem;line-height:1.2;min-height:2.1rem}
+#lcc-app button.lcc-chip:hover:not(:disabled){border-color:var(--secondary);color:var(--secondary)}
+#lcc-app button.lcc-chip.on,#lcc-app button.lcc-chip.on:hover{background:color-mix(in srgb,var(--secondary) 13%,var(--light));border-color:var(--secondary);color:var(--secondary);font-weight:700;box-shadow:inset 0 0 0 1px var(--secondary)}
+#lcc-app button.lcc-chip:disabled{opacity:1;color:color-mix(in srgb,var(--darkgray) 72%,var(--light));border-style:dashed;border-color:color-mix(in srgb,var(--darkgray) 25%,transparent);background:transparent}
+#lcc-app button.lcc-chip.dup:disabled{border-style:solid;background:var(--lcc-soft)}
+#lcc-app .lcc-swap{font-size:.76rem;font-weight:600;text-transform:none;letter-spacing:0;color:var(--lcc-muted);margin-right:.3rem}
+#lcc-app .lcc-nw{white-space:nowrap}
+#lcc-app .lcc-mlimit{display:none}
+#lcc-app .lcc-more-btn{margin-top:.6rem;font-size:.85rem}
+#lcc-app td.lcc-addcell{width:2.8rem}
+#lcc-app button.lcc-chip small{font-size:.75rem;color:var(--lcc-muted)}
+/* equipment */
+#lcc-app table{width:100%;border-collapse:collapse;margin:.3rem 0}
+#lcc-app th,#lcc-app td{padding:.35rem .4rem;border-bottom:1px solid var(--lcc-line);text-align:left;vertical-align:middle}
+#lcc-app td.n,#lcc-app th.n{text-align:center;white-space:nowrap}
+#lcc-app details{margin:.2rem 0}
+#lcc-app details>summary{cursor:pointer;font-weight:600;padding:.25rem 0}
+/* stats */
+#lcc-app .lcc-stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.55rem}
+#lcc-app .lcc-stat{border:1px solid var(--lcc-line);border-radius:8px;padding:.5rem .7rem}
+#lcc-app .lcc-stitle{display:block;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--lcc-muted);white-space:normal;overflow-wrap:anywhere;line-height:1.25}
+#lcc-app .lcc-stat b{display:block;font-size:1.3rem;line-height:1.3}
+#lcc-app .lcc-calc{display:block;margin-top:.1rem;font-size:.76rem;line-height:1.35;color:var(--lcc-muted)}
+#lcc-app .lcc-saves{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+#lcc-app .lcc-nav{position:static;z-index:5;display:flex;flex-direction:column;align-items:stretch;gap:.3rem;padding:.55rem .7rem;margin:0 0 1rem 0;background:color-mix(in srgb,var(--light) 94%,transparent);backdrop-filter:blur(6px);border:1px solid var(--lcc-line);border-radius:var(--lcc-r)}
+#lcc-app .lcc-navsteps{display:flex;gap:.3rem;flex:none}
+#lcc-app .lcc-navstep{width:1.85rem;height:1.85rem;padding:0;border-radius:50%;font-size:.8rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--lcc-line);background:var(--light);color:var(--lcc-muted)}
+#lcc-app .lcc-navstep.ok{background:var(--lcc-ok);border-color:var(--lcc-ok);color:#fff}
+#lcc-app .lcc-navstep.todo{border-color:#c98a00;color:#8a5a00;background:color-mix(in srgb,#c98a00 10%,var(--light))}
+#lcc-app .lcc-navstep.cur{box-shadow:0 0 0 2px var(--light),0 0 0 4px var(--secondary)}
+#lcc-app .lcc-navstep:hover:not(:disabled){border-color:var(--secondary)}
+#lcc-app .lcc-navcur{flex:1;min-width:0;font-weight:700;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lcc-app .lcc-navsum{display:flex;gap:.7rem;font-size:.82rem;white-space:nowrap;color:var(--lcc-muted)}
+#lcc-app .lcc-navsum b{color:var(--darkgray)}
+#lcc-app .lcc-rhead{min-height:0;border-bottom:0;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--lcc-muted);padding:0}
+#lcc-app .lcc-rhead span:nth-child(2){text-align:center}
+#lcc-app .lcc-rhead span:last-child{text-align:right}
+#lcc-app p.lcc-swap{margin:-.15rem 0 .45rem 0;font-size:.8rem;color:var(--lcc-muted)}
+#lcc-app .lcc-card>h3>span:first-child{flex:1 1 auto;min-width:0}
+#lcc-app .lcc-card>h3{flex-wrap:nowrap}
+#lcc-app .lcc-card>h3 small{flex:none}
+#lcc-app .lcc-reset{font-size:.85rem;color:var(--lcc-muted);border-color:transparent;background:transparent;text-decoration:underline;text-underline-offset:2px;min-height:2.4rem}
+#lcc-app .lcc-reset:hover:not(:disabled){color:var(--lcc-bad);border-color:transparent}
+#lcc-app .lcc-reset[data-armed]{color:var(--lcc-bad);border-color:var(--lcc-bad);text-decoration:none;font-weight:600}
+#lcc-app .lcc-stat{min-height:5.4rem}
+#lcc-app .lcc-stat{min-width:0;overflow-wrap:anywhere}
+#lcc-app .lcc-num{flex:none}
+#lcc-app .lcc-pick-head{flex-wrap:nowrap;align-items:flex-start}
+#lcc-app .lcc-pick-head>span:first-child{flex:1 1 auto;min-width:0}
+#lcc-app .lcc-pick-head>.lcc-status{flex:none}
+#lcc-app .lcc-mtname{flex:1 1 auto;min-width:0}
+#lcc-app .lcc-mtname small{display:block;font-size:.78rem;color:var(--lcc-muted);font-weight:normal}
+#lcc-app .lcc-mthead{flex-wrap:nowrap}
+#lcc-app .lcc-mytalent label:first-of-type{margin-top:.4rem}
+#lcc-app .lcc-mylist{gap:.4rem}
+#lcc-app th{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--lcc-muted)}
+#lcc-app th:first-child,#lcc-app td:first-child{padding-left:0}
+#lcc-app th:last-child,#lcc-app td:last-child{padding-right:0}
+#lcc-app #lcc-cart table+.lcc-grid{margin-top:1rem}
+#lcc-app .lcc-exp .lcc-rank{grid-template-columns:1fr auto .5rem}
+#lcc-app .lcc-addexp{max-width:320px;margin-top:.6rem}
+#lcc-app>.lcc-notes{margin:.2rem .3rem 0;font-size:.78rem}
+#lcc-app .lcc-abbr{font-size:.8rem;color:var(--lcc-muted)}
+#lcc-app .lcc-num.ok{background:var(--lcc-ok)}
+#lcc-app .lcc-num.todo{background:#b07a00}
+#lcc-app .lcc-num.info{background:color-mix(in srgb,var(--darkgray) 45%,var(--light))}
+#lcc-app .lcc-navmenu-btn{display:none}
+#lcc-app .lcc-caret{display:inline-block;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:6px solid currentColor;margin-left:.5rem;vertical-align:middle}
+#lcc-app .lcc-navpanel{flex-basis:100%;display:grid;gap:.15rem;padding:.3rem 0 .1rem;border-top:1px solid var(--lcc-line);margin-top:.2rem}
+#lcc-app .lcc-navrow{display:flex;align-items:center;gap:.6rem;border:0;background:transparent;text-align:left;padding:.45rem .3rem;min-height:2.75rem;border-radius:6px}
+#lcc-app .lcc-navrow:hover{background:var(--lcc-soft)}
+#lcc-app .lcc-navrow .lcc-navstep{flex:none}
+#lcc-app .lcc-navrowtext{display:flex;flex-direction:column;min-width:0}
+#lcc-app .lcc-navrowtext small{font-size:.78rem;color:var(--lcc-muted);font-weight:normal}
+#lcc-app .lcc-mysect{margin-bottom:.4rem}
+#lcc-app .lcc-mysect .lcc-group-h{margin-top:.4rem}
+#lcc-app .lcc-mytalent{border:0;border-bottom:1px solid var(--lcc-line);border-radius:0;padding:.45rem 0}
+#lcc-app .lcc-addexp{max-width:none}
+#lcc-app .lcc-preplist{display:grid;gap:.2rem;font-size:.88rem;margin:.3rem 0}
+#lcc-app .lcc-pick.collapsed .lcc-group-h{margin-top:.5rem}
+#lcc-app .lcc-pick.collapsed button.lcc-chip:disabled{opacity:1}
+#lcc-app .lcc-undo{color:var(--darkgray)}
+#lcc-app .lcc-tag{display:inline-flex;align-items:center;border-radius:999px;padding:.3rem .8rem;font-size:.88rem;line-height:1.2;background:var(--lcc-soft);border:1px solid color-mix(in srgb,var(--secondary) 35%,transparent);color:var(--secondary);font-weight:600}
+#lcc-app .lcc-todo-hint{color:var(--lcc-warn)}
+#lcc-app .lcc-linkbtn.quiet{color:inherit;font-weight:normal}
+#lcc-app .lcc-check{border:1px solid color-mix(in srgb,var(--darkgray) 25%,transparent);border-radius:999px;padding:.35rem .8rem;min-height:2.4rem;cursor:pointer}
+#lcc-app .lcc-after{display:block;margin-top:.1rem}
+#lcc-app .lcc-navstep.todo{border-style:dashed}
+#lcc-app .lcc-navstep.info{border-style:dotted}
+#lcc-app .lcc-alltotals{margin-top:.8rem;border:1px solid var(--lcc-line);border-radius:8px;padding:.55rem .75rem}
+#lcc-app .lcc-alltotals-h{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--lcc-muted);margin-bottom:.3rem}
+#lcc-app .lcc-alltotals-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.1rem 1.2rem;font-size:.85rem}
+#lcc-app .lcc-alltotals-grid>span{display:flex;justify-content:space-between;gap:.5rem;padding:.1rem 0;border-bottom:1px dotted var(--lcc-line)}
+#lcc-app .lcc-alltotals-grid>span.on{font-weight:700}
+#lcc-app .lcc-alltotals-grid b{font-variant-numeric:tabular-nums}
+#lcc-app .lcc-effect{font-size:.84rem;color:var(--darkgray);margin-top:.15rem;line-height:1.4}
+#lcc-app .lcc-pre{display:block;font-weight:700;color:var(--darkgray);font-size:.82rem}
+#lcc-app th.r,#lcc-app td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#lcc-app td.r small{display:block;font-size:.76rem;color:var(--lcc-muted)}
+#lcc-app .lcc-badhint{color:var(--lcc-bad)}
+#lcc-app .lcc-opencount{flex:none;font-size:.78rem;font-weight:700;color:#7a4f00;background:color-mix(in srgb,#c98a00 13%,var(--light));border:1px solid color-mix(in srgb,#c98a00 35%,transparent);border-radius:999px;padding:.15rem .6rem;min-height:1.9rem}
+#lcc-app .lcc-opencount.done{color:var(--lcc-ok);background:color-mix(in srgb,var(--lcc-ok) 10%,var(--light));border-color:color-mix(in srgb,var(--lcc-ok) 35%,transparent)}
+#lcc-app .lcc-mthead{align-items:flex-start}
+#lcc-app .lcc-ahead span:nth-child(2){text-align:center}
+#lcc-app .lcc-effect.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#lcc-app .lcc-effect.clamp.open{display:block}
+#lcc-app .lcc-morebtn{border:0;background:none;padding:.15rem 0;min-height:1.8rem;color:var(--secondary);text-decoration:underline;text-underline-offset:2px;font-size:.82rem}
+#lcc-app .lcc-saveline{display:flex;flex-wrap:wrap;gap:.3rem 1rem;align-items:baseline;margin-top:.8rem;padding:.55rem .7rem;border:1px solid var(--lcc-line);border-radius:8px;font-size:.9rem}
+#lcc-app .lcc-saveline .lcc-stitle{display:inline;margin-right:.2rem}
+#lcc-app #lcc-add>h4{margin-top:1.3rem}
+#lcc-app .lcc-navstep.info{border:2px solid transparent;background:color-mix(in srgb,var(--darkgray) 10%,var(--light));color:var(--lcc-muted)}
+#lcc-app ul.lcc-todo{list-style:none;padding:0;margin:.4rem 0}
+#lcc-app ul.lcc-todo li{margin:0;border-top:1px solid color-mix(in srgb,#c98a00 22%,transparent)}
+#lcc-app .lcc-todorow{display:flex;align-items:center;gap:.6rem;width:100%;text-align:left;border:0;background:transparent;border-radius:0;padding:.55rem .1rem;min-height:2.75rem}
+#lcc-app .lcc-todorow b{flex:none;font-size:.82rem;color:#7a4f00;min-width:7.2rem}
+#lcc-app .lcc-todorow span:not(.lcc-chev){flex:1;min-width:0}
+#lcc-app .lcc-chev{flex:none;width:.5rem;height:.5rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);opacity:.55;margin-right:.3rem}
+#lcc-app .lcc-todorow:hover:not(:disabled){color:var(--secondary);border-color:transparent}
+#lcc-app .lcc-card.folded{padding-bottom:.8rem}
+#lcc-app .lcc-card.folded>h3{margin-bottom:.35rem}
+#lcc-app .lcc-card.folded .lcc-body{display:none}
+#lcc-app .lcc-foldrow{display:flex;align-items:center;justify-content:space-between;gap:.8rem;font-size:.88rem;color:var(--lcc-muted)}
+#lcc-app .lcc-foldrow>span{min-width:0}
+#lcc-app .lcc-editbtn{flex:none;min-height:2.4rem;padding:.25rem .9rem;font-weight:600}
+#lcc-app .lcc-pick.collapsed .lcc-chips{display:block}
+#lcc-app .lcc-detail{display:flex;justify-content:space-between;gap:.8rem;padding:.35rem 0;border-bottom:1px solid var(--lcc-line);font-size:.9rem;font-weight:600}
+#lcc-app .lcc-detail .lcc-muted{font-weight:normal;font-size:.82rem;text-align:right}
+#lcc-app .lcc-worn{margin-top:.6rem}
+#lcc-app .lcc-lpbar .lcc-pill{font-size:.78rem}
+#lcc-app .lcc-alltotals>summary{cursor:pointer;margin:0}
+#lcc-app .lcc-alltotals[open]>summary{margin-bottom:.3rem}
+#lcc-app .lcc-lpmeter{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--lcc-line);border-radius:8px;overflow:hidden;margin:.2rem 0 .8rem 0}
+#lcc-app .lcc-lpcell{padding:.45rem .7rem;border-right:1px solid var(--lcc-line);min-width:0}
+#lcc-app .lcc-lpcell:last-child{border-right:0}
+#lcc-app .lcc-lpcell small{display:block;font-size:.76rem;color:var(--lcc-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lcc-app .lcc-lpcell b{font-size:1rem}
+#lcc-app .lcc-lpcell.lcc-warn{background:color-mix(in srgb,#c98a00 8%,var(--light))}
+#lcc-app .lcc-lpcell.lcc-warn b{color:var(--lcc-warn)}
+#lcc-app .lcc-lpcell.lcc-ok b{color:var(--lcc-ok)}
+#lcc-app .lcc-copies{flex:none;margin-top:-.4rem}
+#lcc-app .lcc-copies .lcc-stepper b{min-width:2.4rem}
+#lcc-app .lcc-foot:not(:empty){margin-top:.9rem;display:flex;justify-content:flex-end}
+#lcc-app .lcc-shopbox{margin-top:1.2rem}
+#lcc-app .lcc-shopbox>summary{font-size:1rem;font-weight:700;padding:.3rem 0;cursor:pointer}
+#lcc-app .lcc-shopbox[open]>summary{margin-bottom:.5rem}
+#lcc-app .lcc-fline{display:block}
+#lcc-app .lcc-fline b{color:var(--darkgray);font-weight:600}
+#lcc-app .lcc-saveh{flex-basis:100%}
+#lcc-app h4.lcc-gearh{margin-top:.6rem}
+#lcc-app .lcc-shopbox{border-top:1px solid var(--lcc-line);padding-top:.6rem}
+#lcc-app .lcc-legend{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem;margin:.6rem 0 0 0;font-size:.78rem;color:var(--lcc-muted)}
+#lcc-app .lcc-lg{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;border:2px solid var(--lcc-line);margin-left:.5rem}
+#lcc-app .lcc-lg:first-child{margin-left:0}
+#lcc-app .lcc-lg.todo{border:2px dashed #c98a00;background:color-mix(in srgb,#c98a00 10%,var(--light))}
+#lcc-app .lcc-lg.info{border-color:transparent;background:color-mix(in srgb,var(--darkgray) 14%,var(--light))}
+#lcc-app .lcc-lg.ok{border-color:var(--lcc-ok);background:var(--lcc-ok)}
+#lcc-app .lcc-navlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:1.2rem;row-gap:.1rem}
+#lcc-app .lcc-navlist li{margin:0;padding:0}
+#lcc-app .lcc-navlist li::before{content:none}
+#lcc-app button.lcc-navitem{display:flex;align-items:center;gap:.6rem;width:100%;border:0;background:transparent;text-align:left;padding:.3rem .4rem;min-height:2.5rem;border-radius:6px;font-weight:normal}
+#lcc-app button.lcc-navitem:hover:not(:disabled){background:var(--lcc-soft)}
+#lcc-app .lcc-navitem .lcc-navstep{flex:none}
+#lcc-app .lcc-navlabel{flex:1;min-width:0;font-weight:700;font-size:.92rem;color:var(--darkgray)}
+#lcc-app .lcc-navword{font-size:.8rem;color:var(--lcc-muted);white-space:nowrap}
+#lcc-app .lcc-navword.todo{color:var(--lcc-warn);font-weight:700}
+#lcc-app .lcc-navword.ok{color:var(--lcc-ok)}
+#lcc-app .lcc-navword.info{color:var(--lcc-muted)}
+#lcc-app .lcc-navfoot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px solid var(--lcc-line);padding:.45rem .4rem 0;margin-top:.15rem}
+#lcc-app .lcc-arow>.lcc-amod,#lcc-app .lcc-arow>.lcc-atotal{text-align:center;font-variant-numeric:tabular-nums}
+#lcc-app .lcc-arow>.lcc-acell{justify-self:center}
+#lcc-app .lcc-attrs{margin-top:.7rem}
+#lcc-app .lcc-amod.zero{color:var(--lcc-muted)}
+#lcc-app .lcc-ahead>span:not(:first-child){text-align:center;justify-self:center}
+#lcc-app .lcc-attrline{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.4rem;margin:0 0 .8rem 0}
+#lcc-app .lcc-attrbox{display:flex;flex-direction:column;align-items:center;border:1px solid var(--lcc-line);border-radius:8px;padding:.35rem .2rem;background:var(--light)}
+#lcc-app .lcc-attrbox small{font-size:.74rem;text-transform:uppercase;letter-spacing:.04em}
+#lcc-app .lcc-attrbox small a.lcc-link{color:var(--lcc-muted);font-weight:700}
+#lcc-app .lcc-attrbox b{font-size:1.15rem;font-variant-numeric:tabular-nums}
+#lcc-app .lcc-tgroup>summary{display:flex;justify-content:space-between;align-items:center;gap:.6rem;list-style:none}
+#lcc-app .lcc-tgroup>summary::-webkit-details-marker{display:none}
+#lcc-app .lcc-tgroup>summary>span:first-child::before{content:"\25B8";display:inline-block;width:1.1rem;color:var(--lcc-muted);transition:transform .15s}
+#lcc-app .lcc-tgroup[open]>summary>span:first-child::before{transform:rotate(90deg)}
+#lcc-app .lcc-tcount{font-weight:normal;font-size:.85rem;color:var(--lcc-muted);white-space:nowrap}
+#lcc-app .lcc-tcount .lcc-pill{font-size:.75rem}
+#lcc-app .lcc-hd-sm{display:none}
+#lcc-app button.lcc-remove{flex:none;min-width:5.6rem;border:1px solid color-mix(in srgb,var(--darkgray) 22%,transparent);background:transparent;color:var(--lcc-muted);font-size:.84rem;font-weight:600;padding:.3rem .8rem;min-height:2.5rem;border-radius:7px;text-decoration:none}
+#lcc-app button.lcc-remove:hover:not(:disabled),#lcc-app button.lcc-remove:focus-visible{border-color:color-mix(in srgb,var(--lcc-bad) 50%,transparent);color:var(--lcc-bad)}
+#lcc-app .lcc-mtactions{display:flex;align-items:center;gap:.5rem;flex:none}
+#lcc-app p.lcc-swap.lcc-dups{margin:.6rem 0 .2rem 0;font-weight:normal}
+#lcc-app .lcc-tprev{flex:1;min-width:0;font-weight:normal;font-size:.84rem;color:var(--lcc-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0 .4rem 0 .6rem}
+#lcc-app .lcc-tgroup>summary>span:first-child{flex:none}
+#lcc-app .lcc-treebar{display:flex;justify-content:flex-end;margin:-.2rem 0 .2rem 0}
+#lcc-app .lcc-arow{padding-bottom:1.15rem;position:relative}
+#lcc-app .lcc-arow.lcc-ahead{padding-bottom:.35rem}
+#lcc-app .lcc-acell{position:relative}
+#lcc-app .lcc-acell .lcc-cost{position:absolute;left:-1rem;right:-1rem;top:100%;text-align:center;white-space:nowrap;margin-top:.05rem}
+#lcc-app table.lcc-ladder{border-collapse:collapse;margin:.1rem 0 .3rem 0;font-size:.8rem;width:auto}
+#lcc-app table.lcc-ladder th,#lcc-app table.lcc-ladder td{border:1px solid var(--lcc-line);padding:.15rem .5rem;text-align:center;font-variant-numeric:tabular-nums}
+#lcc-app table.lcc-ladder th[scope=row]{text-align:left;color:var(--lcc-muted);font-weight:600;background:var(--lcc-soft)}
+#lcc-app table.lcc-ladder tr:first-child th:not([scope]){font-weight:700}
+#lcc-app>.lcc-notes{margin:.4rem 0 0 0;padding:.5rem .8rem;border:1px dashed var(--lcc-line);border-radius:8px;font-size:.78rem}
+#lcc-app .lcc-aname .lcc-abbr{white-space:nowrap}
+#lcc-app .lcc-rname .lcc-abbr{white-space:nowrap}
+#lcc-app .lcc-whogrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 9.5rem}
+#lcc-app .lcc-lpcell.lcc-bad{background:color-mix(in srgb,var(--lcc-bad) 8%,var(--light))}
+#lcc-app .lcc-lpcell.lcc-bad b{color:var(--lcc-bad)}
+#lcc-app .lcc-ladders{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin:.1rem 0 .3rem 0}
+#lcc-app .lcc-ladders table.lcc-ladder{margin:0}
+#lcc-app button.lcc-sbtn:not(:disabled){border-color:color-mix(in srgb,var(--darkgray) 55%,transparent);color:var(--darkgray)}
+#lcc-app button.lcc-sbtn:disabled{opacity:1;border-color:transparent;color:color-mix(in srgb,var(--darkgray) 30%,transparent);background:transparent}
+#lcc-app .lcc-alegend{margin-top:.4rem}
+#lcc-app .lcc-prepchips button.lcc-chip.on,#lcc-app .lcc-prepchips button.lcc-chip.on:hover{background:color-mix(in srgb,var(--lcc-ok) 12%,var(--light));color:var(--lcc-ok);border-color:var(--lcc-ok);box-shadow:inset 0 0 0 1px var(--lcc-ok)}
+@media (hover:none){
+#lcc-app a.lcc-link:hover{color:inherit;text-decoration-color:color-mix(in srgb,var(--darkgray) 40%,transparent)}
+#lcc-app button:hover:not(:disabled){border-color:color-mix(in srgb,var(--darkgray) 25%,transparent);color:inherit}
+#lcc-app button.lcc-chip:hover:not(:disabled){border-color:color-mix(in srgb,var(--darkgray) 30%,transparent);color:var(--darkgray)}
+#lcc-app button.lcc-chip.on:hover{color:var(--secondary);border-color:var(--secondary)}
+}
+@media (max-width:480px){
+#lcc-app .lcc-navlist{display:none}
+#lcc-app .lcc-nav{position:sticky;top:0;flex-direction:row;align-items:center}
+#lcc-app .lcc-navfoot{border:0;padding:0;margin:0;gap:.5rem}
+#lcc-app .lcc-navleft{display:none}
+#lcc-app .lcc-navmenu-btn{display:inline-flex;align-items:center;justify-content:flex-start;gap:.2rem;font-weight:700;font-size:.9rem;border:0;background:transparent;padding:.35rem .1rem;min-height:2.6rem;flex:1 1 auto;min-width:0}
+#lcc-app .lcc-navmenu-btn>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lcc-app .lcc-nav{flex-wrap:wrap;padding:.3rem .6rem;gap:.4rem}
+#lcc-app .lcc-navsum{gap:.5rem;margin-left:0}
+}
+@media (max-width:600px){
+#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-mtactions{flex-basis:100%;justify-content:space-between;margin-left:0}
+#lcc-app .lcc-sbtn,#lcc-app .lcc-arow .lcc-sbtn{width:2.75rem;height:2.75rem}
+#lcc-app #lcc-cart .lcc-grid{row-gap:.8rem}
+#lcc-app .lcc-rname{font-size:.92rem}
+#lcc-app .lcc-rname .lcc-abbr{display:block;font-size:.72rem;line-height:1.1}
+#lcc-app .lcc-whogrid{grid-template-columns:minmax(0,1fr) 8.5rem}
+#lcc-app .lcc-whogrid>div:first-child{grid-column:1/-1}
+#lcc-app #lcc-who .lcc-grid{row-gap:.8rem}
+#lcc-app button.lcc-remove{min-height:2.75rem}
+#lcc-app .lcc-tgroup>summary{flex-wrap:wrap;row-gap:0}
+#lcc-app .lcc-tgroup>summary>span:first-child{flex:1 1 auto}
+#lcc-app .lcc-tprev{order:3;flex-basis:100%;white-space:normal;margin:0 0 0 1.1rem;font-size:.8rem}
+#lcc-app .lcc-mthead{flex-wrap:wrap}
+#lcc-app .lcc-mtactions{margin-left:auto}
+#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-mtname{flex-basis:100%}
+#lcc-app .lcc-rank{min-height:2.9rem;padding:.1rem 0}
+#lcc-app .lcc-lpcell{padding:.4rem .5rem}
+#lcc-app .lcc-lpcell small{white-space:normal;line-height:1.2}
+#lcc-app .lcc-top{position:relative}
+#lcc-app .lcc-top .lcc-reset{position:static;min-height:2.6rem;padding:.2rem 0;margin-top:.1rem}
+#lcc-app .lcc-detail{flex-direction:column;gap:0}
+#lcc-app .lcc-detail .lcc-muted{text-align:left}
+#lcc-app .lcc-lpbar{gap:.3rem}
+#lcc-app .lcc-todorow{flex-wrap:wrap;row-gap:.1rem}
+#lcc-app .lcc-todorow b{min-width:0;flex-basis:100%}
+#lcc-app .lcc-todorow span:not(.lcc-chev){flex:1 1 0}
+#lcc-app .lcc-alltotals-grid{grid-template-columns:1fr 1fr;font-size:.82rem}
+#lcc-app .lcc-ranks.two{grid-template-columns:1fr}
+#lcc-app .lcc-rcol.second .lcc-rhead{display:none}
+#lcc-app .lcc-top>.lcc-grow{flex-basis:100%}
+#lcc-app .lcc-top{justify-content:flex-end;gap:.2rem}
+#lcc-app .lcc-nav{flex-wrap:wrap;row-gap:.35rem;padding:.4rem .5rem}
+#lcc-app .lcc-navsteps{gap:.2rem;flex-wrap:wrap}
+#lcc-app .lcc-navstep{width:1.75rem;height:1.75rem;font-size:.75rem}
+#lcc-app .lcc-navcur{order:3;flex:1 1 auto}
+#lcc-app .lcc-navsum{order:4;margin-left:auto}
+#lcc-app .lcc-rhead2{display:none}
+#lcc-app .lcc-export-btn{width:100%}
+#lcc-app{font-size:1rem}
+#lcc-app .lcc-card{padding:.9rem .85rem 1rem}
+#lcc-app .lcc-arow{grid-template-columns:minmax(0,1fr) auto 1.9rem 2.1rem 2.1rem;column-gap:.25rem;row-gap:0}
+#lcc-app .lcc-arow .lcc-aname{font-size:.86rem;overflow-wrap:anywhere;min-width:0}
+#lcc-app .lcc-arow .lcc-stepper{gap:.15rem}
+#lcc-app .lcc-ahead>span{font-size:.66rem}
+#lcc-app .lcc-hd-lg{display:none}
+#lcc-app .lcc-hd-sm{display:inline}
+#lcc-app .lcc-aname .lcc-abbr{display:block;font-size:.72rem;line-height:1.1}
+#lcc-app .lcc-attrline{grid-template-columns:repeat(4,minmax(0,1fr))}
+#lcc-app .lcc-navlist{grid-template-columns:1fr;grid-auto-flow:row;grid-template-rows:none}
+#lcc-app .lcc-facts{grid-template-columns:1fr;gap:0;border:1px solid var(--lcc-line);border-radius:8px;max-width:none}
+#lcc-app .lcc-facts span{display:flex;justify-content:space-between;align-items:baseline;border:0;border-bottom:1px solid var(--lcc-line);border-radius:0;padding:.45rem .7rem}
+#lcc-app .lcc-facts span:last-child{border-bottom:0}
+#lcc-app .lcc-filters{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+#lcc-app .lcc-filters #lcc-q{grid-column:1/-1}
+#lcc-app .lcc-filters select,#lcc-app .lcc-filters .lcc-check{width:100%;justify-content:center}
+#lcc-app .lcc-arow .lcc-alimit{display:none}
+#lcc-app .lcc-ranks{grid-template-columns:1fr}
+#lcc-app .lcc-sbtn{width:2.75rem;height:2.75rem}
+#lcc-app .lcc-add{width:2.5rem;height:2.5rem}
+#lcc-app .lcc-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+#lcc-app .lcc-saves{grid-template-columns:repeat(2,minmax(0,1fr))}
+#lcc-app .lcc-mlimit{display:block}
+#lcc-app .lcc-talent{grid-template-columns:2.5rem 1fr}
+#lcc-app .lcc-cost-pill{grid-column:2;justify-self:start}
+#lcc-app button.lcc-chip{min-height:2.5rem;font-size:.92rem}
+#lcc-app .lcc-reset{align-self:flex-end;min-height:2.2rem}
+}
+</style>
+
+<script>
+(function () {
+  "use strict";
+  /* Legends RPG character creator for Quartz 5.
+     Everything (talents, ancestries, skills, spells, items, rule numbers) is read at runtime from
+     Quartz's search index, static/contentIndex.json, so the form follows the published rules.
+     Authoring note: this script lives inside a Markdown note. Keep it free of double square
+     brackets, double percent signs and backticks, and keep the HTML above it on one line. */
+  var ROOT_ID = "lcc-app";
+  var STORE = "legends-character-creator-v1";
+  var OB = "\x5B\x5B", CB = "\x5D\x5D";
+  var ATTRS = ["Strength", "Precision", "Agility", "Constitution", "Awareness", "Charisma", "Intelligence", "Sorcery"];
+  var ABBR = { Strength: "Str", Precision: "Pre", Agility: "Agi", Constitution: "Con", Awareness: "Awa", Charisma: "Cha", Intelligence: "Int", Sorcery: "Sor" };
+  var SIZES = ["Tiny", "Small", "Medium", "Large", "Huge"];
+  /* 2.3 Choose an Ancestry, size table (Agi, Str, Pre, Con). */
+  var SIZE_ADJ = {
+    Small: { Agility: 2, Strength: -2, Precision: 1, Constitution: -1 },
+    Medium: {},
+    Large: { Agility: -2, Strength: 2, Precision: -1, Constitution: 1 }
+  };
+  /* Fallbacks; the live rule pages override these where they can be read. */
+  var RULES = {
+    lp: 20, ancestryLp: 5, extraAncestryLp: 1, gold: 200,
+    pbBudget: 40, pbMin: -3, pbMax: 4,
+    lpPerLevel: 5, maxLevel: 30,
+    pbCost: { "-3": 0, "-2": 1, "-1": 2, "0": 4, "1": 6, "2": 8, "3": 11, "4": 14 },
+    arrays: { Balanced: [2, 2, 2, 1, 0, -1, -1, -1], Focused: [3, 3, 2, 0, -1, -1, -2, -2], Specialist: [4, 3, 2, -1, -1, -1, -2, -3] },
+    saveRanks: 4, skillRanks: 10, skillCap: 4, expRanks: 4, expCap: 2, baseHp: 12, baseAc: 8, baseEc: 10, attrLimit: 5
+  };
+  /* Increased Health table (Con -> hit die, hit points). */
+  var HEALTH = [ [0, "d4", 2], [1, "d4", 3], [2, "d6", 4], [3, "d8", 5], [4, "d10", 6], [5, "d12", 7], [6, "d12", 8] ];
+  var NUMW = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, a: 1, an: 1 };
+  var PICK_TAGS = ["spell", "alchemical_formula", "rune", "schema", "martial_technique", "ki_technique", "fighting_stance"];
+  var CASTING_EXCLUDE = { Martial: 1, Alchemy: 1, Runecraft: 1, Artifice: 1 };
+  /* ---------- small helpers ---------- */
+  function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  var decoder = null;
+  function decode(s) {
+    if (!s) return "";
+    if (s.indexOf("&") < 0) return s;
+    if (!decoder) decoder = document.createElement("textarea");
+    decoder.innerHTML = s;
+    return decoder.value;
+  }
+  function num(w) { if (w == null) return NaN; w = String(w).toLowerCase(); return NUMW[w] != null ? NUMW[w] : parseInt(w, 10); }
+  function sgn(n) { n = Math.round(n * 100) / 100; return (n >= 0 ? "+" : "−") + Math.abs(n); }
+  function field(text, name) {
+    var re = new RegExp("(?:^|\\n)[ \\t]*" + name + ":" + ":[ \\t]*([^\\n]*)", "i");
+    var m = re.exec(text);
+    return m ? m[1].trim() : null;
+  }
+  function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
+  function link(t) { return OB + t + CB; }
+  function uniq(a) { var s = {}, out = []; a.forEach(function (x) { if (!s[x]) { s[x] = 1; out.push(x); } }); return out; }
+  function sum(a) { return a.reduce(function (x, y) { return x + y; }, 0); }
+  function ordinalTag(n) { return n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : n + "th"; }
+  function rootPath() {
+    var slug = document.body && document.body.getAttribute("data-slug");
+    if (!slug) return "/";
+    var depth = slug.split("/").length - 1;
+    var p = "./";
+    for (var i = 0; i < depth; i++) p += "../";
+    return p;
+  }
+  function loadIndex() {
+    try { if (typeof fetchData !== "undefined" && fetchData && fetchData.then) return fetchData; } catch (e) { /* not on Quartz */ }
+    return fetch(rootPath() + "static/contentIndex.json").then(function (r) { return r.json(); });
+  }
+  /* ---------- rules data from the index ---------- */
+  function Entry(e) {
+    this.slug = e.slug;
+    this.title = decode(e.title || "") || e.slug.split("/").pop().replace(/-/g, " ");
+    this.tags = (e.tags || []).map(function (t) { return String(t).toLowerCase(); });
+    this.links = e.links || [];
+    this._raw = e.content || "";
+    this._text = null;
+  }
+  Entry.prototype.text = function () { if (this._text == null) this._text = decode(this._raw); return this._text; };
+  Entry.prototype.has = function (t) { return this.tags.indexOf(t) >= 0; };
+  function buildData(index) {
+    var D = { bySlug: {}, byTitle: {}, talents: [], talentByTitle: {}, ancestries: [], ancByTitle: {}, skills: [], experts: [], saves: [], items: [], itemBySlug: {}, formulas: [], languages: [], issues: [], rankNames: {} };
+    Object.keys(index).forEach(function (k) {
+      var e = new Entry(index[k]);
+      if (!e.slug) e.slug = k;
+      D.bySlug[e.slug] = e;
+      var lt = e.title.toLowerCase();
+      if (!D.byTitle[lt] || e.slug.split("/").length < D.byTitle[lt].slug.split("/").length) D.byTitle[lt] = e;
+    });
+    var all = Object.keys(D.bySlug).map(function (k) { return D.bySlug[k]; });
+    readRules(D);
+    all.forEach(function (e) {
+      if (/^\s*</.test(e.text()) || e.has("template")) return;
+      if (e.has("talent")) { var t = parseTalent(e, D); if (t) { D.talents.push(t); D.talentByTitle[t.title.toLowerCase()] = t; } }
+      else if (e.has("ancestry") && !e.has("keyword") && (e.has("common") || e.has("rare"))) {
+        var a = parseAncestry(e); D.ancestries.push(a); D.ancByTitle[a.title.toLowerCase()] = a;
+      }
+      if (e.has("general_skill") && !/template/i.test(e.title)) {
+        var mod = field(e.text(), "Modifier") || "";
+        var attr = ATTRS.filter(function (a) { return mod.indexOf(a) >= 0; })[0] || null;
+        D.skills.push({ title: e.title, attr: attr });
+      }
+      if (e.has("expert_skill") && !/template/i.test(e.title)) D.experts.push({ title: e.title });
+      if (/ Saving Throw$/.test(e.title) && !/^Death /.test(e.title) && e.has("keyword")) {
+        D.saves.push({ title: e.title, attr: e.title.split(" ")[0] });
+      }
+      var it = parseItem(e); if (it) { D.items.push(it); D.itemBySlug[it.slug] = it; }
+      if (/(Save DC|Attack Modifier)$/.test(e.title)) { var f = parseFormula(e); if (f) D.formulas.push(f); }
+    });
+    var sortT = function (a, b) { return a.title.localeCompare(b.title); };
+    D.talents.sort(sortT); D.ancestries.sort(sortT); D.skills.sort(sortT); D.experts.sort(sortT); D.saves.sort(function (p, q) { return ATTRS.indexOf(p.attr) - ATTRS.indexOf(q.attr); }); D.items.sort(sortT);
+    D.talents.forEach(function (t) { t.ranks.forEach(function (r) { var rn = r[0]; if (!isSkill(D, rn)) D.rankNames[rn] = 1; }); });
+    var titles = [];
+    D.talents.forEach(function (t) { titles.push({ name: t.title, type: "talent" }); });
+    D.ancestries.forEach(function (a) { titles.push({ name: a.title, type: "ancestry" }); });
+    titles.push({ name: "Spellcasting", type: "anyCasting" });
+    titles.sort(function (a, b) { return b.name.length - a.name.length; });
+    D.reqNames = titles;
+    D.talents.forEach(function (t) {
+      t.req = parseReq(t.reqText, D);
+      if (t.req.bad) D.issues.push(t.title + ": requirement not recognised (“" + t.reqText + "”)");
+    });
+    var lang = D.byTitle["language"];
+    if (lang) D.languages = lang.links.map(function (s) { return D.bySlug[s]; }).filter(function (x) { return x && !x.has("damage_type") && !/damage/i.test(x.title); }).map(function (x) { return x.title; });
+    return D;
+  }
+  function isSkill(D, name) {
+    var n = name.toLowerCase();
+    return D.skills.some(function (s) { return s.title.toLowerCase() === n; }) || D.experts.some(function (s) { return s.title.toLowerCase() === n; });
+  }
+  function page(D, title) { return D.byTitle[title.toLowerCase()] || null; }
+  function readRules(D) {
+    var p, m, t;
+    if ((p = page(D, "2.5 Select Talents"))) {
+      t = p.text();
+      if ((m = /starts with (\d+)/i.exec(t))) RULES.lp = +m[1];
+      if ((m = /spend (\d+) of them on Ancestry/i.exec(t))) RULES.ancestryLp = +m[1];
+    }
+    if ((p = page(D, "Level Up")) && (m = /level up grants you (\d+)/i.exec(p.text()))) RULES.lpPerLevel = +m[1];
+    if ((p = page(D, "2.3 Choose an Ancestry")) && (m = /For (\d+) LP, you may select an additional/i.exec(p.text()))) RULES.extraAncestryLp = +m[1];
+    if ((p = page(D, "2.6 Buy Starting Equipment")) && (m = /starting fund of (\d+)/i.exec(p.text()))) RULES.gold = +m[1];
+    if ((p = page(D, "2.4 Build a Background"))) {
+      t = p.text();
+      if ((m = /Distribute (\d+) Ranks? among your Saving Throws/i.exec(t))) RULES.saveRanks = +m[1];
+      if ((m = /Distribute (\d+) Ranks? among your General Skills[\s\S]*?cannot exceed Rank (\d+)/i.exec(t))) { RULES.skillRanks = +m[1]; RULES.skillCap = +m[2]; }
+      if ((m = /Distribute (\d+) Ranks? among your Expertis[\s\S]*?cannot exceed Rank (\d+)/i.exec(t))) { RULES.expRanks = +m[1]; RULES.expCap = +m[2]; }
+    }
+    if ((p = page(D, "Point Buy"))) {
+      t = p.text();
+      if ((m = /You have (\d+) points/i.exec(t))) RULES.pbBudget = +m[1];
+      if ((m = /highest .*? start with is \+?(\d+)/i.exec(t))) RULES.pbMax = +m[1];
+      if ((m = /reduced below [−\-](\d+)/i.exec(t))) RULES.pbMin = -m[1];
+    }
+    if ((p = page(D, "Standard Array"))) {
+      var arr = {}, re = /([A-Z][a-z]+)\.\s*((?:[+−\-]?\d\s*,\s*){7}[+−\-]?\d)/g;
+      while ((m = re.exec(p.text()))) arr[m[1] ] = m[2].split(",").map(function (x) { return parseInt(x.replace("−", "-").trim(), 10); });
+      if (Object.keys(arr).length) RULES.arrays = arr;
+    }
+    if ((p = page(D, "Starting Hit Points")) && (m = /equals? (\d+) \+ Constitution/i.exec(p.text()))) RULES.baseHp = +m[1];
+    if ((p = page(D, "Armour Class")) && (m = /Armour Class is (\d+)/i.exec(p.text()))) RULES.baseAc = +m[1];
+    if ((p = page(D, "Evasion Class")) && (m = /= (\d+) \+ Agility/i.exec(p.text()))) RULES.baseEc = +m[1];
+    if ((p = page(D, "Attribute Limit")) && (m = /base Attribute Limit of \+?(\d+)/i.exec(p.text()))) RULES.attrLimit = +m[1];
+  }
+  function parseAncestry(e) {
+    var t = e.text();
+    var size = (field(t, "Size") || "").replace(/[^A-Za-z]/g, "") || null;
+    var speed = parseInt(field(t, "Speed") || "", 10);
+    var a = { slug: e.slug, title: e.title, primary: e.has("common"), size: size, speed: isNaN(speed) ? null : speed, lifespan: field(t, "Lifespan"), sizeStep: 0, speedBonus: 0 };
+    if (/Creature Size increases by one category/i.test(t)) a.sizeStep = 1;
+    var m = /Walking Speed increases by (\d+) metre/i.exec(t);
+    if (m) a.speedBonus = +m[1];
+    return a;
+  }
+  function parseTalent(e, D) {
+    var t = e.text();
+    var costS = field(t, "Cost");
+    var m = costS && /(\d+)\s*LP/i.exec(costS);
+    if (!m) { D.issues.push(e.title + ": no LP cost found"); return null; }
+    var T = {
+      slug: e.slug, title: e.title, entry: e, cost: +m[1],
+      reqText: field(t, "Requirements") || field(t, "Requirement") || "",
+      tree: field(t, "Tree") || "", group: field(t, "Group") || "", following: field(t, "Following") || field(t, "Following Talents") || "",
+      ranks: [], ec: 0, speed: 0, ac: 0, resources: [], resMax: [], health: false, mana: false, attrChoice: 0,
+      skillPractice: null, options: [], picks: [], prepared: null, memory: null, addsLists: [], maxCopies: 99, exclusivePact: false
+    };
+    T.isAncestry = /Ancestry Talent/i.test(T.group) || e.has("ancestry");
+    if (!T.group) T.group = T.isAncestry ? "Ancestry Talent" : "Other";
+    if ((m = /can be taken (once|twice|thrice|(\d+) times)/i.exec(t))) T.maxCopies = m[1] === "once" ? 1 : m[1] === "twice" ? 2 : m[1] === "thrice" ? 3 : +m[2];
+    if (/can't form a pact with any other entity|can’t form a pact with any other entity/i.test(t)) T.exclusivePact = true;
+    var re = /Increase (?:your )?([A-Z][A-Za-z]+) Rank by (\d+)/g;
+    while ((m = re.exec(t))) T.ranks.push([ m[1], +m[2] ]);
+    if ((m = /Increase your Evasion Class by (\d+)/i.exec(t))) T.ec = +m[1];
+    if ((m = /Increase your Walking Speed by (\d+) metre/i.exec(t))) T.speed = +m[1];
+    if ((m = /\+(\d+) bonus to (?:your )?Armour Class/i.exec(t)) || (m = /Increase your Armour Class by (\d+)/i.exec(t))) T.ac = +m[1];
+    re = /You have (\d+) ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Points?)\b/g;
+    while ((m = re.exec(t))) T.resources.push([ m[2].replace(/s$/, ""), +m[1] ]);
+    re = /You gain (\d+) additional ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Points?)\b/g;
+    while ((m = re.exec(t))) T.resources.push([ m[2].replace(/s$/, ""), +m[1] ]);
+    re = /Your ([A-Z][a-z]+) Maximum equals your ([A-Z][a-z]+)/g;
+    while ((m = re.exec(t))) T.resMax.push([ m[1], m[2] ]);
+    if (/Increase your Hit Point Maximum/i.test(t) && /Hit Die/i.test(t)) T.health = true;
+    if (/Increase your Mana Maximum by your Sorcery/i.test(t)) T.mana = true;
+    if ((m = /Increase one of your Attributes by (\d+)/i.exec(t))) T.attrChoice = +m[1];
+    if (/Increase the Rank of one of your General Skills or Expertises by (\d+)/i.test(t)) {
+      var a2 = /Increase the Rank of one of your General Skills or Expertises by (\d+)/i.exec(t);
+      var a3 = /Increase the Rank of (\w+) different General Skills or Expertises by (\d+)/i.exec(t);
+      T.skillPractice = { one: +a2[1], many: a3 ? num(a3[1]) : 3, manyBy: a3 ? +a3[2] : 1 };
+    }
+    if (!T.skillPractice && /(?:Select|Choose) one of the following/i.test(t)) {
+      var opts = [];
+      re = /(?:^|\n)\s*\(?([a-z])\)\s*([^\n]+)/g;
+      while ((m = re.exec(t))) opts.push(m[1] + ") " + m[2].trim());
+      if (opts.length > 1) T.options = opts;
+    }
+    re = /(?:These|The following) [^.\n]*? (?:are|is) added to your ([A-Z][A-Za-z ]*? List)/g;
+    while ((m = re.exec(t))) T.addsLists.push(m[1]);
+    T.unlocks = /are unlocked/i.test(t);
+    T.picks = parsePicks(t);
+    var pm = /choose a number of spells from your ([A-Z][A-Za-z ]*?) equal to (\d+) \+ ([A-Z][a-z]+) \+ ([A-Z][a-z]+) Rank and add them to your ([A-Z][A-Za-z ]*?)(?: list)?\./i.exec(t);
+    if (pm) T.prepared = { from: pm[1], base: +pm[2], attr: pm[3], rank: pm[4], dest: pm[5], cantripHalf: /prepare two Cantrips? in place of one/i.test(t) };
+    if ((m = /You can prepare (\w+) additional (Prepared [A-Za-z ]+? Spells)/i.exec(t))) {
+      var dest = m[2], nm = /^(\w+) Spell Memory$/.exec(e.title);
+      if (nm) dest = "Prepared " + nm[1] + " Spells";
+      T.memory = { n: num(m[1]), dest: dest };
+    }
+    T.pickLinks = e.links.filter(function (s) { var x = D.bySlug[s]; return x && PICK_TAGS.some(function (pt) { return x.has(pt); }); });
+    return T;
+  }
+  function nounKind(noun) {
+    var n = (noun || "").toLowerCase(), k = null, lv = null, m;
+    if ((m = /(\d)(?:st|nd|rd|th) level/.exec(n))) lv = +m[1];
+    if (/cantrip/.test(n)) k = { tag: "spell", cantrip: true, label: "Cantrip" };
+    else if (/formula/.test(n)) k = { tag: "alchemical_formula", label: "Alchemical Formula" };
+    else if (/rune/.test(n)) k = { tag: "rune", label: "Rune" };
+    else if (/schema/.test(n)) k = { tag: "schema", label: "Schema" };
+    else if (/ki technique/.test(n)) k = { tag: "ki_technique", label: "Ki Technique" };
+    else if (/technique/.test(n)) k = { tag: "martial_technique", label: "Martial Technique" };
+    else if (/stance/.test(n)) k = { tag: "fighting_stance", label: "Fighting Stance" };
+    else if (/spell/.test(n)) k = { tag: "spell", cantrip: false, label: "Spell" };
+    if (k) { k.level = lv; if (lv) k.label = ordinalTag(lv) + " Level " + k.label; }
+    return k;
+  }
+  function parsePart(s, fallbackNoun) {
+    s = s.replace(/^(?:either|unlocked)\s+/i, "").trim();
+    var m = /^(one|two|three|four|five|six|seven|eight|a|an|\d+)\b\s*(?:unlocked\s+)?(.*)$/i.exec(s);
+    if (!m) return null;
+    var k = nounKind(m[2] || fallbackNoun) || nounKind(fallbackNoun);
+    if (!k) return null;
+    return { n: num(m[1]), kind: k };
+  }
+  function parsePicks(t) {
+    var out = [];
+    var sentences = t.split(/\n|(?<=\.)\s+/);
+    sentences.forEach(function (s) {
+      s = s.trim();
+      if (!/\b(?:choose|select|learn)\b/i.test(s) || /a number of/i.test(s) || /:\s*$/.test(s) || /:{2}/.test(s)) return;
+      var vm = /\b(?:Choose|Select|Learn)\s+(.*)$/i.exec(s);
+      if (!vm) return;
+      var rest = vm[1];
+      var dm = /add (?:them|it) to your ([A-Z][A-Za-z ]*?)(?: list)?\.?$/i.exec(rest);
+      var pool = null, qty = null;
+      var lm = /^(.*?)\s+from (?:your |the )?(this list|the following list|following list|the list below|list below|[A-Z][A-Za-z ]*? List)\b/i.exec(rest);
+      if (lm) {
+        qty = lm[1];
+        var src = lm[2].toLowerCase();
+        pool = /this list|following|below/.test(src) ? { type: "own" } : { type: "list", list: lm[2] };
+      } else if ((lm = /^(.*?)\s+and add (?:them|it) to/i.exec(rest))) {
+        qty = lm[1];
+        pool = /unlocked/i.test(qty) ? { type: "unlocked" } : { type: "own" };
+      }
+      if (!pool || !qty) return;
+      if (/unlocked/i.test(qty) && pool.type === "own") pool = { type: "unlocked" };
+      var dest = dm ? dm[1].trim() : null;
+      var fallbackNoun = dest || "";
+      if (!dest) {
+        var k0 = nounKind(qty);
+        dest = k0 ? "Known " + k0.label.replace(/^\d\w\w Level /, "") + "s" : "Choices";
+      }
+      if (/^Learned Spells?(?: List)?$/i.test(dest) && pool.list) {
+        var tr = /^(\w+) Spell List$/i.exec(pool.list);
+        if (tr) dest = "Learned " + tr[1] + " Spells";
+      }
+      var alts = qty.split(/\s+or\s+/i).map(function (alt) {
+        return alt.split(/\s+and\s+|,\s*/i).map(function (p) { return parsePart(p, fallbackNoun); });
+      }).filter(function (parts) { return parts.length && parts.every(Boolean); });
+      if (!alts.length) return;
+      out.push({ alts: alts, pool: pool, dest: dest, text: s });
+    });
+    return out;
+  }
+  function parseItem(e) {
+    var groups = ["equipment", "alchemical_item", "potion", "adventuring_item", "kit", "pack"];
+    if (!groups.some(function (g) { return e.has(g); })) return null;
+    if (e.has("keyword") || e.has("group") || e.has("item_group") || e.has("talent")) return null;
+    var t = e.text();
+    var priceS = field(t, "Cost") || field(t, "Price");
+    var price = null, m;
+    if (priceS && (m = /(\d+(?:\.\d+)?)\s*(gp|sp|cp)/i.exec(priceS))) price = +m[1] * ({ gp: 1, sp: 0.1, cp: 0.01 })[m[2].toLowerCase()];
+    var cat = e.has("shield") ? "Shields" : e.has("armour") ? "Armour" : e.has("weapon") ? "Weapons" : e.has("pack") ? "Packs" : e.has("kit") ? "Kits & tools" : (e.has("alchemical_item") || e.has("potion")) ? "Alchemical items & potions" : "Adventuring gear";
+    var it = { slug: e.slug, title: e.title, price: price, cat: cat, tags: e.tags, armour: null, props: field(t, "Properties") || "", damage: field(t, "Damage") || "", category: field(t, "Category") || "", rare: e.has("rare") };
+    var a = field(t, "Armour");
+    if (a && (m = /([+\-]?\d+)/.exec(a))) it.armour = +m[1];
+    it.armourType = e.has("light") ? "Light" : e.has("medium") ? "Medium" : e.has("heavy") ? "Heavy" : null;
+    return it;
+  }
+  function propN(props, name) { var m = new RegExp(name + "\\s*\\((\\d+)").exec(props || ""); return m ? +m[1] : (new RegExp("\\b" + name + "\\b").test(props || "") ? 0 : null); }
+  function parseFormula(e) {
+    var t = e.text();
+    var m = new RegExp(e.title.replace(/[.*+?^${}()|\\]/g, "\\$&") + "\\s*=\\s*([^\\n]+)").exec(t);
+    if (!m) return null;
+    return { title: e.title, expr: m[1].trim() };
+  }
+  /* ---------- requirements ---------- */
+  function parseReq(text, D) {
+    var s = (text || "").replace(/\s+/g, " ").trim();
+    if (!s || s === "-" || /^none$/i.test(s)) return { groups: [] };
+    var items = [], conns = [], pos = 0, m;
+    while (pos < s.length) {
+      var r = s.slice(pos);
+      if ((m = /^\s+/.exec(r))) { pos += m[0].length; continue; }
+      if (r[0] === "," || r[0] === ";") { conns.push(","); pos++; continue; }
+      if ((m = /^(and|or)\b/i.exec(r))) { conns.push(m[1].toLowerCase()); pos += m[0].length; continue; }
+      if ((m = /^(?:Any )?([A-Z][A-Za-z]+) Rank (\d+)\+?/.exec(r))) { items.push({ type: "rank", name: m[1], n: +m[2] }); pos += m[0].length; continue; }
+      if ((m = /^(?:Has )?Patron\b/i.exec(r))) { items.push({ type: "patron" }); pos += m[0].length; continue; }
+      if ((m = /^([A-Z][A-Za-z ]*? List) must not be empty/.exec(r))) { items.push({ type: "list", name: m[1] }); pos += m[0].length; continue; }
+      if ((m = /^(Learned [A-Za-z ]+?) has Spells?/.exec(r))) { items.push({ type: "learned", name: m[1] }); pos += m[0].length; continue; }
+      var hit = null, low = r.toLowerCase();
+      for (var i = 0; i < D.reqNames.length; i++) {
+        var nm = D.reqNames[i], L = nm.name.length;
+        if (low.substr(0, L) === nm.name.toLowerCase() && !/[A-Za-z0-9]/.test(r.charAt(L))) { hit = nm; break; }
+      }
+      if (hit) { items.push({ type: hit.type, name: hit.name }); pos += hit.name.length; continue; }
+      return { bad: true, groups: [] };
+    }
+    if (!items.length) return { bad: true, groups: [] };
+    var hasOr = conns.indexOf("or") >= 0, hasAnd = conns.indexOf("and") >= 0;
+    var allAnc = items.every(function (x) { return x.type === "ancestry"; });
+    var commaAs = (hasOr && !hasAnd) || (!hasOr && !hasAnd && allAnc) ? "or" : "and";
+    var groups = [ [ items[0] ] ];
+    for (var j = 1; j < items.length; j++) {
+      var c = conns[j - 1] === "," ? commaAs : (conns[j - 1] || "and");
+      if (c === "or") groups.push([ items[j] ]); else groups[groups.length - 1].push(items[j]);
+    }
+    return { groups: groups };
+  }
+  function itemLabel(x) {
+    if (x.type === "rank") return x.name + " Rank " + x.n + "+";
+    if (x.type === "patron") return "a patron (a Servitude talent)";
+    if (x.type === "list") return "something on your " + x.name;
+    if (x.type === "learned") return "spells on your " + x.name;
+    if (x.type === "anyCasting") return "a Spellcasting talent";
+    return x.name;
+  }
+  /* ---------- state ---------- */
+  function freshState() {
+    var pb = {}; ATTRS.forEach(function (a) { pb[a] = 0; });
+    return {
+      v: 1, name: "", player: "", level: 1, concept: "", appearance: "", personality: "", history: "",
+      method: "pb", pb: pb, saName: "", sa: {}, primary: "", extra: "",
+      culture: "", lang1: "", langX: [], saves: {}, skills: {}, expertise: {},
+      talents: [], nextId: 1, picks: {}, prepared: {}, gear: {}, armour: "", shield: "",
+      ui: { q: "", group: "", showBlocked: false, shopQ: "" }
+    };
+  }
+  function loadState() {
+    try { var s = JSON.parse(localStorage.getItem(STORE) || "null"); if (s && s.v === 1) { var f = freshState(); Object.keys(f).forEach(function (k) { if (s[k] == null) s[k] = f[k]; }); return s; } } catch (e) { /* storage unavailable */ }
+    return freshState();
+  }
+  function saveState(S) { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) { /* storage unavailable */ } }
+  /* ---------- the app ---------- */
+  function App(root) {
+    var D = null, S = loadState(), C = null, notice = "", noticeHtml = "", undoState = null;
+    function lvl() { return Math.max(1, Math.min(RULES.maxLevel, parseInt(S.level, 10) || 1)); }
+    function LPT(l) { return RULES.lp + RULES.lpPerLevel * ((l || lvl()) - 1); }
+    root.innerHTML = '<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-muted">Loading the rules from this site…</p></div>';
+    loadIndex().then(function (idx) {
+      D = buildData(idx);
+      if (!D.talents.length) throw new Error("No talents found in the site index.");
+      skeleton(); enforce(); renderAll();
+    }).catch(function (err) {
+      if (window.console) console.error(err);
+      root.innerHTML = '<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-bad">Could not load the rules: ' + esc(err && err.message) + "</p></div>";
+    });
+    function T(title) { return D.talentByTitle[String(title).toLowerCase()]; }
+    function anc(title) { return title ? D.ancByTitle[String(title).toLowerCase()] : null; }
+    /* --- derived numbers --- */
+    function baseAttrs() {
+      var b = {};
+      if (S.method === "sa" && RULES.arrays[S.saName]) {
+        var arr = RULES.arrays[S.saName];
+        ATTRS.forEach(function (a) { var i = S.sa[a]; b[a] = (i != null && i !== "" && arr[i] != null) ? arr[i] : null; });
+      } else ATTRS.forEach(function (a) { b[a] = S.pb[a] || 0; });
+      return b;
+    }
+    function have(excludeId) {
+      var h = {};
+      S.talents.forEach(function (x) { if (x.id !== excludeId) h[x.title.toLowerCase()] = (h[x.title.toLowerCase()] || 0) + 1; });
+      return h;
+    }
+    function rankTotals(excludeId) {
+      var r = {}, sk = {};
+      S.talents.forEach(function (x) {
+        if (x.id === excludeId) return;
+        var t = T(x.title); if (!t) return;
+        t.ranks.forEach(function (g) {
+          var gn = g[0];
+          if (isSkill(D, gn)) sk[gn] = (sk[gn] || 0) + g[1];
+          else r[gn] = (r[gn] || 0) + g[1];
+        });
+        if (t.skillPractice && x.choice) {
+          if (x.choice.mode === "many") (x.choice.skills || []).forEach(function (n) { if (n) sk[n] = (sk[n] || 0) + t.skillPractice.manyBy; });
+          else if (x.choice.skill) sk[x.choice.skill] = (sk[x.choice.skill] || 0) + t.skillPractice.one;
+        }
+      });
+      return { r: r, sk: sk };
+    }
+    function castingRank(r) { var m = 0; Object.keys(r).forEach(function (k) { if (!CASTING_EXCLUDE[k]) m = Math.max(m, r[k]); }); return m; }
+    function namedLists(excludeId) {
+      var lists = {}, unlocked = [];
+      S.talents.forEach(function (x) {
+        if (x.id === excludeId) return;
+        var t = T(x.title); if (!t) return;
+        t.addsLists.forEach(function (l) { lists[l] = uniq((lists[l] || []).concat(t.pickLinks)); });
+        unlocked = unlocked.concat(t.pickLinks);
+      });
+      return { lists: lists, unlocked: uniq(unlocked) };
+    }
+    function size() {
+      var p = anc(S.primary), e = anc(S.extra);
+      var s = (p && p.size) || "Medium", i = SIZES.indexOf(s);
+      if (e && e.sizeStep && i >= 0) s = SIZES[Math.min(SIZES.length - 1, i + e.sizeStep)];
+      return s;
+    }
+    function compute() {
+      var c = {};
+      c.base = baseAttrs();
+      c.size = size();
+      var adj = SIZE_ADJ[c.size] || {};
+      c.attr = {}; c.limit = {}; c.inc = {};
+      S.talents.forEach(function (x) { var t = T(x.title); if (t && t.attrChoice && x.choice && x.choice.attr) c.inc[x.choice.attr] = (c.inc[x.choice.attr] || 0) + t.attrChoice; });
+      ATTRS.forEach(function (a) {
+        c.limit[a] = RULES.attrLimit + (adj[a] || 0);
+        c.attr[a] = (c.base[a] == null ? 0 : c.base[a]) + (adj[a] || 0) + (c.inc[a] || 0);
+      });
+      c.adj = adj;
+      var rt = rankTotals(null); c.ranks = rt.r; c.skillBonus = rt.sk;
+      var p = anc(S.primary), e = anc(S.extra);
+      c.speed = ((p && p.speed) || 0) + ((e && e.speedBonus) || 0);
+      c.ac = 0; c.ec = 0; c.health = 0; c.mana = 0; c.res = {}; c.resMax = [];
+      S.talents.forEach(function (x) {
+        var t = T(x.title); if (!t) return;
+        c.speed += t.speed; c.ac += t.ac; c.ec += t.ec;
+        if (t.health) c.health++;
+        if (t.mana) c.mana++;
+        t.resources.forEach(function (r) { c.res[r[0] ] = (c.res[r[0] ] || 0) + r[1]; });
+        t.resMax.forEach(function (r) { c.resMax.push(r); });
+      });
+      var lp = 0, ancLp = 0;
+      S.talents.forEach(function (x) { var t = T(x.title); if (!t) return; lp += t.cost; if (t.isAncestry) ancLp += t.cost; });
+      if (S.extra) { lp += RULES.extraAncestryLp; ancLp += RULES.extraAncestryLp; }
+      c.lp = lp; c.ancLp = ancLp; c.otherLp = lp - ancLp;
+      c.gold = 0;
+      Object.keys(S.gear).forEach(function (s) { var it = D.itemBySlug[s]; if (it && it.price) c.gold += it.price * S.gear[s]; });
+      c.gold = Math.round(c.gold * 100) / 100;
+      var L = namedLists(null); c.lists = L.lists; c.unlocked = L.unlocked;
+      return c;
+    }
+    function reqCheck(t, excludeId) {
+      if (t.req.bad) return "Requirement not recognised: “" + t.reqText + "”";
+      if (!t.req.groups.length) return null;
+      var h = have(excludeId), rr = rankTotals(excludeId).r, L = null;
+      var ancs = [S.primary, S.extra].filter(Boolean).map(function (x) { return x.toLowerCase(); });
+      function ok(x) {
+        if (x.type === "talent") return !!h[x.name.toLowerCase()];
+        if (x.type === "ancestry") return ancs.indexOf(x.name.toLowerCase()) >= 0;
+        if (x.type === "rank") return (x.name === "Spellcasting" ? castingRank(rr) : (rr[x.name] || 0)) >= x.n;
+        if (x.type === "anyCasting") return Object.keys(h).some(function (k) { return / spellcasting$/.test(k); });
+        if (x.type === "patron") return S.talents.some(function (y) { var u = T(y.title); return y.id !== excludeId && u && (u.exclusivePact || / Servitude$/.test(u.title)); });
+        if (x.type === "list") { L = L || namedLists(excludeId); return (L.lists[x.name] || []).length > 0; }
+        if (x.type === "learned") return S.talents.some(function (y) { var u = T(y.title); return y.id !== excludeId && u && u.picks.some(function (p) { return p.dest.toLowerCase() === x.name.toLowerCase(); }); });
+        return false;
+      }
+      var pass = t.req.groups.some(function (g) { return g.every(ok); });
+      if (pass) return null;
+      var g0 = t.req.groups.length === 1 ? t.req.groups[0].filter(function (x) { return !ok(x); }) : null;
+      return "Needs " + (g0 ? g0.map(itemLabel).join(" and ") : t.req.groups.map(function (g) { return g.map(itemLabel).join(" and "); }).join(" or "));
+    }
+    function addBlock(t) {
+      var count = S.talents.filter(function (x) { return x.title === t.title; }).length;
+      if (count >= t.maxCopies) return t.maxCopies === 1 ? "Already taken (can be taken once)" : "Already taken " + plural(t.maxCopies, "time");
+      if (t.exclusivePact) {
+        var other = S.talents.filter(function (x) { var u = T(x.title); return u && u.exclusivePact && x.title !== t.title; })[0];
+        if (other) return "You already have a pact (" + other.title + ")";
+      }
+      var r = reqCheck(t, null); if (r) return r;
+      if (C.lp + t.cost > LPT()) return "Not enough LP (" + (LPT() - C.lp) + " left)";
+      if (!t.isAncestry && C.otherLp + t.cost > LPT() - RULES.ancestryLp) return "Only " + (LPT() - RULES.ancestryLp) + " LP may go to non-ancestry talents";
+      return null;
+    }
+    /* Removes talents whose requirements are no longer met and choices that no longer apply. */
+    function enforce() {
+      var removed = [];
+      for (var guard = 0; guard < 200; guard++) {
+        var bad = null;
+        var seenPact = false, counts = {};
+        for (var i = 0; i < S.talents.length && !bad; i++) {
+          var x = S.talents[i], t = T(x.title);
+          if (!t) { bad = x; break; }
+          counts[t.title] = (counts[t.title] || 0) + 1;
+          if (counts[t.title] > t.maxCopies) { bad = x; break; }
+          if (t.exclusivePact) { if (seenPact) { bad = x; break; } seenPact = true; }
+          if (reqCheck(t, x.id)) bad = x;
+        }
+        if (!bad) break;
+        removed.push(bad.title);
+        S.talents = S.talents.filter(function (y) { return y !== bad; });
+      }
+      var ids = {}; S.talents.forEach(function (x) { ids[x.id] = 1; });
+      Object.keys(S.picks).forEach(function (k) { if (!ids[k.split(":")[0] ]) delete S.picks[k]; });
+      C = compute();
+      Object.keys(S.picks).forEach(function (k) {
+        var inst = S.talents.filter(function (x) { return String(x.id) === k.split(":")[0]; })[0];
+        var spec = inst && T(inst.title).picks[+k.split(":")[1] ];
+        if (!spec) { delete S.picks[k]; return; }
+        var pool = poolFor(spec, T(inst.title));
+        S.picks[k].items = (S.picks[k].items || []).filter(function (s) { return pool.indexOf(s) >= 0; });
+      });
+      Object.keys(S.prepared).forEach(function (dest) {
+        var ps = preparedSpecs().filter(function (p) { return p.dest === dest; })[0];
+        if (!ps) { delete S.prepared[dest]; return; }
+        var pool = preparedPool(ps);
+        S.prepared[dest] = S.prepared[dest].filter(function (s) { return pool.indexOf(s) >= 0; });
+      });
+      S.talents.forEach(function (x) {
+        var t = T(x.title);
+        if (t && t.attrChoice && x.choice && x.choice.attr && C.attr[x.choice.attr] > C.limit[x.choice.attr]) x.choice.attr = "";
+      });
+      C = compute();
+      if (removed.length) notice = "Removed because their requirements are no longer met: " + uniq(removed).join(", ") + ".";
+      saveState(S);
+    }
+    function matchKind(slug, k) {
+      var e = D.bySlug[slug]; if (!e || !e.has(k.tag)) return false;
+      if (k.tag === "spell" && k.cantrip != null && (e.has("cantrip") !== k.cantrip)) return false;
+      if (k.level) { var lv = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th"].filter(function (x) { return e.has(x); })[0]; if (lv && lv !== ordinalTag(k.level)) return false; }
+      return true;
+    }
+    function poolFor(spec, t) {
+      var base = spec.pool.type === "own" ? t.pickLinks : spec.pool.type === "unlocked" ? C.unlocked : (C.lists[spec.pool.list] || []);
+      var kinds = []; spec.alts.forEach(function (a) { a.forEach(function (p) { kinds.push(p.kind); }); });
+      return base.filter(function (s) { return kinds.some(function (k) { return matchKind(s, k); }); });
+    }
+    function preparedSpecs() {
+      var out = [], seen = {};
+      S.talents.forEach(function (x) { var t = T(x.title); if (t && t.prepared && !seen[t.prepared.dest]) { seen[t.prepared.dest] = 1; out.push(t.prepared); } });
+      return out;
+    }
+    function preparedPool(ps) {
+      if (/spellbook/i.test(ps.from)) {
+        var all = [];
+        Object.keys(S.picks).forEach(function (k) { var inst = instById(k.split(":")[0]); var spec = inst && T(inst.title).picks[+k.split(":")[1] ]; if (spec && spec.dest.toLowerCase() === ps.from.toLowerCase()) all = all.concat(S.picks[k].items || []); });
+        return uniq(all);
+      }
+      return (C.lists[ps.from] || []).filter(function (s) { var e = D.bySlug[s]; return e && e.has("spell"); });
+    }
+    function preparedMax(ps) {
+      var mem = 0;
+      S.talents.forEach(function (x) { var t = T(x.title); if (t && t.memory && t.memory.dest.toLowerCase() === ps.dest.toLowerCase()) mem += t.memory.n; });
+      return ps.base + (C.attr[ps.attr] || 0) + (C.ranks[ps.rank] || 0) + mem;
+    }
+    function preparedUsed(ps, list) { return sum(list.map(function (s) { var e = D.bySlug[s]; return ps.cantripHalf && e && e.has("cantrip") ? 0.5 : 1; })); }
+    function instById(id) { return S.talents.filter(function (x) { return String(x.id) === String(id); })[0]; }
+    function destTaken(dest, exceptKey) {
+      var out = {};
+      Object.keys(S.picks).forEach(function (k) {
+        if (k === exceptKey) return;
+        var inst = instById(k.split(":")[0]); var spec = inst && T(inst.title).picks[+k.split(":")[1] ];
+        if (spec && spec.dest.toLowerCase() === dest.toLowerCase()) (S.picks[k].items || []).forEach(function (s) { out[s] = 1; });
+      });
+      return out;
+    }
+    /* --- rendering --- */
+    function href(slug) { return rootPath() + slug.split("/").map(encodeURIComponent).join("/"); }
+    function a(slugOrTitle, text, cls) {
+      var e = D.bySlug[slugOrTitle] || D.byTitle[String(slugOrTitle).toLowerCase()];
+      if (!e) return cls ? "" : esc(text || slugOrTitle);
+      return '<a class="lcc-link' + (cls ? " " + cls : "") + '"  href="' + esc(href(e.slug)) + '">' + esc(text || e.title) + "</a>";
+    }
+    var STEPS = [ ["attr", "Attributes"], ["anc", "Ancestry"], ["bg", "Background"], ["tal", "Talents"], ["abil", "Spells & techniques"], ["gear", "Starting equipment"], ["stats", "Calculated stats"], ["export", "Export"] ];
+    function card(id, n, title) { return '<section class="lcc-card" id="lcc-' + id + '"><h3><span><span class="lcc-num">' + n + "</span>" + title + '</span><small id="lcc-' + id + '-sub"></small></h3><div class="lcc-body" id="lcc-' + id + '-body"></div></section>'; }
+    var activeStep = null;
+    function applyFolds() {}
+    function skeleton() {
+      root.innerHTML =
+        '<nav class="lcc-nav" id="lcc-nav"></nav>' +
+        '<section class="lcc-card" id="lcc-who"><div class="lcc-top"><div class="lcc-grid lcc-whogrid lcc-grow">' + txt("name", "Character name") + txt("player", "Player") + '<div><label for="lcc-f-level">Level</label><select id="lcc-f-level" data-set="level">' + (function () { var o = ""; for (var l = 1; l <= RULES.maxLevel; l++) o += '<option value="' + l + '"' + (lvl() === l ? " selected" : "") + ">" + l + " \u00b7 " + LPT(l) + " LP</option>"; return o; })() + '</select></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Start a new character</button></div><div id="lcc-notice"></div></section>' +
+        card("attr", 1, "Attributes") + card("anc", 2, "Ancestry") + card("bg", 3, "Background") +
+        card("tal", 4, "Talents") + card("abil", 5, "Spells & techniques") + card("gear", 6, "Starting equipment") +
+        card("stats", 7, "Calculated stats") +
+        '<section class="lcc-card" id="lcc-export"><h3><span><span class="lcc-num">8</span>Export</span><small id="lcc-export-sub"></small></h3><div id="lcc-check"></div><button class="lcc-primary lcc-export-btn" data-act="export">Export character as .md file</button><p class="lcc-hint">Downloads an Obsidian note with links to every talent, spell and item.</p>' +
+        "</section>" + (D.issues.length ? '<details class="lcc-notes"><summary>For the rules editor: data notes (' + D.issues.length + ')</summary><ul class="lcc-list">' + D.issues.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></details>" : "");
+      var tb = document.getElementById("lcc-tal-body");
+      tb.innerHTML = '<div id="lcc-lp"></div><div id="lcc-tal-notice"></div><div id="lcc-mine"></div><div id="lcc-full"></div><div id="lcc-add"><h4>Add talents</h4><div class="lcc-bar lcc-filters"><input type="search" id="lcc-q" placeholder="Search talents, trees or rules text" class="lcc-grow" value="' + esc(S.ui.q) + '"><select id="lcc-group" class="lcc-auto"></select><label class="lcc-check"><input type="checkbox" id="lcc-blocked"' + (S.ui.showBlocked ? " checked" : "") + '> Show locked</label></div><div id="lcc-browser"></div></div>';
+      var gb = document.getElementById("lcc-gear-body");
+      gb.innerHTML = '<div id="lcc-cart"></div><details class="lcc-shopbox" id="lcc-shopbox"><summary id="lcc-shopsum">Shop</summary><input type="search" id="lcc-shopq" placeholder="Search items" value="' + esc(S.ui.shopQ) + '"><div id="lcc-shop"></div></details>';
+      var groups = uniq(D.talents.map(function (t) { return t.group; })).sort();
+      document.getElementById("lcc-group").innerHTML = '<option value="">All groups</option>' + groups.map(function (g) { return "<option" + (g === S.ui.group ? " selected" : "") + ">" + esc(g) + "</option>"; }).join("");
+      root.addEventListener("click", onClick);
+      root.addEventListener("change", onChange);
+      root.addEventListener("input", onInput);
+      root.addEventListener("toggle", function (ev) { var d = ev.target; if (!d.getAttribute || !d.getAttribute("data-tree") || (S.ui.q || "").trim()) return; S.ui.openTrees = S.ui.openTrees || {}; S.ui.openTrees[d.getAttribute("data-tree")] = d.open; saveState(S); }, true);
+      watchSteps();
+    }
+    function txt(k, label, ph) { return "<div><label for=\"lcc-f-" + k + "\">" + label + '</label><input type="text" id="lcc-f-' + k + '" data-text="' + k + '" value="' + esc(S[k]) + '" placeholder="' + esc(ph || "") + '"></div>'; }
+    function setSub(id, html) { var el = document.getElementById("lcc-" + id + "-sub"); if (el) el.innerHTML = html; }
+    function body(id, html) { var el = document.getElementById("lcc-" + id + "-body"); if (el) el.innerHTML = html; }
+    function status(ok, text) { return '<span class="lcc-status ' + (ok ? "ok" : "todo") + '">' + esc(text) + "</span>"; }
+    function renderAll() {
+      C = compute();
+      var n = document.getElementById("lcc-notice");
+      n.innerHTML = notice ? '<div class="lcc-msg lcc-warn">' + esc(notice) + "</div>" : "";
+      renderAttrs(); renderAnc(); renderBg(); renderTalents(); renderAbilities(); renderGear(); renderStats(); renderCheck(); renderNav();
+    }
+    function stepState() {
+      var p = problems(), by = {};
+      p.forEach(function (x) { (by[x.step] = by[x.step] || []).push(x); });
+      return by;
+    }
+    var curStep = "attr";
+    function stepClass(id, by, allDone) {
+      var open = id === "export" ? problems().filter(function (x) { return !x.soft; }) : (by[id] || []).filter(function (x) { return !x.soft; });
+      var none = id === "abil" && !document.querySelector("#lcc-abil-body .lcc-pick");
+      if (open.length) return { cls: "todo", word: "To do", tip: open.map(function (x) { return x.text; }).join(" ") };
+      if (id === "gear") { var spentG = Math.round(C.gold * 100) / 100; return spentG > 0 ? { cls: "ok", word: "Done", tip: spentG + " gp spent" } : { cls: allDone ? "ok" : "info", word: "Optional", tip: "Optional" }; }
+      if (id === "stats") return { cls: allDone ? "ok" : "info", word: "Automatic", tip: "Calculated for you" };
+      if (none) return { cls: allDone ? "ok" : "info", word: S.talents.length ? "Not needed" : "After step 4", tip: "Appears when a talent grants spells, formulas or techniques" };
+      return { cls: "ok", word: id === "export" ? "Ready" : "Done", tip: "Done" };
+    }
+    function renderNav() {
+      var by = stepState(), left = Math.round((RULES.gold - C.gold) * 100) / 100;
+      var allDone = !problems().filter(function (x) { return !x.soft; }).length;
+      var cur = STEPS.filter(function (s) { return s[0] === curStep; })[0] || STEPS[0];
+      var openN = problems().filter(function (x) { return !x.soft; }).length;
+      var openPill = '<button type="button" class="lcc-opencount' + (openN ? "" : " done") + '" data-act="goto" data-to="export">' + (openN ? openN + " open" : "All done") + "</button>";
+      var h = '<ol class="lcc-navlist">' + STEPS.map(function (s, i) {
+        var st = stepClass(s[0], by, allDone);
+        return '<li><button type="button" class="lcc-navitem" data-act="goto" data-to="' + s[0] + '" title="' + esc(st.tip) + '"><span class="lcc-navstep ' + st.cls + '">' + (i + 1) + '</span><span class="lcc-navlabel">' + esc(s[1]) + '</span><span class="lcc-navword ' + (/^(Automatic|Optional|Not needed|After)/.test(st.word) ? "info" : st.cls) + '">' + esc(st.cls === "todo" && by[s[0] ] && by[s[0] ][0].short ? by[s[0] ][0].short : st.word) + "</span></button></li>";
+      }).join("") + '</ol><button type="button" class="lcc-navmenu-btn" data-act="navmenu" aria-expanded="' + (S.ui.navOpen ? "true" : "false") + '"><span>' + (STEPS.indexOf(cur) + 1) + "/" + STEPS.length + " \u00b7 " + esc(cur[1]) + '</span><span class="lcc-caret" aria-hidden="true"></span></button><div class="lcc-navfoot">' + openPill + '<div class="lcc-navsum"><span><b>' + (LPT() - C.lp) + "</b> LP<span class='lcc-navleft'> left</span></span><span><b>" + left + "</b> gp<span class='lcc-navleft'> left</span></span></div></div>";
+      if (S.ui.navOpen) h += '<div class="lcc-navpanel">' + STEPS.map(function (s, i) {
+        var st = stepClass(s[0], by, allDone);
+        return '<button type="button" class="lcc-navrow" data-act="goto" data-to="' + s[0] + '"><span class="lcc-navstep ' + st.cls + '">' + (i + 1) + '</span><span class="lcc-navrowtext"><b>' + esc(s[1]) + '</b><small>' + esc(st.cls === "todo" ? st.tip : st.word) + "</small></span></button>";
+      }).join("") + "</div>";
+      document.getElementById("lcc-nav").innerHTML = h;
+      STEPS.forEach(function (s) { var n = document.querySelector("#lcc-" + s[0] + " .lcc-num"); if (n) n.className = "lcc-num " + stepClass(s[0], by, allDone).cls; });
+      applyFolds(by, allDone);
+      STEPS.forEach(function (s) {
+        if (s[0] === "export") return;
+        var st = stepClass(s[0], by, allDone);
+        setSub(s[0], '<span class="lcc-status ' + (st.cls === "todo" ? "todo" : /^Done/.test(st.word) ? "ok" : "opt") + '">' + st.word + "</span>");
+      });
+      var ex = stepClass("export", by, allDone);
+      var es = document.getElementById("lcc-export-sub"); if (es) es.innerHTML = '<span class="lcc-status ' + (ex.cls === "todo" ? "todo" : "ok") + '">' + ex.word + "</span>";
+    }
+    function watchSteps() {
+      if (!("IntersectionObserver" in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var id = en.target.id.replace("lcc-", "");
+          if (id === "who") id = "attr";
+          if (id !== curStep) { curStep = id; var nav = document.getElementById("lcc-nav"); if (nav) { var st = STEPS.filter(function (s) { return s[0] === id; })[0]; var mb = nav.querySelector(".lcc-navmenu-btn span"); if (mb && st) mb.textContent = (STEPS.indexOf(st) + 1) + "/" + STEPS.length + " \u00b7 " + st[1]; } }
+        });
+      }, { rootMargin: "-25% 0px -70% 0px" });
+      root.querySelectorAll("section.lcc-card").forEach(function (sec) { io.observe(sec); });
+    }
+    function pbSpent() { return sum(ATTRS.map(function (x) { return RULES.pbCost[String(S.pb[x] || 0)] || 0; })); }
+    function stepper(act, extra, v, canDown, canUp, shown) {
+      return '<span class="lcc-stepper"><button type="button" class="lcc-sbtn" data-act="' + act + '" ' + extra + ' data-d="-1" aria-label="Decrease"' + (canDown ? "" : " disabled") + '>−</button><b>' + shown + '</b><button type="button" class="lcc-sbtn" data-act="' + act + '" ' + extra + ' data-d="1" aria-label="Increase"' + (canUp ? "" : " disabled") + ">+</button></span>";
+    }
+    function renderAttrs() {
+      var pb = S.method !== "sa", spent = pbSpent(), left = RULES.pbBudget - spent, cc = {};
+      ATTRS.forEach(function (x) { var v = S.pb[x] || 0; if (v < RULES.pbMax) { var c = (RULES.pbCost[String(v + 1)] || 0) - (RULES.pbCost[String(v)] || 0); cc[c] = (cc[c] || 0) + 1; } });
+      var commonCost = +(Object.keys(cc).sort(function (p, q) { return cc[q] - cc[p]; })[0] || 0);
+      var seg = function (v, label) { var on = (S.method || "pb") === v; return '<label class="' + (on ? "on" : "") + '"><input type="radio" name="lcc-method" data-set="method" value="' + v + '"' + (on ? " checked" : "") + "> " + label + "</label>"; };
+      var h = '<div class="lcc-bar"><div class="lcc-seg">' + seg("pb", "Point buy") + seg("sa", "Standard array") + "</div>";
+      var free = RULES.pbBudget - ATTRS.length * (RULES.pbCost["0"] || 0);
+      if (pb) h += '<span class="lcc-pill ' + (left === 0 ? "lcc-ok" : left < 0 ? "lcc-bad" : "lcc-warn") + '"><b>' + left + "</b>" + (left <= free ? " of " + free : "") + " points left</span>";
+      else h += '<select data-set="saName" class="lcc-auto"><option value="">Choose an array…</option>' + Object.keys(RULES.arrays).map(function (k) { return "<option" + (S.saName === k ? " selected" : "") + ' value="' + esc(k) + '">' + esc(k) + " (" + RULES.arrays[k].map(sgn).join(", ") + ")</option>"; }).join("") + "</select>";
+      h += "</div>";
+      var limits = uniq(ATTRS.map(function (x) { return sgn(C.limit[x]); })), oneLimit = limits.length === 1;
+      var dn = [], dv = [], up = [], uv = [];
+      for (var lv = -1; lv >= RULES.pbMin; lv--) { dn.push("<th>" + sgn(lv) + "</th>"); dv.push("<td>" + ((RULES.pbCost[String(lv + 1)] || 0) - (RULES.pbCost[String(lv)] || 0)) + "</td>"); }
+      for (var lu = 1; lu <= RULES.pbMax; lu++) { up.push("<th>" + sgn(lu) + "</th>"); uv.push("<td>" + ((RULES.pbCost[String(lu)] || 0) - (RULES.pbCost[String(lu - 1)] || 0)) + "</td>"); }
+      var ladder = '<div class="lcc-ladders"><table class="lcc-ladder"><tr><th scope="row">Lower to</th>' + dn.join("") + '</tr><tr><th scope="row">Gives back</th>' + dv.join("") + '</tr></table><table class="lcc-ladder"><tr><th scope="row">Raise to</th>' + up.join("") + '</tr><tr><th scope="row">Costs</th>' + uv.join("") + "</tr></table></div>";
+      h += '<p class="lcc-hint">' + (pb ? "Every attribute starts at +0. Each step down gives points back; each step up costs points. Point buy goes from " + sgn(RULES.pbMin) + " up to " + sgn(RULES.pbMax) + (oneLimit ? "; talents can raise an attribute to the limit of " + limits[0] + "." : "; talents can raise it further, up to each attribute\u2019s limit.") : "Choose an array, then give each attribute one of its values." + (oneLimit ? " Limit " + limits[0] + "." : "")) + " " + a(pb ? "Point Buy" : "Standard Array", "How it works", "lcc-rules") + "</p>" + (pb ? ladder : "");
+      var arr = RULES.arrays[S.saName], used = {};
+      if (!pb) ATTRS.forEach(function (x) { if (S.sa[x] !== "" && S.sa[x] != null) used[S.sa[x] ] = x; });
+      var mod = function (v) { return '<span class="lcc-amod' + (v ? "" : " zero") + '">' + sgn(v || 0) + "</span>"; };
+      h += '<div class="lcc-attrs"><div class="lcc-arow lcc-ahead"><span>Attribute</span><span class="lcc-acell">' + (pb ? "Bought" : "Value") + '</span><span>Size</span><span title="From Increased Attribute and similar talents"><span class="lcc-hd-lg">Increased</span><span class="lcc-hd-sm">Inc.</span></span><span>Total</span></div>';
+      ATTRS.forEach(function (x) {
+        var cell;
+        if (!pb) {
+          cell = arr ? '<select data-sa="' + x + '" class="lcc-auto" aria-label="' + x + '"><option value="">—</option>' + arr.map(function (v, i) { var taken = used[i] && used[i] !== x; return '<option value="' + i + '"' + (String(S.sa[x]) === String(i) ? " selected" : "") + (taken ? " disabled" : "") + ">" + sgn(v) + "</option>"; }).join("") + "</select>" : '<span class="lcc-muted">choose an array</span>';
+        } else {
+          var v = S.pb[x] || 0;
+          var upCost = v >= RULES.pbMax ? null : (RULES.pbCost[String(v + 1)] || 0) - (RULES.pbCost[String(v)] || 0);
+          cell = stepper("pb", 'data-attr="' + x + '"', v, v > RULES.pbMin, upCost != null && upCost <= left, sgn(v)) + '<small class="lcc-cost">' + (function () { var net = (RULES.pbCost[String(v)] || 0) - (RULES.pbCost["0"] || 0); return net > 0 ? net + " pt" + (net === 1 ? "" : "s") + " spent" : net < 0 ? -net + " pt" + (net === -1 ? "" : "s") + " back" : ""; })() + (upCost == null ? " (max)" : "") + "</small>";
+        }
+        var over = C.attr[x] > C.limit[x];
+        h += '<div class="lcc-arow"><span class="lcc-aname">' + a(x) + ' <span class="lcc-abbr">' + ABBR[x] + '</span></span><span class="lcc-acell">' + cell + "</span>" + mod(C.adj[x]) + mod(C.inc[x]) + '<span class="lcc-atotal"><b class="' + (over ? "lcc-bad" : "") + '">' + sgn(C.attr[x]) + "</b>" + (oneLimit ? "" : "<small>limit " + sgn(C.limit[x]) + "</small>") + "</span></div>";
+      });
+      h += '</div><p class="lcc-hint lcc-alegend">Size comes from your ancestry\u2019s size; Increased<span class="lcc-hd-sm"> (Inc.)</span> comes from talents such as Increased Attribute.</p>';
+      body("attr", h);
+    }
+    function renderAnc() {
+      var prim = D.ancestries.filter(function (x) { return x.primary; });
+      var h = '<div class="lcc-grid"><div><label for="lcc-f-primary">Primary ancestry</label><select id="lcc-f-primary" data-set="primary"><option value="">Choose…</option>' +
+        prim.map(function (x) { return '<option value="' + esc(x.title) + '"' + (S.primary === x.title ? " selected" : "") + ">" + esc(x.title) + "</option>"; }).join("") + '</select><div class="lcc-hint">Sets size, speed and lifespan.</div></div>';
+      var canExtra = C.lp - (S.extra ? RULES.extraAncestryLp : 0) + RULES.extraAncestryLp <= LPT();
+      h += '<div><label for="lcc-f-extra">Additional ancestry <span class="lcc-muted">(optional)</span></label><select id="lcc-f-extra" data-set="extra"><option value="">None</option>' +
+        D.ancestries.filter(function (x) { return x.title !== S.primary; }).map(function (x) { return '<option value="' + esc(x.title) + '"' + (S.extra === x.title ? " selected" : "") + (!canExtra && S.extra !== x.title ? " disabled" : "") + ">" + esc(x.title) + (x.primary ? "" : " (rare)") + "</option>"; }).join("") + '</select><div class="lcc-hint">Costs ' + RULES.extraAncestryLp + " LP, which counts toward the " + RULES.ancestryLp + " ancestry LP.</div></div></div>";
+      var p = anc(S.primary);
+      if (p) {
+        h += '<div class="lcc-facts"><span><small>Size</small><b>' + esc(C.size) + "</b></span><span><small>Walking speed</small><b>" + C.speed + " m</b></span>" + (p.lifespan ? "<span><small>Lifespan</small><b>" + esc(p.lifespan) + "</b></span>" : "") + "</div>";
+        var parts = Object.keys(C.adj).map(function (k) { return ABBR[k] + " " + sgn(C.adj[k]); });
+        if (parts.length) h += '<p class="lcc-hint">' + esc(C.size) + " size adjusts your attributes and their limits: " + parts.join(", ") + ". Already included in step 1.</p>";
+      }
+      body("anc", h);
+    }
+    function rankTable(kind, list, cap, total, labelFn) {
+      var store = S[kind], used = sum(Object.keys(store).map(function (k) { return store[k] || 0; })), left = total - used, isExp = kind === "expertise";
+      var key = "show_" + kind, collapsible = false;
+      var full = list;
+      if (collapsible) list = list.filter(function (x) { return store[x.title] || C.skillBonus[x.title]; });
+      var h = '<div class="lcc-subhead"><span class="lcc-pill ' + (left === 0 ? "lcc-ok" : left < 0 ? "lcc-bad" : "lcc-warn") + '"><b>' + left + "</b> of " + total + " ranks left</span>" + (cap ? '<span class="lcc-muted">max ' + cap + " per " + (isExp ? "expertise" : "skill") + "</span>" : "") + "</div>";
+      var row = function (x) {
+        var v = store[x.title] || 0;
+        var bonus = kind === "saves" ? 0 : (C.skillBonus[x.title] || 0);
+        var mod = isExp ? (v + bonus) : ((x.attr ? C.attr[x.attr] : 0) + v + bonus);
+        return '<div class="lcc-rank' + (v ? " on" : "") + '"><span class="lcc-rname">' + a(x.title, labelFn ? labelFn(x) : x.title) + (x.attr && kind !== "saves" ? ' <span class="lcc-abbr">' + ABBR[x.attr] + "</span>" : "") + (bonus ? ' <span class="lcc-muted">+' + bonus + " talent</span>" : "") + "</span>" +
+          stepper("rank", 'data-kind="' + kind + '" data-k="' + esc(x.title) + '"', v, v > 0, left > 0 && !(cap && v >= cap), v) +
+          '<b class="lcc-rtotal">' + (isExp ? "" : sgn(mod)) + "</b></div>";
+      };
+      var head = '<div class="lcc-rank lcc-rhead"><span></span><span>Ranks</span><span>' + (isExp ? "" : "Total") + "</span></div>";
+      if (list.length) {
+        var half = Math.ceil(list.length / 2), cols = list.length > 3 ? [list.slice(0, half), list.slice(half)] : [list];
+        h += '<div class="lcc-ranks' + (cols.length > 1 ? " two" : "") + '">' + cols.map(function (col, i) { return '<div class="lcc-rcol' + (i ? " second" : "") + '">' + head + col.map(row).join("") + "</div>"; }).join("") + "</div>";
+      }
+      return h;
+    }
+    function renderBg() {
+      var h = "<h4>Saving throws " + a("Saving Throw", "rules", "lcc-rules") + "</h4>" + rankTable("saves", D.saves, 0, RULES.saveRanks, function (x) { return x.attr; });
+      h += "<h4>General skills " + a("General Skill", "rules", "lcc-rules") + "</h4>" + rankTable("skills", D.skills, RULES.skillCap, RULES.skillRanks);
+      var ranked = D.experts.filter(function (x) { return S.expertise[x.title] || C.skillBonus[x.title] || S.ui.expOpen === x.title; });
+      var eUsed = sum(Object.keys(S.expertise).map(function (k) { return S.expertise[k] || 0; }));
+      h += "<h4>Expertise " + a("Expertise", "rules", "lcc-rules") + "</h4>" + rankTable("expertise", ranked, RULES.expCap, RULES.expRanks);
+      h += '<div class="lcc-addexp"><label for="lcc-addexp">Add an expertise</label><select id="lcc-addexp" data-addexp="1"' + (eUsed < RULES.expRanks ? "" : " disabled") + '><option value="">' + (eUsed < RULES.expRanks ? "Choose from " + D.experts.length + " expertises\u2026" : "All ranks used") + "</option>" + D.experts.filter(function (x) { return ranked.indexOf(x) < 0; }).map(function (x) { return '<option value="' + esc(x.title) + '">' + esc(x.title) + "</option>"; }).join("") + "</select>" + (eUsed < RULES.expRanks ? "" : '<div class="lcc-hint">Lower an expertise to add a different one.</div>') + "</div>";
+      body("bg", h);
+    }
+    function lpBar() {
+      var need = Math.max(0, RULES.ancestryLp - C.ancLp), lpLeft = LPT() - C.lp;
+      var cell = function (cls, label, val) { return '<span class="lcc-lpcell ' + cls + '"><small>' + label + "</small><b>" + val + "</b></span>"; };
+      return '<div class="lcc-lpmeter">' + cell(lpLeft < 0 ? "lcc-bad" : lpLeft ? "lcc-warn" : "lcc-ok", lpLeft < 0 ? "LP over budget" : "LP left", (lpLeft < 0 ? -lpLeft : lpLeft) + " of " + LPT() + (lvl() > 1 ? " (level " + lvl() + ")" : "")) + cell(need ? "lcc-warn" : "lcc-ok", "Ancestry, min " + RULES.ancestryLp, C.ancLp + " LP") + "</div>";
+    }
+    function ancOf(t) { var mine = [S.primary, S.extra].filter(Boolean); var hit = null; (t.req.groups || []).forEach(function (g) { g.forEach(function (it) { if (it.type === "ancestry" && mine.indexOf(it.name) >= 0 && !hit) hit = it.name; }); }); return hit; }
+    function hasChoices(t) { return !!(t.attrChoice || t.skillPractice || t.options.length); }
+    function renderTalents() {
+      document.getElementById("lcc-lp").innerHTML = lpBar();
+      var groups = [], byTitle = {};
+      S.talents.forEach(function (x) {
+        var t = T(x.title); if (!t) return;
+        if (!hasChoices(t) && byTitle[t.title]) { byTitle[t.title].ids.push(x.id); return; }
+        var g = { t: t, x: x, ids: [x.id] }; groups.push(g); if (!hasChoices(t)) byTitle[t.title] = g;
+      });
+      var renderMine = function (g) {
+        var t = g.t, n = g.ids.length;
+        var h = '<div class="lcc-mytalent"><div class="lcc-mthead"><span class="lcc-mtname"><b>' + a(t.slug) + "</b>" + "" + '<small>' + (t.isAncestry ? esc(ancOf(t) || "Ancestry") + " \u00b7 " : esc(t.tree || t.group) + " \u00b7 ") + (n > 1 ? '<span class="lcc-nw">' + t.cost + " LP each</span> " + '<span class="lcc-nw">(' + t.cost * n + " LP)</span>" : '<span class="lcc-nw">' + t.cost + " LP</span>") + "</small></span>" +
+          '<span class="lcc-mtactions">' + (n > 1 ? '<span class="lcc-copies">' + stepper("tcopy", 'data-id="' + g.ids[g.ids.length - 1] + '" data-t="' + esc(t.title) + '"', n, true, !addBlock(t), "\u00d7" + n) + "</span>" : "") + '<button type="button" class="lcc-remove" data-act="' + (n > 1 ? "delall" : "del") + '" data-id="' + g.ids[g.ids.length - 1] + '" data-t="' + esc(t.title) + '" aria-label="Remove ' + esc(t.title) + '">Remove' + (n > 1 ? " all" : "") + "</button></span></div>";
+        h += choiceUI(g.x, t);
+        if (t.picks.length) {
+          var pdone = g.ids.every(function (id) { return t.picks.every(function (spec, si) { var st = S.picks[id + ":" + si]; var al = st && spec.alts[st.alt || 0]; return st && al && (st.items || []).length >= sum(al.map(function (q) { return q.n; })); }); });
+          var dn = esc(uniq(t.picks.map(function (p) { return p.dest; })).join(" and "));
+          h += pdone ? '<div class="lcc-hint">' + dn + ' picks chosen (<button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">step 5</button>).</div>' : '<div class="lcc-hint lcc-todo-hint">Choose its ' + dn + ' picks in <button type="button" class="lcc-linkbtn" data-act="goto" data-to="abil">step 5</button>.</div>';
+        }
+        return h + "</div>";
+      }, mine;
+      var sect = function (anc) { var gs = groups.filter(function (g) { return !!g.t.isAncestry === anc; }); if (!gs.length) return ""; var lp = sum(gs.map(function (g) { return g.t.cost * g.ids.length; })) + (anc && S.extra ? RULES.extraAncestryLp : 0); return '<div class="lcc-mysect"><div class="lcc-group-h"><span>' + (anc ? "Ancestry talents" : "Other talents") + "</span><span>" + lp + " LP</span></div>" + (anc && S.extra ? '<div class="lcc-mytalent"><div class="lcc-mthead"><span class="lcc-mtname"><b>' + a(S.extra) + "</b><small>Additional ancestry \u00b7 " + RULES.extraAncestryLp + ' LP</small></span><button type="button" class="lcc-linkbtn" data-act="goto" data-to="anc">Change</button></div></div>' : "") + gs.map(renderMine).join("") + "</div>"; };
+      mine = groups.length ? sect(true) + sect(false) : "";
+      document.getElementById("lcc-mine").innerHTML = mine ? '<div class="lcc-mylist">' + mine + "</div>" : '<p class="lcc-hint">' + (S.primary ? "No talents yet. Start with your ancestry talents (first group below): at least " + RULES.ancestryLp + " LP must go to them." : 'No talents yet. <button type="button" class="lcc-linkbtn" data-act="goto" data-to="anc">Pick an ancestry in step 2</button> to see your ancestry talents; at least ' + RULES.ancestryLp + " LP must go to them.") + "</p>";
+      var full = C.lp >= LPT();
+      document.getElementById("lcc-full").innerHTML = full ? '<div class="lcc-msg lcc-okmsg">All ' + LPT() + ' LP are spent. Remove a talent above to choose a different one. <button type="button" class="lcc-linkbtn quiet" data-act="browse">' + (S.ui.browse ? "Hide talent list" : "Browse talents anyway") + "</button></div>" : "";
+      var showAdd = !full || S.ui.browse;
+      document.getElementById("lcc-add").style.display = showAdd ? "" : "none";
+      if (showAdd) renderBrowser();
+    }
+    function choiceUI(x, t) {
+      var h = "";
+      x.choice = x.choice || {};
+      if (t.attrChoice) {
+        h += '<label>Attribute to increase by ' + t.attrChoice + '</label><select data-choice="attr" data-id="' + x.id + '"><option value="">Choose…</option>' + ATTRS.map(function (k) {
+          var would = C.attr[k] + (x.choice.attr === k ? 0 : t.attrChoice);
+          return '<option value="' + k + '"' + (x.choice.attr === k ? " selected" : "") + (would > C.limit[k] ? " disabled" : "") + ">" + k + " (" + sgn(C.attr[k]) + ", limit " + sgn(C.limit[k]) + ")</option>";
+        }).join("") + "</select>";
+      }
+      if (t.skillPractice) {
+        var names = D.skills.concat(D.experts).map(function (s) { return s.title; });
+        var sp = t.skillPractice, mode = x.choice.mode || "one";
+        h += '<label>Option</label><select data-choice="mode" data-id="' + x.id + '"><option value="one"' + (mode === "one" ? " selected" : "") + ">+" + sp.one + " to one skill or expertise</option><option value=\"many\"" + (mode === "many" ? " selected" : "") + ">+" + sp.manyBy + " to " + sp.many + " different skills or expertises</option></select>";
+        var opt = function (sel, k, idx) { return '<select data-choice="' + k + '" data-id="' + x.id + '"' + (idx != null ? ' data-i="' + idx + '"' : "") + '><option value="">Choose…</option>' + names.map(function (n) { var dup = mode === "many" && (x.choice.skills || []).indexOf(n) >= 0 && sel !== n; return "<option" + (sel === n ? " selected" : "") + (dup ? " disabled" : "") + ">" + esc(n) + "</option>"; }).join("") + "</select>"; };
+        if (mode === "many") { x.choice.skills = x.choice.skills || []; h += '<div class="lcc-grid">'; for (var i = 0; i < sp.many; i++) h += "<div>" + opt(x.choice.skills[i] || "", "skills", i) + "</div>"; h += "</div>"; }
+        else h += opt(x.choice.skill || "", "skill");
+      }
+      if (t.options.length) {
+        h += '<label>Choose one</label><select data-choice="option" data-id="' + x.id + '"><option value="">Choose…</option>' + t.options.map(function (o) { return "<option" + (x.choice.option === o ? " selected" : "") + ' value="' + esc(o) + '">' + esc(o.length > 110 ? o.slice(0, 107) + "…" : o) + "</option>"; }).join("") + "</select>";
+      }
+      return h;
+    }
+    var OTHER_TREE = "Other talents";
+    function treeOf(t) {
+      if (t.isAncestry) { var an = ancOf(t); if (an) return an + " talents"; }
+      var tr = (t.tree || "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+      if (!tr) return t.isAncestry ? "Ancestry talents" : OTHER_TREE;
+      return t.isAncestry && /Ancestry/.test(tr) && !/,|&/.test(tr) ? tr + " talents" : tr;
+    }
+    function renderBrowser() {
+      var q = (S.ui.q || "").toLowerCase().trim(), grp = S.ui.group, show = S.ui.showBlocked;
+      var ancs = [S.primary, S.extra].filter(Boolean).map(function (x) { return x.toLowerCase(); });
+      var rows = [], shown = 0, locked = 0;
+      var list = D.talents.filter(function (t) {
+        if (grp && t.group !== grp) return false;
+        if (t.isAncestry && t.req.groups.length && !t.req.bad) {
+          var forMine = t.req.groups.some(function (g) { return g.some(function (it) { return it.type === "ancestry" && ancs.indexOf(it.name.toLowerCase()) >= 0; }); });
+          if (!forMine && !q) return false;
+        }
+        if (q && (t.title + " " + t.tree + " " + t.group + " " + (q.length > 3 ? t.entry.text() : "")).toLowerCase().indexOf(q) < 0) return false;
+        return true;
+      });
+      var byGroup = {}, mineT = {};
+      S.talents.forEach(function (x) { var tt = T(x.title); if (tt) mineT[treeOf(tt)] = 1; });
+      list.forEach(function (t) { var why = addBlock(t); if (why) locked++; if (why && !show) return; var k = treeOf(t); (byGroup[k] = byGroup[k] || []).push({ t: t, why: why }); shown++; });
+      var isAncT = function (k) { return byGroup[k].some(function (o) { return o.t.isAncestry; }); };
+      var order = Object.keys(byGroup).sort(function (x, y) { return (isAncT(y) ? 1 : 0) - (isAncT(x) ? 1 : 0) || (x === OTHER_TREE) - (y === OTHER_TREE) || x.localeCompare(y); });
+      order.forEach(function (g) {
+        var items = byGroup[g];
+        items.sort(function (p, r) { return (p.why ? 1 : 0) - (r.why ? 1 : 0) || p.t.cost - r.t.cost || p.t.title.localeCompare(r.t.title); });
+        var ot = (S.ui.openTrees || {})[g], open = q || (ot == null ? isAncT(g) : ot) ? " open" : "";
+        var avail = items.filter(function (o) { return !o.why; }).length;
+        var prev = items.filter(function (o) { return !o.why; }).map(function (o) { return o.t.title + " " + o.t.cost + " LP"; }).join(", ");
+        rows.push('<details class="lcc-tgroup"' + open + ' data-tree="' + esc(g) + '"><summary><span>' + esc(g) + '</span><span class="lcc-tprev">' + esc(prev) + '</span><span class="lcc-tcount">' + (mineT[g] ? '<span class="lcc-pill lcc-ok">taken</span> ' : "") + (show && avail < items.length ? avail + " of " + items.length + " available" : items.length + " available") + "</span></summary>");
+        items.forEach(function (o) {
+          var t = o.t, cnt = S.talents.filter(function (x) { return x.title === t.title; }).length;
+          rows.push('<div class="lcc-talent' + (o.why ? " blocked" : "") + '"><button type="button" class="lcc-add" data-act="add" data-t="' + esc(t.title) + '"' + (o.why ? " disabled" : "") + ' aria-label="Add ' + esc(t.title) + '">+</button><div class="lcc-tmain"><div class="lcc-tname">' + a(t.slug) + (cnt ? ' <span class="lcc-pill lcc-ok">taken' + (cnt > 1 ? " ×" + cnt : "") + "</span>" : "") +
+            "</div>" +
+            (t.reqText ? '<div class="lcc-req">Requires ' + esc(t.reqText) + "</div>" : "") + (o.why ? '<div class="lcc-why">' + esc(o.why) + "</div>" : "") +
+            "</div>" +
+            '<span class="lcc-pill lcc-cost-pill">' + t.cost + " LP</span></div>");
+        });
+        rows.push("</details>");
+      });
+      var empty = !rows.length ? '<p class="lcc-hint">' + (locked && !show ? "Every matching talent is locked. Tick “Show locked” to see what each one needs." : "No talents match your search.") + "</p>" : "";
+      var allOpen = order.length && order.every(function (g) { var ot = (S.ui.openTrees || {})[g]; return ot == null ? byGroup[g].some(function (o) { return o.t.isAncestry; }) : ot; });
+      var treeBtn = order.length > 1 && !q ? '<div class="lcc-treebar"><button type="button" class="lcc-linkbtn quiet" data-act="trees" data-open="' + (allOpen ? "0" : "1") + '">' + (allOpen ? "Close all trees" : "Open all trees") + "</button></div>" : "";
+      document.getElementById("lcc-browser").innerHTML = treeBtn + '<p class="lcc-hint">' + (show ? shown + " talents shown, including locked ones." : plural(shown, "talent") + " you can take now." + (locked ? " Tick \u201cShow locked\u201d to see the rest and what they need." : "")) + "</p>" + rows.join("") + empty;
+    }
+    function itemGroup(s) {
+      var e = D.bySlug[s]; if (!e) return { key: "z", label: "Other" };
+      if (e.has("spell")) {
+        if (e.has("cantrip")) return { key: "0", label: "Cantrips" };
+        for (var lv = 1; lv <= 9; lv++) if (e.has(ordinalTag(lv))) return { key: String(lv), label: ordinalTag(lv) + " Level Spells" };
+        return { key: "9z", label: "Spells" };
+      }
+      var lab = e.tags.filter(function (t) { return PICK_TAGS.indexOf(t) >= 0; })[0] || "";
+      var names = { alchemical_formula: "Alchemical Formulas", rune: "Runes", schema: "Schemas", martial_technique: "Martial Techniques", ki_technique: "Ki Techniques", fighting_stance: "Fighting Stances" };
+      return { key: "m" + lab, label: names[lab] || "Options" };
+    }
+    function grouped(list) {
+      var g = {}, order = [];
+      list.forEach(function (s) { var k = itemGroup(s); if (!g[k.key]) { g[k.key] = { label: k.label, items: [] }; order.push(k.key); } g[k.key].items.push(s); });
+      order.sort();
+      return order.map(function (k) { var x = g[k]; x.items.sort(function (p, q) { return D.bySlug[p].title.localeCompare(D.bySlug[q].title); }); return x; });
+    }
+    function chip(s, on, disabled, kind, key, tip, note) {
+      var e = D.bySlug[s];
+      return '<button type="button" class="lcc-chip' + (on ? " on" : "") + (note ? " dup" : "") + '" aria-pressed="' + (on ? "true" : "false") + '"' + (tip ? ' title="' + esc(tip) + '"' : "") + ' data-act="chip" data-kind="' + kind + '" data-key="' + esc(key) + '" data-s="' + esc(s) + '"' + (disabled ? " disabled" : "") + ">" + esc(e.title) + (note ? '<small> \u00b7 ' + esc(note) + "</small>" : "") + "</button>";
+    }
+    function countPill(n, max, label) { var l = max - n; return '<span class="lcc-pill ' + (l === 0 ? "lcc-ok" : l < 0 ? "lcc-bad" : "lcc-warn") + '"><b>' + n + "</b> of " + max + " " + (label || "chosen") + "</span>"; }
+    function renderAbilities() {
+      var h = "";
+      S.talents.forEach(function (x) {
+        var t = T(x.title); if (!t) return;
+        t.picks.forEach(function (spec, si) {
+          var key = x.id + ":" + si;
+          var st = S.picks[key] = S.picks[key] || { alt: 0, items: [] };
+          if (st.alt >= spec.alts.length) st.alt = 0;
+          var alt = spec.alts[st.alt];
+          var pool = poolFor(spec, t);
+          var taken = destTaken(spec.dest, key);
+          var counts = alt.map(function (p) { return st.items.filter(function (s) { return matchKind(s, p.kind); }).length; });
+          var done = counts.every(function (n, i) { return n === alt[i].n; }) && st.items.length === sum(alt.map(function (p) { return p.n; }));
+          var opts = pool.filter(function (s) { return alt.some(function (p) { return matchKind(s, p.kind); }); });
+          var dups = opts.filter(function (s) { return taken[s] && st.items.indexOf(s) < 0; });
+          opts = opts.filter(function (s) { return dups.indexOf(s) < 0; });
+          var collapsed = false;
+          var groups = grouped(opts);
+          var partGroups = alt.map(function (p) { return groups.filter(function (g) { return g.items.some(function (s) { return matchKind(s, p.kind); }); }).length; });
+          h += '<div class="lcc-pick' + (collapsed ? " collapsed" : "") + '"><div class="lcc-pick-head"><span><b>' + a(t.slug) + '</b> <span class="lcc-muted">\u2192 ' + esc(spec.dest) + "</span></span>" + (done ? "" : status(false, "To do")) + "</div>";
+          if (!collapsed) h += '<div class="lcc-muted lcc-pick-text">' + esc(spec.text) + "</div>";
+          if (spec.alts.length > 1 && !collapsed) h += '<div class="lcc-seg">' + spec.alts.map(function (al, i) { return '<label class="' + (st.alt === i ? "on" : "") + '"><input type="radio" name="alt-' + key + '" data-alt="' + key + '" value="' + i + '"' + (st.alt === i ? " checked" : "") + "> " + al.map(function (p) { return plural(p.n, p.kind.label); }).join(" + ") + "</label>"; }).join("") + "</div>";
+          var loose = alt.map(function (p, i) { return partGroups[i] === 1 ? "" : countPill(counts[i], p.n, p.kind.label + (p.n === 1 ? "" : "s")); }).join("");
+          if (loose && !collapsed) h += '<div class="lcc-bar">' + loose + "</div>";
+          if (!opts.length) h += '<p class="lcc-muted">Nothing to choose from yet' + (spec.pool.list ? " (your " + esc(spec.pool.list) + " is empty)" : "") + ".</p>";
+          groups.forEach(function (g) {
+            var pi = -1;
+            alt.forEach(function (p, i) { if (partGroups[i] === 1 && g.items.some(function (s) { return matchKind(s, p.kind); })) pi = i; });
+            var gfull = pi >= 0 && counts[pi] >= alt[pi].n;
+            h += '<div class="lcc-group-h"><span>' + esc(g.label) + "</span>" + (pi >= 0 ? countPill(counts[pi], alt[pi].n) : "") + "</div>" + (gfull && !collapsed && g.items.length > counts[pi] ? '<p class="lcc-swap">All picked. Choosing another replaces your most recent pick here.</p>' : "") + '<div class="lcc-chips">' + g.items.map(function (s) {
+              var on = st.items.indexOf(s) >= 0;
+              var full = !on && !alt.some(function (p, i) { return matchKind(s, p.kind) && counts[i] < p.n; });
+              var dup = !on && taken[s];
+              var repl = "";
+              if (full && !dup) { var mine = st.items.filter(function (q) { return alt.some(function (p) { return matchKind(q, p.kind) && matchKind(s, p.kind); }); }); repl = mine[mine.length - 1] || ""; }
+              return chip(s, on, (full && !repl) || dup, "pick", key, repl ? "Replaces " + D.bySlug[repl].title : "", "").replace("<button ", repl ? '<button data-replace="' + esc(repl) + '" ' : "<button ");
+            }).join("") + "</div>";
+          });
+          if (dups.length && !collapsed) h += '<p class="lcc-swap lcc-dups">Not shown because they are already in your ' + esc(spec.dest) + ": " + dups.map(function (s) { return esc(D.bySlug[s].title); }).join(", ") + ".</p>";
+          h += "</div>";
+        });
+      });
+      preparedSpecs().forEach(function (ps) {
+        var list = S.prepared[ps.dest] = S.prepared[ps.dest] || [];
+        var max = preparedMax(ps), used = preparedUsed(ps, list), pool = preparedPool(ps);
+        var extra = max - ps.base - (C.attr[ps.attr] || 0) - (C.ranks[ps.rank] || 0);
+        var nc = list.filter(function (s) { return D.bySlug[s] && D.bySlug[s].has("cantrip"); }).length, ns = list.length - nc;
+        var math = ps.cantripHalf && nc ? "Prepared: " + plural(nc, "cantrip") + " (count as " + (nc / 2) + ") + " + plural(ns, "spell") + " = " + used + " of " + max + "." : "";
+        var allIn = pool.length && pool.every(function (x) { return list.indexOf(x) >= 0; });
+        if (allIn) math = "All " + pool.length + " " + ps.from.toLowerCase() + " spells are prepared" + (ps.cantripHalf && nc ? " (" + nc + " cantrips use " + nc / 2 + " slots)" : "") + ".";
+        else if (ps.cantripHalf && nc) math = plural(list.length, "spell") + " prepared (" + nc + " cantrips use " + nc / 2 + " slots).";
+        else math = "";
+        h += '<div class="lcc-pick"><div class="lcc-pick-head"><span><b>' + esc(ps.dest) + "</b></span>" + (used >= max ? "" : status(false, "To do")) + "</div>" + '<div class="lcc-group-h"><span>Prepared slots</span>' + countPill(used, max, "used") + "</div>" + '<p class="lcc-swap">Green spells are prepared. Tap one to unprepare it, or tap an outlined one to prepare it.</p>' + (math ? '<div class="lcc-pick-math">' + math + "</div>" : "") +
+          '<div class="lcc-muted lcc-pick-text">Slots: ' + ps.base + " + " + esc(ps.attr) + " (" + sgn(C.attr[ps.attr] || 0) + ") + " + esc(ps.rank) + " Rank (" + (C.ranks[ps.rank] || 0) + ")" + (extra ? " + " + extra + " from talents" : "") + (ps.cantripHalf ? ". Two cantrips count as one spell." : ".") + " You can change these after each Long Rest.</div>";
+        if (!pool.length) h += '<p class="lcc-muted">Choose spells above first.</p>';
+        var pcol = false;
+        if (pcol) h += '<p class="lcc-preplist">' + grouped(list).map(function (g) { return "<span><b>" + esc(g.label) + ":</b> " + g.items.map(function (s) { return esc(D.bySlug[s].title); }).join(", ") + "</span>"; }).join("") + "</p>";
+        else grouped(pool).forEach(function (g) {
+          h += '<div class="lcc-group-h"><span>' + esc(g.label) + '</span></div><div class="lcc-chips lcc-prepchips">' + g.items.map(function (s) {
+            var on = list.indexOf(s) >= 0, w = ps.cantripHalf && D.bySlug[s].has("cantrip") ? 0.5 : 1;
+            return chip(s, on, !on && used + w > max, "prep", ps.dest, "");
+          }).join("") + "</div>";
+        });
+        h += "</div>";
+      });
+      body("abil", h || '<p class="lcc-hint">' + (S.talents.length ? "None of your talents ask you to choose spells, formulas or techniques." : "Spells, formulas and techniques appear here when a talent in step 4 grants them (for example Arcane Spellcasting).") + "</p>");
+    }
+    function renderGear() {
+      var left = Math.round((RULES.gold - C.gold) * 100) / 100;
+      var owned = Object.keys(S.gear).filter(function (s) { return S.gear[s] > 0 && D.itemBySlug[s]; });
+      var armours = owned.filter(function (s) { var it = D.itemBySlug[s]; return it.cat === "Armour" && it.armour != null; });
+      var shields = owned.filter(function (s) { return D.itemBySlug[s].cat === "Shields"; });
+      if (S.armour && armours.indexOf(S.armour) < 0) S.armour = "";
+      if (S.shield && shields.indexOf(S.shield) < 0) S.shield = "";
+      var h = '<div class="lcc-bar"><span class="lcc-pill ' + (left < 0 ? "lcc-bad" : "lcc-ok") + '"><b>' + left + "</b> of " + RULES.gold + ' gp left</span><span class="lcc-muted">Optional: buy what you need, the rest stays as coins.</span></div>';
+      if (owned.length) {
+        h += '<h4 class="lcc-gearh">Your gear</h4>' + "<table><tr><th>Item</th><th class=\"n\">Qty</th><th class=\"r\">Total</th></tr>" + owned.map(function (s) {
+          var it = D.itemBySlug[s];
+          return "<tr><td>" + a(s) + '</td><td class="n">' + stepper("qty", 'data-s="' + esc(s) + '"', S.gear[s], true, !(it.price && it.price > left), S.gear[s]) + '</td><td class="r">' + (it.price == null ? '<span class="lcc-warn">no price</span>' : Math.round(it.price * S.gear[s] * 100) / 100 + " gp" + (S.gear[s] > 1 ? "<small>" + it.price + " gp each</small>" : "")) + "</td></tr>";
+        }).join("") + "</table>";
+        h += '<div class="lcc-grid"><div><label>Worn armour</label><select data-set="armour"><option value="">None</option>' + armours.map(function (s) { return '<option value="' + esc(s) + '"' + (S.armour === s ? " selected" : "") + ">" + esc(D.itemBySlug[s].title) + "</option>"; }).join("") + "</select></div>" +
+          '<div><label>Shield</label><select data-set="shield"><option value="">None</option>' + shields.map(function (s) { return '<option value="' + esc(s) + '"' + (S.shield === s ? " selected" : "") + ">" + esc(D.itemBySlug[s].title) + "</option>"; }).join("") + "</select></div></div>";
+        if (S.armour || S.shield) {
+          var aw = S.armour && D.itemBySlug[S.armour], swd = S.shield && D.itemBySlug[S.shield], fx = [];
+          var pill = function (txt, cls) { return '<span class="lcc-pill' + (cls ? " " + cls : "") + '">' + esc(txt) + "</span>"; };
+          if (aw) {
+            fx.push(pill("AC " + aw.armour));
+            var rs = propN(aw.props, "Restricting"); if (rs) fx.push(pill("Restricting " + rs + " (EC \u2212" + rs + ")"));
+            var pt = propN(aw.props, "Protective"); if (pt) fx.push(pill("Protective " + pt));
+            var hv = propN(aw.props, "Heavy"); if (hv) fx.push(pill("Strength " + sgn(hv) + " needed: " + (C.attr.Strength >= hv ? "met" : "not met (" + sgn(C.attr.Strength) + ")"), C.attr.Strength >= hv ? "lcc-ok" : "lcc-bad"));
+            var tr = aw.armourType ? aw.armourType + " Armour Training" : null;
+            if (tr && T(tr)) { var has = S.talents.some(function (x) { return x.title === tr; }); fx.push(pill(has ? "Trained" : "Untrained: no " + tr, has ? "lcc-ok" : "lcc-bad")); }
+          }
+          if (swd) fx.push(pill(swd.title + " AC " + sgn(swd.armour)));
+          h += '<div class="lcc-bar lcc-worn"><span class="lcc-muted">Worn:</span>' + fx.join("") + "</div>";
+        }
+      } else h += '<p class="lcc-muted">Nothing bought yet.</p>';
+      document.getElementById("lcc-cart").innerHTML = h;
+      var sb = document.getElementById("lcc-shopbox"), ss = document.getElementById("lcc-shopsum");
+      if (sb && !sb.getAttribute("data-init")) { sb.setAttribute("data-init", "1"); sb.open = !owned.length || !!S.ui.shopQ; }
+      if (ss) ss.textContent = owned.length ? "Buy more items" : "Shop";
+      renderShop(left);
+      setSub("gear", left + " gp left");
+    }
+    function renderShop(left) {
+      if (left == null) left = Math.round((RULES.gold - C.gold) * 100) / 100;
+      var q = (S.ui.shopQ || "").toLowerCase().trim(), cats = {};
+      D.items.forEach(function (it) {
+        if (q && (it.title + " " + it.cat + " " + it.category).toLowerCase().indexOf(q) < 0) return;
+        (cats[it.cat] = cats[it.cat] || []).push(it);
+      });
+      var h = Object.keys(cats).sort().map(function (c) {
+        return "<details" + (q ? " open" : "") + "><summary>" + esc(c) + ' <span class="lcc-muted">(' + cats[c].length + ")</span></summary><table>" + cats[c].map(function (it) {
+          var info = [it.armour != null ? (it.cat === "Shields" ? "AC " + sgn(it.armour) : "AC " + it.armour) : "", it.damage, it.props].filter(Boolean).join(" · ");
+          return '<tr><td class="lcc-addcell"><button type="button" class="lcc-add" aria-label="Buy" data-act="qty" data-s="' + esc(it.slug) + '" data-d="1"' + (it.price != null && it.price > left ? " disabled" : "") + ">+</button></td><td>" + a(it.slug) + (it.rare ? ' <span class="lcc-muted">rare</span>' : "") + '<div class="lcc-muted">' + esc(info) + '</div></td><td class="n">' + (it.price == null ? '<span class="lcc-warn">no price</span>' : it.price + " gp") + "</td></tr>";
+        }).join("") + "</table></details>";
+      }).join("");
+      document.getElementById("lcc-shop").innerHTML = h || '<p class="lcc-muted">Nothing matches.</p>';
+    }
+    /* --- stats --- */
+    function cv(n) { n = Math.round(n * 100) / 100; return n < 0 ? "−" + Math.abs(n) : String(n); }
+    function agg(parts) {
+      var out = [], idx = {};
+      parts.forEach(function (p) {
+        var m = /^(.*\D) (\u2212?\d+)$/.exec(p);
+        if (!m) { out.push({ raw: p }); return; }
+        var k = m[1] + "|" + m[2];
+        if (idx[k] != null) { out[idx[k] ].n++; return; }
+        idx[k] = out.length; out.push({ name: m[1], v: m[2], n: 1 });
+      });
+      return out.map(function (o) { if (o.raw) return o.raw; if (o.n === 1) return o.name + " " + o.v; var tot = parseInt(o.v.replace("\u2212", "-"), 10) * o.n; return o.name + " \u00d7" + o.n + " (" + o.v + " each)"; });
+    }
+    function joinCalc(parts) { return parts.filter(Boolean).map(function (p, i) { return i && /^−/.test(p) ? p : (i ? "+ " + p : p); }).join(" ").replace(/\+ −/g, "− "); }
+    /* Every stat with its value and the sum behind it, used by the page and the exported note. */
+    function stats() {
+      var A = C.attr, st = { warn: [], list: [] };
+      function add(title, label, value, calc, after, pre) { st.list.push({ title: title, label: label || title, value: value, calc: calc, after: after || "", pre: pre || "" }); }
+      var copies = function (pred) { return S.talents.map(function (x) { return T(x.title); }).filter(function (t) { return t && pred(t); }); };
+      var hrow = HEALTH.filter(function (r) { return A.Constitution >= r[0]; }).pop() || HEALTH[0];
+      var ih = copies(function (t) { return t.health; });
+      st.hp = RULES.baseHp + A.Constitution + hrow[2] * ih.length;
+      add("Hit Point Maximum", "Hit Points", st.hp, joinCalc([String(RULES.baseHp), "Con " + cv(A.Constitution)].concat(agg(ih.map(function (t) { return t.title + " " + hrow[2]; })))));
+      st.hitDice = (1 + ih.length) + hrow[1];
+      add("Hit Die", "Hit Dice", st.hitDice, "Count: 1 base" + (ih.length ? " + " + ih[0].title + " " + ih.length : ""), "Die: " + hrow[1] + " (Con " + sgn(A.Constitution) + ")");
+      var arm = S.armour && D.itemBySlug[S.armour], sh = S.shield && D.itemBySlug[S.shield];
+      var acT = copies(function (t) { return t.ac; });
+      st.ac = (arm ? arm.armour : RULES.baseAc) + (sh ? sh.armour : 0) + sum(acT.map(function (t) { return t.ac; }));
+      add("Armour Class", null, st.ac, joinCalc([arm ? arm.title + " " + arm.armour : "unarmoured " + RULES.baseAc, sh ? sh.title + " " + cv(sh.armour) : ""].concat(acT.map(function (t) { return t.title + " " + t.ac; }))));
+      var restr = arm ? (propN(arm.props, "Restricting") || 0) : 0;
+      var ecT = copies(function (t) { return t.ec; });
+      st.ec = RULES.baseEc + A.Agility - restr + sum(ecT.map(function (t) { return t.ec; }));
+      add("Evasion Class", null, st.ec, joinCalc([String(RULES.baseEc), "Agi " + cv(A.Agility), restr ? "− " + arm.title + " Restricting " + restr : ""].concat(ecT.map(function (t) { return t.title + " " + t.ec; }))).replace("+ − Restricting", "− Restricting"));
+      st.protective = arm ? propN(arm.props, "Protective") : null;
+      add("Protective", null, st.protective || 0, st.protective ? arm.title : arm ? arm.title + " has none" : "no armour worn");
+      st.init = A.Agility;
+      add("Initiative", null, "d20 " + sgn(A.Agility), "Agi " + cv(A.Agility));
+      var p = anc(S.primary), e = anc(S.extra), spT = copies(function (t) { return t.speed; });
+      if (!p) add("Walking Speed", null, "\u2014", "Pick an ancestry in step\u00a02"); else add("Walking Speed", null, C.speed + " m", joinCalc([p ? p.title + " " + (p.speed || 0) : "no ancestry 0", e && e.speedBonus ? e.title + " " + e.speedBonus : ""].concat(spT.map(function (t) { return t.title + " " + t.speed; }))));
+      var mT = copies(function (t) { return t.mana; });
+      st.mana = Math.max(0, A.Sorcery) + mT.length * Math.max(1, A.Sorcery);
+      add("Mana Point Maximum", "Mana", st.mana, joinCalc(["Sor " + cv(Math.max(0, A.Sorcery))].concat(agg(mT.map(function (t) { return t.title + " " + Math.max(1, A.Sorcery); })))));
+      Object.keys(C.res).sort().forEach(function (k) {
+        var src = []; S.talents.forEach(function (x) { var t = T(x.title); if (t) t.resources.forEach(function (r) { if (r[0] === k) src.push(t.title + " " + r[1]); }); });
+        add(k, k + "s", C.res[k], joinCalc(src));
+      });
+      C.resMax.forEach(function (r) { add(r[0] + " Maximum", r[0], Math.max(0, A[r[1] ] || 0), ABBR[r[1] ] + " " + cv(A[r[1] ] || 0)); });
+      Object.keys(C.ranks).sort().forEach(function (k) {
+        var src = []; S.talents.forEach(function (x) { var t = T(x.title); if (t) t.ranks.forEach(function (g) { if (g[0] === k) src.push(t.title + " " + g[1]); }); });
+        add(k, k + " Rank", C.ranks[k], joinCalc(src));
+      });
+      D.formulas.forEach(function (f) { var v = evalFormula(f.expr); if (v) add(f.title, null, f.title.indexOf("Modifier") > 0 ? sgn(v.total) : v.total, v.calc); });
+      Object.keys(S.gear).filter(function (s) { var it = D.itemBySlug[s]; return it && it.cat === "Weapons" && S.gear[s] > 0; }).forEach(function (s) {
+        var it = D.itemBySlug[s], pr = it.props, an;
+        if (/Finesse/.test(pr)) an = A.Strength >= A.Precision ? "Strength" : "Precision";
+        else an = (/Ranged|Ammunition/.test(pr) || /Bow|Crossbow|Sling/i.test(it.category)) ? "Precision" : "Strength";
+        var m = C.ranks.Martial || 0;
+        var vers = /Versatile \(([^)]+)\)/.exec(pr || "");
+        var dmg = it.damage ? it.damage.replace(/ Damage$/, "") : "", dshort = (/^\S+/.exec(dmg) || [""])[0];
+        add(it.title, "Attack with " + it.title, sgn(A[an] + m), ABBR[an] + " " + cv(A[an]) + " + Martial Rank " + m, dmg ? dmg.toLowerCase() + (vers ? ", " + vers[1] + " two-handed" : "") : "");
+      });
+      [arm, sh].forEach(function (it) {
+        if (!it) return;
+        var hv = propN(it.props, "Heavy");
+        if (hv && A.Strength < hv) st.warn.push(it.title + " is Heavy (" + hv + "): your Strength is " + sgn(A.Strength) + ".");
+        var need = it.cat === "Shields" ? "Shield Training" : it.armourType ? it.armourType + " Armour Training" : null;
+        if (need && T(need) && !S.talents.some(function (x) { return x.title === need; })) st.warn.push("No " + need + " for " + it.title + ": untrained armour stops spellcasting (see " + (it.cat === "Shields" ? "Shield Training" : "Untrained Armour Penalty") + ").");
+      });
+      st.saves = D.saves.map(function (s) { var r = S.saves[s.title] || 0, at = C.attr[s.attr] || 0; return { title: s.title, attr: s.attr, value: at + r, calc: ABBR[s.attr] + " " + cv(at) + " + rank " + r }; });
+      return st;
+    }
+    /* Evaluates "8 + Sorcery + Spellcraft Rank"-style formulas; only shown when the character has the rank. */
+    function evalFormula(expr) {
+      var parts = expr.split("+").map(function (p) { return p.trim(); }), total = 0, usesRank = false, okRank = true, calc = [];
+      for (var i = 0; i < parts.length; i++) {
+        var p = parts[i].replace(/\s*Rank$/, "").trim();
+        if (/^\d+$/.test(p)) { total += +p; calc.push(p); continue; }
+        var alts = p.split(/\s+or\s+/), best = null, bestW = "";
+        for (var j = 0; j < alts.length; j++) {
+          var w = alts[j].trim(), v = null;
+          if (ATTRS.indexOf(w) >= 0) v = C.attr[w];
+          else if (D.rankNames[w]) { usesRank = true; v = C.ranks[w] || 0; if (!v) okRank = false; }
+          else return null;
+          if (best == null || v > best) { best = v; bestW = w; }
+        }
+        total += best; calc.push((ABBR[bestW] || bestW) + " " + cv(best));
+      }
+      if (!usesRank || !okRank) return null;
+      return { total: total, calc: joinCalc(calc) };
+    }
+    function calcHtml(c) { return String(c || "").split(/( [+\u2212] |, |; | \u00b7 )/).map(function (part) { return /^( [+\u2212] |, |; | \u00b7 )$/.test(part) || part.length > 22 ? esc(part) : '<span class="lcc-nw">' + esc(part) + "</span>"; }).join(""); }
+    function shortLabel(x) {
+      return x.label.replace(/ Spell Attack Modifier$/, " attack").replace(/ Attack Modifier$/, " attack").replace(/ Spell Save DC$/, " DC").replace(/ Save DC$/, " DC").replace(/^Attack with (.*)$/, "$1 attack").replace(/^Mana$/, "Mana points");
+    }
+    function renderStats() {
+      var prov = problems().some(function (x) { return (x.step === "attr" || x.step === "anc") && !x.soft; });
+      var st = stats(), h = (prov ? '<p class="lcc-hint lcc-todo-hint">Provisional: these numbers change as you finish steps 1 and 2.</p>' : "") + '<div class="lcc-attrline">' + ATTRS.map(function (x) { return '<span class="lcc-attrbox"><small>' + a(x, ABBR[x]) + "</small><b>" + sgn(C.attr[x]) + "</b></span>"; }).join("") + '</div><div class="lcc-stats">';
+      st.list.forEach(function (x) { h += '<div class="lcc-stat"><span class="lcc-stitle" title="' + esc(x.label) + '">' + esc(shortLabel(x)) + "</span><b>" + esc(x.value) + '</b><span class="lcc-calc">' + (x.pre ? esc(x.pre) + ": " : "") + calcHtml(x.calc) + (x.after ? '<span class="lcc-after">' + esc(x.after) + "</span>" : "") + "</span></div>"; });
+      h += '</div><div class="lcc-saveline"><span class="lcc-stitle lcc-saveh">Saving throws</span>' + st.saves.map(function (x) { return '<span class="lcc-nw">' + esc(ABBR[x.attr]) + " <b>" + sgn(x.value) + "</b></span>"; }).join("") + "</div>";
+      if (st.warn.length) h += st.warn.map(function (w) { return '<div class="lcc-msg lcc-warn">' + esc(w) + "</div>"; }).join("");
+      body("stats", h);
+    }
+    /* --- checks & export --- */
+    function problems() {
+      var p = [];
+      function add(step, text, short) { p.push({ step: step, text: text, short: short }); }
+      if (!S.name.trim()) add("who", "Give your character a name.");
+      if (S.method !== "sa") { var left = RULES.pbBudget - pbSpent(); if (left > 0) add("attr", left + " attribute points unspent.", left + " points left"); }
+      else if (!S.saName || ATTRS.some(function (x) { return S.sa[x] === "" || S.sa[x] == null; })) add("attr", "Assign every value of your standard array.", "Assign the array");
+      if (!S.primary) add("anc", "Choose a primary ancestry.", "Choose an ancestry");
+      var bgLeft = 0;
+      [ ["saves", RULES.saveRanks, "saving throw"], ["skills", RULES.skillRanks, "general skill"], ["expertise", RULES.expRanks, "expertise"] ].forEach(function (r) {
+        var used = sum(Object.keys(S[r[0] ]).map(function (k) { return S[r[0] ][k] || 0; }));
+        if (used < r[1]) { bgLeft += r[1] - used; add("bg", (r[1] - used) + " " + r[2] + " ranks unassigned."); }
+      });
+      if (bgLeft) p.filter(function (x) { return x.step === "bg"; })[0].short = bgLeft + " ranks left";
+      if (C.ancLp < RULES.ancestryLp) add("tal", "Spend at least " + RULES.ancestryLp + " LP on ancestry talents (" + C.ancLp + " so far).", (RULES.ancestryLp - C.ancLp) + " ancestry LP needed");
+      var abilN = 0;
+      S.talents.forEach(function (x) {
+        var t = T(x.title); if (!t) return; var c = x.choice || {};
+        if (t.attrChoice && !c.attr) add("tal", t.title + ": choose an attribute.", "Choices needed");
+        if (t.skillPractice && (c.mode === "many" ? (c.skills || []).filter(Boolean).length < t.skillPractice.many : !c.skill)) add("tal", t.title + ": choose skills.", "Choices needed");
+        if (t.options.length && !c.option) add("tal", t.title + ": choose an option.", "Choices needed");
+        t.picks.forEach(function (spec, si) {
+          var st = S.picks[x.id + ":" + si] || { alt: 0, items: [] }, alt = spec.alts[st.alt] || spec.alts[0];
+          var need = sum(alt.map(function (q) { return q.n; })), have = (st.items || []).length;
+          if (have < need) { abilN += need - have; add("abil", t.title + ": " + (need - have) + " more to choose for your " + spec.dest + "."); }
+        });
+      });
+      preparedSpecs().forEach(function (ps) { var used = preparedUsed(ps, S.prepared[ps.dest] || []), mx = preparedMax(ps); if (used < mx) { abilN += Math.ceil(mx - used); add("abil", ps.dest + ": " + (mx - used) + " more to prepare."); } });
+      if (abilN) p.filter(function (x) { return x.step === "abil"; })[0].short = abilN + " to choose";
+      if (C.lp > LPT()) add("tal", (C.lp - LPT()) + " LP more spent than level " + lvl() + " gives (" + LPT() + "). Remove talents or raise the level.", (C.lp - LPT()) + " LP over");
+      if (C.lp < LPT() && C.ancLp >= RULES.ancestryLp) p.push({ step: "tal", text: (LPT() - C.lp) + " LP unspent (allowed; kept for later).", short: (LPT() - C.lp) + " LP unspent", soft: true });
+      return p;
+    }
+    function renderCheck() {
+      var p = problems().filter(function (x) { return !x.soft; }), names = { who: "Name", attr: "1 \u00b7 Attributes", anc: "2 \u00b7 Ancestry", bg: "3 \u00b7 Background", tal: "4 \u00b7 Talents", abil: "5 \u00b7 Spells" };
+      document.getElementById("lcc-check").innerHTML = p.length ? '<div class="lcc-msg"><b>Still open (' + p.length + ")</b><ul class=\"lcc-todo\">" + p.map(function (x) { return '<li><button type="button" class="lcc-todorow" data-act="goto" data-to="' + x.step + '"><b>' + names[x.step] + "</b><span>" + esc(x.text) + '</span><span class="lcc-chev" aria-hidden="true"></span></button></li>'; }).join("") + '</ul><span class="lcc-muted">You can export anyway; open items are listed in the note.</span></div>' : '<div class="lcc-msg lcc-okmsg">Everything is filled in. Ready to export.</div>';
+    }
+    function lk(slug) { var e = D.bySlug[slug]; return e ? link(e.title) : slug; }
+    function buildMarkdown() {
+      var st = stats(), A = C.attr, out = [], name = S.name.trim() || "Unnamed Character";
+      var yq = function (s) { return '"' + String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"'; };
+      out.push("---");
+      out.push("name: " + yq(name));
+      if (S.player) out.push("player: " + yq(S.player));
+      out.push("level: " + lvl());
+      out.push("ancestry: " + yq(link(S.primary || "")));
+      if (S.extra) out.push("additional_ancestry: " + yq(link(S.extra)));
+      ATTRS.forEach(function (x) { out.push(ABBR[x].toLowerCase() + ": " + A[x]); });
+      st.saves.forEach(function (x) { out.push("save_" + ABBR[x.attr].toLowerCase() + ": " + x.value); });
+      out.push("size: " + C.size, "speed: " + C.speed, "hp: " + st.hp, "hit_dice: " + st.hitDice, "ac: " + st.ac, "ec: " + st.ec, "mana: " + st.mana);
+      out.push("lp_spent: " + C.lp, "lp_unspent: " + (LPT() - C.lp), "gold: " + Math.round((RULES.gold - C.gold) * 100) / 100);
+      st.list.forEach(function (x) { if (/(Save DC|Attack Modifier)$/.test(x.title) || x.title === "Protective") out.push(x.title.toLowerCase().replace(/[^a-z0-9]+/g, "_") + ": " + String(x.value).replace("+", "").replace("\u2212", "-")); });
+      out.push("skills:"); D.skills.forEach(function (sk) { var r = (S.skills[sk.title] || 0) + (C.skillBonus[sk.title] || 0); out.push("  " + sk.title.toLowerCase().replace(/[^a-z0-9]+/g, "_") + ": " + ((sk.attr ? A[sk.attr] : 0) + r)); });
+      var exl = D.experts.filter(function (x) { return S.expertise[x.title] || C.skillBonus[x.title]; });
+      if (exl.length) { out.push("expertise:"); exl.forEach(function (x) { out.push("  " + x.title.toLowerCase().replace(/[^a-z0-9]+/g, "_") + ": " + ((S.expertise[x.title] || 0) + (C.skillBonus[x.title] || 0))); }); }
+      var wl = st.list.filter(function (x) { return /^Attack with /.test(x.label); });
+      if (wl.length) { out.push("attacks:"); wl.forEach(function (x) { out.push("  - " + yq(x.title + " " + String(x.value).split(" \u00b7 ")[0] + (x.after ? ", " + x.after.toLowerCase() : ""))); }); }
+      var tl = uniq(S.talents.map(function (x) { return x.title; }));
+      if (tl.length) { out.push("talents:"); tl.forEach(function (x) { out.push("  - " + yq(link(x))); }); }
+      var multi = tl.filter(function (x) { return S.talents.filter(function (y) { return y.title === x; }).length > 1; });
+      if (multi.length) { out.push("talent_counts:"); multi.forEach(function (x) { out.push("  " + x.toLowerCase().replace(/[^a-z0-9]+/g, "_") + ": " + S.talents.filter(function (y) { return y.title === x; }).length); }); }
+      var eq = Object.keys(S.gear).filter(function (q) { return S.gear[q] > 0 && D.itemBySlug[q]; });
+      if (eq.length) { out.push("equipment:"); eq.forEach(function (q) { out.push("  - " + yq(lk(q) + (S.gear[q] > 1 ? " \u00d7" + S.gear[q] : ""))); }); }
+      var allPicks = []; Object.keys(S.picks).forEach(function (k) { allPicks = allPicks.concat(S.picks[k].items || []); });
+      allPicks = uniq(allPicks).filter(function (x) { return D.bySlug[x]; });
+      if (allPicks.length) { out.push("spells_and_techniques:"); allPicks.forEach(function (x) { out.push("  - " + yq(lk(x))); }); }
+      out.push("current_hp: " + st.hp, "current_mana: " + st.mana);
+      out.push("created: " + new Date().toISOString().slice(0, 10));
+      out.push("tags:", "  - character", "  - legends");
+      out.push("---", "");
+      out.push("# " + name, "");
+      out.push((S.player.trim() ? "**Player:** " + S.player.trim() + " \u00b7 " : "") + "**Level:** " + lvl(), "");
+      var anc1 = anc(S.primary);
+      out.push("**Ancestry:** " + (S.primary ? link(S.primary) : "—") + (S.extra ? " + " + link(S.extra) : "") + " (" + link(C.size) + ", speed " + C.speed + " m" + (anc1 && anc1.lifespan ? ", lifespan " + anc1.lifespan : "") + ")", "");
+      out.push("## Attributes", "");
+      out.push("| " + ATTRS.map(function (x) { return OB + x + "\\|" + ABBR[x] + CB; }).join(" | ") + " |");
+      out.push("|" + ATTRS.map(function () { return " :-: "; }).join("|") + "|");
+      out.push("| " + ATTRS.map(function (x) { return sgn(A[x]); }).join(" | ") + " |", "");
+      var adjN = ATTRS.filter(function (x) { return C.adj[x] || C.inc[x]; }).map(function (x) { return ABBR[x] + " " + [C.adj[x] ? "size " + sgn(C.adj[x]) : "", C.inc[x] ? "talent " + sgn(C.inc[x]) : ""].filter(Boolean).join(", "); });
+      var freeP = RULES.pbBudget - ATTRS.length * (RULES.pbCost["0"] || 0), spentP = pbSpent() - ATTRS.length * (RULES.pbCost["0"] || 0);
+      out.push("Bought with " + (S.method !== "sa" ? link("Point Buy") + " (" + spentP + " of " + freeP + " points spent)" : link("Standard Array") + " (" + S.saName + ")") + "." + (adjN.length ? " Includes " + adjN.join("; ") + "." : ""), "");
+      out.push("## Stats", "");
+      st.list.forEach(function (x) { out.push("- " + (x.label.indexOf("Attack with ") === 0 ? "Attack with " + link(x.title) : (/ Rank$/.test(x.label) ? OB + x.title + "|" + x.title + " Rank" + CB : link(x.title))) + ": " + String(x.value).split(" \u00b7 ")[0] + (x.calc ? " (" + x.calc.replace(/\(([^()]*)\)/g, "[$1]") + ")" : "") + (x.after ? "; " + x.after : "")); });
+      st.warn.forEach(function (w) { out.push("- \u26a0 " + w); });
+      out.push("");
+      var lvlOf = function (slug) { var g = itemGroup(slug).label; return g.replace(/ Spells$/, "").replace(/^Cantrips$/, "Cantrip").replace(/ Level$/, ""); };
+      out.push("## Saving throws", "", "| Saving throw | Bonus |", "| --- | :-: |");
+      st.saves.forEach(function (x) { var rk = S.saves[x.title] || 0; out.push("| " + (rk ? "**" + link(x.title) + "**" : link(x.title)) + " | " + sgn(x.value) + " |"); });
+      out.push("", "Bold saving throws have ranks; the others use the attribute alone.");
+      out.push("", "## General skills", "", "| Skill | Bonus |", "| --- | :-: |");
+      D.skills.slice().sort(function (p, q) { var rp = (S.skills[p.title] || 0) + (C.skillBonus[p.title] || 0), rq = (S.skills[q.title] || 0) + (C.skillBonus[q.title] || 0); return (rq ? 1 : 0) - (rp ? 1 : 0); }).forEach(function (s) { var r = (S.skills[s.title] || 0) + (C.skillBonus[s.title] || 0), at = s.attr ? A[s.attr] : 0; out.push("| " + (r ? "**" + link(s.title) + "**" : link(s.title)) + " | " + sgn(at + r) + " |"); });
+      out.push("", "Bold skills have ranks; the others use the attribute alone.", "", "## Expertise", "", "| Expertise | Rank |", "| --- | :-: |");
+      var ex = D.experts.filter(function (s) { return S.expertise[s.title] || C.skillBonus[s.title]; });
+      ex.forEach(function (s) { out.push("| " + link(s.title) + " | " + ((S.expertise[s.title] || 0) + (C.skillBonus[s.title] || 0)) + " |"); });
+      if (!ex.length) out.push("| — | |");
+      out.push("", "## Talents", "", "| Talent | LP |", "| --- | :-: |");
+      if (S.extra) out.push("| " + link(S.extra) + " (additional ancestry) | " + RULES.extraAncestryLp + " |");
+      var tgrp = {}, orderT = [];
+      S.talents.forEach(function (x) { if (!tgrp[x.title]) { tgrp[x.title] = []; orderT.push(x.title); } tgrp[x.title].push(x); });
+      orderT.sort(function (p, q) { return (T(q).isAncestry ? 1 : 0) - (T(p).isAncestry ? 1 : 0); });
+      orderT.forEach(function (title) {
+        var t = T(title), xs = tgrp[title], extras = [];
+        xs.forEach(function (x) {
+          var c = x.choice || {};
+          if (c.attr) extras.push(c.attr + " +" + t.attrChoice);
+          if (t.skillPractice) extras.push(c.mode === "many" ? (c.skills || []).filter(Boolean).map(function (n) { return link(n) + " +" + t.skillPractice.manyBy; }).join(", ") : (c.skill ? link(c.skill) + " +" + t.skillPractice.one : ""));
+          if (c.option) extras.push(c.option.length > 60 ? c.option.slice(0, 57) + "…" : c.option);
+        });
+        extras = extras.filter(Boolean);
+        out.push("| " + link(title) + (xs.length > 1 ? " ×" + xs.length : "") + (extras.length ? " (" + extras.join("; ").replace(/\|/g, "/") + ")" : "") + " | " + t.cost * xs.length + " |");
+      });
+      if (C.lp < LPT()) out.push("| Unspent | " + (LPT() - C.lp) + " |");
+      out.push("| **Total** | **" + LPT() + "** |", "");
+      var dests = {}, dOrder = [];
+      Object.keys(S.picks).forEach(function (k) {
+        var inst = instById(k.split(":")[0]); var spec = inst && T(inst.title).picks[+k.split(":")[1] ];
+        if (!spec || !(S.picks[k].items || []).length) return;
+        if (!dests[spec.dest]) { dests[spec.dest] = []; dOrder.push(spec.dest); }
+        dests[spec.dest] = dests[spec.dest].concat(S.picks[k].items);
+      });
+      var prepBy = {}; preparedSpecs().forEach(function (ps) { prepBy[ps.from.toLowerCase()] = ps; });
+      if (dOrder.length || preparedSpecs().length) {
+        out.push("## Spells & techniques", "");
+        dOrder.forEach(function (d) {
+          var ps = prepBy[d.toLowerCase()], pl = ps ? (S.prepared[ps.dest] || []) : null;
+          if (ps && uniq(dests[d]).every(function (x) { return pl.indexOf(x) >= 0; })) { var ncp = pl.filter(function (x) { return D.bySlug[x] && D.bySlug[x].has("cantrip"); }).length; out.push("All " + uniq(dests[d]).length + " are prepared: " + preparedUsed(ps, pl) + " of " + preparedMax(ps) + " slots" + (ps.cantripHalf && ncp ? " (" + ncp + " cantrips use " + ncp / 2 + ")" : "") + ".", ""); ps = null; }
+          out.push("**" + d + "**", "", "| Name | Level |" + (ps ? " Prepared |" : ""), "| --- | :-: |" + (ps ? " :-: |" : ""));
+          grouped(uniq(dests[d])).forEach(function (g) { g.items.forEach(function (x) { out.push("| " + lk(x) + " | " + lvlOf(x) + " |" + (ps ? " " + (pl.indexOf(x) >= 0 ? "yes" : "") + " |" : "")); }); });
+          out.push("");
+        });
+        preparedSpecs().forEach(function (ps) {
+          if (dests[ps.from]) return;
+          var l = S.prepared[ps.dest] || [];
+          out.push("**" + ps.dest + "**", "", "| Name | Level |", "| --- | :-: |");
+          grouped(l).forEach(function (g) { g.items.forEach(function (x) { out.push("| " + lk(x) + " | " + lvlOf(x) + " |"); }); });
+          if (!l.length) out.push("| — | |");
+          out.push("");
+        });
+      }
+      out.push("## Equipment", "", "| Item | Qty |", "| --- | :-: |");
+      Object.keys(S.gear).filter(function (s) { return S.gear[s] > 0 && D.itemBySlug[s]; }).forEach(function (s) {
+        out.push("| " + lk(s) + (S.armour === s ? " (worn)" : "") + (S.shield === s ? " (carried)" : "") + " | " + S.gear[s] + " |");
+      });
+      out.push("| Coins | " + Math.round((RULES.gold - C.gold) * 100) / 100 + " gp |", "");
+      out.push("## Notes", "", "");
+      var p = problems().filter(function (x) { return !x.soft; });
+      if (p.length) { out.push("> [!warning] Unfinished"); p.forEach(function (x) { out.push("> - " + x.text); }); out.push(""); }
+      return out.join("\n");
+    }
+    function doExport() {
+      var clean = function (x) { return String(x || "").toLowerCase().replace(/[\\\/:*?"<>|#^\x5B\x5D.,']/g, "").trim().replace(/\s+/g, "_"); };
+      var name = [clean(S.name) || "character", clean(S.player)].filter(Boolean).join("_");
+      var md = buildMarkdown(), cut = md.indexOf("\n---\n", 4) + 5; md = md.slice(0, cut).replace(/\u2212/g, "-") + md.slice(cut);
+      var blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+      var u = URL.createObjectURL(blob), el = document.createElement("a");
+      el.href = u; el.download = name + ".md"; el.setAttribute("target", "_blank"); el.style.display = "none";
+      document.body.appendChild(el); el.click();
+      setTimeout(function () { URL.revokeObjectURL(u); el.remove(); }, 1000);
+    }
+    /* --- events --- */
+    function commit() { notice = ""; noticeHtml = ""; var nt = document.getElementById("lcc-tal-notice"); if (nt) nt.innerHTML = ""; enforce(); renderAll(); }
+    function track(ev) { var sec = ev.target.closest && ev.target.closest("section.lcc-card"); if (sec) activeStep = sec.id.replace("lcc-", ""); }
+    function onClick(ev) {
+      track(ev);
+      if (ev.target.closest && ev.target.closest("#lcc-shopsum")) { var sbx = document.getElementById("lcc-shopbox"); if (sbx) sbx.setAttribute("data-touched", "1"); }
+      var b = ev.target.closest("[data-act]"); if (!b || b.disabled) return;
+      var act = b.getAttribute("data-act");
+      if (act === "expand") { var ef = b.previousElementSibling; if (ef) { var op = ef.classList.toggle("open"); b.textContent = op ? "Show less" : "Show more"; } return; }
+      if (act === "add") { var t = T(b.getAttribute("data-t")); if (t && !addBlock(t)) { S.talents.push({ id: S.nextId++, title: t.title, choice: {} }); } commit(); }
+      else if (act === "tcopy") {
+        if (b.getAttribute("data-d") === "1") { var tt = T(b.getAttribute("data-t")); if (tt && !addBlock(tt)) S.talents.push({ id: S.nextId++, title: tt.title, choice: {} }); commit(); return; }
+        b.setAttribute("data-act", "del"); act = "del";
+      }
+      if (act === "del" || act === "delall") {
+        var id = +b.getAttribute("data-id"), gone = instById(id), left1 = gone ? S.talents.filter(function (x) { return x.title === gone.title; }).length : 0;
+        undoState = JSON.stringify(S);
+        if (act === "delall" && gone) { S.talents = S.talents.filter(function (x) { return x.title !== gone.title; }); left1 = 1; }
+        else S.talents = S.talents.filter(function (x) { return x.id !== id; });
+        commit();
+        var msg = "Removed " + (left1 > 1 ? "one copy of " : "") + (gone ? gone.title : "talent") + (notice ? ". " + notice : ".");
+        notice = ""; var tn = document.getElementById("lcc-notice"); if (tn) tn.innerHTML = ""; noticeHtml = esc(msg) + ' <button type="button" class="lcc-linkbtn" data-act="undo">Undo</button>';
+        var nt = document.getElementById("lcc-tal-notice"); if (nt) nt.innerHTML = '<div class="lcc-msg lcc-undo">' + noticeHtml + "</div>";
+      }
+      else if (act === "trees") { var op2 = b.getAttribute("data-open") === "1"; S.ui.openTrees = S.ui.openTrees || {}; document.querySelectorAll("#lcc-browser details.lcc-tgroup").forEach(function (d) { S.ui.openTrees[d.getAttribute("data-tree")] = op2; }); saveState(S); renderBrowser(); }
+      else if (act === "pb") { var k = b.getAttribute("data-attr"); S.pb[k] = Math.max(RULES.pbMin, Math.min(RULES.pbMax, (S.pb[k] || 0) + (+b.getAttribute("data-d")))); commit(); }
+      else if (act === "rank") {
+        var kind = b.getAttribute("data-kind"), key = b.getAttribute("data-k"), d = +b.getAttribute("data-d");
+        S[kind][key] = Math.max(0, (S[kind][key] || 0) + d); if (!S[kind][key]) delete S[kind][key]; commit();
+      }
+      else if (act === "qty") { var s = b.getAttribute("data-s"); S.gear[s] = Math.max(0, (S.gear[s] || 0) + (+b.getAttribute("data-d"))); if (!S.gear[s]) delete S.gear[s]; commit(); }
+      else if (act === "chip") {
+        var ck = b.getAttribute("data-key"), cs = b.getAttribute("data-s");
+        var arr = b.getAttribute("data-kind") === "prep" ? (S.prepared[ck] = S.prepared[ck] || []) : ((S.picks[ck] = S.picks[ck] || { alt: 0, items: [] }).items);
+        var rp = b.getAttribute("data-replace"); if (rp && arr.indexOf(rp) >= 0) arr.splice(arr.indexOf(rp), 1);
+        var ix = arr.indexOf(cs); if (ix >= 0) arr.splice(ix, 1); else arr.push(cs);
+        commit();
+      }
+      else if (act === "browse") { S.ui.browse = !S.ui.browse; if (S.ui.browse) S.ui.showBlocked = true; var cb = document.getElementById("lcc-blocked"); if (cb) cb.checked = !!S.ui.showBlocked; saveState(S); renderTalents(); }
+      else if (act === "navmenu") { S.ui.navOpen = !S.ui.navOpen; renderNav(); }
+      else if (act === "undo") { if (undoState) { S = JSON.parse(undoState); undoState = null; saveState(S); commit(); } }
+      else if (act === "editpick") { S.ui.edit = S.ui.edit || {}; var ek = b.getAttribute("data-key"); S.ui.edit[ek] = !S.ui.edit[ek]; saveState(S); renderAbilities(); renderNav(); }
+      else if (act === "goto") { if (S.ui.navOpen) { S.ui.navOpen = false; renderNav(); } var tg = document.getElementById("lcc-" + b.getAttribute("data-to")); if (tg) { tg.scrollIntoView({ behavior: "smooth", block: "start" }); var f = tg.querySelector("input,select,button:not(:disabled)"); if (f && b.getAttribute("data-to") === "who") f.focus(); } }
+      else if (act === "showall") { var sk = "show_" + b.getAttribute("data-kind"); S.ui[sk] = S.ui[sk] === true ? false : true; saveState(S); renderBg(); }
+      else if (act === "export") doExport();
+      else if (act === "reset") {
+        if (b.getAttribute("data-armed")) { S = freshState(); saveState(S); skeletonReset(); }
+        else { b.setAttribute("data-armed", "1"); b.textContent = "Click again to clear everything"; setTimeout(function () { b.removeAttribute("data-armed"); b.textContent = "Start a new character"; }, 4000); }
+      }
+    }
+    function skeletonReset() { root.removeEventListener("click", onClick); root.removeEventListener("change", onChange); root.removeEventListener("input", onInput); skeleton(); commit(); }
+    function onChange(ev) {
+      track(ev);
+      var el = ev.target, v = el.value, k;
+      if ((k = el.getAttribute("data-set"))) { S[k] = v; if (k === "saName") S.sa = {}; if (k === "primary" && S.extra === v) S.extra = ""; commit(); }
+      else if ((k = el.getAttribute("data-sa"))) { S.sa[k] = v; commit(); }
+      else if (el.getAttribute("data-addskill")) { if (v) { var su = sum(Object.keys(S.skills).map(function (q) { return S.skills[q] || 0; })); if (su < RULES.skillRanks) S.skills[v] = (S.skills[v] || 0) + 1; } commit(); }
+      else if (el.getAttribute("data-addexp")) { if (v) { var eu = sum(Object.keys(S.expertise).map(function (q) { return S.expertise[q] || 0; })); if (eu < RULES.expRanks) S.expertise[v] = (S.expertise[v] || 0) + 1; } commit(); }
+      else if ((k = el.getAttribute("data-choice"))) {
+        var x = instById(el.getAttribute("data-id")); if (!x) return; x.choice = x.choice || {};
+        if (k === "skills") { x.choice.skills = x.choice.skills || []; x.choice.skills[+el.getAttribute("data-i")] = v; }
+        else if (k === "mode") { x.choice.mode = v; x.choice.skills = []; x.choice.skill = ""; }
+        else x.choice[k] = v;
+        commit();
+      }
+      else if ((k = el.getAttribute("data-pick"))) {
+        var st = S.picks[k]; if (!st) return;
+        if (el.checked) { if (st.items.indexOf(v) < 0) st.items.push(v); } else st.items = st.items.filter(function (s) { return s !== v; });
+        commit();
+      }
+      else if ((k = el.getAttribute("data-alt"))) { S.picks[k] = { alt: +v, items: [] }; commit(); }
+      else if ((k = el.getAttribute("data-prep"))) {
+        var l = S.prepared[k] = S.prepared[k] || [];
+        if (el.checked) { if (l.indexOf(v) < 0) l.push(v); } else S.prepared[k] = l.filter(function (s) { return s !== v; });
+        commit();
+      }
+      else if (el.id === "lcc-group") { S.ui.group = v; saveState(S); renderBrowser(); }
+      else if (el.id === "lcc-blocked") { S.ui.showBlocked = el.checked; saveState(S); renderBrowser(); }
+    }
+    var qTimer = null;
+    function onInput(ev) {
+      var el = ev.target, k;
+      if ((k = el.getAttribute("data-text"))) { S[k] = el.value; saveState(S); C = compute(); renderCheck(); }
+      else if (el.id === "lcc-q") { S.ui.q = el.value; clearTimeout(qTimer); qTimer = setTimeout(function () { saveState(S); renderBrowser(); }, 150); }
+      else if (el.id === "lcc-shopq") { S.ui.shopQ = el.value; clearTimeout(qTimer); qTimer = setTimeout(function () { saveState(S); renderShop(); }, 150); }
+    }
+  }
+  function boot() {
+    var root = document.getElementById(ROOT_ID);
+    if (!root || root.getAttribute("data-lcc-ready")) return;
+    root.setAttribute("data-lcc-ready", "1");
+    App(root);
+  }
+  if (!window.__legendsCreatorNav) {
+    window.__legendsCreatorNav = true;
+    document.addEventListener("nav", boot);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
+})();
+</script>
