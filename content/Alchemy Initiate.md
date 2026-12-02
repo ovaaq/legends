@@ -25,6 +25,8 @@ These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical 
 
 ![[Alchemy Save DC]]
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[Crafting Talent]]
 **Following**:: [[Alchemy Practice]], [[Learn Alchemical Formulas]], [[Experimental Elixir]], [[Improvised Alchemy]], [[Favourable Exposure]], [[Alchemical Formulas I]]

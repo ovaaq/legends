@@ -12,7 +12,7 @@ You can also [[Attack]] with the flame, although doing so ends the spell. When y
 
 **Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
 
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Conjuration Magic]]
 
 | Related Talents                                                                     |
 | ----------------------------------------------------------------------------------- |
