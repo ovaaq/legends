@@ -46,6 +46,8 @@ The following [[1st Level Martial Technique|1st Level Martial techniques]] are u
 | [[Whirlwind.md\|Whirlwind]]                       | **▶▶▶⚡〇**                                                         | 0       | Melee     | Bludgeoning                                           | -                                                                            |
 | [[Withdrawing Strike.md\|Withdrawing Strike]]     | [[Free Action]]\*                                                  | 1       | Melee     | Any                                                   | [[Defensive Technique.md\|Defensive Technique]] |
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Martial Techniques II]]

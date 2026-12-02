@@ -5,6 +5,8 @@
 
 When wielding two different [[Weapon|Weapons]] in two hands, you can make an [[Attack]] with the other weapon for one fewer [[Action]] than normal, to a minimum of one [[Action]].
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Twinblade Master]]

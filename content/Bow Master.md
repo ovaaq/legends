@@ -5,6 +5,8 @@
 
 when using [[Bow]] you can ignore short range you only shoot to the long range without penalty
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Bow Master]]

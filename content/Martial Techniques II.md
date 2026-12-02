@@ -32,6 +32,8 @@ The following [[2nd Level Martial technique|2nd Level Martial techniques]] are u
 | [[Whirlwind Strike.md\|Whirlwind Strike]]         | [[Free Action.md\|Free Action]] | 2       | Melee     | Slashing                                          | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Wounding Strike.md\|Wounding Strike]]           | [[Free Action]]\*                                              | 2       | Melee     | Slashing or Piercing                              | [[Offensive Technique.md\|Offensive Technique]] |
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Martial Techniques III]]

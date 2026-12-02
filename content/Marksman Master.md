@@ -5,6 +5,8 @@ _Flavour text_.
 
 x
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::

@@ -5,6 +5,8 @@ _More attacks, more hits._
 
 When you take the [[Attack]] action to make a [[Weapon Attack]] or [[Unarmed Strike]], make two [[Attack|Attacks]] instead of one.
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::

@@ -15,6 +15,8 @@ The following [[3rd Level Martial technique|3rd Level Martial techniques]] are u
 | [[Misdirection.md\|Misdirection]]             | -        | -      | -    | -     |
 | [[Vorpal Strike.md\|Vorpal Strike]]           | -        | -      | -    | -     |
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::

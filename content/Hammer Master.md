@@ -5,6 +5,8 @@
 
 When you score a [Critical Hit](Critical%20Hit) with a [Hammer](Hammer), the target becomes [Dazed](Dazed) until the start of your next turn.
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::

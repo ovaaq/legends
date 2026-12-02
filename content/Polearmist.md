@@ -5,6 +5,8 @@
 
 As an [[Action]], you can make an [[Attack]] with the opposite end of the [[Polearm]]. This [[Attack]] uses the same modifier as the weapon's attack. On a hit, the attack deals 1d4 + [[Strength]] [[Bludgeoning Damage]].
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Polearm Master]]

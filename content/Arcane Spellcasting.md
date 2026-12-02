@@ -55,6 +55,8 @@ These [[Spell|Spells]] are added to your [[Arcane Spell List]].
 
 ![[Arcane Spell Attack Modifier]]
 
+This [[Talent]] can be taken once.
+
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]
 **Following**:: [[Spellcraft Practice]], [[Learn Arcane Spells]], [[Arcane Specialization]], [[Magical Quill]], [[Mana Recollection]], [[Arcane Spells I]]
