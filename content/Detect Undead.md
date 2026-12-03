@@ -24,4 +24,4 @@ The spell is blocked by 30 centimetres of stone, dirt, or wood; 2 centimetres of
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility [[Spell]]

@@ -24,4 +24,4 @@ A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #offensive  [[Spell]]

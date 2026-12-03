@@ -9,5 +9,5 @@ _[[1st Level Ki Technique]]_
 
 ---
 
-#ki_technique #1st
+#ki_technique #1st #mobility
 [[Martial Technique]]

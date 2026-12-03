@@ -2,5 +2,5 @@ As a bonus action, you can expend an Exploit Die to increase your speed, if only
 
 ---
 
-#martial_technique #3rd
+#martial_technique #3rd #mobility
 [[Martial Technique]]

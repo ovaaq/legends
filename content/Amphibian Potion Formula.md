@@ -16,4 +16,4 @@ _[[2nd Level Alchemical Formula]]_
 
 ---
 
-#alchemical_formula #2nd [[Alchemical Formula]]
+#alchemical_formula #2nd #utility [[Alchemical Formula]]

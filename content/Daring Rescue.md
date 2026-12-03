@@ -11,5 +11,5 @@ If you move within 5 feet of the downed creature, you can pick them up so long a
 
 ---
 
-#martial_technique #3rd
+#martial_technique #3rd #support
 [[Martial Technique]]

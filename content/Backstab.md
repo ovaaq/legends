@@ -14,5 +14,5 @@ _\*Reaction / etc_
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #offensive\
 [[Martial Technique]]

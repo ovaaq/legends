@@ -22,4 +22,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #utility [[Spell]]

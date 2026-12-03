@@ -12,3 +12,5 @@ The spell is blocked by 30 centimetres of stone, dirt, or wood; 2.5 centimetres 
 **UPCASTING**: For each additional mana spent, the range increases by 4 meters.
 
 _[[Revelation Magic]]_
+
+#utility

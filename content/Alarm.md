@@ -26,4 +26,4 @@ _[[1st Level Spell]]_
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility [[Spell]]

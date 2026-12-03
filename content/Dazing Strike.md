@@ -23,5 +23,5 @@ save or [[Dazed]].
 
 ---
 
-#martial_technique #2nd
+#martial_technique #2nd #offensive #control
 [[Martial Technique]]

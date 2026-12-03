@@ -14,5 +14,5 @@ _\*When your [[Attack]] hits a [[Creature]]._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #offensive #support\
 [[Martial Technique]]

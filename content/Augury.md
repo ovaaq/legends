@@ -29,4 +29,4 @@ The omen reveals the most prominent outcome. Each casting after the first before
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #utility [[Spell]]

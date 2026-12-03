@@ -27,4 +27,4 @@ Whenever a target with Bane Die must make an [[Attack Roll]] or [[Saving Throw]]
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #control [[Spell]]

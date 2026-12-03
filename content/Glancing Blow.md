@@ -14,5 +14,5 @@ _\*When you miss a [[Creature]] with an [[Attack]]._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #offensive\
 [[Martial Technique]]

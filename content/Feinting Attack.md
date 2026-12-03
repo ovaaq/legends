@@ -14,5 +14,5 @@ _\*When you make an [[Attack]] against a [[Creature]]._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #offensive\
 [[Martial Technique]]

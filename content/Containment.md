@@ -20,4 +20,4 @@ _\*jar expensive_
 
 ---
 
-#spell #5th [[Spell]]
+#spell #5th #control [[Spell]]

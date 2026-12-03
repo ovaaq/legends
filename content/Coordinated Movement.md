@@ -12,5 +12,5 @@ _[[2nd Level Martial technique]]_
 
 ---
 
-#martial_technique #2nd\
+#martial_technique #2nd #support #mobility\
 [[Martial Technique]]

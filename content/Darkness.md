@@ -24,4 +24,4 @@ If any of this spell's area overlaps with an area of light created by a [[Spell]
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #control [[Spell]]

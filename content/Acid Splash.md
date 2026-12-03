@@ -17,5 +17,5 @@ _[[Cantrip]]_
 ```
 
 ___
-#spell #cantrip  [[Spell|]]
+#spell #cantrip #offensive  [[Spell|]]
 ```

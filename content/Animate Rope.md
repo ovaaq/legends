@@ -24,4 +24,4 @@ The spell lasts until the rope is destroyed or the spell ends, at which point th
 
 ---
 
-#spell #1st  [[Spell]]
+#spell #1st #control #utility  [[Spell]]

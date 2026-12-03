@@ -37,5 +37,5 @@ ___
 
 
 ___
-#spell #template [[Spell|]]
+#spell #template #utility [[Spell|]]
 ```

@@ -16,4 +16,4 @@ _\*1 gram of [[Topaz Dust]], consumed by the spell._
 
 ---
 
-#spell #2nd  [[Spell]]
+#spell #2nd #utility  [[Spell]]

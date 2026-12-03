@@ -16,4 +16,4 @@ _[[3rd Level Alchemical Formula]]_
 
 ---
 
-#3rd #alchemical_formula [[Alchemical Formula]]
+#3rd #alchemical_formula #utility [[Alchemical Formula]]

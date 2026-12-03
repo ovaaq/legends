@@ -17,4 +17,4 @@ _[[5th Level Spell]]_
 
 ---
 
-#spell #template [[Spell]]
+#spell #template #offensive [[Spell]]

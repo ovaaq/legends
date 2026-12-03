@@ -22,5 +22,5 @@ When you hit a target with a weapon attack, you can expend an Exploit Die to wea
 
 ---
 
-#martial_technique #2nd
+#martial_technique #2nd #offensive
 [[Martial Technique]]

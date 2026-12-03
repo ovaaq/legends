@@ -20,4 +20,4 @@ You have [[Advantage]] against [[Creature|Creatures]] wearing [[Metallic]] [[Arm
 
 ---
 
-#spell #3rd [[Spell]]
+#spell #3rd #offensive [[Spell]]

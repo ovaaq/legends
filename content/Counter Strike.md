@@ -14,5 +14,5 @@ _\*When a [[Creature]]'s [[Melee Attack]] misses you._
 
 ---
 
-#martial_technique #2nd\
+#martial_technique #2nd #offensive\
 [[Martial Technique]]

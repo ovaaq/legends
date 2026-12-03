@@ -10,3 +10,5 @@
 **UPCASTING**: For each additional mana spent, the damage increases by 1d6.
 
 _[[Evocation Magic]]_
+
+#control

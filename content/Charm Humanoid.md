@@ -26,4 +26,4 @@ While [[Charmed]] by this spell, the target is [[Friendly]] toward you. When the
 
 ---
 
-#spell #1st
+#spell #1st #control

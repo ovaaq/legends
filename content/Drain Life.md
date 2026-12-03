@@ -24,4 +24,4 @@ On [[Critical Hit]] target also becomes [[Feeble]] until the start of your next 
 
 ---
 
-#spell #3rd   [[Spell]]
+#spell #3rd #offensive   [[Spell]]

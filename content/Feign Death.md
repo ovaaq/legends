@@ -14,5 +14,5 @@ _\*When you get hit by an [[Attack]]._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #defensive\
 [[Martial Technique]]

@@ -22,4 +22,4 @@ The spell ends if you attack any other creature, if you cast a spell that target
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #control [[Spell]]

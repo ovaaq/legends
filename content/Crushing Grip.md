@@ -14,5 +14,5 @@ _\*When you successfully [[Grapple]] a target._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #offensive\
 [[Martial Technique]]

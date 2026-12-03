@@ -12,5 +12,5 @@ _[[1st Level Martial Technique]]_
 
 ---
 
-#martial_technique #1st
+#martial_technique #1st #defensive
 [[Martial Technique]]

@@ -28,4 +28,4 @@ If the target ends its [[Turn]] without line of sight to you, it repeats the [[S
 
 ---
 
-#spell #3rd
+#spell #3rd #control

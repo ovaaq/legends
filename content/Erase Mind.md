@@ -19,4 +19,4 @@ _\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
 
 ---
 
-#spell #template
+#spell #template #control

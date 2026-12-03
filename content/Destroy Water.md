@@ -20,7 +20,7 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility [[Spell]]
 
 **CAST TIME**: ▶▶▶
 **MANA**: 0

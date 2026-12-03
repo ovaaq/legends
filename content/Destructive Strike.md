@@ -7,5 +7,5 @@ Creatures in that area must make a Strength saving throw. On a failure, creature
 
 ---
 
-#martial_technique #3rd
+#martial_technique #3rd #offensive
 [[Martial Technique]]

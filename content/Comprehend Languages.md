@@ -21,4 +21,4 @@ This spell doesn't decode secret messages in a text or a glyph, such as arcane s
 
 ---
 
-#spell #1st  [[Spell]]
+#spell #1st #utility  [[Spell]]

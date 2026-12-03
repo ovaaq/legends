@@ -22,4 +22,4 @@ As a [[Action]] on your turn, you can move the lights up to 20 metres to a new s
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #utility  [[Spell]]

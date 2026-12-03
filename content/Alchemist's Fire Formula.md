@@ -17,4 +17,4 @@ _[[1st Level Alchemical Formula]]_
 
 ---
 
-#1st #alchemical_formula [[Alchemical Formula]]
+#1st #alchemical_formula #offensive [[Alchemical Formula]]

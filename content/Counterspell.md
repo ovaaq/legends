@@ -20,4 +20,4 @@ _\*You see or hear a [[Creature]] within range casting a [[Spell]]._
 
 ---
 
-#spell #3rd [[Spell]]
+#spell #3rd #defensive [[Spell]]

@@ -24,4 +24,4 @@ The [[Spell]] ends if you become [[Incapacitated]], [[Muted]], or if the target 
 
 ---
 
-#spell #2nd  [[Spell]]
+#spell #2nd #control  [[Spell]]

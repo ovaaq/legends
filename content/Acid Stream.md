@@ -17,4 +17,4 @@ _[[1st Level Spell]]_
 
 ---
 
-#spell #1st
+#spell #1st #offensive
