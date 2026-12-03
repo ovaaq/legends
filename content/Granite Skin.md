@@ -12,5 +12,5 @@ This [[Talent]] can be taken twice.
 
 ---
 
-#talent #giant #dwarven #ancestry
+#talent #giant #dwarven #ancestry #defensive
 [[Talent]][[Ancestry Talent]]

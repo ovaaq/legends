@@ -13,5 +13,5 @@ This [[Talent]] can be taken seven times.
 
 ---
 
-#talent #spiritual #magical
+#talent #spiritual #magical #utility
 [[Talent]] [[Spiritual Talent]]

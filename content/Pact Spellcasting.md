@@ -19,5 +19,5 @@ _Your patron has given you magical strength to cast spells._
 
 ---
 
-#talent #pact
+#talent #pact #utility
 [[Talent]] [[Pact Talent]]

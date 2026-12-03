@@ -15,5 +15,5 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #fiend #ancestry [[Talent]] #spellcasting
+#talent #fiend #ancestry [[Talent]] #spellcasting #offensive
 [[Talent]][[Ancestry Talent]]

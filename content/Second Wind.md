@@ -11,5 +11,5 @@ You can use an [[Action]] to gain [[Hit Point|Hit Points]] equal to 2d10 + 3 × 
 
 ---
 
-#talent #general #vitality
+#talent #general #vitality #defensive
 [[Talent]][[General Talent]]

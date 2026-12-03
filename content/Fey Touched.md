@@ -11,6 +11,6 @@ Benefit.
 
 ---
 
-#talent #narrative
+#talent #narrative #utility
 
 [[Talent]] [[Elven Ancestry]] [[Ancestry Talent]]

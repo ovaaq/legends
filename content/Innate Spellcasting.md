@@ -19,5 +19,5 @@ Increase your [[Instinct]] [[Rank]] by 1.
 
 ---
 
-#talent #innate
+#talent #innate #utility
 [[Talent]]

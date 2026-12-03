@@ -17,6 +17,8 @@ Increase your [[Hit Point Maximum]] and current [[Hit Point|Hit Points]] by the 
 
 This increase to your [[Hit Point Maximum]] and your [[Hit Die]] does not change if your [[Constitution]] later increases or decreases.
 
+You can take this [[Talent]] a number of times equal to twice your [[Level]].
+
 **Tree**:: [[Vitality Talent Tree]]
 **Group**:: [[General Talent]]
 **Following**:: [[Second Wind]], [[Survival Instinct]], [[Healthy Body]]

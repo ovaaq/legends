@@ -24,5 +24,5 @@ _You have learned how to improvise use of reagents themselves._
 
 ---
 
-#talent #general
+#talent #general #offensive #control
 [[Talent]]

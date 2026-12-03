@@ -11,5 +11,5 @@ Choose two [[Rune|Runes]] from the [[Rune List]] and add them to your [[Known Ru
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]

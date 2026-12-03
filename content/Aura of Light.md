@@ -11,7 +11,7 @@ Benefit.
 
 ---
 
-#talent #divine #light
+#talent #divine #light #support
 [[Talent]]
 
 **Requirement**: [[Flash Step]]

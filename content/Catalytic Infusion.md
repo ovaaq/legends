@@ -24,5 +24,5 @@ table extends, also if you mix experimental brew with potion it boosts potions e
 
 ---
 
-#talent #general
+#talent #general #utility #support
 [[Talent]]

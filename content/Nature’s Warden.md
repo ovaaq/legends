@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #spiritual #nature
+#talent #spiritual #nature #defensive #support
 [[Talent]] [[Spiritual Talent]]

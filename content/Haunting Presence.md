@@ -11,5 +11,5 @@ Add your [[Channelling]] [[Rank]] to [[Intimidation]] [[Check|Checks]]. You also
 
 ---
 
-#talent #spiritual #afterlife
+#talent #spiritual #afterlife #utility #defensive
 [[Talent]]

@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #martial #rage
+#talent #martial #rage #utility
 [[Talent]]

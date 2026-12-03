@@ -25,5 +25,5 @@ Tree\*\*:: [[Beast Talent Tree]]
 
 ---
 
-#talent #spiritual #beast
+#talent #spiritual #beast #mobility #defensive
 [[Talent]] [[Spiritual Talent]]

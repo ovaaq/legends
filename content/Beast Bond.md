@@ -13,5 +13,5 @@ Your animal companion's [[Hit Point Maximum]] gains bonus of 5 × your [[Spiritu
 
 ---
 
-#talent #spiritual #beast
+#talent #spiritual #beast #support #defensive
 [[Talent]] [[Spiritual Talent]]

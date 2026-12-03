@@ -10,5 +10,5 @@ Animals react differently to you. [[Natural Beast|Natural Beasts]] that would no
 
 ---
 
-#talent #halfling  #ancestry
+#talent #halfling  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

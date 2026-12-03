@@ -11,4 +11,4 @@ You can use your tail as though it were a free hand for simple tasks. It can hol
 
 ---
 
-#talent #fiend #ancestry
+#talent #fiend #ancestry #utility

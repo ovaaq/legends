@@ -11,5 +11,5 @@ The maximum number of active [[Rune|Runes]] increases by 1.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]

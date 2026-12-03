@@ -15,5 +15,5 @@ When you spend at least 1 hour engaged in continuous conversation with a [[Creat
 
 ---
 
-#talent #mental
+#talent #mental #utility
 [[Talent]] [[General Talent]]

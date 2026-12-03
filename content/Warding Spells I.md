@@ -40,5 +40,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #warding #spellcasting
+#talent #arcane #warding #spellcasting #defensive #control
 [[Talent]] [[Arcane Talent]]

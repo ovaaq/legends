@@ -11,5 +11,5 @@ Select two [[Alchemical Formula|Alchemical Formulas]] from the [[Alchemical Form
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]]

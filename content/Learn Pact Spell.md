@@ -11,5 +11,5 @@ Choose one [[Spell]] from the [[Pact Spell List]] and add it to your [[Learned S
 
 ---
 
-#talent #pact #spellcasting
+#talent #pact #spellcasting #utility
 [[Talent]] [[Pact Talent]]

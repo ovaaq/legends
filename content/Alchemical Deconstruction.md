@@ -11,5 +11,5 @@ You attempt to break solution reverseengineer into recipe, DC hard but if succes
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]]

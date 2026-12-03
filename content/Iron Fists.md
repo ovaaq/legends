@@ -11,5 +11,5 @@ Your [[Unarmed Strike]] deal 1d6 + [[Strength]] damage.
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #offensive
 [[Talent]] [[Talent]][[Martial Talent]]

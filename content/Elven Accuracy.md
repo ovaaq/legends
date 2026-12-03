@@ -10,5 +10,5 @@ Once per [[Turn]], when you have an [[Advantage]] on a [[Precision]]-based [[Che
 
 ---
 
-#talent #elven  #ancestry
+#talent #elven  #ancestry #offensive
 [[Talent]][[Ancestry Talent]]

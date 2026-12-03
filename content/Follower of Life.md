@@ -13,13 +13,11 @@ You gain 1 additional [[Faith Point]].
 - You shall never strike first unless innocent lives are in immediate danger.
 - You shall not knowingly spread hatred or discord.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Life Talent Tree]]
 **Group**:: [[Divine Talent]]
 **Following**:: [[Life Spells I]]
 
 ---
 
-#talent #divine #harmony
+#talent #divine #harmony #support
 [[Talent]] [[Talent]] [[Divine Talent]]

@@ -10,5 +10,5 @@ Once per turn when you hit with [[Melee Weapon Attack]] you can add 1d4 [[Radian
 
 ---
 
-#talent #celestial #ancestry
+#talent #celestial #ancestry #offensive
 [[Talent]][[Ancestry Talent]]

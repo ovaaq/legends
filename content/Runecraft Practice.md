@@ -11,5 +11,5 @@ Increase your [[Runecraft]] [[Rank]] by 1.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]

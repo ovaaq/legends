@@ -13,5 +13,5 @@ If you expend a [[Luck Point]] and the result is still a [[Miss]] or [[Failure]]
 
 ---
 
-#talent #general #luck
+#talent #general #luck #utility
 [[Talent]] [[Talent]][[General Talent]]

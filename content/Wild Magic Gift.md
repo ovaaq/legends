@@ -11,7 +11,7 @@ _The wild currents of magic swirl within you, restless and unpredictable. Each s
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #utility
 [[Talent]] [[Innate Talent]]
 
 **Requirement**: -

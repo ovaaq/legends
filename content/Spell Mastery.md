@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #arcane #spellcasting
+#talent #arcane #spellcasting #utility
 [[Talent]] [[Talent]] [[Arcane Talent]]

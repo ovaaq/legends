@@ -7,11 +7,13 @@ Increase your [[Mana Maximum]] by your [[Sorcery]] (minimum increase of 1).
 
 Once gained, this increase to your [[Mana Maximum]] does not change if your [[Sorcery]] later increases or decreases.
 
+You can take this [[Talent]] a number of times equal to your [[Level]].
+
 **Tree**:: [[Spellcasting Talent Tree]]
 **Group**:: [[Spellcasting Talent]]
 **Following**::
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #utility
 [[Talent]]

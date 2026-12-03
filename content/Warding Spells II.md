@@ -13,5 +13,5 @@ Benefit.
 
 ---
 
-#talent #arcane #warding #spellcasting
+#talent #arcane #warding #spellcasting #defensive
 [[Talent]] [[Arcane Talent]]

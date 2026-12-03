@@ -11,5 +11,5 @@ You have [[Resistance]] to [[Poison Damage]] and [[Acid Damage]].
 
 ---
 
-#talent #general
+#talent #general #defensive
 [[Talent]]

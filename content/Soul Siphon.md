@@ -11,5 +11,5 @@ When a living [[Humanoid]] within 4 metres of you dies, you can use your [[React
 
 ---
 
-#talent
+#talent #defensive
 [[Talent]]

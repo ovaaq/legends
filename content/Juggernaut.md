@@ -11,5 +11,5 @@ can run through someone, str save or prone
 
 ---
 
-#talent #general #mobility
+#talent #general #mobility #control
 [[Talent]] [[Talent]][[General Talent]]

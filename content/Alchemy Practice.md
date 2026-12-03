@@ -11,6 +11,6 @@ Increase your [[Alchemy]] [[Rank]] by 1.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 
 [[Talent]]

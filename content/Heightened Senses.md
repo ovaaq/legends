@@ -13,7 +13,7 @@ _Flavour text_.
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #utility
 
 ---
 

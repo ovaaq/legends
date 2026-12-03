@@ -11,5 +11,5 @@ when you cast a spell targeting yourself, you can also affect your beast compani
 
 ---
 
-#talent #spiritual #beast #spellcasting
+#talent #spiritual #beast #spellcasting #support
 [[Talent]] [[Spiritual Talent]]

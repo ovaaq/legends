@@ -13,5 +13,5 @@ You gain 1 additional [[Rage Point]].
 
 ---
 
-#talent #martial #rage
+#talent #martial #rage #control
 [[Talent]]

@@ -11,6 +11,6 @@ _Flavour text_.
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #offensive
 [[Talent]]
 [[Martial Talent]]

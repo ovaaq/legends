@@ -11,5 +11,5 @@ You have advantage on [[Saving Throw|Saving Throws]] against [[Poison|Poisons]] 
 
 ---
 
-#talent #general #vitality
+#talent #general #vitality #defensive
 [[Talent]][[General Talent]]

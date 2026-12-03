@@ -28,7 +28,7 @@ These [[Schema|Schemas]] are added to your [[Schema List]].
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]]
 
 [[Root Talent]]

@@ -11,5 +11,5 @@ Choose either two [[Cantrip|Cantrips]] or one [[Spell]] from the [[Innate Spell 
 
 ---
 
-#talent #innate
+#talent #innate #utility
 [[Talent]] [[Innate Talent]]

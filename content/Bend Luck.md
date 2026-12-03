@@ -11,5 +11,5 @@ Starting at 6th level, you have the ability to twist fate using your wild magic.
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #control #support
 [[Talent]] [[Innate Talent]]

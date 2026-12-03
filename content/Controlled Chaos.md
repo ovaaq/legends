@@ -11,5 +11,5 @@ you gain a modicum of control over the surges of your wild magic. Whenever you r
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #utility
 [[Talent]] [[Innate Talent]]

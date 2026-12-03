@@ -23,5 +23,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #life #spellcasting
+#talent #divine #life #spellcasting #support
 [[Talent]] [[Talent]] [[Divine Talent]]

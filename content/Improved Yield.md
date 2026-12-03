@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]]

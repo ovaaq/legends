@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #celestial #ancestry
+#talent #celestial #ancestry #utility
 [[Talent]][[Ancestry Talent]]

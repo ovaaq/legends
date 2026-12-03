@@ -15,5 +15,5 @@ Each time you use this feature after the first, the DC increases by 5. When you 
 
 ---
 
-#talent #martial #rage
+#talent #martial #rage #defensive
 [[Talent]]

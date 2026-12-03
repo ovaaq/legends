@@ -13,5 +13,5 @@ _Flavour text_.
 
 ---
 
-#talent #crafting
+#talent #crafting #defensive
 [[Talent]]

@@ -5,13 +5,11 @@
 
 [[Bow]] benefits
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Bow Master]]
 
 ---
 
-#talent #martial #weapon
+#talent #martial #weapon #offensive
 [[Talent]][[Martial Talent]]

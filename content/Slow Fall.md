@@ -11,5 +11,5 @@ negate [[Falling Damage]], land on feet
 
 ---
 
-#talent #general #mobility
+#talent #general #mobility #defensive
 [[Talent]][[General Talent]]

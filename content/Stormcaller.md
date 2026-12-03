@@ -10,5 +10,5 @@ x
 
 ---
 
-#talent #giant #ancestry
+#talent #giant #ancestry #offensive
 [[Talent]][[Ancestry Talent]]

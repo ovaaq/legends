@@ -13,5 +13,5 @@ As an [[Action]], you can erase nonmagical text written by the quill, provided t
 
 ---
 
-#talent #arcane #spellcasting
+#talent #arcane #spellcasting #utility
 [[Talent]] [[Talent]] [[Arcane Talent]]

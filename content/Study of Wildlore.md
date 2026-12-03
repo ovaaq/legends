@@ -11,5 +11,5 @@ you learn [[Summon Familiar]] and it can be any [[Magical Beast]] with [[Threat 
 
 ---
 
-#talent #arcane #wildlore
+#talent #arcane #wildlore #utility
 [[Talent]] [[Talent]]

@@ -10,5 +10,5 @@ When you take a [[Long Rest]], you may remain awake for up to 4 of the 8 resting
 
 ---
 
-#talent #elven  #ancestry
+#talent #elven  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

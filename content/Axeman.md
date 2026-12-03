@@ -5,13 +5,11 @@
 
 Once per turn, when you deal damage with an [[Axe]], you can reroll the weapon's damage dice. You must use the new roll.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Axe Master]]
 
 ---
 
-#talent #martial #weapon
+#talent #martial #weapon #offensive
 [[Talent]][[Martial Talent]]

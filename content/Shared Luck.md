@@ -13,5 +13,5 @@ You gain 1 additional [[Luck Point]].
 
 ---
 
-#talent #general #luck
+#talent #general #luck #support
 [[Talent]] [[Talent]][[General Talent]]

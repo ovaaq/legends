@@ -11,5 +11,5 @@ Increase one of your [[Saving Throw]] [[Rank|Ranks]] by 1.
 
 ---
 
-#talent #general #resistance
+#talent #general #resistance #defensive
 [[Talent]][[General Talent]][[Root Talent]]

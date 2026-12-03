@@ -11,6 +11,6 @@ Select two unlocked [[Martial Technique|Martial Techniques]] and add them to you
 
 ---
 
-#talent #martial
+#talent #martial #offensive
 [[Talent]]
 [[Martial Talent]]

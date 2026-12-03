@@ -13,5 +13,5 @@ When you expend a Luck Point, the target gains [[Advantage]] on its next [[Attac
 
 ---
 
-#talent #general #luck
+#talent #general #luck #support
 [[Talent]] [[Talent]][[General Talent]]

@@ -13,4 +13,4 @@ _Your body grows stronger and more responsive to blood, empowering your attacks 
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #offensive

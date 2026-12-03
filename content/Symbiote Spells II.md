@@ -25,5 +25,5 @@ These spells are added to your [[Pact Spell List]]. Additionally, choose one [[S
 
 ---
 
-#talent #pact #symbiote
+#talent #pact #symbiote #utility #defensive
 [[Talent]] [[Pact Talent]]

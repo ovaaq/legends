@@ -11,6 +11,6 @@ When you cast spells you do not ever need [[Somatic Component]] as its fulfilled
 
 ---
 
-#talent #innate #mutant
+#talent #innate #mutant #utility
 
 [[Root Talent]]

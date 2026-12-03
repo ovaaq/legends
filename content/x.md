@@ -11,5 +11,5 @@ As an [[Reaction]] Whenever a living [[Humanoid]] dies within 4 metres of you, h
 
 ---
 
-#talent
+#talent #defensive
 [[Talent]]

@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent
+#talent #defensive
 [[Talent]]

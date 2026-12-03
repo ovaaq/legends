@@ -11,6 +11,6 @@ Select three [[Schema|Schemas]] from the [[Schema List]] and add them to your [[
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 
 [[Talent]]

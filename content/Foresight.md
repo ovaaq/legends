@@ -7,13 +7,11 @@ _Flavour text_.
 
 Each foretelling roll can be used only once. When you finish a [[Long Rest]], any unused foretelling rolls are lost.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Divination Talent Tree]]
 **Group**:: [[Arcane Talent]]
 **Following**:: [[The Third Eye]]
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #support #control
 [[Talent]]

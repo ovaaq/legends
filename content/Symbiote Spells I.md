@@ -32,5 +32,5 @@ These spells are added to your [[Pact Spell List]]. Additionally, choose two [[C
 
 ---
 
-#talent #pact #symbiote #spellcasting
+#talent #pact #symbiote #spellcasting #offensive #defensive
 [[Talent]] [[Pact Talent]]

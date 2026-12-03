@@ -11,5 +11,5 @@ Roll three d20s for your Foresight talent rather than two.
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #support #control
 [[Talent]]

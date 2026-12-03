@@ -10,5 +10,5 @@ You can attempt to [[Hide]] even when you are only obscured by a [[Creature]] th
 
 ---
 
-#talent #halfling  #ancestry
+#talent #halfling  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

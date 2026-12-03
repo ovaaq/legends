@@ -22,5 +22,5 @@ Whenever you create an experimental elixir, you can roll twice and choose which 
 
 ---
 
-#talent #crafting\
+#talent #crafting #utility
 [[Talent]]

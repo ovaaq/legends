@@ -11,4 +11,4 @@ You gain [[Resistance]] to [[Radiant Damage]] and [[Shadow Damage]].
 
 ---
 
-#talent #fiend #celestial #ancestry
+#talent #fiend #celestial #ancestry #defensive

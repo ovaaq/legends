@@ -13,5 +13,5 @@ Your maximum number of active [[Shield Rune|Shield Runes]] increases to 6.
 
 ---
 
-#talent #crafting
+#talent #crafting #defensive
 [[Talent]]

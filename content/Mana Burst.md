@@ -11,5 +11,5 @@ when you roll nat 20 on [[Spell Attack]] you gain X mana
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #utility
 [[Talent]] [[Innate Talent]]

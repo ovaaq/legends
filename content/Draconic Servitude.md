@@ -32,5 +32,5 @@ This [[Talent]] can be taken once, and you can't form a pact with any other enti
 
 ---
 
-#talent #pact #draconic
+#talent #pact #draconic #utility
 [[Talent]] [[Pact Talent]][[Root Talent]]

@@ -5,13 +5,11 @@
 
 You gain a +1 bonus to [[Evasion Class]] while you are wielding a separate melee weapon in each hand.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #martial #weapon
+#talent #martial #weapon #offensive #defensive
 [[Talent]][[Martial Talent]]

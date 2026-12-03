@@ -13,6 +13,6 @@ Once gained, this increase to your [[Ki Point Maximum]] does not change if your 
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #utility
 [[Talent]]
 [[Martial Talent]]

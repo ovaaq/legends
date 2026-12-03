@@ -10,13 +10,11 @@ You can nimbly dodge out of the way of certain area effects, such as a red drago
 - A [[Failure]] becomes a [[Success]]
 - A [[Success]] becomes a [[Critical Success]]
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Evasion Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #martial #evasion
+#talent #martial #evasion #defensive
 [[Talent]][[Martial Talent]]

@@ -11,5 +11,5 @@ Increase one of your [[Attribute|Attributes]] by 1, up to your [[Attribute Limit
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]][[General Talent]][[Root Talent]]

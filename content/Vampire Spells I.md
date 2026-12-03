@@ -11,7 +11,7 @@ Benefit.
 
 ---
 
-#talent #innate #vampire #spellcasting
+#talent #innate #vampire #spellcasting #offensive
 
 **Requirement**: [[Blood Spellcasting]]
 **Cost**: 1 Hero Point

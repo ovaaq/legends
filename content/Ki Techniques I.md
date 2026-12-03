@@ -41,14 +41,12 @@ The following [[1st Level Ki technique|1st Level Ki techniques]] are unlocked. S
 | [[telekine.md\|telekine]]                     | [[Double Action.md\|Double Action]] | 1  | 20 metres |
 | [[two more arms.md\|two more arms]]           | [[Double Action.md\|Double Action]] | 1  | 20 metres |
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Ki Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Ki Techniques II]]
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #offensive
 [[Talent]]
 [[Martial Talent]]

@@ -22,5 +22,5 @@ You regain [[Hit Point|Hit Points]] equal to half the [[Necrotic Damage]] dealt.
 
 ---
 
-#talent
+#talent #mobility #offensive
 [[Talent]]

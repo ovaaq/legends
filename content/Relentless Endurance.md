@@ -11,5 +11,5 @@ Each time you take the [[Increased Stamina]] talent, gain 1 additional [[Stamina
 
 ---
 
-#talent #human  #ancestry
+#talent #human  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

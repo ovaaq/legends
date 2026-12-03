@@ -9,13 +9,11 @@ You use shields not just for protection, but also for offense. While wielding a 
 
 **Deflection.** As a [[Reaction]] you can add your [[Shield|Shield's]] [[Armour Bonus]] bonus to any [[Agility Saving Throw]] you make against a harmful effect.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Armour Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #martial #armour
+#talent #martial #armour #defensive #offensive
 [[Talent]][[Martial Talent]]

@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #pact
+#talent #pact #utility
 [[Talent]] [[Pact Talent]]

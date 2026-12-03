@@ -10,5 +10,5 @@ As an [[Double Action]], you can touch a creature and restore 1d6 + [[Sorcery]] 
 
 ---
 
-#talent #celestial #halfling  #ancestry
+#talent #celestial #halfling  #ancestry #support
 [[Talent]][[Ancestry Talent]]

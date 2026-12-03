@@ -19,4 +19,4 @@ _**Rules While Shape-Shifted.**_ While in a form, you retain your personality, 
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #mobility

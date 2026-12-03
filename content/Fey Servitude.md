@@ -23,5 +23,5 @@ This [[Talent]] can be taken once, and you can't form a pact with any other enti
 
 ---
 
-#talent #pact #archfey
+#talent #pact #archfey #utility
 [[Talent]] [[Pact Talent]][[Root Talent]]

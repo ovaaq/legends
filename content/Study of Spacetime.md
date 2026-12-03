@@ -11,5 +11,5 @@ _Lore._
 
 ---
 
-#talent #arcane #spacetime #spellcasting
+#talent #arcane #spacetime #spellcasting #mobility
 [[Talent]] [[Talent]]

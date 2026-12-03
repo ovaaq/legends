@@ -10,5 +10,5 @@ Benefit.
 
 ---
 
-#talent #elven  #ancestry
+#talent #elven  #ancestry #utility
 [[Talent]][[Ancestry Talent]]

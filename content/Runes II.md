@@ -13,5 +13,5 @@ Benefit.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]

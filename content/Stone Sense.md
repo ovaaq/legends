@@ -10,5 +10,5 @@ You gain [[Tremorsense]] with a range of 5 meters. You also gain [[Advantage]] o
 
 ---
 
-#dwarven #ancestry #talent
+#dwarven #ancestry #talent #utility
 [[Talent]][[Ancestry Talent]]

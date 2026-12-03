@@ -10,5 +10,5 @@ You have advantage on [[Saving Throw|Saving Throws]] against [[Frightened]] Cond
 
 ---
 
-#talent #halfling  #ancestry
+#talent #halfling  #ancestry #defensive
 [[Talent]][[Ancestry Talent]]

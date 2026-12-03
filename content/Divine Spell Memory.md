@@ -11,5 +11,5 @@ You can prepare one additional [[Prepared Spiritual Spells]].
 
 ---
 
-#talent #divine #spellcasting
+#talent #divine #spellcasting #utility
 [[Talent]][[Divine Talent]]

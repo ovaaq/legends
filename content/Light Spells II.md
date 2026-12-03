@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #divine #light #spellcasting
+#talent #divine #light #spellcasting #offensive #support
 [[Talent]]

@@ -28,5 +28,5 @@ _Flavour text_.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]

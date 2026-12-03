@@ -10,5 +10,5 @@ Once per [[Long Rest]], you may spend 10 minutes consuming an additional ration 
 
 ---
 
-#talent #halfling  #ancestry
+#talent #halfling  #ancestry #defensive
 [[Talent]][[Ancestry Talent]]

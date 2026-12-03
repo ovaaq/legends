@@ -13,5 +13,5 @@ You have 3 Resistance Dice, which are 1d4s. You regain all expended Resistance D
 
 ---
 
-#talent #general #resistance
+#talent #general #resistance #defensive
 [[Talent]][[General Talent]]

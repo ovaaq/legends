@@ -11,6 +11,6 @@ _Hands on experience._
 
 ---
 
-#talent #general
+#talent #general #support
 [[Talent]]
 [[Root Talent]]

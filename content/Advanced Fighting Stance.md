@@ -19,6 +19,6 @@ Learn two [[Advanced Fighting Stance|Advanced Fighting Stances]] from the list b
 
 ---
 
-#talent #martial
+#talent #martial #offensive #defensive
 [[Talent]]
 [[Martial Talent]]

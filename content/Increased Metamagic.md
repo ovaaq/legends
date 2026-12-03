@@ -11,5 +11,5 @@ You gain 1 additional [[Metamagic Point]].
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #utility
 [[Talent]] [[Spellcasting Talent]]

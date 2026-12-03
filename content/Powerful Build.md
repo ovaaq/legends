@@ -10,5 +10,5 @@ Your [[Carrying Capacity]] is doubled.
 
 ---
 
-#talent #giant #ancestry
+#talent #giant #ancestry #utility
 [[Talent]][[Ancestry Talent]]

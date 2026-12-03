@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #pact #symbiote
+#talent #pact #symbiote #defensive
 [[Talent]]

@@ -20,6 +20,6 @@ If you go longer than 7 days without feeding, your predatory instincts begin to 
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #utility
 
 [[Root Talent]]

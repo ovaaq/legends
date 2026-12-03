@@ -11,6 +11,6 @@ Select two unlocked [[Ki Technique|Ki Techniques]] and add them to your [[Learne
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #offensive
 [[Talent]]
 [[Martial Talent]]

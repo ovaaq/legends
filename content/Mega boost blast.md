@@ -11,5 +11,5 @@ x
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #offensive
 [[Talent]][[Spellcasting Talent]]

@@ -15,4 +15,4 @@ _You have learned to siphon vitality from living creatures, turning their essenc
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #offensive #support

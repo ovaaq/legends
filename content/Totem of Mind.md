@@ -22,5 +22,5 @@ Falcon's Focus
 
 ---
 
-#talent #spiritual #beast
+#talent #spiritual #beast #utility
 [[Talent]] [[Spiritual Talent]]

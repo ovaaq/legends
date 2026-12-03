@@ -22,5 +22,5 @@ When you recount a Tale, you can recount it to two willing creatures instead of 
 
 ---
 
-#talent
+#talent #support
 [[Talent]]

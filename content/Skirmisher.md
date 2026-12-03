@@ -11,5 +11,5 @@ When an enemy enters your [[Melee Range]], you may use your [[Reaction]] to imme
 
 ---
 
-#talent #general #mobility
+#talent #general #mobility #defensive
 [[Talent]][[General Talent]]

@@ -20,7 +20,7 @@ When you finish a [[Long Rest]], you can recount a tale of someone who has passe
 
 ---
 
-#talent
+#talent #support
 [[Talent]]
 Tale of the Brute
 Tale of the Traveller

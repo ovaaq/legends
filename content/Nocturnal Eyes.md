@@ -10,5 +10,5 @@ You gain [[Darkvision]] x meters.
 
 ---
 
-#dwarven #elven #halfling #ancestry #talent
+#dwarven #elven #halfling #ancestry #talent #utility
 [[Talent]][[Ancestry Talent]]

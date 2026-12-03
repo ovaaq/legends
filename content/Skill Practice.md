@@ -14,6 +14,6 @@ Choose one of the following options.
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]][[General Talent]]
 [[Root Talent]]

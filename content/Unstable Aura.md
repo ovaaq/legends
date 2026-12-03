@@ -11,5 +11,5 @@ _Magical disturbances spread wider._
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #control
 [[Talent]] [[Innate Talent]]

@@ -11,5 +11,5 @@ Increase your [[Walking Speed]] by 2 metres.
 
 ---
 
-#talent #elven #human #ancestry
+#talent #elven #human #ancestry #mobility
 [[Talent]][[Ancestry Talent]]

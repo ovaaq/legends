@@ -11,5 +11,5 @@ When you roll [[Alchemy Hazard Table]] roll twice and choose the effect.
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]]

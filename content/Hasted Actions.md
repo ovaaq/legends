@@ -11,8 +11,6 @@ _Flavour._
 
 **Quick Resolve.** Once per [[Turn]], you can spend 1 [[Haste Point]] to reduce the action cost of a single action by 1, to a minimum of 1.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
 **Following**:: [[Swift Initiative]], [[Always Prepared]], [[Quick Hands]]

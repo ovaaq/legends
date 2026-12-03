@@ -33,5 +33,5 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #dwarven #ancestry #spellcasting
+#talent #dwarven #ancestry #spellcasting #offensive #defensive
 [[Talent]][[Ancestry Talent]]

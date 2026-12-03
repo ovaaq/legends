@@ -13,5 +13,5 @@ This [[Talent]] can be taken seven times.
 
 ---
 
-#talent #divine #spellcasting #magical
+#talent #divine #spellcasting #magical #utility
 [[Talent]][[Divine Talent]]

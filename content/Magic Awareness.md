@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #innate #wild_magic
+#talent #innate #wild_magic #utility
 [[Talent]] [[Innate Talent]]

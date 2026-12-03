@@ -13,5 +13,5 @@ This [[Talent]] can be taken seven times.
 
 ---
 
-#talent #innate
+#talent #innate #utility
 [[Talent]] [[Innate Talent]]

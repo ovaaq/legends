@@ -13,5 +13,5 @@ You gain 1 additional [[Resistance Die]].
 
 ---
 
-#talent #general #resistance
+#talent #general #resistance #defensive
 [[Talent]][[General Talent]]

@@ -33,5 +33,5 @@ Horse's Freedom
 
 ---
 
-#talent #spiritual #beast
+#talent #spiritual #beast #defensive
 [[Talent]] [[Spiritual Talent]]

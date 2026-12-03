@@ -13,5 +13,5 @@ Benefit.
 
 ---
 
-#talent #spiritual
+#talent #spiritual #utility
 [[Talent]] [[Spiritual Talent]]

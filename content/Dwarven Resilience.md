@@ -11,5 +11,5 @@ You have [[Resistance]] against [[Poison Damage]].
 
 ---
 
-#talent #dwarven #ancestry
+#talent #dwarven #ancestry #defensive
 [[Talent]][[Ancestry Talent]]

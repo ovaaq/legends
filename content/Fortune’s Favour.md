@@ -10,5 +10,5 @@ When you roll a 1 on an [[Attack Roll]], [[Check]], or [[Saving Throw]], you may
 
 ---
 
-#talent #halfling  #ancestry
+#talent #halfling  #ancestry #defensive
 [[Talent]][[Ancestry Talent]]

@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #offensive
 [[Talent]]

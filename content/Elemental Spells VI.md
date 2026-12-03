@@ -15,5 +15,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #elemental #spellcasting
+#talent #spiritual #elemental #spellcasting #offensive
 [[Talent]] [[Spiritual Talent]]

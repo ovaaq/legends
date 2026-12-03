@@ -11,5 +11,5 @@ x
 
 ---
 
-#talent #mental
+#talent #mental #utility
 [[Talent]] [[General Talent]]

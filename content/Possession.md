@@ -30,5 +30,5 @@ When the possession ends, you appear in the nearest unoccupied space within 1 me
 
 ---
 
-#talent
+#talent #control
 [[Talent]]

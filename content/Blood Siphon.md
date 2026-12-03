@@ -13,4 +13,4 @@ _With a deliberate pull, you command the blood to leave its body_.
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #offensive #support

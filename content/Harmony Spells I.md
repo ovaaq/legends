@@ -33,5 +33,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #harmony #spellcasting #support #control #utility
+#talent #divine #harmony #spellcasting #support #control
 [[Talent]] [[Talent]] [[Divine Talent]]

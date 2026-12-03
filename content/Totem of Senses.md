@@ -77,5 +77,5 @@ Badger's Touch
 
 ---
 
-#talent
+#talent #utility
 [[Talent]]

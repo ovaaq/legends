@@ -19,5 +19,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #beast #spellcasting
+#talent #spiritual #beast #spellcasting #defensive #control
 [[Talent]] [[Spiritual Talent]]

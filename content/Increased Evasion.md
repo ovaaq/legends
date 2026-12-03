@@ -12,5 +12,5 @@ This [[Talent]] can be taken 5 times.
 
 ---
 
-#talent #martial #evasion
+#talent #martial #evasion #defensive
 [[Talent]][[Martial Talent]][[Root Talent]]

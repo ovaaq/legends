@@ -18,5 +18,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #harmony #spellcasting
+#talent #divine #harmony #spellcasting #control #support
 [[Talent]] [[Talent]] [[Divine Talent]]

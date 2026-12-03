@@ -12,5 +12,5 @@ Benefit.
 
 ---
 
-#talent #spiritual #beast
+#talent #spiritual #beast #offensive
 [[Talent]] [[Spiritual Talent]]

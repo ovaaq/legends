@@ -12,5 +12,5 @@ You can use this talent once, and you regain its use when you finish a [[Long Re
 
 ---
 
-#dwarven #ancestry #talent
+#dwarven #ancestry #talent #defensive
 [[Talent]][[Ancestry Talent]]

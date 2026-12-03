@@ -28,6 +28,6 @@ These [[Rune|Runes]] are added to your [[Rune List]].
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]
 [[Root Talent]]

@@ -11,5 +11,5 @@ Each time you use your combat alchemy you can add your alchemy rank to the damag
 
 ---
 
-#talent #general
+#talent #general #offensive #support
 [[Talent]]

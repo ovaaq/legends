@@ -15,5 +15,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #necromancy #spellcasting
+#talent #arcane #necromancy #spellcasting #offensive
 [[Talent]] [[Talent]] [[Arcane Talent]]

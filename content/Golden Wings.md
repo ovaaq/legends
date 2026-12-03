@@ -10,5 +10,5 @@ For 1 minute, two luminous, spectral wings sprout from your back. While transfor
 
 ---
 
-#talent #celestial #ancestry
+#talent #celestial #ancestry #mobility
 [[Talent]][[Ancestry Talent]]

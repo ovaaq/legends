@@ -11,5 +11,5 @@ Increase the level of your two lowest-level [[Spell Slot|Spell Slots]] by 1, to 
 
 ---
 
-#talent #pact
+#talent #pact #utility
 [[Talent]] [[Pact Talent]]

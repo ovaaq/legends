@@ -34,5 +34,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spacetime #spellcasting
+#talent #arcane #spacetime #spellcasting #mobility #control
 [[Talent]] [[Arcane Talent]]

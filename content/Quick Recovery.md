@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #general #vitality
+#talent #general #vitality #defensive
 [[Talent]][[General Talent]]

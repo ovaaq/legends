@@ -13,8 +13,6 @@ When any of your spiritual talents requires a [[Creature]] to make a [[Saving Th
 
 ![[Spiritual Save DC]]
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Spiritual Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Channelling Practice]], [[Spiritual Spellcasting]], [[Spirit Guide]], [[Ethereal Sight]], [[Essence Flow]], [[Turn Spirits]]

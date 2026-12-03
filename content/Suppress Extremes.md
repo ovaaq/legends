@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #divine #harmony
+#talent #divine #harmony #support #defensive
 [[Talent]] [[Talent]] [[Divine Talent]]

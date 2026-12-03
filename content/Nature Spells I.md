@@ -31,5 +31,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #nature #spellcasting
+#talent #spiritual #nature #spellcasting #control #support
 [[Talent]] [[Spiritual Talent]]

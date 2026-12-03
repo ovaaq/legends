@@ -13,5 +13,5 @@ Each foretelling roll can be used only once. When you finish a [[Long Rest]], yo
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #support #control
 [[Talent]]

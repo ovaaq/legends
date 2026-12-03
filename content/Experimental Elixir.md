@@ -24,5 +24,5 @@ Creating an experimental elixir requires you to have [[Alchemist’s Supplies]
 
 ---
 
-#talent #crafting\
+#talent #crafting #utility
 [[Talent]]

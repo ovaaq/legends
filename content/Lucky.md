@@ -13,6 +13,6 @@ _You have inexplicable luck that seems to kick in at just the right moment._
 
 ---
 
-#talent #general #luck
+#talent #general #luck #defensive #utility
 [[Talent]] [[Talent]][[General Talent]]
 [[Root Talent]]

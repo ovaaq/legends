@@ -15,6 +15,6 @@ The following [[3rd Level Ki technique|3rd Level Ki techniques]] are unlocked. S
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #offensive
 [[Talent]]
 [[Martial Talent]]

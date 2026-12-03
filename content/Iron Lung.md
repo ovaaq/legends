@@ -11,5 +11,5 @@ You ignore one turn - Ignore smoke, gas, or suffocation effects temporarily.
 
 ---
 
-#talent #general
+#talent #general #defensive
 [[Talent]]

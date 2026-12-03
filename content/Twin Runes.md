@@ -11,5 +11,5 @@ You can imbue one [[Object]] with two [[Rune|Runes]] instead of one.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 [[Talent]]

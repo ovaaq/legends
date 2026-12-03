@@ -9,13 +9,11 @@ You gain 2 additional [[Spirit Point|Spirit Points]].
 
 While [[Incorporeal]], you can pass through physical [[Object|Objects]] and [[Creature|Creatures]]. You cannot take [[Physical Damage]] or physically interact with [[Object|Objects]] or [[Creature|Creatures]].
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Wraithform]]
 
 ---
 
-#talent
+#talent #mobility #defensive
 [[Talent]]

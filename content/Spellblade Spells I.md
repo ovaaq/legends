@@ -62,5 +62,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spellblade #spellcasting
+#talent #arcane #spellblade #spellcasting #offensive #defensive
 [[Talent]] [[Arcane Talent]]

@@ -19,4 +19,4 @@ _Cold and eternal, your body knows no decay. With a taste of your blood, even th
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #control

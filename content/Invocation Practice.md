@@ -13,5 +13,5 @@ This [[Talent]] can be taken seven times.
 
 ---
 
-#talent #pact
+#talent #pact #utility
 [[Talent]] [[Pact Talent]]

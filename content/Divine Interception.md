@@ -13,5 +13,5 @@ You gain 2 additional [[Faith Point|Faith Points]].
 
 ---
 
-#talent #divine #harmony
+#talent #divine #harmony #defensive #support
 [[Talent]] [[Talent]] [[Divine Talent]]

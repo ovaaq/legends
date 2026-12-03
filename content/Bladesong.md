@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #arcane #spellblade #spellcasting
+#talent #arcane #spellblade #spellcasting #defensive #mobility
 [[Talent]] [[Arcane Talent]]

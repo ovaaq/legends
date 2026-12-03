@@ -55,13 +55,11 @@ These [[Spell|Spells]] are added to your [[Arcane Spell List]].
 
 ![[Arcane Spell Attack Modifier]]
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]
 **Following**:: [[Spellcraft Practice]], [[Learn Arcane Spells]], [[Arcane Specialization]], [[Magical Quill]], [[Mana Recollection]], [[Arcane Spells I]]
 
 ---
 
-#talent #arcane #spellcasting #offensive #defensive #support #utility
+#talent #arcane #spellcasting #offensive #utility
 [[Talent]][[Root Talent]]

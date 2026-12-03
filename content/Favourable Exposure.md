@@ -11,5 +11,5 @@ Each time you consume a [[Potion]] you gain [[Temporary Hit Point|Temporary Hit 
 
 ---
 
-#talent #general
+#talent #general #defensive
 [[Talent]]

@@ -11,5 +11,5 @@ Minimum roll for a [[Skill Check]] equals 5 + [[Skill]] [[Rank]] for that skill.
 
 ---
 
-#talent #general
+#talent #general #utility
 [[Talent]][[General Talent]]

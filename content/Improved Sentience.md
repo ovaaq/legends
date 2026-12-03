@@ -15,5 +15,5 @@ _Flavour text_.
 
 ---
 
-#talent #arcane #spellcasting
+#talent #arcane #spellcasting #offensive #utility
 [[Talent]] [[Talent]] [[Arcane Talent]]

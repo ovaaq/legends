@@ -6,13 +6,11 @@
 - Being within 5 feet of a hostile creature doesn’t impose disadvantage on your ranged attack rolls.
 -
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #martial #weapon
+#talent #martial #weapon #offensive
 [[Talent]][[Martial Talent]]

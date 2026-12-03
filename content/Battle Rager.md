@@ -20,13 +20,11 @@ Your Rage lasts for 10 minutes. It ends early if you become [[Unconscious]] or i
 
 You can also end your Rage on your Turn as an [[Action]].
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Rage Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Explosive Rage]], [[Reckless Attack]], [[Feel No Pain]], [[Rage Spellcasting]]
 
 ---
 
-#talent #martial #rage
+#talent #martial #rage #offensive #defensive
 [[Talent]]

@@ -11,7 +11,7 @@ Benefit.
 
 ---
 
-#talent #divine #light
+#talent #divine #light #mobility
 [[Talent]]
 
 **Requirement**: [[Aura of Light]]

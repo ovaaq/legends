@@ -11,6 +11,6 @@ Increase your [[Artifice]] [[Rank]] by 1.
 
 ---
 
-#talent #crafting
+#talent #crafting #utility
 
 [[Talent]]

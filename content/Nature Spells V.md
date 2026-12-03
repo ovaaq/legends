@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #spiritual #nature #spellcasting
+#talent #spiritual #nature #spellcasting #control
 [[Talent]] [[Spiritual Talent]]

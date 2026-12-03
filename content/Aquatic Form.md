@@ -12,5 +12,5 @@ Benefit.
 
 ---
 
-#talent #spiritual #beast
+#talent #spiritual #beast #mobility
 [[Talent]] [[Spiritual Talent]]

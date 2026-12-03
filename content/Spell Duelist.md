@@ -11,5 +11,5 @@ Add your [[Spellcasting]] [[Rank]] [[Cantrip]] damage.
 
 ---
 
-#talent #spellcasting
+#talent #spellcasting #offensive
 [[Talent]][[Spellcasting Talent]]

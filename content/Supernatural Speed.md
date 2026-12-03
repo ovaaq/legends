@@ -5,15 +5,13 @@ _Time bends around you, each second stretched by unnatural swiftness. The world 
 
 You gain an additional [[Reaction]] each turn, and your [[Walking Speed]] increases by 4 meters.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]
 **Following**::
 
 ---
 
-#talent #innate #vampire
+#talent #innate #vampire #mobility #defensive
 
 ---
 

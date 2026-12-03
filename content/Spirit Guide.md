@@ -13,5 +13,5 @@ You gain 1 additional [[Spirit Point]].
 
 ---
 
-#talent #spiritual
+#talent #spiritual #utility
 [[Talent]] [[Spiritual Talent]]

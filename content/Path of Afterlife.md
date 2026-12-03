@@ -9,13 +9,11 @@ You gain 1 additional [[Spirit Point]].
 
 Your soul anchor serves as a [[Spellcasting Focus]] for your spells.
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Ghost Form]], [[Tales of the Afterlife]], [[Haunting Presence]], [[Afterlife Spells I]]
 
 ---
 
-#talent
+#talent #utility
 [[Talent]]

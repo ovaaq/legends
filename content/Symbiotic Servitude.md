@@ -23,5 +23,5 @@ This [[Talent]] can be taken once, and you can't form a pact with any other enti
 
 ---
 
-#talent #pact #symbiote
+#talent #pact #symbiote #defensive
 [[Talent]] [[Pact Talent]][[Root Talent]]

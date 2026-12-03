@@ -11,6 +11,6 @@ Benefit.
 
 ---
 
-#talent #martial #ki
+#talent #martial #ki #defensive
 [[Talent]]
 [[Martial Talent]]

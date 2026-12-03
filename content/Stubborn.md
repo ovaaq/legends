@@ -10,5 +10,5 @@ You gain an [[Advantage]] to your [[Charisma Saving Throw|Charisma Saving Throws
 
 ---
 
-#dwarven #ancestry #talent
+#dwarven #ancestry #talent #defensive
 [[Talent]][[Ancestry Talent]]

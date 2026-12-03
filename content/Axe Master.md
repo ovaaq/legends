@@ -11,13 +11,11 @@ When you deal damage with an [[Axe]], its weapon damage die increases by one tie
 - 1d10 becomes 1d12
 - 1d12 becomes 3d4
 
-This [[Talent]] can be taken once.
-
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #martial #weapon
+#talent #martial #weapon #offensive
 [[Talent]][[Martial Talent]]

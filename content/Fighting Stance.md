@@ -21,6 +21,6 @@ Learn two [[Fighting Stance|Fighting Stances]] from the list below. You can alwa
 
 ---
 
-#talent #martial
+#talent #martial #offensive #defensive
 [[Talent]]
 [[Martial Talent]]
