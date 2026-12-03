@@ -5,6 +5,8 @@ _Flavour text_.
 
 Increase your [[Instinct]] [[Rank]] by 1.
 
+This [[Talent]] can be taken seven times.
+
 **Tree**:: [[Innate Talent Tree]]
 **Group**:: [[Innate Talent]]
 **Following**::

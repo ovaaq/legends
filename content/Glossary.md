@@ -184,7 +184,7 @@
 | [[01 - Projects/3 Game Master/Magical Essence.md\|Magical Essence]]                               |
 | [[Magical Material.md\|Magical Material]]                           |
 | [[Mana.md\|Mana]]                                                   |
-| [[Mana Point Maximum.md\|Mana Point Maximum]]                       |
+| [[Mana Maximum.md\|Mana Maximum]]                                   |
 | [[Martial.md\|Martial]]                                             |
 | [[Martial Technique.md\|Martial Technique]]                         |
 | [[Medicine.md\|Medicine]]                                           |

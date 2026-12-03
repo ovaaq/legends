@@ -1,4 +1,4 @@
-**Requirements**:: [[Arcane Spellcasting]], [[Divine Spellcasting]], [[Spiritual Spellcasting]], [[Innate Spellcasting]] or [[Pact Spellcasting]]
+**Requirements**:: [[Arcane Spellcasting]] or [[Divine Spellcasting]] or [[Spiritual Spellcasting]] or [[Innate Spellcasting]]
 **Cost**:: 4 LP
 
 _Flavour text_.

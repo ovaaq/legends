@@ -80,6 +80,7 @@ ideas
 | [[Acid Splash.md\|Acid Splash]]                       |
 | [[Animal Call.md\|Animal Call]]                       |
 | [[Animate Paper.md\|Animate Paper]]                   |
+| [[04 - Claude/app comments.md\|app comments]]                                       |
 | [[Arcane Blast.md\|Arcane Blast]]                     |
 | [[Arcane Mark.md\|Arcane Mark]]                       |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]]       |
