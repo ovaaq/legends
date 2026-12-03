@@ -389,6 +389,7 @@ This form builds a character of level 1–30 by following [[2 Character Creation
 #lcc-app .lcc-navsum{gap:.5rem;margin-left:0}
 }
 @media (max-width:600px){
+#lcc-app .lcc-stat>.lcc-stitle{min-height:2.5em;display:flex;align-items:flex-end}
 #lcc-app .lcc-spec{grid-template-columns:1fr 1fr}
 #lcc-app .lcc-specn{grid-column:1/-1}
 #lcc-app .lcc-portrait{flex-direction:column;align-items:flex-start}
@@ -502,9 +503,9 @@ This form builds a character of level 1–30 by following [[2 Character Creation
   /* Fallbacks; the live rule pages override these where they can be read. */
   var RULES = {
     lp: 20, ancestryLp: 5, extraAncestryLp: 1, gold: 200,
-    pbBudget: 40, pbMin: -3, pbMax: 4,
+    pbBudget: 5, pbMin: -2, pbMax: 4,
     lpPerLevel: 5, maxLevel: 30,
-    pbCost: { "-3": 0, "-2": 1, "-1": 2, "0": 4, "1": 6, "2": 8, "3": 11, "4": 14 },
+    pbCost: { "-2": -2, "-1": -1, "0": 0, "1": 1, "2": 2, "3": 4, "4": 6 },
     arrays: { Balanced: [2, 2, 2, 1, 0, -1, -1, -1], Focused: [3, 3, 2, 0, -1, -1, -2, -2], Specialist: [4, 3, 2, -1, -1, -1, -2, -3] },
     saveRanks: 4, skillRanks: 10, skillCap: 4, expRanks: 4, expCap: 2, baseHp: 12, baseAc: 8, baseEc: 10, attrLimit: 5
   };
@@ -611,6 +612,15 @@ This form builds a character of level 1–30 by following [[2 Character Creation
     return D.skills.some(function (s) { return s.title.toLowerCase() === n; }) || D.experts.some(function (s) { return s.title.toLowerCase() === n; });
   }
   function page(D, title) { return D.byTitle[title.toLowerCase()] || null; }
+  function parseCostTable(t) {
+    var out = {}, n = 0, m, re = /(?:^|\n)[ \t|]*([+\u2212\-]?\d+)[ \t|]+([+\u2212\-]?\d+)[ \t|]*(?=\n|$)/g;
+    while ((m = re.exec(t))) { out[String(parseInt(m[1].replace("\u2212", "-"), 10))] = parseInt(m[2].replace("\u2212", "-"), 10); n++; }
+    return n >= 3 && out["0"] != null ? out : null;
+  }
+  function setCostTable(tbl) {
+    var keys = Object.keys(tbl).map(Number);
+    RULES.pbCost = tbl; RULES.pbMin = Math.min.apply(null, keys); RULES.pbMax = Math.max.apply(null, keys);
+  }
   function readRules(D) {
     var p, m, t;
     if ((p = page(D, "2.5 Select Talents"))) {
@@ -632,6 +642,8 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       if ((m = /You have (\d+) points/i.exec(t))) RULES.pbBudget = +m[1];
       if ((m = /highest .*? start with is \+?(\d+)/i.exec(t))) RULES.pbMax = +m[1];
       if ((m = /reduced below [−\-](\d+)/i.exec(t))) RULES.pbMin = -m[1];
+      var tbl = parseCostTable(t.slice(Math.max(0, t.search(/Cost/))));
+      if (tbl) setCostTable(tbl);
     }
     if ((p = page(D, "Standard Array"))) {
       var arr = {}, re = /([A-Z][a-z]+)\.\s*((?:[+−\-]?\d\s*,\s*){7}[+−\-]?\d)/g;
@@ -861,7 +873,14 @@ This form builds a character of level 1–30 by following [[2 Character Creation
     loadIndex().then(function (idx) {
       D = buildData(idx);
       if (!D.talents.length) throw new Error("No talents found in the site index.");
-      skeleton(); enforce(); renderAll();
+      clampPb(); skeleton(); enforce(); renderAll();
+      var pbp = D.byTitle["point buy"];
+      if (pbp && window.fetch && window.DOMParser) fetch(href(pbp.slug)).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+        if (!html) return;
+        var doc = new DOMParser().parseFromString(html, "text/html"), tbl = {}, n = 0;
+        doc.querySelectorAll("article table tr, table tr").forEach(function (tr) { var c = tr.querySelectorAll("td"); if (c.length >= 2) { var k = parseInt(c[0].textContent.replace("\u2212", "-"), 10), v = parseInt(c[1].textContent.replace("\u2212", "-"), 10); if (!isNaN(k) && !isNaN(v)) { tbl[String(k)] = v; n++; } } });
+        if (n >= 3 && tbl["0"] != null && JSON.stringify(tbl) !== JSON.stringify(RULES.pbCost)) { setCostTable(tbl); clampPb(); renderAll(); }
+      }).catch(function () {});
     }).catch(function (err) {
       if (window.console) console.error(err);
       root.innerHTML = '<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-bad">Could not load the rules: ' + esc(err && err.message) + "</p></div>";
@@ -1170,6 +1189,7 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       }, { rootMargin: "-25% 0px -70% 0px" });
       root.querySelectorAll("section.lcc-card").forEach(function (sec) { io.observe(sec); });
     }
+    function clampPb() { ATTRS.forEach(function (x) { var v = S.pb[x] || 0; if (v < RULES.pbMin || v > RULES.pbMax) S.pb[x] = Math.max(RULES.pbMin, Math.min(RULES.pbMax, v)); }); }
     function pbSpent() { return sum(ATTRS.map(function (x) { return RULES.pbCost[String(S.pb[x] || 0)] || 0; })); }
     function stepper(act, extra, v, canDown, canUp, shown) {
       return '<span class="lcc-stepper"><button type="button" class="lcc-sbtn" data-act="' + act + '" ' + extra + ' data-d="-1" aria-label="Decrease"' + (canDown ? "" : " disabled") + '>−</button><b>' + shown + '</b><button type="button" class="lcc-sbtn" data-act="' + act + '" ' + extra + ' data-d="1" aria-label="Increase"' + (canUp ? "" : " disabled") + ">+</button></span>";
@@ -1181,11 +1201,12 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       var seg = function (v, label) { var on = (S.method || "pb") === v; return '<label class="' + (on ? "on" : "") + '"><input type="radio" name="lcc-method" data-set="method" value="' + v + '"' + (on ? " checked" : "") + "> " + label + "</label>"; };
       var h = '<div class="lcc-bar"><div class="lcc-seg">' + seg("pb", "Point buy") + seg("sa", "Standard array") + "</div>";
       var free = RULES.pbBudget - ATTRS.length * (RULES.pbCost["0"] || 0);
-      if (pb) h += '<span class="lcc-pill ' + (left === 0 ? "lcc-ok" : left < 0 ? "lcc-bad" : "lcc-warn") + '"><b>' + left + "</b>" + (left <= free ? " of " + free : "") + " points left</span>";
+      var back = -sum(ATTRS.map(function (x) { var c = RULES.pbCost[String(S.pb[x] || 0)] || 0; return c < 0 ? c : 0; }));
+      if (pb) h += '<span class="lcc-pill ' + (left === 0 ? "lcc-ok" : left < 0 ? "lcc-bad" : "lcc-warn") + '"><b>' + left + "</b> of " + (free + back) + " points left" + (back ? " (" + free + " + " + back + " from lowering)" : "") + "</span>";
       else h += '<select data-set="saName" class="lcc-auto"><option value="">Choose an array…</option>' + Object.keys(RULES.arrays).map(function (k) { return "<option" + (S.saName === k ? " selected" : "") + ' value="' + esc(k) + '">' + esc(k) + " (" + RULES.arrays[k].map(sgn).join(", ") + ")</option>"; }).join("") + "</select>";
       h += "</div>";
       var limits = uniq(ATTRS.map(function (x) { return sgn(C.limit[x]); })), oneLimit = limits.length === 1;
-      h += '<p class="lcc-hint">' + (pb ? "Every attribute starts at +0. Each step down gives points back; each step up costs points. Point buy goes from " + sgn(RULES.pbMin) + " up to " + sgn(RULES.pbMax) + "; talents can raise it further." : "Choose an array, then give each attribute one of its values.") + "\u00a0" + a(pb ? "Point Buy" : "Standard Array", "How it works", "lcc-rules") + "</p>";
+      h += '<p class="lcc-hint">' + (pb ? "Every attribute starts at 0 and you have " + free + " points to raise them. Total cost per attribute: " + [1, 2, 3, 4, 5, 6].filter(function (q) { return q <= RULES.pbMax; }).map(function (q) { return sgn(q) + " = " + (RULES.pbCost[String(q)] - (RULES.pbCost["0"] || 0)); }).join(", ") + ". Lowering gives points back: " + [-1, -2, -3, -4].filter(function (q) { return q >= RULES.pbMin; }).map(function (q) { return sgn(q) + " = " + ((RULES.pbCost["0"] || 0) - RULES.pbCost[String(q)]) + " back"; }).join(", ") + ", on as many attributes as you like. Talents can raise attributes further." : "Choose an array, then give each attribute one of its values.") + "\u00a0" + a(pb ? "Point Buy" : "Standard Array", "How it works", "lcc-rules") + "</p>";
       var arr = RULES.arrays[S.saName], used = {};
       if (!pb) ATTRS.forEach(function (x) { if (S.sa[x] !== "" && S.sa[x] != null) used[S.sa[x] ] = x; });
       var mod = function (v) { return '<span class="lcc-amod' + (v ? "" : " zero") + '">' + sgn(v || 0) + "</span>"; };
@@ -1197,7 +1218,7 @@ This form builds a character of level 1–30 by following [[2 Character Creation
         } else {
           var v = S.pb[x] || 0;
           var upCost = v >= RULES.pbMax ? null : (RULES.pbCost[String(v + 1)] || 0) - (RULES.pbCost[String(v)] || 0);
-          cell = stepper("pb", 'data-attr="' + x + '"', v, v > RULES.pbMin, upCost != null && upCost <= left, sgn(v)) + '<small class="lcc-cost">' + (function () { var net = (RULES.pbCost[String(v)] || 0) - (RULES.pbCost["0"] || 0); return net > 0 ? net + " pt" + (net === 1 ? "" : "s") + " spent" : net < 0 ? -net + " pt" + (net === -1 ? "" : "s") + " back" : ""; })() + (upCost == null ? " (max)" : "") + "</small>";
+          cell = stepper("pb", 'data-attr="' + x + '"', v, v > RULES.pbMin, upCost != null && upCost <= left, sgn(v)) + '<small class="lcc-cost">' + (function () { var net = (RULES.pbCost[String(v)] || 0) - (RULES.pbCost["0"] || 0); var a1 = (net > 0 ? net + " spent" : net < 0 ? -net + " back" : "") + (v <= RULES.pbMin ? " (min)" : upCost == null ? " (max)" : ""), b1 = upCost == null ? "" : "next needs " + upCost; return [a1.trim(), b1].filter(Boolean).join(" \u00b7 "); })() + "</small>";
         }
         var over = C.attr[x] > C.limit[x];
         h += '<div class="lcc-arow"><span class="lcc-aname">' + a(x) + ' <span class="lcc-abbr">' + ABBR[x] + '</span></span><span class="lcc-acell">' + cell + "</span>" + mod(C.adj[x]) + mod(C.inc[x]) + '<span class="lcc-atotal"><b class="' + (over ? "lcc-bad" : "") + '">' + sgn(C.attr[x]) + "</b>" + (oneLimit ? "" : "<small>limit " + sgn(C.limit[x]) + "</small>") + "</span></div>";
@@ -1525,9 +1546,9 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       var hrow = HEALTH.filter(function (r) { return A.Constitution >= r[0]; }).pop() || HEALTH[0];
       var ih = copies(function (t) { return t.health; });
       st.hp = RULES.baseHp + A.Constitution + hrow[2] * ih.length;
-      add("Hit Point Maximum", "Hit Points", st.hp, joinCalc([String(RULES.baseHp), "Con " + cv(A.Constitution)].concat(agg(ih.map(function (t) { return t.title + " " + hrow[2]; })))));
+      add("Hit Point Maximum", "Hit Point Maximum", st.hp, joinCalc([String(RULES.baseHp), "Con " + cv(A.Constitution)].concat(agg(ih.map(function (t) { return t.title + " " + hrow[2]; })))));
       st.hitDice = (1 + ih.length) + hrow[1];
-      add("Hit Die", "Hit Dice", st.hitDice, "Count: 1 base" + (ih.length ? " + " + ih[0].title + " " + ih.length + " = " + (1 + ih.length) : ""), "Die size: " + hrow[1] + " (Con " + sgn(A.Constitution) + ")");
+      add("Hit Die", "Hit Die", st.hitDice, "Count: 1 base" + (ih.length ? " + " + ih[0].title + " " + ih.length + " = " + (1 + ih.length) : ""), "Die size: " + hrow[1] + " (Con " + sgn(A.Constitution) + ")");
       var arm = S.armour && D.itemBySlug[S.armour], sh = S.shield && D.itemBySlug[S.shield];
       var acT = copies(function (t) { return t.ac; });
       st.ac = (arm ? arm.armour : RULES.baseAc) + (sh ? sh.armour : 0) + sum(acT.map(function (t) { return t.ac; }));
@@ -1615,7 +1636,7 @@ This form builds a character of level 1–30 by following [[2 Character Creation
     }
     function calcHtml(c) { return String(c || "").split(/( [+\u2212] |, |; | \u00b7 )/).map(function (part) { return /^( [+\u2212] |, |; | \u00b7 )$/.test(part) || part.length > 22 ? esc(part) : '<span class="lcc-nw">' + esc(part) + "</span>"; }).join(""); }
     function shortLabel(x) {
-      return x.label.replace(/ Spell Attack Modifier$/, " attack").replace(/ Attack Modifier$/, " attack").replace(/ Spell Save DC$/, " DC").replace(/ Save DC$/, " DC").replace(/^Attack with (.*)$/, "$1").replace(/^Mana$/, "Mana points");
+      return x.label.replace(/ Spell Attack Modifier$/, " attack").replace(/ Attack Modifier$/, " attack").replace(/ Spell Save DC$/, " DC").replace(/ Save DC$/, " DC").replace(/^Attack with (.*)$/, "$1").replace(/^Mana$/, "Mana Maximum");
     }
     function rankFrom(rk) {
       var src = []; S.talents.forEach(function (x) { var t = T(x.title); if (t) t.ranks.forEach(function (g) { if (g[0] === rk) src.push(t.title); }); });
