@@ -1,12 +1,11 @@
-You have 40 points to spend on your [[Attribute|Attributes]]. The cost of each [[Attribute]] is shown in the [[Attribute|Attributes]] point cost table. For example, a [[Attribute]] of +3 costs 11 points. Using this method, the highest [[Attribute]] you can start with is +4, and no [[Attribute]] can be reduced below −3.
+All your [[Attribute|Attributes]] start at 0. You have 5 points to raise them, using the costs below. You can also lower an [[Attribute]] to gain points, but lowering can give you no more than 4 points in total. You can't start with an [[Attribute]] above +4 or below −2.
 
 | Attribute | Cost |
 | :-------: | :--: |
-|    -3     |  0   |
-|    -2     |  1   |
-|    -1     |  2   |
-|     0     |  4   |
-|    +1     |  6   |
-|    +2     |  8   |
-|    +3     |  11  |
-|    +4     |  14  |
+|    -2     |  -2  |
+|    -1     |  -1  |
+|     0     |  0   |
+|    +1     |  1   |
+|    +2     |  2   |
+|    +3     |  4   |
+|    +4     |  6   |

@@ -1,5 +1,5 @@
 **Requirements**:: [[Pact Spellcasting]]
-**Cost**: 1 LP
+**Cost**:: 1 LP
 
 _Flavour text_.
 

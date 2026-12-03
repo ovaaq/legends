@@ -589,7 +589,6 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       if (/(Save DC|Attack Modifier)$/.test(e.title) && /\S Spell (Save DC|Attack Modifier)$/.test(e.title)) D.spellFormula = (D.spellFormula || {}), D.spellFormula[e.title.replace(" Spell ", " ")] = e.title;
     });
     var sf = D.spellFormula || {};
-    D.formulas = D.formulas.filter(function (f) { if (sf[f.title]) { D.issues.push(f.title + " duplicates " + sf[f.title] + "; using " + sf[f.title] + "."); return false; } return true; });
     var sortT = function (a, b) { return a.title.localeCompare(b.title); };
     D.talents.sort(sortT); D.ancestries.sort(sortT); D.skills.sort(sortT); D.experts.sort(sortT); D.saves.sort(function (p, q) { return ATTRS.indexOf(p.attr) - ATTRS.indexOf(q.attr); }); D.items.sort(sortT);
     D.talents.forEach(function (t) { t.ranks.forEach(function (r) { var rn = r[0]; if (!isSkill(D, rn)) D.rankNames[rn] = 1; }); });
@@ -1544,7 +1543,7 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       if (!p) add("Walking Speed", null, "\u2014", "Pick an ancestry in step\u00a02"); else add("Walking Speed", null, C.speed + " m", joinCalc([p ? p.title + " " + (p.speed || 0) : "no ancestry 0", e && e.speedBonus ? e.title + " " + e.speedBonus : ""].concat(spT.map(function (t) { return t.title + " " + t.speed; }))));
       var mT = copies(function (t) { return t.mana; });
       st.mana = Math.max(0, A.Sorcery) + mT.length * Math.max(1, A.Sorcery);
-      add("Mana Point Maximum", "Mana", st.mana, joinCalc(["Sor " + cv(Math.max(0, A.Sorcery))].concat(agg(mT.map(function (t) { return t.title + " " + Math.max(1, A.Sorcery); })))));
+      add("Mana Maximum", "Mana", st.mana, joinCalc(["Sor " + cv(Math.max(0, A.Sorcery))].concat(agg(mT.map(function (t) { return t.title + " " + Math.max(1, A.Sorcery); })))));
       Object.keys(C.res).sort().forEach(function (k) {
         var src = []; S.talents.forEach(function (x) { var t = T(x.title); if (t) t.resources.forEach(function (r) { if (r[0] === k) src.push(t.title + " " + r[1]); }); });
         add(k, k + "s", C.res[k], joinCalc(src));
@@ -1562,17 +1561,19 @@ This form builds a character of level 1–30 by following [[2 Character Creation
         rankSrc[k] = src.map(function (q) { return q.replace(/ \d+$/, ""); });
       });
       st.specials = []; var spBy = {};
+      var talTxt = S.talents.map(function (x) { var t = T(x.title); return t ? t.title + " " + (t.tree || "") + " " + t.entry.text() : ""; }).join(" ");
       D.formulas.forEach(function (f) {
         var v = evalFormula(f.expr); if (!v) return;
         var val = f.title.indexOf("Modifier") > 0 ? sgn(v.total) : v.total;
-        add(f.title, null, val, v.calc);
-        var trad = f.title.replace(/ (Spell )?(Save DC|Attack Modifier)$/, ""), rk = Object.keys(C.ranks).filter(function (k) { return new RegExp("\\b" + k + "\\b").test(f.expr); })[0] || "";
-        var o = spBy[trad] || (spBy[trad] = { trad: trad, rank: rk, n: rk ? C.ranks[rk] : null, atk: null, dc: null, atkCalc: "", dcCalc: "" });
+        var base = f.title.replace(/ (Spell )?(Save DC|Attack Modifier)$/, ""), isSpell = / Spell (Save DC|Attack Modifier)$/.test(f.title), trad = isSpell ? base + " spells" : base, rk = Object.keys(C.ranks).filter(function (k) { return new RegExp("\\b" + k + "\\b").test(f.expr); })[0] || "";
+        var rel = isSpell && T(base + " Spellcasting") ? S.talents.some(function (x) { return x.title.toLowerCase() === (base + " Spellcasting").toLowerCase(); }) : (base === rk || new RegExp("\\b" + base + "\\b").test(talTxt));
+        f.relevant = rel;
+        var o = spBy[trad] || (spBy[trad] = { trad: trad, rank: rk, n: rk ? C.ranks[rk] : null, atk: null, dc: null, atkCalc: "", dcCalc: "", relevant: rel });
+        if (rel) add(f.title, null, val, v.calc);
         if (/Modifier$/.test(f.title)) { o.atk = val; o.atkCalc = v.calc; } else { o.dc = val; o.dcCalc = v.calc; }
         if (!o.rank && rk) { o.rank = rk; o.n = C.ranks[rk]; }
       });
-      var talTxt = S.talents.map(function (x) { var t = T(x.title); return t ? t.title + " " + (t.tree || "") + " " + t.entry.text() : ""; }).join(" ");
-      Object.keys(spBy).sort().forEach(function (k) { var o = spBy[k]; if (k === o.rank || new RegExp("\\b" + k + "\\b").test(talTxt)) st.specials.push(o); });
+      Object.keys(spBy).sort().forEach(function (k) { var o = spBy[k]; if (o.relevant) st.specials.push(o); });
       Object.keys(C.ranks).sort().forEach(function (rk) { if (!st.specials.some(function (o) { return o.rank === rk; })) st.specials.push({ trad: rk, rank: rk, n: C.ranks[rk], atk: null, dc: null }); });
       Object.keys(S.gear).filter(function (s) { var it = D.itemBySlug[s]; return it && it.cat === "Weapons" && S.gear[s] > 0; }).forEach(function (s) {
         var it = D.itemBySlug[s], pr = it.props, an;
@@ -1742,7 +1743,7 @@ This form builds a character of level 1–30 by following [[2 Character Creation
       srow(link("Evasion Class"), stOf("Evasion Class"));
       if (stOf("Protective") && +stOf("Protective").value > 0) srow(link("Protective"), stOf("Protective"));
       srow(link("Walking Speed"), stOf("Walking Speed"));
-      srow(link("Mana Maximum"), stOf("Mana Point Maximum"));
+      srow(link("Mana Maximum"), stOf("Mana Maximum"));
       if (stOf("Stamina Maximum")) srow(link("Stamina Maximum"), stOf("Stamina Maximum"));
       st.list.filter(function (x) { return /^Attack with /.test(x.label); }).forEach(function (x) { out.push("| " + link(x.title) + " attack | " + cell(x.calc) + " | " + cell(x.value + (x.after ? " (" + x.after + ")" : "")) + " |"); });
       st.warn.forEach(function (w) { out.push("", "> [!warning] " + w); });
