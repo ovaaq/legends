@@ -15,5 +15,5 @@ You can take this [[Talent]] a number of times equal to your [[Level]].
 
 ---
 
-#talent #spellcasting #utility
+#talent #spellcasting
 [[Talent]]

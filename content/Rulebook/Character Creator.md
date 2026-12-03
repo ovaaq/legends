@@ -86,7 +86,6 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
 #lcc-app .lcc-ranks{display:grid;grid-template-columns:1fr;gap:0 1.6rem}
 #lcc-app .lcc-ranks.two{grid-template-columns:1fr 1fr}
 #lcc-app .lcc-rank{display:grid;grid-template-columns:minmax(0,1fr) 6.6rem 3rem;gap:.4rem;align-items:center;padding:.2rem 0;border-bottom:1px solid var(--lcc-line);min-height:2.6rem}
-#lcc-app .lcc-rank.on .lcc-rname{font-weight:600}
 #lcc-app .lcc-rtotal{text-align:center;font-variant-numeric:tabular-nums}
 #lcc-app .lcc-rank>.lcc-stepper{justify-self:center}
 /* talents */
@@ -356,7 +355,6 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
 #lcc-app .lcc-npcl{display:none}
 #lcc-app .lcc-npc .lcc-npcdel{justify-self:end;min-width:5.6rem}
 #lcc-app .lcc-npc.blank .lcc-npcdel{display:none}
-#lcc-app .lcc-npc.blank>.lcc-npcf:nth-child(4){grid-column:4/6}
 #lcc-app .lcc-saveline{margin:0 0 .8rem 0}
 #lcc-app .lcc-specials{margin-top:.8rem;border:1px solid var(--lcc-line);border-radius:8px;padding:.55rem .8rem .3rem .8rem;background:var(--light)}
 #lcc-app .lcc-spec{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:.4rem 1rem;align-items:baseline;padding:.4rem 0;border-top:1px solid var(--lcc-line)}
@@ -596,7 +594,6 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
 #lcc-app .lcc-resgrid{grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr))}
 #lcc-app .lcc-filters .lcc-toggle{white-space:nowrap}
 #lcc-app #lcc-treebtn{display:inline-flex;gap:.5rem;flex-wrap:wrap}
-#lcc-app .lcc-npc.blank input{border-style:dashed}
 @media (min-width:601px){
 #lcc-app .lcc-npc{grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.4fr) 5.6rem}
 #lcc-app .lcc-npchead>span{white-space:nowrap;font-size:.7rem;letter-spacing:.01em}
@@ -634,6 +631,108 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
 #lcc-app .lcc-filters .lcc-toggle{padding-left:.75rem;padding-right:.75rem;font-size:.9rem}
 }
 #lcc-app .lcc-tgroup[open]>summary .lcc-tprev{display:none}
+#lcc-app .lcc-rname a.lcc-link{font-weight:400}
+#lcc-app .lcc-rank.inc{grid-template-columns:minmax(0,1fr) 6.6rem 2.6rem 2.6rem;gap:.3rem}
+#lcc-app .lcc-ranks.two .lcc-rank.inc .lcc-rname .lcc-abbr{display:block;font-size:.72rem;line-height:1.1}
+#lcc-app .lcc-rinc{text-align:center;font-variant-numeric:tabular-nums;color:var(--lcc-ok);font-weight:600}
+#lcc-app .lcc-rinc.none{color:var(--lcc-muted);font-weight:400;opacity:.6}
+#lcc-app .lcc-rhead.inc span:nth-child(3){text-align:center}
+#lcc-app .lcc-ranks.two .lcc-rhead.inc .lcc-hd-lg{display:none}
+#lcc-app .lcc-ranks.two .lcc-rhead.inc .lcc-hd-sm{display:inline}
+@media (max-width:600px){
+#lcc-app .lcc-rank.inc{grid-template-columns:minmax(0,1fr) 7.9rem 2.3rem 2.5rem;gap:.25rem}
+}
+#lcc-app .lcc-angrid{align-items:stretch}
+#lcc-app .lcc-angrid>.lcc-anbox{display:flex;flex-direction:column}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap{flex:1 1 auto;justify-content:center;align-items:center;margin-top:.4rem}
+#lcc-app .lcc-angrid>.lcc-anbox .lcc-radar{flex:1 1 auto}
+#lcc-app .lcc-hbars{display:flex;flex-direction:column;gap:.45rem;margin-top:.55rem}
+#lcc-app .lcc-hbar{display:grid;grid-template-columns:minmax(6rem,11rem) minmax(0,1fr);gap:.8rem;align-items:center}
+#lcc-app .lcc-hbl{text-align:right;font-size:.92rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lcc-app .lcc-hbt{display:flex;align-items:center;gap:.5rem;min-width:0}
+#lcc-app .lcc-hbf{display:block;height:1.55rem;border-radius:3px;min-width:4px;flex:none}
+#lcc-app .lcc-hbv{font-weight:700;font-size:.9rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+#lcc-app .lcc-hbv small{font-weight:400;color:var(--lcc-muted);margin-left:.15rem}
+#lcc-app .lcc-hbt{position:relative}
+@media (max-width:600px){
+#lcc-app .lcc-hbar{grid-template-columns:minmax(0,7.5rem) minmax(0,1fr);gap:.5rem}
+#lcc-app .lcc-hbl{font-size:.85rem}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap{justify-content:flex-start}
+}
+#lcc-app .lcc-toast{position:fixed;left:50%;bottom:1.2rem;z-index:1000;transform:translate(-50%,1.5rem);opacity:0;visibility:hidden;pointer-events:none;display:flex;align-items:flex-start;gap:.6rem;max-width:min(36rem,calc(100vw - 1.5rem));width:max-content;padding:.7rem .55rem .7rem 1rem;border-radius:10px;background:var(--dark);color:var(--light);box-shadow:0 6px 24px rgba(0,0,0,.22);font-size:.95rem;line-height:1.4;transition:opacity .2s,transform .2s,visibility 0s linear .2s}
+#lcc-app .lcc-toast.show{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0);transition:opacity .2s,transform .2s}
+#lcc-app .lcc-toastmsg{flex:1 1 auto;padding-top:.2rem;min-width:0}
+#lcc-app .lcc-toastmsg b{color:inherit}
+#lcc-app .lcc-toast .lcc-linkbtn{color:var(--light);font-weight:700;text-decoration:underline;text-underline-offset:2px;margin-left:.2rem}
+#lcc-app .lcc-toastwarn{display:inline}
+#lcc-app .lcc-toastx{flex:none;width:2.2rem;height:2.2rem;border:0;border-radius:6px;background:transparent;color:var(--light);font-size:1.4rem;line-height:1;cursor:pointer;opacity:.85}
+#lcc-app .lcc-toastx:hover,#lcc-app .lcc-toastx:focus-visible{opacity:1;background:color-mix(in srgb,var(--light) 18%,transparent)}
+@media (prefers-reduced-motion:reduce){#lcc-app .lcc-toast,#lcc-app .lcc-toast.show{transition:none}}
+@media (max-width:600px){#lcc-app .lcc-toast{bottom:.75rem;width:calc(100vw - 1.5rem);font-size:.9rem}}
+#lcc-app #lcc-check:not(:empty){margin-bottom:1rem}
+#lcc-app .lcc-export-btn{margin-top:.25rem}
+#lcc-app .lcc-spec{grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);align-items:start}
+#lcc-app .lcc-speccells{display:grid;grid-template-columns:repeat(auto-fill,minmax(9.5rem,1fr));gap:.4rem 1rem}
+@media (max-width:600px){#lcc-app .lcc-spec{grid-template-columns:1fr}#lcc-app .lcc-speccells{grid-template-columns:1fr 1fr}}
+#lcc-app .lcc-ranks:not(.two) .lcc-rank.inc{grid-template-columns:minmax(0,1fr) 6.6rem 5.2rem 3rem}
+@media (max-width:600px){#lcc-app .lcc-ranks:not(.two) .lcc-rank.inc{grid-template-columns:minmax(0,1fr) 7.9rem 2.3rem 2.5rem}#lcc-app .lcc-ranks:not(.two) .lcc-rhead.inc .lcc-hd-lg{display:none}#lcc-app .lcc-ranks:not(.two) .lcc-rhead.inc .lcc-hd-sm{display:inline}}
+#lcc-app .lcc-packbox{margin:.4rem 0 1rem 0;border:1px solid var(--lcc-line);border-radius:8px;background:var(--light)}
+#lcc-app .lcc-packbox>summary{cursor:pointer;padding:.6rem .9rem;min-height:2.75rem;display:list-item}
+#lcc-app .lcc-packsum{font-weight:700}
+#lcc-app .lcc-packok{font-size:.88rem;color:var(--lcc-ok);font-weight:600}
+#lcc-app .lcc-packbox>.lcc-hint{margin:0 .9rem .4rem .9rem}
+#lcc-app .lcc-packs{display:flex;flex-direction:column;margin:0 .9rem .6rem .9rem}
+#lcc-app .lcc-pack{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.3rem .9rem;align-items:center;padding:.55rem 0;border-top:1px solid var(--lcc-line)}
+#lcc-app .lcc-packmain{display:flex;flex-direction:column;min-width:0}
+#lcc-app .lcc-packname{font-weight:600}
+#lcc-app .lcc-packname a.lcc-link{color:var(--darkgray)}
+#lcc-app .lcc-packname .lcc-pill{margin-left:.35rem;font-size:.75rem}
+#lcc-app .lcc-packlist{font-size:.83rem;color:var(--lcc-muted);line-height:1.4}
+#lcc-app .lcc-packprice{font-variant-numeric:tabular-nums;white-space:nowrap}
+#lcc-app .lcc-packbtn{min-width:5.2rem}
+@media (max-width:600px){#lcc-app .lcc-pack{grid-template-columns:minmax(0,1fr) auto}#lcc-app .lcc-packmain{grid-column:1/-1}}
+#lcc-app button.lcc-rinc{border:0;background:transparent;padding:0;font:inherit;font-weight:700;color:var(--lcc-ok);cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px;min-height:2.2rem;justify-self:center}
+#lcc-app .lcc-rinc.none{color:var(--lcc-muted);font-weight:400;opacity:1}
+#lcc-app .lcc-specn .lcc-muted{white-space:nowrap}
+#lcc-app .lcc-specials>.lcc-boxh{border-bottom:0}
+#lcc-app .lcc-npc.blank .lcc-npcdel{display:block;visibility:hidden}
+@media (max-width:600px){#lcc-app .lcc-npc.blank .lcc-npcdel{display:none}}
+#lcc-app .lcc-toast{background:var(--light);color:var(--darkgray);border:1px solid var(--lcc-line);border-left:4px solid var(--secondary);box-shadow:0 10px 30px rgba(0,0,0,.2),0 2px 6px rgba(0,0,0,.08)}
+#lcc-app .lcc-toast .lcc-linkbtn{color:var(--secondary)}
+#lcc-app .lcc-toastmsg b{color:var(--dark)}
+#lcc-app .lcc-toastx{color:var(--darkgray)}
+#lcc-app .lcc-toastx:hover,#lcc-app .lcc-toastx:focus-visible{background:color-mix(in srgb,var(--darkgray) 12%,transparent)}
+#lcc-app .lcc-radar{max-width:none}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap svg{width:160px;height:160px}
+#lcc-app .lcc-specials>.lcc-boxh+.lcc-spec{border-top:0}
+@media (min-width:601px){#lcc-app .lcc-npc.blank>.lcc-npcf:nth-child(4){grid-column:4/6}#lcc-app .lcc-npcs.allblank .lcc-npchead>span:nth-child(4){grid-column:4/6}}
+#lcc-app .lcc-npc.blank .lcc-npcdel{display:none}
+#lcc-app .lcc-specn .lcc-muted{margin-left:0}
+#lcc-app .lcc-pack{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"n p b" "l p b";gap:.15rem .9rem}
+#lcc-app .lcc-packname{grid-area:n}
+#lcc-app .lcc-packlist{grid-area:l}
+#lcc-app .lcc-packprice{grid-area:p}
+#lcc-app .lcc-packbtn{grid-area:b}
+@media (max-width:600px){#lcc-app .lcc-pack{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"n p b" "l l l"}#lcc-app .lcc-packbtn{min-width:4.4rem}}
+#lcc-app .lcc-spchoice{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:.5rem .8rem;max-width:calc(100% - 7.5rem);margin-top:.35rem}
+#lcc-app .lcc-spchoice label{margin-top:0}
+#lcc-app .lcc-spmany{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem}
+#lcc-app .lcc-spmany>label{grid-column:1/-1}
+@media (max-width:600px){#lcc-app .lcc-spchoice{grid-template-columns:1fr;max-width:none}#lcc-app .lcc-spmany{grid-template-columns:1fr}}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap{flex:none;justify-content:flex-start;margin-top:.9rem}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap svg{width:170px;height:170px}
+#lcc-app .lcc-packbox>summary .lcc-packok{margin-left:.7rem}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap svg{width:148px;height:148px}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap{gap:.8rem}
+@media (max-width:600px){
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap{justify-content:center;flex-wrap:nowrap}
+#lcc-app .lcc-angrid>.lcc-anbox:first-child .lcc-donutwrap svg{width:128px;height:128px}
+#lcc-app .lcc-hbar{grid-template-columns:1fr;gap:.1rem}
+#lcc-app .lcc-hbl{text-align:left}
+#lcc-app .lcc-hbars{gap:.55rem}
+}
+#lcc-app .lcc-packbox>summary .lcc-packok{white-space:nowrap;display:inline-block}
+@media (max-width:600px){#lcc-app .lcc-speccells .lcc-spect{min-height:2.5em;display:flex;align-items:flex-end}}
 </style>
 
 <script>
@@ -732,12 +831,12 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       else if (e.has("ancestry") && !e.has("keyword") && (e.has("common") || e.has("rare"))) {
         var a = parseAncestry(e); D.ancestries.push(a); D.ancByTitle[a.title.toLowerCase()] = a;
       }
-      if (e.has("general_skill") && !/template/i.test(e.title)) {
+      if (e.has("general_skill") && !/^(general skills?|expertises?|expert skills?)$/i.test(e.title) && !/template/i.test(e.title)) {
         var mod = field(e.text(), "Modifier") || "";
         var attr = ATTRS.filter(function (a) { return mod.indexOf(a) >= 0; })[0] || null;
         D.skills.push({ title: e.title, attr: attr });
       }
-      if (e.has("expert_skill") && !/template/i.test(e.title)) D.experts.push({ title: e.title });
+      if (e.has("expert_skill") && !/^(general skills?|expertises?|expert skills?)$/i.test(e.title) && !/template/i.test(e.title)) D.experts.push({ title: e.title });
       if (/ Saving Throw$/.test(e.title) && !/^Death /.test(e.title) && e.has("keyword")) {
         D.saves.push({ title: e.title, attr: e.title.split(" ")[0] });
       }
@@ -838,6 +937,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     T.isAncestry = /Ancestry Talent/i.test(T.group) || e.has("ancestry");
     if (!T.group) T.group = T.isAncestry ? "Ancestry Talent" : "Other";
     if ((m = /can be taken (once|twice|thrice|(\d+|[a-z]+) times)/i.exec(t))) T.maxCopies = m[1] === "once" ? 1 : m[1] === "twice" ? 2 : m[1] === "thrice" ? 3 : (num(m[2]) || 1);
+    else if ((m = /(?:can take|may take|can be taken)[^.]*?a number of times equal to (?:(twice|two times|three times|thrice) )?your Level/i.exec(t))) { T.perLevel = !m[1] ? 1 : /three|thrice/i.test(m[1]) ? 3 : 2; T.maxCopies = 99; }
     else if (/can be taken (?:any number of times|multiple times|more than once|several times|repeatedly)|(?:you can|you may) take this \S*\s?talent (?:again|more than once|multiple times)|each time you take this talent/i.test(t)) T.maxCopies = 99;
     if (/can't form a pact with any other entity|can’t form a pact with any other entity/i.test(t)) T.exclusivePact = true;
     var re = /Increase (?:your )?([A-Z][A-Za-z]+) Rank by (\d+)/g;
@@ -949,11 +1049,12 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     var priceS = field(t, "Cost") || field(t, "Price");
     var price = null, m;
     if (priceS && (m = /(\d+(?:\.\d+)?)\s*(gp|sp|cp)/i.exec(priceS))) price = +m[1] * ({ gp: 1, sp: 0.1, cp: 0.01 })[m[2].toLowerCase()];
-    var cat = e.has("shield") ? "Shields" : e.has("armour") ? "Armour" : e.has("weapon") ? "Weapons" : e.has("pack") ? "Packs" : e.has("kit") ? "Kits & tools" : (e.has("alchemical_item") || e.has("potion")) ? "Alchemical items & potions" : "Adventuring gear";
+    var cat = e.has("shield") ? "Shields" : e.has("armour") ? "Armour" : e.has("weapon") ? "Weapons" : e.has("pack") ? "Packs" : e.has("kit") ? "Kits & Tools" : e.has("potion") ? "Potions" : e.has("alchemical_item") ? "Alchemical Items" : "Adventuring Gear";
     var it = { slug: e.slug, title: e.title, price: price, cat: cat, tags: e.tags, armour: null, props: field(t, "Properties") || "", damage: field(t, "Damage") || "", category: field(t, "Category") || "", rare: e.has("rare") };
     var a = field(t, "Armour");
     if (a && (m = /([+\-]?\d+)/.exec(a))) it.armour = +m[1];
     it.weight = field(t, "Weight") || "";
+    if (cat === "Packs") { var pm = /includes:\s*\n([\s\S]*?)(?:\n\s*\n|\n-{3}|$)/i.exec(t); it.contents = pm ? pm[1].split("\n").map(function (x) { return x.replace(/^\s*[-*]\s*/, "").trim(); }).filter(Boolean) : []; }
     it.armourType = e.has("light") ? "Light" : e.has("medium") ? "Medium" : e.has("heavy") ? "Heavy" : null;
     return it;
   }
@@ -1006,7 +1107,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     return x.name;
   }
   /* ---------- state ---------- */
-  var APP_VERSION = "1.4";
+  var APP_VERSION = "1.5";
   function freshState() {
     var pb = {}; ATTRS.forEach(function (a) { pb[a] = 0; });
     return {
@@ -1076,6 +1177,15 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       });
       return { r: r, sk: sk };
     }
+    function incFrom(sk) {
+      var src = [];
+      S.talents.forEach(function (x) { var t = T(x.title); if (!t) return; var n = 0;
+        t.ranks.forEach(function (g) { if (g[0] === sk) n += g[1]; });
+        if (t.skillPractice && x.choice) { if (x.choice.mode === "many") (x.choice.skills || []).forEach(function (q) { if (q === sk) n += t.skillPractice.manyBy; }); else if (x.choice.skill === sk) n += t.skillPractice.one; }
+        if (n) src.push(t.title + " +" + n); });
+      return "Increased by " + src.join(", ");
+    }
+    function maxOf(t) { return t.perLevel ? Math.max(1, t.perLevel * (S.level || 1)) : t.maxCopies; }
     function castingRank(r) { var m = 0; Object.keys(r).forEach(function (k) { if (!CASTING_EXCLUDE[k]) m = Math.max(m, r[k]); }); return m; }
     function namedLists(excludeId) {
       var lists = {}, unlocked = [];
@@ -1149,7 +1259,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     }
     function addBlock(t) {
       var count = S.talents.filter(function (x) { return x.title === t.title; }).length;
-      if (count >= t.maxCopies) return t.maxCopies === 1 ? "Already taken (can be taken once)" : "Already taken " + plural(t.maxCopies, "time");
+      if (count >= maxOf(t)) return t.perLevel ? "Already taken " + plural(maxOf(t), "time") + " (limit " + (t.perLevel > 1 ? t.perLevel + " × " : "") + "your level)" : maxOf(t) === 1 ? "Already taken (can be taken once)" : "Already taken " + plural(maxOf(t), "time");
       if (t.exclusivePact) {
         var other = S.talents.filter(function (x) { var u = T(x.title); return u && u.exclusivePact && x.title !== t.title; })[0];
         if (other) return "You already have a pact (" + other.title + ")";
@@ -1169,7 +1279,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
           var x = S.talents[i], t = T(x.title);
           if (!t) { bad = x; break; }
           counts[t.title] = (counts[t.title] || 0) + 1;
-          if (counts[t.title] > t.maxCopies) { bad = x; break; }
+          if (counts[t.title] > maxOf(t)) { bad = x; break; }
           if (t.exclusivePact) { if (seenPact) { bad = x; break; } seenPact = true; }
           if (reqCheck(t, x.id)) bad = x;
         }
@@ -1253,7 +1363,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       if (!e) return cls ? "" : esc(text || slugOrTitle);
       return '<a class="lcc-link' + (cls ? " " + cls : "") + '" data-router-ignore href="' + esc(href(e.slug)) + '">' + esc(text || e.title) + "</a>";
     }
-    var STEPS = [ ["attr", "Attributes"], ["anc", "Ancestry"], ["bg", "Background"], ["tal", "Talents"], ["abil", "Spells & Techniques"], ["gear", "Starting Equipment"], ["stats", "Calculated Stats"], ["ana", "Character Analysis"], ["story", "Backstory"], ["export", "Export"] ];
+    var STEPS = [ ["attr", "Attributes"], ["anc", "Ancestry"], ["bg", "Background"], ["tal", "Talents"], ["abil", "Spells & Techniques"], ["gear", "Starting Equipment"], ["stats", "Calculated Stats"], ["ana", "Character Analysis"], ["story", "Backstory"], ["export", "Save Character"] ];
     function card(id, n, title) { return '<section class="lcc-card" id="lcc-' + id + '"><h3><span><span class="lcc-num">' + n + "</span>" + title + '</span><small id="lcc-' + id + '-sub"></small></h3><div class="lcc-body" id="lcc-' + id + '-body"></div></section>'; }
     var activeStep = null;
     function applyFolds() {}
@@ -1265,12 +1375,12 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         card("attr", 1, "Attributes") + card("anc", 2, "Ancestry") + card("bg", 3, "Background") +
         card("tal", 4, "Talents") + card("abil", 5, "Spells & Techniques") + card("gear", 6, "Starting Equipment") +
         card("stats", 7, "Calculated Stats") + card("ana", 8, "Character Analysis") + card("story", 9, "Backstory") +
-        '<section class="lcc-card" id="lcc-export"><h3><span><span class="lcc-num">10</span>Export</span><small id="lcc-export-sub"></small></h3><div id="lcc-check"></div><button class="lcc-primary lcc-export-btn" data-act="export">Export character folder (.zip)</button><p class="lcc-hint">Downloads a .zip with one folder for your Obsidian vault: the character sheet, a story note to fill in, one note per NPC and a README. Unzip it into your vault, and keep the zip: upload it under \u201cContinue where you left off\u201d to edit the character later.</p>' +
-        "</section>" + (D.issues.length ? '<details class="lcc-notes"><summary>For the rules editor: data notes (' + D.issues.length + ')</summary><ul class="lcc-list">' + D.issues.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></details>" : "");
+        '<section class="lcc-card" id="lcc-export"><h3><span><span class="lcc-num">10</span>Save Character</span><small id="lcc-export-sub"></small></h3><div id="lcc-check"></div><button class="lcc-primary lcc-export-btn" data-act="export">Save Character</button><p class="lcc-hint">Downloads a .zip with one folder for your Obsidian vault: the character sheet, a story note to fill in, one note per NPC and a README. Unzip it into your vault, and keep the zip: open it with \u201cLoad Character\u201d at the top of this page to edit the character later.</p>' +
+        "</section>" + "";
       var tb = document.getElementById("lcc-tal-body");
       tb.innerHTML = '<div id="lcc-lp"></div><div id="lcc-tal-notice"></div><div id="lcc-mine"></div><div id="lcc-full"></div><div id="lcc-add"><h4>Add Talents</h4><div class="lcc-bar lcc-filters"><input type="search" id="lcc-q" placeholder="Search talents…" title="Searches talent names, trees and rules text" class="lcc-grow" value="' + esc(S.ui.q) + '"><button type="button" id="lcc-blocked" class="lcc-toggle' + (S.ui.showBlocked ? " on" : "") + '" data-act="locked" aria-pressed="' + (S.ui.showBlocked ? "true" : "false") + '">Show locked</button><span id="lcc-treebtn"></span></div><div id="lcc-browser"></div></div>';
       var gb = document.getElementById("lcc-gear-body");
-      gb.innerHTML = '<div id="lcc-cart"></div><details class="lcc-shopbox" id="lcc-shopbox"><summary id="lcc-shopsum">Shop</summary><input type="search" id="lcc-shopq" placeholder="Search items" value="' + esc(S.ui.shopQ) + '"><div id="lcc-shop"></div></details>';
+      gb.innerHTML = '<div id="lcc-gearbar"></div><div id="lcc-packs"></div><div id="lcc-cart"></div><details class="lcc-shopbox" id="lcc-shopbox"><summary id="lcc-shopsum">Shop</summary><input type="search" id="lcc-shopq" placeholder="Search items" value="' + esc(S.ui.shopQ) + '"><div id="lcc-shop"></div></details>';
       root.addEventListener("click", onClick);
       root.addEventListener("change", onChange);
       root.addEventListener("click", function (ev) {
@@ -1288,13 +1398,26 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       watchSteps();
     }
     function txt(k, label, ph) { return "<div><label for=\"lcc-f-" + k + "\">" + label + '</label><input type="text" id="lcc-f-' + k + '" data-text="' + k + '" value="' + esc(S[k]) + '" placeholder="' + esc(ph || "") + '"></div>'; }
+    var toastTimer = null;
+    function toast(html, ms) {
+      var host = document.getElementById("lcc-app"), el = document.getElementById("lcc-toast");
+      if (!host) return;
+      if (!el) {
+        el = document.createElement("div"); el.id = "lcc-toast"; el.className = "lcc-toast"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite"); host.appendChild(el);
+        var pause = function () { clearTimeout(toastTimer); }, resume2 = function () { clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, 4000); };
+        el.addEventListener("mouseenter", pause); el.addEventListener("focusin", pause); el.addEventListener("mouseleave", resume2); el.addEventListener("focusout", resume2);
+      }
+      el.innerHTML = '<div class="lcc-toastmsg">' + html + '</div><button type="button" class="lcc-toastx" data-act="toastx" aria-label="Close notification">\u00d7</button>';
+      el.classList.remove("show"); void el.offsetWidth; el.classList.add("show");
+      clearTimeout(toastTimer); toastTimer = setTimeout(hideToast, ms || 10000);
+    }
+    function hideToast() { clearTimeout(toastTimer); var el = document.getElementById("lcc-toast"); if (el) el.classList.remove("show"); }
     function setSub(id, html) { var el = document.getElementById("lcc-" + id + "-sub"); if (el) el.innerHTML = html; }
     function body(id, html) { var el = document.getElementById("lcc-" + id + "-body"); if (el) el.innerHTML = html; }
     function status(ok, text) { return '<span class="lcc-status ' + (ok ? "ok" : "todo") + '">' + esc(text) + "</span>"; }
     function renderAll() {
       C = compute();
-      var n = document.getElementById("lcc-notice");
-      n.innerHTML = notice ? '<div class="lcc-msg lcc-warn">' + esc(notice) + "</div>" : "";
+      if (notice) { toast('<span class="lcc-toastwarn">' + esc(notice) + "</span>", 15000); notice = ""; }
       renderAttrs(); renderAnc(); renderBg(); renderTalents(); renderAbilities(); renderGear(); renderStats(); renderAnalysis(); renderStory(); renderCheck(); renderNav();
     }
     function stepState() {
@@ -1403,19 +1526,20 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     }
     function rankTable(kind, list, cap, total, labelFn) {
       var store = S[kind], used = sum(Object.keys(store).map(function (k) { return store[k] || 0; })), left = total - used, isExp = kind === "expertise";
-      var key = "show_" + kind, collapsible = false;
+      var key = "show_" + kind, collapsible = false, incCol = true;
       var full = list;
       if (collapsible) list = list.filter(function (x) { return store[x.title] || C.skillBonus[x.title]; });
       var h = '<div class="lcc-subhead"><span class="lcc-pill ' + (left === 0 ? "lcc-ok" : left < 0 ? "lcc-bad" : "lcc-warn") + '"><b>' + left + "</b> of " + total + " ranks left</span>" + (cap ? '<span class="lcc-muted">highest possible rank ' + cap + " at character creation</span>" : "") + "</div>";
       var row = function (x) {
         var v = store[x.title] || 0;
-        var bonus = kind === "saves" ? 0 : (C.skillBonus[x.title] || 0);
+        var bonus = kind === "saves" ? (C.ranks[x.title] || 0) : (C.skillBonus[x.title] || 0);
         var mod = isExp ? (v + bonus) : ((x.attr ? C.attr[x.attr] : 0) + v + bonus);
-        return '<div class="lcc-rank' + (v ? " on" : "") + '"><span class="lcc-rname">' + a(x.title, labelFn ? labelFn(x) : x.title) + (x.attr && kind !== "saves" ? ' <span class="lcc-abbr">' + ABBR[x.attr] + "</span>" : "") + (bonus ? ' <span class="lcc-muted">+' + bonus + " talent</span>" : "") + "</span>" +
+        return '<div class="lcc-rank' + (v ? " on" : "") + (incCol ? " inc" : "") + '"><span class="lcc-rname">' + a(x.title, labelFn ? labelFn(x) : x.title) + (x.attr && kind !== "saves" ? ' <span class="lcc-abbr">' + ABBR[x.attr] + "</span>" : "") + "</span>" +
           stepper("rank", 'data-kind="' + kind + '" data-k="' + esc(x.title) + '"', v, v > 0, left > 0 && !(cap && v >= cap), v) +
+          (incCol ? (bonus ? '<button type="button" class="lcc-rinc" data-act="incinfo" data-k="' + esc(x.title) + '" title="' + esc(incFrom(x.title)) + '" aria-label="' + esc(x.title + ": " + incFrom(x.title)) + '">+' + bonus + "</button>" : '<span class="lcc-rinc none">+0</span>') : "") +
           '<b class="lcc-rtotal">' + sgn(mod) + "</b></div>";
       };
-      var head = '<div class="lcc-rank lcc-rhead"><span></span><span>Ranks</span><span>' + "Total" + "</span></div>";
+      var head = '<div class="lcc-rank lcc-rhead' + (incCol ? " inc" : "") + '"><span></span><span>Ranks</span>' + (incCol ? '<span title="From Skill Practice and similar talents"><span class="lcc-hd-lg">Increased</span><span class="lcc-hd-sm">Inc.</span></span>' : "") + "<span>Total</span></div>";
       if (list.length) {
         var half = Math.ceil(list.length / 2), cols = list.length > 3 ? [list.slice(0, half), list.slice(half)] : [list];
         h += '<div class="lcc-ranks' + (cols.length > 1 ? " two" : "") + '">' + cols.map(function (col, i) { return '<div class="lcc-rcol' + (i ? " second" : "") + '">' + head + col.map(row).join("") + "</div>"; }).join("") + "</div>";
@@ -1424,7 +1548,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     }
     function renderBg() {
       var h = "<h4>Saving Throws " + a("Saving Throw", "rules", "lcc-rules") + "</h4>" + rankTable("saves", D.saves, 0, RULES.saveRanks, function (x) { return x.attr; });
-      h += "<h4>General Skills " + a("General Skill", "rules", "lcc-rules") + "</h4>" + rankTable("skills", D.skills, RULES.skillCap, RULES.skillRanks);
+      h += "<h4>General Skills " + a("General Skill", "rules", "lcc-rules") + "</h4>" + rankTable("skills", D.skills, RULES.skillCap, RULES.skillRanks) + '<p class="lcc-hint lcc-alegend">Increased (Inc.) comes from talents such as Skill Practice; choose its skills on the talent card in step\u00a04. Click or tap a value to see where it comes from.</p>';
       var ranked = D.experts.filter(function (x) { return S.expertise[x.title] || C.skillBonus[x.title] || S.ui.expOpen === x.title; });
       var eUsed = sum(Object.keys(S.expertise).map(function (k) { return S.expertise[k] || 0; }));
       h += "<h4>Expertise " + a("Expertise", "rules", "lcc-rules") + "</h4>" + rankTable("expertise", ranked, RULES.expCap, RULES.expRanks);
@@ -1480,10 +1604,14 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       if (t.skillPractice) {
         var names = D.skills.concat(D.experts).map(function (s) { return s.title; });
         var sp = t.skillPractice, mode = x.choice.mode || "one";
-        h += '<label>Option</label><select data-choice="mode" data-id="' + x.id + '"><option value="one"' + (mode === "one" ? " selected" : "") + ">+" + sp.one + " to one skill or expertise</option><option value=\"many\"" + (mode === "many" ? " selected" : "") + ">+" + sp.manyBy + " to " + sp.many + " different skills or expertises</option></select>";
-        var opt = function (sel, k, idx) { return '<select data-choice="' + k + '" data-id="' + x.id + '"' + (idx != null ? ' data-i="' + idx + '"' : "") + '><option value="">Choose…</option>' + names.map(function (n) { var dup = mode === "many" && (x.choice.skills || []).indexOf(n) >= 0 && sel !== n; return "<option" + (sel === n ? " selected" : "") + (dup ? " disabled" : "") + ">" + esc(n) + "</option>"; }).join("") + "</select>"; };
-        if (mode === "many") { x.choice.skills = x.choice.skills || []; h += '<div class="lcc-grid">'; for (var i = 0; i < sp.many; i++) h += "<div>" + opt(x.choice.skills[i] || "", "skills", i) + "</div>"; h += "</div>"; }
-        else h += opt(x.choice.skill || "", "skill");
+        h += '<div class="lcc-spchoice"><div><label>Option</label><select data-choice="mode" data-id="' + x.id + '"><option value="one"' + (mode === "one" ? " selected" : "") + ">+" + sp.one + " to one skill or expertise</option><option value=\"many\"" + (mode === "many" ? " selected" : "") + ">+" + sp.manyBy + " to " + sp.many + " different skills or expertises</option></select>";
+        var optOf = function (sel, n) { var dup = mode === "many" && (x.choice.skills || []).indexOf(n) >= 0 && sel !== n; return "<option" + (sel === n ? " selected" : "") + (dup ? " disabled" : "") + ">" + esc(n) + "</option>"; };
+        var srt = function (l) { return l.map(function (q) { return q.title; }).sort(function (p, q) { return p.localeCompare(q); }); };
+        var opt = function (sel, k, idx) { return '<select data-choice="' + k + '" data-id="' + x.id + '"' + (idx != null ? ' data-i="' + idx + '"' : "") + '><option value="">Choose…</option><optgroup label="General Skills">' + srt(D.skills).map(function (n) { return optOf(sel, n); }).join("") + '</optgroup><optgroup label="Expertise">' + srt(D.experts).map(function (n) { return optOf(sel, n); }).join("") + "</optgroup></select>"; };
+        h += "</div>";
+        if (mode === "many") { x.choice.skills = x.choice.skills || []; h += '<div class="lcc-spmany"><label>Skills (+' + sp.manyBy + " each)</label>"; for (var i = 0; i < sp.many; i++) h += opt(x.choice.skills[i] || "", "skills", i); h += "</div>"; }
+        else h += "<div><label>Skill (+" + sp.one + ")</label>" + opt(x.choice.skill || "", "skill") + "</div>";
+        h += "</div>";
       }
       if (t.options.length) {
         h += '<label>Choose one</label><select data-choice="option" data-id="' + x.id + '"><option value="">Choose…</option>' + t.options.map(function (o) { return "<option" + (x.choice.option === o ? " selected" : "") + ' value="' + esc(o) + '">' + esc(o.length > 110 ? o.slice(0, 107) + "…" : o) + "</option>"; }).join("") + "</select>";
@@ -1526,11 +1654,11 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         items.sort(function (p, r) { return (p.why ? 1 : 0) - (r.why ? 1 : 0) || p.t.cost - r.t.cost || p.t.title.localeCompare(r.t.title); });
         var ot = (S.ui.openTrees || {})[g], open = q || (ot == null ? isAncT(g) : ot) ? " open" : "";
         var avail = items.filter(function (o) { return !o.why; }).length;
-        var prev = items.filter(function (o) { return !o.why; }).map(function (o) { return o.t.title + " " + o.t.cost + " LP"; }).join(", ");
+        var prev = items.filter(function (o) { return !o.why; }).map(function (o) { return o.t.title + " " + o.t.cost + "\u00a0LP"; }).join(", ");
         rows.push('<details class="lcc-tgroup"' + open + ' data-tree="' + esc(g) + '"><summary><span>' + esc(tName(g)) + '</span><span class="lcc-tprev">' + esc(prev) + '</span><span class="lcc-tcount">' + (mineT[g] ? '<span class="lcc-pill lcc-ok">taken</span> ' : "") + (show && avail < items.length ? avail + " of " + items.length + " available" : "") + "</span></summary>");
         items.forEach(function (o) {
           var t = o.t, cnt = S.talents.filter(function (x) { return x.title === t.title; }).length;
-          rows.push('<div class="lcc-talent' + (o.why ? " blocked" : "") + '"><button type="button" class="lcc-add" data-act="add" data-t="' + esc(t.title) + '"' + (o.why ? " disabled" : "") + ' aria-label="Add ' + esc(t.title) + '">+</button><div class="lcc-tmain"><div class="lcc-tname">' + a(t.slug) + (cnt ? ' <span class="lcc-pill lcc-ok">' + (t.maxCopies > 1 && t.maxCopies < 99 ? "taken " + cnt + " of " + t.maxCopies : "taken" + (cnt > 1 ? " ×" + cnt : "")) + "</span>" : "") +
+          rows.push('<div class="lcc-talent' + (o.why ? " blocked" : "") + '"><button type="button" class="lcc-add" data-act="add" data-t="' + esc(t.title) + '"' + (o.why ? " disabled" : "") + ' aria-label="Add ' + esc(t.title) + '">+</button><div class="lcc-tmain"><div class="lcc-tname">' + a(t.slug) + (cnt ? ' <span class="lcc-pill lcc-ok">' + (maxOf(t) > 1 && maxOf(t) < 99 ? "taken " + cnt + " of " + maxOf(t) : "taken" + (cnt > 1 ? " ×" + cnt : "")) + "</span>" : "") +
             "</div>" +
             (t.reqText ? (function () { var rt = t.reqText.replace(/([A-Z][A-Za-z ]*? List) must not be empty/g, "at least one spell on your $1"), met = !reqCheck(t); return '<div class="lcc-req' + (met ? " met" : "") + '">' + (met ? "Requirement met: " : "Requires ") + esc(rt) + "</div>"; })() : "") + (o.why ? '<div class="lcc-why">' + esc(o.why) + "</div>" : "") +
             "</div>" +
@@ -1642,7 +1770,19 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var shields = owned.filter(function (s) { return D.itemBySlug[s].cat === "Shields"; });
       if (S.armour && armours.indexOf(S.armour) < 0) S.armour = "";
       if (S.shield && shields.indexOf(S.shield) < 0) S.shield = "";
-      var h = '<div class="lcc-bar"><span class="lcc-pill ' + (left < 0 ? "lcc-bad" : "lcc-ok") + '"><b>' + left + "</b> of " + RULES.gold + ' gp left</span><span class="lcc-muted">Optional: buy what you need, the rest stays as coins.</span></div>';
+      document.getElementById("lcc-gearbar").innerHTML = '<div class="lcc-bar"><span class="lcc-pill ' + (left < 0 ? "lcc-bad" : "lcc-ok") + '"><b>' + left + "</b> of " + RULES.gold + ' gp left</span><span class="lcc-muted">Optional: buy what you need, the rest stays as coins.</span></div>';
+      var packs = D.items.filter(function (it) { return it.cat === "Packs"; });
+      var ownPack = packs.filter(function (it) { return (S.gear[it.slug] || 0) > 0; });
+      var pbox = document.getElementById("lcc-packs"), prevOwn = pbox.getAttribute("data-own"), wasOpen = pbox.querySelector("details") ? pbox.querySelector("details").open : !ownPack.length;
+      if (prevOwn === "0" && ownPack.length) wasOpen = false;
+      pbox.setAttribute("data-own", String(ownPack.length));
+      pbox.innerHTML = packs.length ? '<details class="lcc-packbox"' + (wasOpen ? " open" : "") + '><summary><span class="lcc-packsum">Quick Start: Packs</span>' + (ownPack.length ? '<span class="lcc-packok">\u2713 ' + ownPack.map(function (it) { return esc(it.title); }).join(", ") + " in your gear</span>" : "") + '</summary><p class="lcc-hint">A pack bundles the basic adventuring kit in one purchase. Buy one and add anything else from the shop below.</p><div class="lcc-packs">' + packs.map(function (it) {
+        var have = (S.gear[it.slug] || 0) > 0, cant = !have && it.price != null && it.price > left;
+        return '<div class="lcc-pack' + (have ? " on" : "") + '"><span class="lcc-packname">' + a(it.slug) + (have ? ' <span class="lcc-pill lcc-ok">in your gear</span>' : "") + "</span>" +
+          (it.contents && it.contents.length ? '<span class="lcc-packlist">' + it.contents.map(esc).join(", ") + "</span>" : "") + '<span class="lcc-packprice">' + (it.price == null ? "no price" : it.price + "\u00a0gp") + "</span>" +
+          '<button type="button" class="lcc-toggle lcc-packbtn" data-act="qty" data-s="' + esc(it.slug) + '" data-d="' + (have ? "-1" : "1") + '"' + (cant ? " disabled" : "") + ' aria-label="' + (have ? "Remove " : "Buy ") + esc(it.title) + '">' + (have ? "Remove" : "Buy") + "</button></div>";
+      }).join("") + "</div></details>" : "";
+      var h = "";
       if (owned.length) {
         h += '<h4 class="lcc-gearh">Your Gear</h4>' + "<table><tr><th>Item</th><th class=\"n\">Qty</th><th class=\"r\">Total</th></tr>" + owned.map(function (s) {
           var it = D.itemBySlug[s];
@@ -1676,10 +1816,12 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       if (left == null) left = Math.round((RULES.gold - C.gold) * 100) / 100;
       var q = (S.ui.shopQ || "").toLowerCase().trim(), cats = {};
       D.items.forEach(function (it) {
+        if (it.cat === "Packs") return;
         if (q && (it.title + " " + it.cat + " " + it.category).toLowerCase().indexOf(q) < 0) return;
         (cats[it.cat] = cats[it.cat] || []).push(it);
       });
-      var h = Object.keys(cats).sort().map(function (c) {
+      var ORDER = ["Adventuring Gear", "Alchemical Items", "Potions", "Armour", "Shields", "Kits & Tools", "Weapons"];
+      var h = Object.keys(cats).sort(function (x, y) { var i = ORDER.indexOf(x), j = ORDER.indexOf(y); return (i < 0 ? 99 : i) - (j < 0 ? 99 : j) || x.localeCompare(y); }).map(function (c) {
         return "<details" + (q ? " open" : "") + "><summary>" + esc(c) + ' <span class="lcc-muted">(' + cats[c].length + ")</span></summary><table>" + cats[c].map(function (it) {
           var info = [it.armour != null ? (it.cat === "Shields" ? "AC " + sgn(it.armour) : "AC " + it.armour) : "", it.damage, it.props].filter(Boolean).join(" · ");
           return '<tr><td class="lcc-addcell"><button type="button" class="lcc-add" aria-label="Buy" data-act="qty" data-s="' + esc(it.slug) + '" data-d="1"' + (it.price != null && it.price > left ? " disabled" : "") + ">+</button></td><td>" + a(it.slug) + (it.rare ? ' <span class="lcc-muted">rare</span>' : "") + '<div class="lcc-muted">' + esc(info) + '</div></td><td class="n">' + (it.price == null ? '<span class="lcc-warn">no price</span>' : it.price + " gp") + "</td></tr>";
@@ -1750,9 +1892,11 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         var v = evalFormula(f.expr); if (!v) return;
         var val = f.title.indexOf("Modifier") > 0 ? sgn(v.total) : v.total;
         var base = f.title.replace(/ (Spell )?(Save DC|Attack Modifier)$/, ""), isSpell = / Spell (Save DC|Attack Modifier)$/.test(f.title), trad = isSpell ? base + " Spells" : base, rk = Object.keys(C.ranks).filter(function (k) { return new RegExp("\\b" + k + "\\b").test(f.expr); })[0] || "";
-        var rel = isSpell && T(base + " Spellcasting") ? S.talents.some(function (x) { return x.title.toLowerCase() === (base + " Spellcasting").toLowerCase(); }) : (base === rk || new RegExp("\\b" + base + "\\b").test(talTxt));
+        var bl = base.toLowerCase();
+        var rel = isSpell ? (S.talents.some(function (x) { var t = T(x.title); return x.title.toLowerCase() === bl + " spellcasting" || (t && t.entry.has("spellcasting") && t.entry.has(bl)); }) || (!T(base + " Spellcasting") && (base === rk || new RegExp("\\b" + base + "\\b").test(talTxt)))) : (base === rk || new RegExp("\\b" + base + "\\b").test(talTxt));
         f.relevant = rel;
-        var o = spBy[trad] || (spBy[trad] = { trad: trad, rank: rk, n: rk ? C.ranks[rk] : null, atk: null, dc: null, atkCalc: "", dcCalc: "", relevant: rel });
+        var o = spBy[trad] || (spBy[trad] = { trad: trad, base: base, spell: isSpell, rank: rk, n: rk ? C.ranks[rk] : null, atk: null, dc: null, atkCalc: "", dcCalc: "", relevant: rel, cells: [] });
+        o.cells.push({ title: f.title, val: val, calc: v.calc, atk: /Modifier$/.test(f.title), spell: isSpell });
         if (rel) add(f.title, null, val, v.calc);
         if (/Modifier$/.test(f.title)) { o.atk = val; o.atkCalc = v.calc; o.atkTitle = f.title; } else { o.dc = val; o.dcCalc = v.calc; o.dcTitle = f.title; }
         if (!o.rank && rk) { o.rank = rk; o.n = C.ranks[rk]; }
@@ -1760,7 +1904,14 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       if (spBy.Martial && C.ranks.Martial != null && spBy.Martial.atk == null) {
         var mAttr = (A.Precision || 0) > (A.Strength || 0) ? "Precision" : "Strength", mv = (A[mAttr] || 0) + C.ranks.Martial;
         spBy.Martial.atk = sgn(mv); spBy.Martial.atkCalc = ABBR[mAttr] + " " + cv(A[mAttr] || 0) + " + Martial " + C.ranks.Martial; spBy.Martial.atkTitle = "Weapon Attack Modifier";
+        spBy.Martial.cells.push({ title: "Weapon Attack Modifier", val: sgn(mv), calc: spBy.Martial.atkCalc, atk: true, spell: false });
       }
+      Object.keys(spBy).forEach(function (k) {
+        var o = spBy[k]; if (!o.spell || !o.relevant) return;
+        var plain = spBy[o.base];
+        if (plain && plain.relevant && plain.rank === o.rank) { plain.cells = o.cells.concat(plain.cells); plain.merged = true; o.relevant = false; }
+      });
+      Object.keys(spBy).forEach(function (k) { spBy[k].cells.sort(function (x, y) { return (y.atk - x.atk) || (y.spell - x.spell); }); });
       Object.keys(spBy).sort().forEach(function (k) { var o = spBy[k]; if (o.relevant) st.specials.push(o); });
       Object.keys(C.ranks).sort().forEach(function (rk) { if (!st.specials.some(function (o) { return o.rank === rk; })) st.specials.push({ trad: rk, rank: rk, n: C.ranks[rk], atk: null, dc: null }); });
       Object.keys(S.gear).filter(function (s) { var it = D.itemBySlug[s]; return it && it.cat === "Weapons" && S.gear[s] > 0; }).forEach(function (s) {
@@ -1779,7 +1930,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         var need = it.cat === "Shields" ? "Shield Training" : it.armourType ? it.armourType + " Armour Training" : null;
         if (need && T(need) && !S.talents.some(function (x) { return x.title === need; })) st.warn.push("No " + need + " for " + it.title + ": untrained armour stops spellcasting (see " + (it.cat === "Shields" ? "Shield Training" : "Untrained Armour Penalty") + ").");
       });
-      st.saves = D.saves.map(function (s) { var r = S.saves[s.title] || 0, at = C.attr[s.attr] || 0; return { title: s.title, attr: s.attr, value: at + r, calc: ABBR[s.attr] + " " + cv(at) + " + rank " + r }; });
+      st.saves = D.saves.map(function (s) { var r = (S.saves[s.title] || 0) + (C.ranks[s.title] || 0), at = C.attr[s.attr] || 0; return { title: s.title, attr: s.attr, value: at + r, calc: ABBR[s.attr] + " " + cv(at) + " + rank " + r }; });
       return st;
     }
     /* Evaluates "8 + Sorcery + Spellcraft Rank"-style formulas; only shown when the character has the rank. */
@@ -1822,7 +1973,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var cellv = function (title, val, calc) { return val != null ? '<span class="lcc-specv" title="' + esc(calc) + '"><span class="lcc-spect">' + a(title, title) + "</span><b>" + esc(val) + "</b><small>" + calcHtml(calc) + "</small></span>" : '<span class="lcc-specv lcc-specnone"></span>'; };
       return '<div class="lcc-specials"><span class="lcc-boxh">Special Skills</span>' + st.specials.map(function (o) {
         return '<div class="lcc-spec"><span class="lcc-specn"><b>' + esc(o.trad) + "</b>" + (o.rank ? ' <span class="lcc-muted">' + esc(o.rank) + " Rank " + o.n + "</span>" + (rankFrom(o.rank) ? '<small class="lcc-specsrc">from ' + esc(rankFrom(o.rank)) + "</small>" : "") : "") + "</span>" +
-          cellv(o.atkTitle, o.atk, o.atkCalc) + cellv(o.dcTitle, o.dc, o.dcCalc) + "</div>";
+          '<div class="lcc-speccells">' + (o.cells || []).map(function (c) { return cellv(c.title, c.val, c.calc); }).join("") + "</div></div>";
       }).join("") + "</div>";
     }
     function statCard(x, extraCls) { return '<div class="lcc-stat' + (extraCls ? " " + extraCls : "") + '"><span class="lcc-stitle" title="' + esc(x.label) + '">' + (D.byTitle[x.title.toLowerCase()] ? a(x.title, shortLabel(x)) : esc(shortLabel(x))) + "</span><b>" + esc(x.value) + '</b><span class="lcc-calc">' + (x.pre ? esc(x.pre) + ": " : "") + calcHtml(x.calc) + (x.after ? '<span class="lcc-after' + (x.pre ? " lcc-dmg" : "") + '">' + esc(x.after) + "</span>" : "") + "</span></div>"; }
@@ -1963,7 +2114,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var picks = anPicks();
       if (!picks.length) { body("ana", '<p class="lcc-hint">Add talents in step 4 and this step describes the kind of character they make: martial, spellcaster or supernatural, which talent groups you lean on, and which roles you fill.</p>'); return; }
       var r = analyse(), h = '<div class="lcc-ana">';
-      h += '<div class="lcc-anbox lcc-ansent"><span class="lcc-boxh">Analysis</span><p class="lcc-antext">' + anSentence(r, true) + "</p>" + anCoverage(r, picks, true) + "</div>";
+      h += '<div class="lcc-anbox lcc-ansent"><span class="lcc-boxh">Analysis</span><p class="lcc-antext">' + anSentence(r, true) + "</p></div>";
       var ty = r.types;
       h += '<div class="lcc-anbox lcc-antype"><div class="lcc-anhead"><span class="lcc-boxh">Martial / Spellcaster / Supernatural</span>' + (r.key ? '<span class="lcc-pill">' + esc(AN.classes[r.key].badge) + "</span>" : "") + "</div>";
       if (!ty.total) h += '<p class="lcc-hint">None of these talents is tagged martial, spellcasting or magical.</p>';
@@ -1971,7 +2122,6 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         h += '<div class="lcc-anbar" role="img" aria-label="' + esc(AN.types.map(function (t) { return t.label + " " + Math.round(ty.percent[t.key]) + "%"; }).join(", ")) + '">' + AN.types.filter(function (t) { return ty.totals[t.key] > 0; }).map(function (t) { return '<span style="width:' + ty.percent[t.key].toFixed(2) + "%;background:" + t.color + '" title="' + t.label + " " + Math.round(ty.percent[t.key]) + '%"></span>'; }).join("") + "</div>";
         h += '<div class="lcc-anlegend">' + AN.types.map(function (t) { return '<span><i style="background:' + t.color + '"></i>' + t.label + ' <b>' + Math.round(ty.percent[t.key]) + "%</b></span>"; }).join("") + "</div>";
         var desc = function (title, src) { return src.total ? title + ": " + anBySize(src).map(function (s) { return s + " " + Math.round(src.percent[s]) + "%"; }).join(", ") + ". " : ""; };
-        h += '<p class="lcc-anfoot">' + esc(desc("Spell source", r.sources) + desc("Supernatural source", r.magic)) + anLP(ty.total) + " counted.</p>" + anSkipped(ty.skipped, "a martial, spellcasting or magical tag");
       }
       h += "</div>";
       var counts = {}, total = 0; picks.forEach(function (p) { var g = anGroup(p.t); counts[g] = (counts[g] || 0) + p.copies; total += p.copies; });
@@ -1979,51 +2129,134 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var slices = Object.keys(counts).sort(function (x, y) { return counts[y] - counts[x] || x.localeCompare(y); });
       var size = 150, rr = 62, sw = 26, c = size / 2, circ = 2 * Math.PI * rr, off = 0;
       var arcs = slices.map(function (g) { var len = counts[g] / total * circ, gap = slices.length > 1 ? 1.5 : 0, s2 = '<circle cx="' + c + '" cy="' + c + '" r="' + rr + '" fill="none" stroke="' + gcol[g] + '" stroke-width="' + sw + '" stroke-dasharray="' + Math.max(len - gap, 0.1).toFixed(2) + " " + circ.toFixed(2) + '" stroke-dashoffset="' + (-off).toFixed(2) + '"><title>' + esc(g) + ": " + counts[g] + " (" + Math.round(counts[g] / total * 100) + "%)</title></circle>"; off += len; return s2; }).join("");
-      h += '<div class="lcc-angrid"><div class="lcc-anbox"><span class="lcc-boxh">Talent Groups</span><div class="lcc-donutwrap"><svg viewBox="0 0 ' + size + " " + size + '" width="140" height="140" role="img" aria-label="Talent groups"><g transform="rotate(-90 ' + c + " " + c + ')">' + arcs + '</g><text x="' + c + '" y="' + (c + 3) + '" text-anchor="middle" class="lcc-donutn">' + total + '</text><text x="' + c + '" y="' + (c + 21) + '" text-anchor="middle" class="lcc-donutl">' + (total === 1 ? "talent" : "talents") + '</text></svg><div class="lcc-anlegend lcc-anlegcol">' + slices.map(function (g) { return '<span><i style="background:' + gcol[g] + '"></i>' + esc(g) + " <b>" + Math.round(counts[g] / total * 100) + "%</b></span>"; }).join("") + "</div></div></div>";
+      h += '<div class="lcc-angrid"><div class="lcc-anbox"><span class="lcc-boxh">Talent Groups</span><div class="lcc-donutwrap"><svg viewBox="0 0 ' + size + " " + size + '" width="140" height="140" role="img" aria-label="Talent groups"><g transform="rotate(-90 ' + c + " " + c + ')">' + arcs + '</g><text x="' + c + '" y="' + (c + 3) + '" text-anchor="middle" class="lcc-donutn">' + total + '</text><text x="' + c + '" y="' + (c + 21) + '" text-anchor="middle" class="lcc-donutl">' + (total === 1 ? "talent" : "talents") + '</text></svg><div class="lcc-anlegend lcc-anlegcol">' + slices.map(function (g) { return '<span><i style="background:' + gcol[g] + '"></i>' + esc(g) + ' <b>' + counts[g] + " \u00b7 " + Math.round(counts[g] / total * 100) + "%</b></span>"; }).join("") + "</div></div></div>";
       var ro = r.roles;
-      h += '<div class="lcc-anbox"><div class="lcc-anhead"><span class="lcc-boxh">Role Profile</span>' + (r.focus ? '<small class="lcc-muted">Top two: ' + Math.round(r.focus.share) + "% of role LP</small>" : "") + "</div>";
+      h += '<div class="lcc-anbox"><div class="lcc-anhead"><span class="lcc-boxh">Role Profile</span></div>';
       if (!ro.total) h += '<p class="lcc-hint">None of these talents has a role tag (offensive, defensive, support, control, mobility or utility) yet.</p>';
       else {
-        var mx = niceMax(Math.max.apply(null, AN.roles.map(function (k) { return ro.totals[k]; }))), cc = 160, R = 96;
+        var mx = niceMax(Math.max.apply(null, AN.roles.map(function (k) { return ro.totals[k]; }))), cc = 160, R = 126;
         var pt = function (i, v) { var ang = (-90 + i * 60) * Math.PI / 180, d = v / mx * R; return [cc + d * Math.cos(ang), cc + d * Math.sin(ang)]; };
         var ring = function (fr) { return AN.roles.map(function (k, i) { return pt(i, mx * fr).map(function (v) { return v.toFixed(1); }).join(","); }).join(" "); };
         var svg = [0.25, 0.5, 0.75, 1].map(function (fr) { return '<polygon points="' + ring(fr) + '" class="lcc-radgrid"/>'; }).join("") + AN.roles.map(function (k, i) { var p2 = pt(i, mx); return '<line x1="' + cc + '" y1="' + cc + '" x2="' + p2[0].toFixed(1) + '" y2="' + p2[1].toFixed(1) + '" class="lcc-radgrid"/>'; }).join("");
         svg += '<polygon points="' + AN.roles.map(function (k, i) { return pt(i, ro.totals[k]).map(function (v) { return v.toFixed(1); }).join(","); }).join(" ") + '" class="lcc-radshape"/>';
         svg += AN.roles.map(function (k, i) { var p2 = pt(i, ro.totals[k]); return '<circle cx="' + p2[0].toFixed(1) + '" cy="' + p2[1].toFixed(1) + '" r="3.5" class="lcc-raddot"/>'; }).join("");
-        svg += AN.roles.map(function (k, i) { var p2 = pt(i, mx * 1.17), anc2 = Math.abs(p2[0] - cc) < 5 ? "middle" : p2[0] > cc ? "start" : "end", cls = r.focus.top.indexOf(k) >= 0 ? "top" : r.focus.lowest.indexOf(k) >= 0 && r.focus.band ? "low" : ""; return '<text x="' + p2[0].toFixed(1) + '" y="' + (p2[1] + 4).toFixed(1) + '" text-anchor="' + anc2 + '" class="lcc-radlbl ' + cls + '">' + cap1(AN.roleNouns[k]) + " " + (Math.round(ro.totals[k] * 10) / 10) + "</text>"; }).join("");
-        h += '<svg class="lcc-radar" viewBox="-48 22 416 276" role="img" aria-label="Role profile in LP: ' + esc(AN.roles.map(function (k) { return AN.roleNouns[k] + " " + (Math.round(ro.totals[k] * 10) / 10); }).join(", ")) + '">' + svg + "</svg>";
-        h += '<p class="lcc-anfoot">Values in LP, split evenly over each talent’s role tags. Outer ring ' + anLP(mx) + ".</p>" + anSkipped(ro.skipped, "a role tag");
+        svg += AN.roles.map(function (k, i) { var p2 = pt(i, mx * 1.14), anc2 = Math.abs(p2[0] - cc) < 5 ? "middle" : p2[0] > cc ? "start" : "end", cls = r.focus.top.indexOf(k) >= 0 ? "top" : r.focus.lowest.indexOf(k) >= 0 && r.focus.band ? "low" : ""; return '<text x="' + p2[0].toFixed(1) + '" y="' + (p2[1] + 4).toFixed(1) + '" text-anchor="' + anc2 + '" class="lcc-radlbl ' + cls + '">' + cap1(AN.roleNouns[k]) + " " + (Math.round(ro.totals[k] * 10) / 10) + "</text>"; }).join("");
+        h += '<svg class="lcc-radar" viewBox="-64 -4 448 328" role="img" aria-label="Role profile in LP: ' + esc(AN.roles.map(function (k) { return AN.roleNouns[k] + " " + (Math.round(ro.totals[k] * 10) / 10); }).join(", ")) + '">' + svg + "</svg>";
       }
       h += "</div></div>";
+      h += anTreeChart(picks, gcol);
       body("ana", h + "</div>");
     }
-    function analysisMd() {
+    function anTrees(picks) {
+      var lp = {}, grp = {}, total = 0;
+      picks.forEach(function (p) { var tr = treeOf(p.t).replace(/ Talent Tree$/i, "").replace(/ Talents$/i, ""), v = p.t.cost * p.copies; lp[tr] = (lp[tr] || 0) + v; total += v; if (!grp[tr]) grp[tr] = anGroup(p.t); });
+      var rows = Object.keys(lp).sort(function (x, y) { return lp[y] - lp[x] || x.localeCompare(y); }).map(function (k) { return { tree: k, lp: lp[k], pct: total ? lp[k] / total * 100 : 0, group: grp[k] }; });
+      return { rows: rows, total: total };
+    }
+    function anTreeChart(picks, gcol) {
+      var d = anTrees(picks); if (!d.rows.length) return "";
+      var mx = Math.max.apply(null, d.rows.map(function (r) { return r.lp; }));
+      var gut = Math.max.apply(null, d.rows.map(function (r, i) { return (String(r.lp) + (i === 0 ? " LP" : "") + " " + Math.round(r.pct) + "%").length; })) + 1.5;
+      return '<div class="lcc-anbox"><div class="lcc-anhead"><span class="lcc-boxh">LP per Talent Tree</span><small class="lcc-muted">' + d.total + ' LP in talents</small></div><div class="lcc-hbars">' + d.rows.map(function (r, i) {
+        return '<div class="lcc-hbar"><span class="lcc-hbl" title="' + esc(r.tree) + '">' + esc(r.tree) + '</span><span class="lcc-hbt"><span class="lcc-hbf" style="width:calc((100% - ' + gut.toFixed(1) + 'ch) * ' + (r.lp / mx).toFixed(3) + ");background:" + (gcol[r.group] || "#8c857a") + '"></span><span class="lcc-hbv">' + r.lp + (i === 0 ? " LP" : "") + ' <small>' + Math.round(r.pct) + "%</small></span></span></div>";
+      }).join("") + "</div></div>";
+    }
+    function analysisMd(imgs) {
       var picks = anPicks(); if (!picks.length) return [];
-      var r = analyse(), out = ["### Analysis", "", anSentence(r, false), ""], cov = anCoverage(r, picks, false);
-      if (cov) out.push(cov, "");
+      imgs = imgs || {};
+      var emb = function (k) { if (imgs[k]) out.push("!" + OB + imgs[k] + "|" + (k === "roles" ? 420 : 560) + CB, ""); };
+      var r = analyse(), out = ["### Analysis", "", anSentence(r, false), ""];
+      emb("type");
       if (r.types.total) {
         out.push("| " + AN.types.map(function (t) { return t.label; }).join(" | ") + " | Class |", "|" + AN.types.map(function () { return " :-: "; }).join("|") + "| --- |");
         out.push("| " + AN.types.map(function (t) { return Math.round(r.types.percent[t.key]) + "%"; }).join(" | ") + " | " + (r.key ? AN.classes[r.key].badge : "") + " |", "");
       }
       var counts = {}, total = 0; picks.forEach(function (p) { var g = anGroup(p.t); counts[g] = (counts[g] || 0) + p.copies; total += p.copies; });
+      emb("groups");
       out.push("| Talent group | Talents | Share |", "| --- | :-: | :-: |");
       Object.keys(counts).sort(function (x, y) { return counts[y] - counts[x] || x.localeCompare(y); }).forEach(function (g) { out.push("| " + g + " | " + counts[g] + " | " + Math.round(counts[g] / total * 100) + "% |"); });
-      if (r.roles.total) {
-        out.push("", "| Role | LP |", "| --- | :-: |");
-        AN.roles.forEach(function (k) { out.push("| " + cap1(AN.roleNouns[k]) + " | " + (Math.round(r.roles.totals[k] * 10) / 10) + " |"); });
-      }
       out.push("");
+      if (r.roles.total) {
+        emb("roles");
+        out.push("| Role | LP |", "| --- | :-: |");
+        AN.roles.forEach(function (k) { out.push("| " + cap1(AN.roleNouns[k]) + " | " + (Math.round(r.roles.totals[k] * 10) / 10) + " |"); });
+        out.push("");
+      }
+      var tr = anTrees(picks);
+      if (tr.rows.length) {
+        emb("trees");
+        out.push("| Talent tree | LP | Share |", "| --- | :-: | :-: |");
+        tr.rows.forEach(function (x) { out.push("| " + x.tree + " | " + x.lp + " | " + Math.round(x.pct) + "% |"); });
+        out.push("");
+      }
       return out;
+    }
+    /* --- analysis pictures for the exported note --- */
+    var IMG = { bg: "#fcfaf6", line: "#e2ddd3", ink: "#2b2b2b", muted: "#6b665e", grid: "#d9d4ca", accent: "#8b1e1e", warn: "#8a5a00", font: "Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" };
+    function svgWrap(w, h, inner) { return '<svg xmlns="http://www.w3.org/2000/svg" width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + " " + h + '" font-family="' + IMG.font + '"><rect x="1" y="1" width="' + (w - 2) + '" height="' + (h - 2) + '" rx="12" fill="' + IMG.bg + '" stroke="' + IMG.line + '"/>' + inner + "</svg>"; }
+    function svgTitle(t) { return '<text x="24" y="38" font-size="19" font-weight="700" fill="' + IMG.ink + '">' + esc(t) + "</text>"; }
+    function anSvgType(r) {
+      var ty = r.types; if (!ty.total) return null;
+      var w = 680, h = 150, x0 = 24, bw = w - 48, x = x0, segs = "", leg = "", lx = x0;
+      AN.types.forEach(function (t) { var sw = ty.percent[t.key] / 100 * bw; if (sw > 0) { segs += '<rect x="' + x.toFixed(1) + '" y="56" width="' + Math.max(sw - (x + sw < x0 + bw - 0.5 ? 2 : 0), 0.5).toFixed(1) + '" height="30" fill="' + t.color + '"/>'; x += sw; } });
+      AN.types.forEach(function (t) { var lab = t.label + " " + Math.round(ty.percent[t.key]) + "%"; leg += '<rect x="' + lx + '" y="105" width="14" height="14" rx="3" fill="' + t.color + '"/><text x="' + (lx + 21) + '" y="117" font-size="15" fill="' + IMG.ink + '">' + esc(lab) + "</text>"; lx += 34 + lab.length * 8.2; });
+      var badge = r.key ? AN.classes[r.key].badge : "", bwid = badge.length * 8 + 24;
+      return { w: w, h: h, svg: svgWrap(w, h, svgTitle("Martial / Spellcaster / Supernatural") + (badge ? '<rect x="' + (w - 24 - bwid) + '" y="18" width="' + bwid + '" height="28" rx="14" fill="none" stroke="' + IMG.grid + '"/><text x="' + (w - 24 - bwid / 2) + '" y="37" font-size="14" text-anchor="middle" fill="' + IMG.ink + '">' + esc(badge) + "</text>" : "") + '<clipPath id="c"><rect x="' + x0 + '" y="56" width="' + bw + '" height="30" rx="6"/></clipPath><g clip-path="url(#c)"><rect x="' + x0 + '" y="56" width="' + bw + '" height="30" fill="' + IMG.grid + '"/>' + segs + "</g>" + leg) };
+    }
+    function anSvgGroups(picks) {
+      var counts = {}, total = 0; picks.forEach(function (p) { var g = anGroup(p.t); counts[g] = (counts[g] || 0) + p.copies; total += p.copies; });
+      var gcol = anGroupColors(Object.keys(counts)), slices = Object.keys(counts).sort(function (x, y) { return counts[y] - counts[x] || x.localeCompare(y); });
+      var w = 680, h = Math.max(290, 110 + slices.length * 30), cx = 136, cy = 58 + (h - 58) / 2, rr = 72, sw = 36, circ = 2 * Math.PI * rr, off = 0;
+      var arcs = slices.map(function (g) { var len = counts[g] / total * circ, gap = slices.length > 1 ? 2 : 0, s2 = '<circle cx="' + cx + '" cy="' + cy.toFixed(1) + '" r="' + rr + '" fill="none" stroke="' + gcol[g] + '" stroke-width="' + sw + '" stroke-dasharray="' + Math.max(len - gap, 0.1).toFixed(2) + " " + circ.toFixed(2) + '" stroke-dashoffset="' + (-off).toFixed(2) + '" transform="rotate(-90 ' + cx + " " + cy.toFixed(1) + ')"/>'; off += len; return s2; }).join("");
+      var ly = cy - (slices.length * 30) / 2 + 20;
+      var leg = slices.map(function (g, i) { var y = ly + i * 30; return '<rect x="270" y="' + (y - 13).toFixed(1) + '" width="15" height="15" rx="3" fill="' + gcol[g] + '"/><text x="294" y="' + y.toFixed(1) + '" font-size="16" fill="' + IMG.ink + '">' + esc(g) + ' <tspan fill="' + IMG.muted + '" font-weight="600">' + counts[g] + " \u00b7 " + Math.round(counts[g] / total * 100) + "%</tspan></text>"; }).join("");
+      return { w: w, h: h, svg: svgWrap(w, h, svgTitle("Talent Groups") + arcs + '<text x="' + cx + '" y="' + (cy + 6).toFixed(1) + '" font-size="30" font-weight="700" text-anchor="middle" fill="' + IMG.ink + '">' + total + '</text><text x="' + cx + '" y="' + (cy + 26).toFixed(1) + '" font-size="13" text-anchor="middle" fill="' + IMG.muted + '">' + (total === 1 ? "talent" : "talents") + "</text>" + leg) };
+    }
+    function anSvgRoles(r) {
+      var ro = r.roles; if (!ro.total) return null;
+      var w = 560, h = 420, cx = 280, cy = 238, R = 128, mx = niceMax(Math.max.apply(null, AN.roles.map(function (k) { return ro.totals[k]; })));
+      var pt = function (i, v) { var ang = (-90 + i * 60) * Math.PI / 180, d = v / mx * R; return [cx + d * Math.cos(ang), cy + d * Math.sin(ang)]; };
+      var poly = function (fn) { return AN.roles.map(function (k, i) { return fn(k, i).map(function (v) { return v.toFixed(1); }).join(","); }).join(" "); };
+      var g = [0.25, 0.5, 0.75, 1].map(function (fr) { return '<polygon points="' + poly(function (k, i) { return pt(i, mx * fr); }) + '" fill="none" stroke="' + IMG.grid + '"/>'; }).join("") + AN.roles.map(function (k, i) { var p2 = pt(i, mx); return '<line x1="' + cx + '" y1="' + cy + '" x2="' + p2[0].toFixed(1) + '" y2="' + p2[1].toFixed(1) + '" stroke="' + IMG.grid + '"/>'; }).join("");
+      g += '<polygon points="' + poly(function (k, i) { return pt(i, ro.totals[k]); }) + '" fill="' + IMG.accent + '" fill-opacity="0.18" stroke="' + IMG.accent + '" stroke-width="2.5" stroke-linejoin="round"/>';
+      g += AN.roles.map(function (k, i) { var p2 = pt(i, ro.totals[k]); return '<circle cx="' + p2[0].toFixed(1) + '" cy="' + p2[1].toFixed(1) + '" r="4.5" fill="' + IMG.accent + '" stroke="' + IMG.bg + '" stroke-width="1.5"/>'; }).join("");
+      g += AN.roles.map(function (k, i) { var p2 = pt(i, mx * 1.17), anc = Math.abs(p2[0] - cx) < 5 ? "middle" : p2[0] > cx ? "start" : "end", top = r.focus && r.focus.top.indexOf(k) >= 0, low = r.focus && r.focus.band && r.focus.lowest.indexOf(k) >= 0; return '<text x="' + p2[0].toFixed(1) + '" y="' + (p2[1] + 6).toFixed(1) + '" text-anchor="' + anc + '" font-size="17"' + (top ? ' font-weight="700"' : "") + ' fill="' + (top ? IMG.ink : low ? IMG.warn : IMG.muted) + '">' + cap1(AN.roleNouns[k]) + " " + (Math.round(ro.totals[k] * 10) / 10) + "</text>"; }).join("");
+      return { w: w, h: h, svg: svgWrap(w, h, svgTitle("Role Profile") + g) };
+    }
+    function anSvgTrees(picks) {
+      var d = anTrees(picks); if (!d.rows.length) return null;
+      var counts = {}; picks.forEach(function (p) { counts[anGroup(p.t)] = 1; });
+      var gcol = anGroupColors(Object.keys(counts)), mx = Math.max.apply(null, d.rows.map(function (r) { return r.lp; }));
+      var w = 680, rowH = 36, h = 70 + d.rows.length * rowH, lx = 210, bwMax = 330;
+      var rows = d.rows.map(function (r, i) { var y = 62 + i * rowH, bw = Math.max(r.lp / mx * bwMax, 3), lab = r.tree.length > 24 ? r.tree.slice(0, 23) + "…" : r.tree;
+        return '<text x="' + (lx - 12) + '" y="' + (y + 19) + '" font-size="15" text-anchor="end" fill="' + IMG.ink + '">' + esc(lab) + '</text><rect x="' + lx + '" y="' + (y + 3) + '" width="' + bw.toFixed(1) + '" height="24" rx="3" fill="' + (gcol[r.group] || "#8c857a") + '"/><text x="' + (lx + bw + 10).toFixed(1) + '" y="' + (y + 20) + '" font-size="15" font-weight="700" fill="' + IMG.ink + '">' + r.lp + (i === 0 ? " LP" : "") + '<tspan dx="7" font-weight="400" fill="' + IMG.muted + '">' + Math.round(r.pct) + "%</tspan></text>"; }).join("");
+      return { w: w, h: h, svg: svgWrap(w, h, svgTitle("LP per Talent Tree") + '<text x="' + (w - 24) + '" y="37" font-size="14" text-anchor="end" fill="' + IMG.muted + '">' + d.total + " LP in talents</text>" + rows) };
+    }
+    function svgToPng(o) {
+      return new Promise(function (res) {
+        if (!o) { res(null); return; }
+        try {
+          var img = new Image();
+          img.onload = function () { try { var sc = 2, cv2 = document.createElement("canvas"); cv2.width = o.w * sc; cv2.height = o.h * sc; var cx2 = cv2.getContext("2d"); cx2.scale(sc, sc); cx2.drawImage(img, 0, 0, o.w, o.h); cv2.toBlob(function (b) { if (!b) { res(null); return; } b.arrayBuffer().then(function (ab) { res(new Uint8Array(ab)); }, function () { res(null); }); }, "image/png"); } catch (e) { res(null); } };
+          img.onerror = function () { res(null); };
+          img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(o.svg);
+        } catch (e) { res(null); }
+      });
+    }
+    function analysisImages(base) {
+      var picks = anPicks(); if (!picks.length) return Promise.resolve([]);
+      var r = analyse(), specs = [ ["type", anSvgType(r)], ["groups", anSvgGroups(picks)], ["roles", anSvgRoles(r)], ["trees", anSvgTrees(picks)] ].filter(function (x) { return x[1]; });
+      return Promise.all(specs.map(function (x) { return svgToPng(x[1]).then(function (png) { return png ? { key: x[0], name: base + "_analysis_" + x[0] + ".png", data: png } : { key: x[0], name: base + "_analysis_" + x[0] + ".svg", data: x[1].svg }; }); }));
     }
     /* --- continue from an exported zip --- */
     var resume = { stage: "idle", file: "", files: null, msg: "", kind: "" };
     function resumeHtml() {
-      var head = '<div class="lcc-resumehead"><div><h3 class="lcc-resumeh">Continue where you left off</h3><p class="lcc-hint">Upload a ZIP you exported from this form to load that character back in.</p></div>';
+      var head = '<div class="lcc-resumehead"><div><h3 class="lcc-resumeh">Load Character</h3><p class="lcc-hint">Open a character you saved with \u201cSave Character\u201d (the .zip file) to keep editing it.</p></div>';
       if (resume.stage === "confirm") {
         var nm = resume.preview || {};
         return head + '</div><div class="lcc-msg lcc-warn lcc-resumeconfirm" role="alert"><b>Load ' + esc(nm.name || "this character") + (nm.level ? " (level " + esc(nm.level) + ")" : "") + " from " + esc(resume.file) + "?</b> Everything in the form will be reset and replaced by the character from the zip." + (resume.kind === "note" ? " This zip was made by an older version, so the character is rebuilt from its stats note; a few choices may need checking afterwards." : "") + '<div class="lcc-resumebtns"><button type="button" class="lcc-primary" data-act="resumego">Reset and load</button><button type="button" class="lcc-toggle" data-act="resumecancel">Cancel</button></div></div>';
       }
-      var btn = '<label class="lcc-filebtn lcc-resumebtn" id="lcc-resumedrop">' + (resume.stage === "busy" ? "Reading…" : "Upload ZIP") + '<input type="file" accept=".zip,application/zip" data-resume="1"></label></div>';
+      var btn = '<label class="lcc-filebtn lcc-resumebtn" id="lcc-resumedrop">' + (resume.stage === "busy" ? "Reading…" : "Choose ZIP file") + '<input type="file" accept=".zip,application/zip" data-resume="1"></label></div>';
       return head + btn + (resume.msg ? '<div class="lcc-msg ' + (resume.stage === "error" ? "lcc-bad" : "lcc-okmsg") + '">' + resume.msg + "</div>" : "");
     }
     function drawResume() { var el = document.getElementById("lcc-resume"); if (el) el.innerHTML = resumeHtml(); }
@@ -2095,8 +2328,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       clampPb(); saveState(S); undoState = null; npcUndo = null;
       var nm = S.name || "the character", nn = npcRows().filter(function (n) { return n && String(n.name || "").trim(); }).length, gi = Object.keys(S.gear).filter(function (q) { return S.gear[q] > 0; }).length;
       var what = ["level " + (parseInt(S.level, 10) || 1), plural(uniq(S.talents.map(function (x) { return x.title; })).length, "talent"), plural(gi, "item"), plural(nn, "NPC")].concat(S.portrait ? ["portrait"] : []).join(", ");
-      resume = { stage: "done", file: "", msg: "Loaded <b>" + esc(nm) + "</b>: " + esc(what) + "." + (missed.length ? " Please check: " + missed.map(esc).join("; ") + "." : "") + (resumePrev ? ' <button type="button" class="lcc-linkbtn" data-act="resumeundo">Undo</button>' : "") };
+      resume = { stage: "idle", file: "", msg: "" };
       skeletonReset();
+      toast("Loaded <b>" + esc(nm) + "</b>: " + esc(what) + "." + (missed.length ? " Please check: " + missed.map(esc).join("; ") + "." : "") + (resumePrev ? ' <button type="button" class="lcc-linkbtn" data-act="resumeundo">Undo</button>' : ""), missed.length ? 20000 : 10000);
       var top = document.getElementById("lcc-who"); if (top && top.scrollIntoView) top.scrollIntoView({ block: "start" });
     }
     function restoreFromNotes(files, missed) {
@@ -2115,8 +2349,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         var t = T(l[0]); if (!t) { missed.push("talent " + l[0] + " (not in the rules any more)"); return; }
         var n = parseInt(r[1], 10) || 1, attrs = (/\(([^)]*)\)/.exec(r[0].replace(LINK_RE, "")) || [])[1] || "", am = [], mm, are = /(Strength|Precision|Agility|Constitution|Awareness|Charisma|Intelligence|Sorcery) \+\d/g;
         while ((mm = are.exec(attrs))) am.push(mm[1]);
-        for (var i = 0; i < n; i++) { var ch = {}; if (t.attrChoice && am[i]) ch.attr = am[i]; S.talents.push({ id: S.nextId++, title: t.title, choice: ch }); }
-        if (attrs && !am.length && attrs.replace(/[\s;,]/g, "")) missed.push("the choices for " + t.title);
+        var spk = t.skillPractice ? l.slice(1).filter(function (q) { return D.skills.concat(D.experts).some(function (z) { return z.title === q; }); }) : [];
+        for (var i = 0; i < n; i++) { var ch = {}; if (t.attrChoice && am[i]) ch.attr = am[i]; if (spk.length) { if (spk.length === 1) { ch.mode = "one"; ch.skill = spk[0]; } else { ch.mode = "many"; ch.skills = spk.slice(0, t.skillPractice.many); } } S.talents.push({ id: S.nextId++, title: t.title, choice: ch }); }
+        if (attrs && !am.length && !spk.length && attrs.replace(/[\s;,]/g, "")) missed.push("the choices for " + t.title);
       });
       C = compute();
       var sec = stats.search(/### Spells & techniques/i), spellsTxt = sec >= 0 ? stats.slice(sec, stats.indexOf("### Equipment") > sec ? stats.indexOf("### Equipment") : undefined) : "";
@@ -2149,8 +2384,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       Object.keys(RULES.arrays || {}).forEach(function (an) { var vals = RULES.arrays[an]; if (S.method === "pb" && vals.slice().sort().join(",") === bought) { S.method = "sa"; S.saName = an; S.sa = {}; var used = {}; ATTRS.forEach(function (x) { var idx = vals.map(function (v, i) { return v === S.pb[x] && !used[i] ? i : -1; }).filter(function (i) { return i >= 0; })[0]; used[idx] = 1; S.sa[x] = idx; }); } });
       if (ATTRS.some(function (x) { return S.pb[x] < RULES.pbMin || S.pb[x] > RULES.pbMax; })) missed.push("attributes (they don’t fit the current point buy)");
       tableRows(stats, "| Saving throw |").forEach(function (r) { var l = linksIn(r[0])[0], e = l && (D.saves || []).filter(function (q) { return q.title === l; })[0]; var rk = parseInt(r[1], 10); if (e && rk > 0) S.saves[e.title] = rk; });
-      tableRows(stats, "| Skill |").forEach(function (r) { var l = linksIn(r[0])[0], e = l && D.skills.filter(function (q) { return q.title === l; })[0]; var rk = (parseInt(r[1], 10) || 0) - (C.skillBonus[l] || 0); if (e && rk > 0) S.skills[e.title] = rk; });
-      tableRows(stats, "| Expertise |").forEach(function (r) { var l = linksIn(r[0])[0], e = l && D.experts.filter(function (q) { return q.title === l; })[0]; var rk = (parseInt(r[1], 10) || 0) - (C.skillBonus[l] || 0); if (e && rk > 0) S.expertise[e.title] = rk; });
+      var boughtCols = /\| Skill \| Rank \| Increased \|/.test(stats);
+      tableRows(stats, "| Skill |").forEach(function (r) { var l = linksIn(r[0])[0], e = l && D.skills.filter(function (q) { return q.title === l; })[0]; var rk = (parseInt(r[1], 10) || 0) - (boughtCols ? 0 : (C.skillBonus[l] || 0)); if (e && rk > 0) S.skills[e.title] = rk; });
+      tableRows(stats, "| Expertise |").forEach(function (r) { var l = linksIn(r[0])[0], e = l && D.experts.filter(function (q) { return q.title === l; })[0]; var rk = (parseInt(r[1], 10) || 0) - (boughtCols ? 0 : (C.skillBonus[l] || 0)); if (e && rk > 0) S.expertise[e.title] = rk; });
       tableRows(stats, "| Item |").forEach(function (r) {
         var l = linksIn(r[0])[0], e = l && entryFor(l); if (!e || !D.itemBySlug[e.slug]) { if (l) missed.push("item " + l); return; }
         S.gear[e.slug] = (S.gear[e.slug] || 0) + (parseInt(r[1], 10) || 1);
@@ -2195,10 +2431,10 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     }
     function renderCheck() {
       var p = problems().filter(function (x) { return !x.soft; }), names = { who: "Name", attr: "1 \u00b7 Attributes", anc: "2 \u00b7 Ancestry", bg: "3 \u00b7 Background", tal: "4 \u00b7 Talents", abil: "5 \u00b7 Spells" };
-      document.getElementById("lcc-check").innerHTML = p.length ? '<div class="lcc-msg"><b>Still open (' + p.length + ")</b><ul class=\"lcc-todo\">" + p.map(function (x) { return '<li><button type="button" class="lcc-todorow" data-act="goto" data-to="' + x.step + '"><b>' + names[x.step] + "</b><span>" + esc(x.text) + '</span><span class="lcc-chev" aria-hidden="true"></span></button></li>'; }).join("") + '</ul><span class="lcc-muted">You can export anyway; open items are listed in the note.</span></div>' : '<div class="lcc-msg lcc-okmsg">Everything is filled in. Ready to export.</div>';
+      document.getElementById("lcc-check").innerHTML = p.length ? '<div class="lcc-msg"><b>Still open (' + p.length + ")</b><ul class=\"lcc-todo\">" + p.map(function (x) { return '<li><button type="button" class="lcc-todorow" data-act="goto" data-to="' + x.step + '"><b>' + names[x.step] + "</b><span>" + esc(x.text) + '</span><span class="lcc-chev" aria-hidden="true"></span></button></li>'; }).join("") + '</ul><span class="lcc-muted">You can save anyway; open items are listed in the note.</span></div>' : '<div class="lcc-msg lcc-okmsg">Everything is filled in. Ready to save.</div>';
     }
     function lk(slug) { var e = D.bySlug[slug]; return e ? link(e.title) : slug; }
-    function buildMarkdown() {
+    function buildMarkdown(mdImgs) {
       var st = stats(), A = C.attr, out = [], name = S.name.trim() || "Unnamed Character";
       var yq = function (s) { return '"' + String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"'; };
       out.push("---");
@@ -2236,6 +2472,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       out.push("## " + name, "", "**Level:** " + lvl());
       if (S.player.trim()) out.push("**Player:** " + S.player.trim());
       out.push("");
+      analysisMd(mdImgs).forEach(function (l) { out.push(l); });
       var pr = problems().filter(function (x) { return !x.soft; });
       if (pr.length) { out.push("> [!warning] Unfinished Character"); pr.forEach(function (x) { out.push("> - " + x.text); }); out.push(""); }
       out.push("### Statistics", "");
@@ -2244,17 +2481,19 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       out.push("| " + ATTRS.map(function (x) { return "**" + OB + x + "\\|" + ABBR[x] + CB + "**"; }).join(" | ") + " |");
       out.push("|" + ATTRS.map(function () { return " :-: "; }).join("|") + "|");
       out.push("| " + ATTRS.map(function (x) { return sgn(A[x]); }).join(" | ") + " |", "");
-      out.push("| Skill | Rank | Bonus |", "| --- | :-: | :-: |");
-      D.skills.slice().sort(function (p, q) { return p.title.localeCompare(q.title); }).forEach(function (sk) { var r = (S.skills[sk.title] || 0) + (C.skillBonus[sk.title] || 0); out.push("| " + link(sk.title) + " | " + r + " | " + sgn((sk.attr ? A[sk.attr] : 0) + r) + " |"); });
-      out.push("", "| Expertise | Rank | Bonus |", "| --- | :-: | :-: |");
+      var incMd = function (n) { return n ? "+" + n : "+0"; };
+      out.push("| Skill | Rank | Increased | Bonus |", "| --- | :-: | :-: | :-: |");
+      D.skills.slice().sort(function (p, q) { return p.title.localeCompare(q.title); }).forEach(function (sk) { var b0 = S.skills[sk.title] || 0, inc = C.skillBonus[sk.title] || 0; out.push("| " + link(sk.title) + " | " + b0 + " | " + incMd(inc) + " | " + sgn((sk.attr ? A[sk.attr] : 0) + b0 + inc) + " |"); });
+      out.push("", "| Expertise | Rank | Increased | Bonus |", "| --- | :-: | :-: | :-: |");
       var ex = D.experts.filter(function (x) { return S.expertise[x.title] || C.skillBonus[x.title]; }).sort(function (p, q) { return p.title.localeCompare(q.title); });
-      ex.forEach(function (x) { var r = (S.expertise[x.title] || 0) + (C.skillBonus[x.title] || 0); out.push("| " + link(x.title) + " | " + r + " | " + sgn(r) + " |"); });
-      if (!ex.length) out.push("| \u2014 | | |");
-      var specials = st.specials.map(function (o) { return "| " + (o.rank ? link(o.rank) + (o.trad !== o.rank ? " (" + o.trad + ")" : "") : o.trad) + " | " + (o.n != null ? o.n : "") + " | " + (o.atk != null ? o.atk : "") + " | " + (o.dc != null ? o.dc : "") + " |"; });
+      ex.forEach(function (x) { var b0 = S.expertise[x.title] || 0, inc = C.skillBonus[x.title] || 0; out.push("| " + link(x.title) + " | " + b0 + " | " + incMd(inc) + " | " + sgn(b0 + inc) + " |"); });
+      if (!ex.length) out.push("| \u2014 | | | |");
+      var cellsMd = function (cs) { return cs.length > 1 ? cs.map(function (c) { return OB + c.title + "\\|" + c.title.replace(/ (Save DC|Attack Modifier)$/, "") + CB + " " + c.val; }).join(", ") : cs.length ? String(cs[0].val) : ""; };
+      var specials = st.specials.map(function (o) { var cs = o.cells || []; return "| " + (o.rank ? link(o.rank) + (o.trad !== o.rank ? " (" + o.trad + ")" : "") : o.trad) + " | " + (o.n != null ? o.n : "") + " | " + cellsMd(cs.filter(function (c) { return c.atk; })) + " | " + cellsMd(cs.filter(function (c) { return !c.atk; })) + " |"; });
       if (specials.length) out.push("", "| Special Skill | Rank | Attack Modifier | Save DC |", "| --- | :-: | :-: | :-: |"), specials.forEach(function (r) { out.push(r); });
-      out.push("", "| Saving throw | Rank | Bonus |", "| --- | :-: | :-: |");
-      st.saves.forEach(function (x) { out.push("| " + link(x.title) + " | " + (S.saves[x.title] || 0) + " | " + sgn(x.value) + " |"); });
-      out.push("| " + link("Death Saving Throw") + " | \u2013 | " + sgn(A.Constitution) + " (Con) |", "");
+      out.push("", "| Saving throw | Rank | Increased | Bonus |", "| --- | :-: | :-: | :-: |");
+      st.saves.forEach(function (x) { out.push("| " + link(x.title) + " | " + (S.saves[x.title] || 0) + " | " + incMd(C.ranks[x.title] || 0) + " | " + sgn(x.value) + " |"); });
+      out.push("| " + link("Death Saving Throw") + " | \u2013 | | " + sgn(A.Constitution) + " (Con) |", "");
       out.push("| Statistic | Formula | Value |", "| --- | --- | :-: |");
       var srow = function (lnk, x, val) { out.push("| " + lnk + " | " + (x ? cell((x.calc || "") + (x.after ? "; " + x.after : "")) : "") + " | " + cell(val != null ? val : x ? x.value : "\u2014") + " |"); };
       srow(link("Hit Point Maximum"), stOf("Hit Point Maximum"));
@@ -2284,7 +2523,6 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       });
       if (C.lp < LPT()) out.push("| Unspent | | " + (LPT() - C.lp) + " |");
       out.push("| **Total** | | **" + LPT() + "** |", "");
-      analysisMd().forEach(function (l) { out.push(l); });
       var lvlOf = function (slug) { var g = itemGroup(slug).label; return g.replace(/ Spells$/, "").replace(/^Cantrips$/, "Cantrip").replace(/ Level$/, ""); };
       var dests = {}, dOrder = [];
       Object.keys(S.picks).forEach(function (k) {
@@ -2326,7 +2564,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       out.push("| Coins | | " + Math.round((RULES.gold - C.gold) * 100) / 100 + " gp left | |", "");
       return out.join("\n");
     }
-    var NPC_EX = [ ["Thora Ironfoot", "Mother", "Dead", "Died when you were young"], ["Brokk Ironfoot", "Brother", "Missing", "Lost at sea five years ago"], ["Rhea Fletcher", "Friend", "Mirstone", "Old friend and tavern keeper"], ["Alistair Silverhorn", "Nemesis", "Roselake", "Noble who stole your work and claimed it as their own"] ];
+    var NPC_EX = [ ["Thora Ironfoot", "Mother", "Dead", "Died when you were young"], ["Brokk Ironfoot", "Brother", "Missing", "Lost at sea five years ago"], ["Rhea Fletcher", "Friend", "Mirstone", "Old friend and tavern keeper"], ["Alistair Silverhorn", "Nemesis", "Roselake", "Noble who stole your work"] ];
     function npcRows() { if (!Array.isArray(S.npcs) || !S.npcs.length) S.npcs = [ {}, {}, {}, {} ]; return S.npcs; }
     function npcList() { return npcRows().filter(function (n) { return n && String(n.name || "").trim(); }); }
     var npcUndo = null;
@@ -2335,9 +2573,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       if (!force && document.getElementById("lcc-npcs") && document.getElementById("lcc-npcs").getAttribute("data-n") === String(rows.length)) return;
       var f = function (i, k, label, ph) { var n = rows[i] || {}; return '<label class="lcc-npcf"><span class="lcc-npcl">' + label + '</span><input type="text" data-npc="' + i + '" data-f="' + k + '" value="' + esc(n[k] || "") + '" placeholder="' + esc(ph || "") + '"></label>'; };
       var h = '<h4>Portrait</h4>' + portraitBox() + '<h4>People in Your Story</h4><p class="lcc-hint">List NPCs who matter to your character. A good mix is someone outside the family who is still on good terms with your character, and someone who opposes them, but it\u2019s up to you. Each named person becomes their own NPC note in the export, linked from your story note.</p>' +
-        '<div class="lcc-npcs" id="lcc-npcs" data-n="' + rows.length + '"><div class="lcc-npc lcc-npchead" aria-hidden="true"><span>Name</span><span>Relation</span><span>Where are they now?</span><span>Short description</span><span></span></div>' +
+        '<div class="lcc-npcs' + (rows.every(function (n, i) { return npcBlank(n) && i < 4; }) ? " allblank" : "") + '" id="lcc-npcs" data-n="' + rows.length + '"><div class="lcc-npc lcc-npchead" aria-hidden="true"><span>Name</span><span>Relation</span><span>Where are they now?</span><span>Short description</span><span></span></div>' +
         rows.map(function (n, i) { var ex = NPC_EX[i] || ["Name", "Relation", "Where", "Description"]; return '<div class="lcc-npc' + (npcBlank(n) && i < 4 ? " blank" : "") + '">' + f(i, "name", "Name", ex[0]) + f(i, "rel", "Relation", ex[1]) + f(i, "where", "Where are they now?", ex[2]) + f(i, "desc", "Short description", ex[3]) + '<button type="button" class="lcc-remove lcc-npcdel" data-act="npcdel" data-i="' + i + '" aria-label="Remove row ' + (i + 1) + '">Remove</button>' + "</div>"; }).join("") +
-        '</div>' + (npcUndo ? '<div class="lcc-msg lcc-okmsg">Removed ' + esc(String(npcUndo.row && npcUndo.row.name || "").trim() || "a row") + '. <button type="button" class="lcc-linkbtn" data-act="npcundo">Undo</button></div>' : "") + '<button type="button" class="lcc-toggle lcc-npcadd" data-act="npcadd">Add a person</button>';
+        '</div><button type="button" class="lcc-toggle lcc-npcadd" data-act="npcadd">Add a person</button>';
       body("story", h);
     }
     function portraitBox() {
@@ -2399,7 +2637,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     function buildReadme() {
       var base = fileBase(), name = S.name.trim() || "your character";
       return [ "# " + base, "", "This folder holds " + name + " from the Legends RPG character creator.", "", "**How to use it:** drop this whole folder into your Obsidian vault (for example next to your other campaign notes). Obsidian then shows the notes with working links, tables and properties, and you can edit and read everything there.", "",
-        "## What is inside", "", "- **" + base + "_stats.md**: the character sheet: attributes, skills, saves, statistics, talents, spells and equipment.", "- **" + base + "_story.md**: the background to fill in (pitch, look, personality, backstory, motivations, NPCs, knives, secrets). Hand it to your GM when it is done.", npcList().length ? "- **One note per NPC** (" + npcList().map(function (n) { return npcFileName(n.name) + ".md"; }).join(", ") + "): people from your backstory, ready for the GM to expand." : "- NPC notes appear here when you list people in the Backstory step.", "- This **README.md**.", "- A hidden file, **.creator-data.json**, lets the Character Creator load this character again: use \u201cContinue where you left off\u201d and upload the zip.", "",
+        "## What is inside", "", "- **" + base + "_stats.md**: the character sheet: attributes, skills, saves, statistics, talents, spells and equipment.", "- **" + base + "_story.md**: the background to fill in (pitch, look, personality, backstory, motivations, NPCs, knives, secrets). Hand it to your GM when it is done.", npcList().length ? "- **One note per NPC** (" + npcList().map(function (n) { return npcFileName(n.name) + ".md"; }).join(", ") + "): people from your backstory, ready for the GM to expand." : "- NPC notes appear here when you list people in the Backstory step.", "- **" + base + "_analysis_\u2026.png**: pictures of the character analysis, shown in the stats note.", "- This **README.md**.", "- A hidden file, **.creator-data.json**, lets the Character Creator load this character again: use \u201cLoad Character\u201d at the top of the Character Creator and choose the zip.", "",
         "## Tips", "", "- Links to talents, spells and items point to the Legends rules. They open when the rules are in the same vault; otherwise look them up on legendsrpg.org.", S.portrait ? "- Your portrait is already inside the story note, at the top." : "- Add a portrait by pasting an image at the top of the story note.", "- The NPC notes use a Dataview query; install the Dataview plugin to see it.", "" ].join("\n");
     }
     var CRCT = null;
@@ -2409,7 +2647,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var dt = ((d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1)) & 0xFFFF, dd = (((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate()) & 0xFFFF;
       var u16 = function (v) { return [v & 255, (v >>> 8) & 255]; }, u32 = function (v) { return [v & 255, (v >>> 8) & 255, (v >>> 16) & 255, (v >>> 24) & 255]; };
       files.forEach(function (f) {
-        var nm = enc.encode(f.name), data = enc.encode(f.data), crc = crc32(data);
+        var nm = enc.encode(f.name), data = typeof f.data === "string" ? enc.encode(f.data) : f.data, crc = crc32(data);
         var common = [].concat(u16(20), u16(0x0800), u16(0), u16(dt), u16(dd), u32(crc), u32(data.length), u32(data.length), u16(nm.length), u16(0));
         var lh = new Uint8Array([].concat(u32(0x04034b50), common));
         parts.push(lh, nm, data);
@@ -2420,13 +2658,22 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var end = new Uint8Array([].concat(u32(0x06054b50), u16(0), u16(0), u16(files.length), u16(files.length), u32(csize), u32(off), u16(0)));
       return new Blob(parts.concat(central, [end]), { type: "application/zip" });
     }
+    var exporting = false;
     function doExport() {
-      var base = fileBase();
-      var md = buildMarkdown(), cut = md.indexOf("\n---\n", 4) + 5; md = md.slice(0, cut).replace(/−/g, "-") + md.slice(cut);
+      if (exporting) return;
+      var base = fileBase(), btn = document.querySelector("#lcc-app .lcc-export-btn");
+      exporting = true; if (btn) { btn.disabled = true; btn.textContent = "Saving\u2026"; }
+      var done = function () { exporting = false; if (btn) { btn.disabled = false; btn.textContent = "Save Character"; } };
+      analysisImages(base).then(function (imgs) { try { finishExport(base, imgs); } finally { done(); } }, function () { try { finishExport(base, []); } finally { done(); } });
+    }
+    function finishExport(base, imgs) {
+      var map = {}; imgs.forEach(function (x) { map[x.key] = x.name; });
+      var md = buildMarkdown(map), cut = md.indexOf("\n---\n", 4) + 5; md = md.slice(0, cut).replace(/−/g, "-") + md.slice(cut);
       var keep = JSON.parse(JSON.stringify(S)); keep.ui = freshState().ui;
       var files = [ { name: base + "/" + base + "_stats.md", data: md }, { name: base + "/" + base + "_story.md", data: buildStory() }, { name: base + "/README.md", data: buildReadme() }, { name: base + "/.creator-data.json", data: JSON.stringify({ app: "legends-character-creator", version: APP_VERSION, saved: new Date().toISOString(), state: keep }) } ], used = {};
       used[(base + "_stats").toLowerCase()] = used[(base + "_story").toLowerCase()] = used.readme = 1;
       npcList().forEach(function (n) { var fn = npcFileName(n.name) || "NPC", k = fn, i = 2; while (used[k.toLowerCase()]) k = fn + " " + i++; used[k.toLowerCase()] = 1; files.push({ name: base + "/" + k + ".md", data: buildNpc(n) }); });
+      imgs.forEach(function (x) { files.push({ name: base + "/" + x.name, data: x.data }); });
       var blob = makeZip(files);
       var u = URL.createObjectURL(blob), el = document.createElement("a");
       el.href = u; el.download = base + ".zip"; el.setAttribute("target", "_blank"); el.style.display = "none";
@@ -2434,20 +2681,22 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       setTimeout(function () { URL.revokeObjectURL(u); el.remove(); }, 1000);
     }
     /* --- events --- */
-    function commit() { notice = ""; noticeHtml = ""; var nt = document.getElementById("lcc-tal-notice"); if (nt) nt.innerHTML = ""; enforce(); renderAll(); }
+    function commit() { notice = ""; noticeHtml = ""; enforce(); renderAll(); }
     function track(ev) { var sec = ev.target.closest && ev.target.closest("section.lcc-card"); if (sec) activeStep = sec.id.replace("lcc-", ""); }
     function onClick(ev) {
       track(ev);
       if (ev.target.closest && ev.target.closest("#lcc-shopsum")) { var sbx = document.getElementById("lcc-shopbox"); if (sbx) sbx.setAttribute("data-touched", "1"); }
       var b = ev.target.closest("[data-act]"); if (!b || b.disabled) return;
       var act = b.getAttribute("data-act");
+      if (act === "toastx") { hideToast(); return; }
+      if (act === "incinfo") { toast("<b>" + esc(b.getAttribute("data-k")) + "</b>: " + esc(incFrom(b.getAttribute("data-k"))) + ".", 6000); return; }
       if (act === "resumego") { applyResume(); return; }
-      if (act === "resumeundo") { if (resumePrev) { S = JSON.parse(resumePrev); resumePrev = null; saveState(S); resume = { stage: "done", file: "", msg: "Your previous character is back." }; skeletonReset(); } return; }
+      if (act === "resumeundo") { if (resumePrev) { S = JSON.parse(resumePrev); resumePrev = null; saveState(S); resume = { stage: "idle", file: "", msg: "" }; skeletonReset(); toast("Your previous character is back.", 6000); } return; }
       if (act === "resumecancel") { resume = { stage: "idle", file: "", msg: "" }; drawResume(); return; }
       if (act === "portraitdel") { S.portrait = ""; saveState(S); var pb0 = document.getElementById("lcc-portrait"); if (pb0) pb0.outerHTML = portraitBox(); return; }
       if (act === "npcadd") { npcRows().push({}); npcUndo = null; saveState(S); renderStory(true); renderNav(); var ins = document.querySelectorAll("#lcc-npcs input[data-f=name]"); if (ins.length) ins[ins.length - 1].focus(); return; }
-      if (act === "npcdel") { var ri = +b.getAttribute("data-i"); if (npcRows().length > 1) { npcUndo = { i: ri, row: npcRows().splice(ri, 1)[0] }; saveState(S); renderStory(true); renderCheck(); renderNav(); } return; }
-      if (act === "npcundo") { if (npcUndo) { npcRows().splice(npcUndo.i, 0, npcUndo.row); npcUndo = null; saveState(S); renderStory(true); renderCheck(); renderNav(); } return; }
+      if (act === "npcdel") { var ri = +b.getAttribute("data-i"); if (npcRows().length > 1) { npcUndo = { i: ri, row: npcRows().splice(ri, 1)[0] }; saveState(S); renderStory(true); renderCheck(); renderNav(); toast("Removed " + esc(String(npcUndo.row && npcUndo.row.name || "").trim() || "a row") + '. <button type="button" class="lcc-linkbtn" data-act="npcundo">Undo</button>'); } return; }
+      if (act === "npcundo") { if (npcUndo) { npcRows().splice(npcUndo.i, 0, npcUndo.row); npcUndo = null; saveState(S); renderStory(true); renderCheck(); renderNav(); hideToast(); } return; }
       if (act === "expand") { var ef = b.previousElementSibling; if (ef) { var op = ef.classList.toggle("open"); b.textContent = op ? "Show less" : "Show more"; } return; }
       if (act === "add") { var t = T(b.getAttribute("data-t")); if (t && !addBlock(t)) { S.talents.push({ id: S.nextId++, title: t.title, choice: {} }); } commit(); }
       else if (act === "tcopy") {
@@ -2459,10 +2708,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         undoState = JSON.stringify(S);
         if (act === "delall" && gone) { S.talents = S.talents.filter(function (x) { return x.title !== gone.title; }); left1 = 1; }
         else S.talents = S.talents.filter(function (x) { return x.id !== id; });
-        commit();
-        var msg = "Removed " + (left1 > 1 ? "one copy of " : "") + (gone ? gone.title : "talent") + (notice ? ". " + notice : ".");
-        notice = ""; var tn = document.getElementById("lcc-notice"); if (tn) tn.innerHTML = ""; noticeHtml = esc(msg) + ' <button type="button" class="lcc-linkbtn" data-act="undo">Undo</button>';
-        var nt = document.getElementById("lcc-tal-notice"); if (nt) nt.innerHTML = '<div class="lcc-msg lcc-undo">' + noticeHtml + "</div>";
+        notice = ""; enforce(); var also = notice; notice = ""; renderAll();
+        var msg = "Removed " + (left1 > 1 ? "one copy of " : "") + (gone ? gone.title : "talent") + "." + (also ? " " + also : "");
+        toast(esc(msg) + ' <button type="button" class="lcc-linkbtn" data-act="undo">Undo</button>');
       }
       else if (act === "tgroup") { var gk = b.getAttribute("data-g"); S.ui.closedGroups = S.ui.closedGroups || {}; S.ui.closedGroups[gk] = !S.ui.closedGroups[gk]; saveState(S); renderBrowser(); var nb = document.querySelector('#lcc-browser .lcc-tgh[data-g="' + gk.replace(/"/g, '\\"') + '"]'); if (nb) nb.focus(); }
       else if (act === "tgroups") { var opg = b.getAttribute("data-open") === "1"; S.ui.closedGroups = {}; if (!opg) document.querySelectorAll("#lcc-browser .lcc-tgh").forEach(function (x) { S.ui.closedGroups[x.getAttribute("data-g")] = true; }); saveState(S); renderBrowser(); }
@@ -2483,7 +2731,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       else if (act === "browse") { S.ui.browse = !S.ui.browse; if (S.ui.browse) S.ui.showBlocked = true; syncLocked(); saveState(S); renderTalents(); }
       else if (act === "locked") { S.ui.showBlocked = !S.ui.showBlocked; syncLocked(); saveState(S); renderBrowser(); }
       else if (act === "navmenu") { S.ui.navOpen = !S.ui.navOpen; renderNav(); }
-      else if (act === "undo") { if (undoState) { S = JSON.parse(undoState); undoState = null; saveState(S); commit(); } }
+      else if (act === "undo") { if (undoState) { S = JSON.parse(undoState); undoState = null; saveState(S); commit(); hideToast(); } }
       else if (act === "editpick") { S.ui.edit = S.ui.edit || {}; var ek = b.getAttribute("data-key"); S.ui.edit[ek] = !S.ui.edit[ek]; saveState(S); renderAbilities(); renderNav(); }
       else if (act === "goto") { if (S.ui.navOpen) { S.ui.navOpen = false; renderNav(); } var tg = document.getElementById("lcc-" + b.getAttribute("data-to")); if (tg) { tg.scrollIntoView({ behavior: "smooth", block: "start" }); var f = tg.querySelector("input,select,button:not(:disabled)"); if (f && b.getAttribute("data-to") === "who") f.focus(); } }
       else if (act === "showall") { var sk = "show_" + b.getAttribute("data-kind"); S.ui[sk] = S.ui[sk] === true ? false : true; saveState(S); renderBg(); }
@@ -2525,7 +2773,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     function onInput(ev) {
       var el = ev.target, k;
       if ((k = el.getAttribute("data-text"))) { S[k] = el.value; saveState(S); C = compute(); renderCheck(); }
-      else if (el.hasAttribute("data-npc")) { var ni = +el.getAttribute("data-npc"), rows = npcRows(); rows[ni] = rows[ni] || {}; rows[ni][el.getAttribute("data-f")] = el.value; saveState(S); var rowEl = el.closest(".lcc-npc"); if (rowEl) rowEl.classList.toggle("blank", npcBlank(rows[ni]) && ni < 4); clearTimeout(npcTimer); npcTimer = setTimeout(function () { renderStory(); renderNav(); }, 250); }
+      else if (el.hasAttribute("data-npc")) { var ni = +el.getAttribute("data-npc"), rows = npcRows(); rows[ni] = rows[ni] || {}; rows[ni][el.getAttribute("data-f")] = el.value; saveState(S); var rowEl = el.closest(".lcc-npc"); if (rowEl) rowEl.classList.toggle("blank", npcBlank(rows[ni]) && ni < 4); var lst = document.getElementById("lcc-npcs"); if (lst) lst.classList.toggle("allblank", rows.every(function (n, i) { return npcBlank(n) && i < 4; })); clearTimeout(npcTimer); npcTimer = setTimeout(function () { renderStory(); renderNav(); }, 250); }
       else if (el.id === "lcc-q") { S.ui.q = el.value; clearTimeout(qTimer); qTimer = setTimeout(function () { saveState(S); renderBrowser(); }, 150); }
       else if (el.id === "lcc-shopq") { S.ui.shopQ = el.value; clearTimeout(qTimer); qTimer = setTimeout(function () { saveState(S); renderShop(); }, 150); }
     }
