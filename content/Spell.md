@@ -9,8 +9,8 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 
 | Spell Level                                                           | Spell Count |
 | --------------------------------------------------------------------- | ----------- |
-| [[Cantrip.md\|Cantrip]]                 | 50          |
-| [[1st Level Spell.md\|1st Level Spell]] | 82          |
+| [[Cantrip.md\|Cantrip]]                 | 51          |
+| [[1st Level Spell.md\|1st Level Spell]] | 83          |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 73          |
 | [[3rd Level Spell.md\|3rd Level Spell]] | 54          |
 | [[4th Level Spell.md\|4th Level Spell]] | 24          |
@@ -23,7 +23,7 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | ------------------------------------------------------------------------- | ----------- |
 | [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
 | [[Enchantment Magic.md\|Enchantment Magic]] | 37          |
-| [[Evocation Magic.md\|Evocation Magic]]     | 29          |
+| [[Evocation Magic.md\|Evocation Magic]]     | 31          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 26          |
 | [[Warding Magic.md\|Warding Magic]]         | 24          |
 | [[Summon Magic.md\|Summon Magic]]           | 17          |
@@ -166,6 +166,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Greater Restoration.md\|Greater Restoration]]                                                 | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 4    | 20 metres           | Instant                                                                       |
 | [[Grow bush spell.md\|Grow bush spell]]                                                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres           | Instant                                                                       |
 | [[Guidance.md\|Guidance]]                                                                       | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Touch               | 8 hours                                                                       |
+| [[Guiding Bolt.md\|Guiding Bolt]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 meters           | Instant                                                                       |
 | [[Guiding Strike.md\|Guiding Strike]]                                                           | [[Action.md\|Action]]               | V, S, M\*    | 0    | 4 metres            | 1 minute                                                                      |
 | [[Gust of Wind.md\|Gust of Wind]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                                       |
 | [[Hail of Thorns.md\|Hail of Thorns]]                                                           | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 2 metres            | Instant                                                                       |
@@ -261,6 +262,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Revivify.md\|Revivify]]                                                                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                                       |
 | [[Rewind.md\|Rewind]]                                                                           | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
 | [[Rotting Flesh.md\|Rotting Flesh]]                                                             | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 4    | 20 metres           | Instant                                                                       |
+| [[Sacred Flame.md\|Sacred Flame]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 10 metres           | Instant                                                                       |
 | [[Sanctuary.md\|Sanctuary]]                                                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | 1 minute                                                                      |
 | [[Sandstorm.md\|Sandstorm]]                                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                                       |
 | [[Sapping Sting.md\|Sapping Sting]]                                                             | [[Double Action.md\|Double Action]] | F, V, S     | 0    | 40 metres           | Instant                                                                       |
@@ -404,7 +406,6 @@ Eruption
 | [[Protective Ward.md\|Protective Ward]]                           | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Repulsion.md\|Repulsion]]                                       | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Rope Trick.md\|Rope Trick]]                                     | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
-| [[Sacred Flame.md\|Sacred Flame]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S                                           | 0                             | 10 metres                                     | Instant                     |
 | [[Scrying.md\|Scrying]]                                           | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Shadow Tendril.md\|Shadow Tendril]]                             | [[Triple Action.md\|Triple Action]] | F, V                                              | 0                             | 20 metres                                     | Instant                     |
 | [[Shocking Grasp.md\|Shocking Grasp]]                             | [[Double Action.md\|Double Action]] | V, S,                                             | 0                             | Touch                                         | Instant                     |
@@ -426,7 +427,6 @@ Eruption
 | [[Transport via Plants.md\|Transport via Plants]]                 | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[True Seeing.md\|True Seeing]]                                   | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
 | [[Wall of Stone.md\|Wall of Stone]]                               | **▶▶▶⚡〇**                                                         | F, V, S, M\*                                       | 0                             | 20 metres                                     | Instant                     |
-| [[Guiding Bolt.md\|Guiding Bolt]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S                                           | 1                             | 40 meters                                     | Instant                     |
 | [[Transposition.md\|Transposition]]                               | [[Double Action.md\|Double Action]] | F, V, S                                           | 2                             | 10 metres                                     | Instant                     |
 | [[Nearest Summoning Stone.md\|Nearest Summoning Stone]]           | 1 minute                                                          | F, V, S, M\*                                       | 3                             | 20 metres                                     | Instant                     |
 | [[Ray of Enfeeblement.md\|Ray of Enfeeblement]]                   | [[Double Action.md\|Double Action]] | F, V, S                                           | 3                             | 10 metres                                     | Instant                     |

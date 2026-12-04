@@ -39,6 +39,7 @@
 | [[Grease.md\|Grease]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 minute                                                                      |
 | [[Grow bush spell.md\|Grow bush spell]]                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres | Instant                                                                       |
 | [[Guidance.md\|Guidance]]                               | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Touch     | 8 hours                                                                       |
+| [[Guiding Bolt.md\|Guiding Bolt]]                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 meters | Instant                                                                       |
 | [[Hail of Thorns.md\|Hail of Thorns]]                   | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 2 metres  | Instant                                                                       |
 | [[Healing Word.md\|Healing Word]]                       | [[Action.md\|Action]]               | V           | 1    | 20 metres | Instant                                                                       |
 | [[Hellish rebuke.md\|Hellish rebuke]]                   | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 1    | 20 metres | Instant                                                                       |
