@@ -20,4 +20,4 @@ _[[1st Level Spell]]_
 
 ---
 
-#spell #1st #support [[Spell]]
+#spell #1st #support

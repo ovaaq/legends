@@ -26,4 +26,4 @@ If you roll the same number on two or more of the d8s, the orb leaps to a differ
 
 ---
 
-#spell #1st #offensive [[Spell]]
+#spell #1st #offensive

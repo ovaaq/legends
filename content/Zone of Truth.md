@@ -22,4 +22,4 @@ An affected [[Creature]] is aware of the spell and can thus avoid answering ques
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #utility

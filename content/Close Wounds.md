@@ -20,4 +20,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #cantrip #support  [[Spell]]
+#spell #cantrip #support

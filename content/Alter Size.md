@@ -20,4 +20,4 @@ you can alter its [[Creature Size]] by one so [[Medium]] to [[Small]], or [[Medi
 
 ---
 
-#spell #2nd #support #control [[Spell]]
+#spell #2nd #control #support

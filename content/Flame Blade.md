@@ -21,4 +21,4 @@ _\*[[Melee Weapon]]_
 
 ---
 
-#spell #cantrip #offensive  [[Spell]]
+#spell #cantrip #offensive

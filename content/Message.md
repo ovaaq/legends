@@ -22,4 +22,4 @@ You can cast this spell through [[Solid]] [[Object|Objects]] if you are familiar
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #utility

@@ -20,4 +20,4 @@ _[[2nd Level Spell]]_
 
 ---
 
-#spell #2nd #support
+#spell #2nd #support #utility

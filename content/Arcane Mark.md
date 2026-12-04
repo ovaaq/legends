@@ -24,4 +24,4 @@ If you cast this [[Spell]] multiple times, you can have up to three of its effec
 
 ---
 
-#spell #cantrip #utility  [[Spell]]
+#spell #cantrip #utility

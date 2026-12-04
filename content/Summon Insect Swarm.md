@@ -18,4 +18,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #cantrip
+#spell #cantrip #utility #offensive

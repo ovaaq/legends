@@ -24,4 +24,4 @@ The object must weigh no more than 5 kg, must be able to fit in one hand, and ca
 
 ---
 
-#spell #1st #utility [[Spell]]
+#spell #1st #utility

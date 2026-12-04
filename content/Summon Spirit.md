@@ -20,4 +20,4 @@ The [[Spirit]] shares your [[Turn]], and you can mentally command it to act. If 
 
 ---
 
-#spell #3rd
+#spell #3rd #offensive

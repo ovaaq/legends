@@ -18,4 +18,4 @@ _[[3rd Level Spell]]_
 
 ---
 
-#spell #3rd #control [[Spell]]
+#spell #3rd #control

@@ -27,4 +27,4 @@ In addition, unsecured objects that are completely within the area of effect are
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #offensive

@@ -24,4 +24,4 @@ The [[Spell]] ends when the suggestion is completed or if you or your allies dam
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #utility

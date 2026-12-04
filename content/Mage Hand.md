@@ -28,4 +28,4 @@ The hand can move up to 10 metres each time you control it. It cannot [[Attack]]
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #utility

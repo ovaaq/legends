@@ -26,4 +26,4 @@ A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or
 
 ---
 
-#spell #3rd #offensive [[Spell]]
+#spell #3rd #offensive

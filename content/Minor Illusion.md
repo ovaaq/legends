@@ -36,4 +36,4 @@ If a creature examines the sound or image, the creature can determine that it is
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #utility

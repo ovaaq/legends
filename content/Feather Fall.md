@@ -25,4 +25,4 @@ _\*When a [[Creature]] within range of you falls._
 
 ---
 
-#spell #1st #utility [[Spell]]
+#spell #1st #utility #support

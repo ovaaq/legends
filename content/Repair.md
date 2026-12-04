@@ -27,4 +27,4 @@ The [[Object]] is restored to its original, undamaged state. Tears seal without 
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility

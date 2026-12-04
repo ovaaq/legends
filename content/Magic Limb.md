@@ -19,4 +19,4 @@ _\*A 2-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
 ---
 
-#spell #3rd [[Spell]]
+#spell #3rd #support

@@ -22,4 +22,4 @@ A beam of crackling, blue energy lances out toward a creature within range, form
 
 ---
 
-#spell #2nd
+#spell #2nd #offensive

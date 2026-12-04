@@ -16,7 +16,7 @@ SORT file.name ASC
 ```
 
 ___
-#spell #template [[Spell|]]*[[X Level Spell]]*
+#spell #template  Spell]]*
 
 **Casting**:: **▶▶▶⚡〇**
 **Components**:: F, V, S, M*
@@ -37,5 +37,5 @@ ___
 
 
 ___
-#spell #template #utility [[Spell|]]
+#spell #template #utility 
 ```

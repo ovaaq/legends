@@ -21,4 +21,4 @@ _\*A 4-[[Karat]] [[Moonstone]], consumed by the [[Spell]]._
 
 ---
 
-#spell #5th [[Spell]]
+#spell #5th

@@ -16,4 +16,4 @@ If you score a [[Critical Hit]] the target is [[Muted]] until the start of your 
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #offensive #utility

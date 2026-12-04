@@ -26,4 +26,4 @@ On [[Failure]] the target becomes [[Cursed]]. Choose one [[Minor Curse]].
 
 ---
 
-#spell #3rd #control   [[Spell]]
+#spell #3rd #control

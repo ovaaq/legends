@@ -23,4 +23,4 @@ At the start of your next [[Turn]], you return to an unoccupied space of your ch
 
 ---
 
-#spell #3rd  [[Spell]]
+#spell #3rd #defensive #mobility

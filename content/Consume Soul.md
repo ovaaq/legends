@@ -20,4 +20,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #5th #offensive [[Spell]]
+#spell #5th #offensive

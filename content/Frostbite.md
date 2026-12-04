@@ -23,4 +23,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #template #offensive [[Spell]]
+#spell #template #offensive

@@ -23,4 +23,4 @@ The [[Spell]] ends if the steed takes damage or you dismiss it as an [[Action]].
 
 ---
 
-#spell #3rd
+#spell #3rd #mobility

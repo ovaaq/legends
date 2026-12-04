@@ -24,4 +24,4 @@ As an [[Action]], you can mentally command the servant to move up to 3 metres an
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility

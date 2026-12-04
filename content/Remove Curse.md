@@ -20,4 +20,4 @@ _\*A 2-[[Karat]] [[Onyx]], consumed by the [[Spell]]._
 
 ---
 
-#spell #3rd [[Spell]]
+#spell #3rd #support

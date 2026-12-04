@@ -24,4 +24,4 @@ If you score a [[Critical Hit]], the target’s [[Walking Speed]] is reduced by 
 
 ---
 
-#spell #cantrip #offensive  [[Spell]]
+#spell #cantrip #offensive #control

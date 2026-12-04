@@ -16,4 +16,4 @@ communication between two fires.
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #utility

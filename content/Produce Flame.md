@@ -20,4 +20,4 @@ You can also [[Attack]] with the flame, although doing so ends the spell. When y
 
 ---
 
-#spell #template [[Spell]]
+#spell #template

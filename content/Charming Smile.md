@@ -22,4 +22,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #cantrip #utility  [[Spell]]
+#spell #cantrip #utility

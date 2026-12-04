@@ -35,4 +35,4 @@ Choose one of the d12s rolled. The number on that die determines the attack's [[
 
 ---
 
-#spell #cantrip #offensive [[Spell]]
+#spell #cantrip #offensive

@@ -22,4 +22,4 @@ If the target is a [[Non-magical]] [[Object]] or a creation of magical force, it
 
 ---
 
-#spell #6th #offensive [[Spell]]
+#spell #6th #offensive

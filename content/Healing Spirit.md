@@ -23,4 +23,4 @@ Once per [[Turn]], you can use an [[Action]] to move the [[Spirit]] up to 10 met
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #support

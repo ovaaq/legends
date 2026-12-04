@@ -29,4 +29,4 @@ A [[Creature]] affected by this spell wakes up if it takes damage, or if another
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #control #utility

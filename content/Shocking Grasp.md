@@ -19,4 +19,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #template [[Spell]]
+#spell #template

@@ -14,4 +14,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #cantrip #offensive #control  [[Spell]]
+#spell #cantrip #offensive #control

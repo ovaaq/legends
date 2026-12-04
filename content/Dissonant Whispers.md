@@ -25,4 +25,4 @@ On a [[Failure]], the target uses its [[Reaction]], to move away from you for it
 
 ---
 
-#spell #1st #offensive #control [[Spell]]
+#spell #1st #offensive #control

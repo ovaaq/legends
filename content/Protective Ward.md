@@ -18,4 +18,4 @@ _**At Higher Levels.**_ When you cast this spell using a spell slot of 2nd leve
 
 ---
 
-#spell #template [[Spell]]
+#spell #template

@@ -19,4 +19,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #cantrip #control  [[Spell]]
+#spell #cantrip #control #utility

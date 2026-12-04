@@ -25,4 +25,4 @@ In addition, one [[Creature]] of your choice in that area regains [[Hit Point|Hi
 
 ---
 
-#spell #2nd  [[Spell]]
+#spell #2nd #offensive #support

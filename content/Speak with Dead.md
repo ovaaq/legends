@@ -23,4 +23,4 @@ This [[Spell]] doesn't return the [[Corpse|Corpse's]] [[Soul]]. It can't learn n
 
 ---
 
-#spell #3rd   [[Spell]]
+#spell #3rd #utility

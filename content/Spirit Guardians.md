@@ -28,4 +28,4 @@ Choose any visible [[Creature|Creatures]] to be unaffected by the [[Spell]]. Oth
 
 ---
 
-#spell #3rd   [[Spell]]
+#spell #3rd #offensive #control

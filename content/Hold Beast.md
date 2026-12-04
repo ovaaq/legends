@@ -28,4 +28,4 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 
 ---
 
-#spell #1st  [[Spell]]
+#spell #1st #control

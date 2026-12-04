@@ -14,4 +14,4 @@ _[[1st Level Spell]]_
 
 ---
 
-#spell #1st #defensive [[Spell]]
+#spell #1st #defensive #offensive

@@ -28,4 +28,4 @@ To discern that you are disguised, a [[Creature]] must take the [[Inspect]] acti
 
 ---
 
-#spell #1st #utility [[Spell]]
+#spell #1st #utility

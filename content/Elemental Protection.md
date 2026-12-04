@@ -19,4 +19,4 @@ _[[3rd Level Spell]]_
 
 ---
 
-#spell #3rd #defensive #support  [[Spell]]
+#spell #3rd #defensive #support

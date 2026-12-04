@@ -24,4 +24,4 @@ _\*Which you take when you are hit by an [[Attack]] or [[Area of Effect]] that c
 
 ---
 
-#spell #2nd #defensive  [[Spell]]
+#spell #2nd #defensive

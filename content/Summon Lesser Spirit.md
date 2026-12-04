@@ -16,4 +16,4 @@ The [[Creature]] shares your [[Turn]], and you can mentally command it to act. I
 
 ---
 
-#spell #1st   [[Spell]]
+#spell #1st #offensive

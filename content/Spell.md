@@ -9,10 +9,10 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 
 | Spell Level                                                           | Spell Count |
 | --------------------------------------------------------------------- | ----------- |
-| [[Cantrip.md\|Cantrip]]                 | 51          |
+| [[Cantrip.md\|Cantrip]]                 | 52          |
 | [[1st Level Spell.md\|1st Level Spell]] | 83          |
-| [[2nd Level Spell.md\|2nd Level Spell]] | 73          |
-| [[3rd Level Spell.md\|3rd Level Spell]] | 54          |
+| [[2nd Level Spell.md\|2nd Level Spell]] | 72          |
+| [[3rd Level Spell.md\|3rd Level Spell]] | 55          |
 | [[4th Level Spell.md\|4th Level Spell]] | 24          |
 | [[5th Level Spell.md\|5th Level Spell]] | 8           |
 | [[6th Level Spell.md\|6th Level Spell]] | 4           |
@@ -21,7 +21,7 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 
 | Type                                                                      | Spell Count |
 | ------------------------------------------------------------------------- | ----------- |
-| [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
+| [[Conjuration Magic.md\|Conjuration Magic]] | 52          |
 | [[Enchantment Magic.md\|Enchantment Magic]] | 37          |
 | [[Evocation Magic.md\|Evocation Magic]]     | 31          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 26          |
@@ -39,6 +39,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | Spell                                                                                                                         | Casting Time                                                      | Components  | Mana | Range               | Duration                                                                      |
 | ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------- | ---- | ------------------- | ----------------------------------------------------------------------------- |
 | [[Absorb Elements.md\|Absorb Elements]]                                                         | [[Reaction]]\*                                                     | F, S        | 1    | 4 metres            | Instant                                                                       |
+| [[Acid Splash.md\|Acid Splash]]                                                                 | [[Double Action.md\|Double Action]] | F, V, S     | 0    | 10 metres           | Instant                                                                       |
 | [[Acid Stream.md\|Acid Stream]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Aid.md\|Aid]]                                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 10 metres           | 8 hours                                                                       |
 | [[Air Bubble.md\|Air Bubble]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                                       |

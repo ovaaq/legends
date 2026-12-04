@@ -20,4 +20,4 @@ A [[Creature]] can make an [Arcana](Arcana) [Check](Check) against your [Spell S
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility

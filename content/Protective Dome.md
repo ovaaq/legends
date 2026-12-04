@@ -25,4 +25,4 @@ The dome is transparent like glass. It is immune to [[Necrotic Damage|Necrotic]]
 
 ---
 
-#spell #2nd
+#spell #2nd #defensive #utility

@@ -18,4 +18,4 @@ _[[3rd Level Spell]]_
 
 ---
 
-#spell #3rd
+#spell #3rd #defensive #offensive

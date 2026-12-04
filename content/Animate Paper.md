@@ -25,4 +25,4 @@ While animated, a piece of parchment can:
 
 ---
 
-#spell #cantrip #utility  [[Spell]]
+#spell #cantrip #utility

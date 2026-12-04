@@ -28,4 +28,4 @@ You can bring objects with you as long as their total weight does not exceed wha
 
 ---
 
-#spell #3rd #mobility #offensive  [[Spell]]
+#spell #3rd #mobility #offensive

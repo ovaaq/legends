@@ -25,4 +25,4 @@ This spell doesn’t protect the warded [[Creature]] from area effects. If the w
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #defensive #support

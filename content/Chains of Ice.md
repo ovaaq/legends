@@ -28,4 +28,4 @@ As an [[Action]] you can pull [[Restrained]] [[Creature]] 2 metres towards you.
 
 ---
 
-#spell #2nd #control #offensive [[Spell]]
+#spell #2nd #control #offensive

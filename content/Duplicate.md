@@ -31,4 +31,4 @@ Objects created by this spell cannot be used as the target of this spell again.
 
 ---
 
-#spell #3rd #utility  [[Spell]]
+#spell #3rd #utility

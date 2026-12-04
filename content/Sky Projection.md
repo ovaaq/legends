@@ -14,6 +14,6 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template [[Spell]]
+#spell #template
 
 ![[99 - Files/Pasted image 20260628220109.png]]

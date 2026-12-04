@@ -18,4 +18,4 @@ Physical interaction with the image reveals the illusion. A [[Creature]] that ta
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility

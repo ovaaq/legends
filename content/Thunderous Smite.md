@@ -21,4 +21,4 @@ _\*When someone makes an [[Attack]] towards you._
 
 ---
 
-#spell #1st   [[Spell]]
+#spell #1st #offensive

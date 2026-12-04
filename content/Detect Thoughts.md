@@ -23,4 +23,4 @@ You can also use a [[Double Action]] to detect thinking creatures within range, 
 
 ---
 
-#spell #2nd #utility [[Spell]]
+#spell #2nd #utility

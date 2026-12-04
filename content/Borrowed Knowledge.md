@@ -19,4 +19,4 @@ _[[2nd Level Spell]]_
 
 ---
 
-#spell #2nd #utility   [[Spell]]
+#spell #2nd #utility

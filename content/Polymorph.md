@@ -19,6 +19,6 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th [[Spell]]
+#spell #4th #utility
 
 Can turn animals to humans as well

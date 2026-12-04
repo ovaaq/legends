@@ -16,4 +16,4 @@ _\*One vial of [[Holy Water]]._
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #defensive #sup

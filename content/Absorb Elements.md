@@ -28,4 +28,4 @@ _\*When a [[Creature]] you can see within range takes [[Elemental Damage]]._
 
 ---
 
-#spell #1st #defensive [[Spell]]
+#spell #1st #defensive

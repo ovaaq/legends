@@ -16,4 +16,4 @@ _\*100 grams of [[Emeral Dust]], consumed by the spell_
 
 ---
 
-#spell #template #utility [[Spell]]
+#spell #template #utility

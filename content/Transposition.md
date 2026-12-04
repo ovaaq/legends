@@ -18,4 +18,4 @@ _[[2nd Level Spell]]_
 
 ---
 
-#spell #template [[Spell]]
+#spell #template

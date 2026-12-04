@@ -19,4 +19,4 @@ _\*A 5-[[Karat]] [[Amethyst]], consumed by the [[Spell]]._
 
 ---
 
-#spell #6th [[Spell]]
+#spell #6th

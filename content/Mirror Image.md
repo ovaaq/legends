@@ -18,4 +18,4 @@ A creature is unaffected by this spell if it has the [[Blinded]] condition, [[Bl
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd #defensive

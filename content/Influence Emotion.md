@@ -25,4 +25,4 @@ Soothe calms fear, hostility, and agitation, while Riot heightens anger, aggress
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #utility

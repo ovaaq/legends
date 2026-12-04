@@ -22,4 +22,4 @@ If the target drops to 0 hit points before this spell ends, you can use a bonus 
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #offensive #utility

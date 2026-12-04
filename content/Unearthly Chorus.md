@@ -19,4 +19,4 @@ The target remains affected while it can hear the music and for 1 hour afterward
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #control

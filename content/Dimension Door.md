@@ -21,4 +21,4 @@ You can bring along objects as long as their weight doesn’t exceed what you ca
 
 ---
 
-#spell #4th #mobility [[Spell]]
+#spell #4th #mobility

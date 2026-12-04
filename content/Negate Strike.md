@@ -20,4 +20,4 @@ _\*When you are hit by an [[Attack]]._
 
 ---
 
-#spell #3rd  [[Spell]]
+#spell #3rd #defensive

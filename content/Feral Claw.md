@@ -24,4 +24,4 @@ On a hit, the target takes 1d8 [[Piercing Damage]] or [[Slashing Damage]] (your 
 
 ---
 
-#spell #cantrip #offensive  [[Spell]]
+#spell #cantrip #offensive

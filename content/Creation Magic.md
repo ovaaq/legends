@@ -2,6 +2,7 @@ _Definition._
 
 | Spell                                                                                           | Casting                                                           | Components  | Mana | Range               | Duration                                                                      |
 | ----------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- | ----------- | ---- | ------------------- | ----------------------------------------------------------------------------- |
+| [[Acid Splash.md\|Acid Splash]]                                   | [[Double Action.md\|Double Action]] | F, V, S     | 0    | 10 metres           | Instant                                                                       |
 | [[Animate Paper.md\|Animate Paper]]                               | [[Triple Action.md\|Triple Action]] | S, M\*       | 0    | Touch               | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Anti Teleport Aura.md\|Anti Teleport Aura]]                     | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |
 | [[Call Lightning.md\|Call Lightning]]                             | **▶▶▶⚡〇**                                                         | F, V, S, M\* | 0    | 20 metres           | Instant                                                                       |

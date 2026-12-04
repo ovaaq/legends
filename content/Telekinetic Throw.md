@@ -21,4 +21,4 @@ _\*Small Object_
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #offensive #utility

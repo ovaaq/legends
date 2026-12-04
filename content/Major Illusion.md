@@ -18,4 +18,4 @@ Physical interaction reveals the illusion, as [[Object|Objects]] and [[Creature|
 
 ---
 
-#spell #3rd
+#spell #3rd #utility

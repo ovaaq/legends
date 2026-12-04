@@ -22,4 +22,4 @@ On each of your [[Turn|Turns]], you can use a [[Double Action]] to mentally issu
 
 ---
 
-#spell #3rd #offensive   [[Spell]]
+#spell #3rd #offensive #utility

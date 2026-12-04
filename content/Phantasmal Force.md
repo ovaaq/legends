@@ -18,4 +18,4 @@ If the phantasm depicts a harmful [[Creature]] or hazard, it deals 2d6 [[Psychic
 
 ---
 
-#spell #2nd [[Spell]]
+#spell #2nd

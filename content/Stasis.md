@@ -23,4 +23,4 @@ As an [[Action]], you can touch the target to end the [[Spell]].
 
 ---
 
-#spell #3rd
+#spell #3rd #utility

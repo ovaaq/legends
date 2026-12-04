@@ -22,4 +22,4 @@ _\*[[Weapon]]._
 
 ---
 
-#spell #cantrip  [[Spell]]
+#spell #cantrip #offensive #support

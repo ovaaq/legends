@@ -24,4 +24,4 @@ If you target an [[Object]] held or worn by a hostile [[Creature]], that [[Creat
 
 ---
 
-#spell #cantrip #utility  [[Spell]]
+#spell #cantrip #utility

@@ -23,4 +23,4 @@ When the grease appears, each creature standing in its area must succeed on a [[
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #control

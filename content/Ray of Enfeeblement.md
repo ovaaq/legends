@@ -25,4 +25,4 @@ At the end of each of its [[Turn|Turns]], the target can repeat the [[Constituti
 
 ---
 
-#spell #template [[Spell]]
+#spell #template

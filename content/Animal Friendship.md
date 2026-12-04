@@ -25,4 +25,4 @@ While the target is [[Charmed]], you have [[Advantage]] on [[Animal Handling]] [
 
 ---
 
-#spell #1st #control  [[Spell]]
+#spell #1st #control #utility

@@ -21,4 +21,4 @@ Choose an [[Attribute]]. The [[Cursed]] target takes a -1 penalty to [[Check|Che
 
 ---
 
-#spell #1st [[Spell]]
+#spell #1st #control #utility

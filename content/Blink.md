@@ -19,4 +19,4 @@ While on the Ethereal Plane, you can see and hear the plane you originated from,
 
 ---
 
-#spell #3rd #defensive  [[Spell]]
+#spell #3rd #defensive #mobility
