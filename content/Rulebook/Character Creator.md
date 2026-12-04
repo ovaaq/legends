@@ -883,6 +883,60 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
 #lcc-app .lcc-choicebox .lcc-spchoice{max-width:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:0}
 #lcc-app .lcc-choicebox .lcc-spchoice select{width:100%}
 @media (max-width:600px){#lcc-app .lcc-choicebox .lcc-spchoice{grid-template-columns:1fr}}
+#lcc-app .lcc-wrow{grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));column-gap:0}
+#lcc-app .lcc-wrow>*{padding-left:.5rem;padding-right:.5rem}
+#lcc-app .lcc-wrow>.lcc-wname{padding-left:0}
+#lcc-app .lcc-wrow>.lcc-wv{align-items:center;text-align:center}
+#lcc-app .lcc-wprops{display:block;font-weight:400;font-size:.78rem;color:var(--lcc-muted);margin-top:.25rem;line-height:1.35}
+#lcc-app .lcc-wprops .lcc-spect{display:block}
+#lcc-app .lcc-wprops a.lcc-link{color:var(--lcc-muted)}
+@media (max-width:600px){#lcc-app .lcc-wrow{grid-template-columns:repeat(3,minmax(0,1fr))}#lcc-app .lcc-wrow>.lcc-wname{grid-column:1/-1;padding-right:0}#lcc-app .lcc-wrow>.lcc-wv{padding-left:.2rem;padding-right:.2rem}}
+#lcc-app .lcc-npcrow1{grid-column:1/-1;display:flex;align-items:flex-end;gap:.6rem}
+#lcc-app .lcc-npcrow1>.lcc-npcf{flex:1 1 auto;min-width:0}
+#lcc-app .lcc-npcrow1>.lcc-npcdel{flex:none;min-height:2.6rem}
+#lcc-app .lcc-npcfields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#lcc-app .lcc-npcpic.has{position:relative;display:block;width:7.5rem;height:9rem;padding:0}
+#lcc-app .lcc-npcimg{display:block;cursor:pointer;margin:0;position:relative}
+#lcc-app .lcc-npcimg img{display:block}
+#lcc-app .lcc-npcimg:hover img,#lcc-app .lcc-npcimg:focus-within img{outline:2px solid var(--secondary);outline-offset:1px}
+#lcc-app .lcc-npcimg input{position:absolute;opacity:0;width:1px;height:1px}
+#lcc-app button.lcc-npcx{position:absolute;top:.3rem;right:.3rem;width:1.9rem;height:1.9rem;min-width:0;min-height:0;padding:0;border-radius:999px;border:1px solid color-mix(in srgb,var(--darkgray) 25%,transparent);background:color-mix(in srgb,var(--light) 88%,transparent);color:var(--darkgray);font-size:1.15rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#lcc-app button.lcc-npcx:hover{background:var(--light);border-color:var(--darkgray)}
+@media (max-width:600px){
+#lcc-app .lcc-npcpic.has{width:5.5rem;height:6.6rem}
+#lcc-app .lcc-npcpic.has img{width:5.5rem;height:6.6rem}
+#lcc-app .lcc-npcfields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#lcc-app .lcc-npcrow1>.lcc-npcdel{min-height:2.75rem;padding:.2rem .7rem}
+#lcc-app button.lcc-npcx{width:2.2rem;height:2.2rem}
+#lcc-app .lcc-npcpic:not(.has){justify-content:center}
+}
+#lcc-app .lcc-arow,#lcc-app .lcc-arow.lcc-ahead{padding-bottom:.35rem}
+#lcc-app .lcc-arow .lcc-aname{display:flex;align-items:center;justify-content:space-between;gap:.6rem;min-width:0}
+#lcc-app .lcc-arow .lcc-aname .lcc-cost{position:static;display:inline;text-align:right;white-space:nowrap;margin:0}
+@media (max-width:600px){#lcc-app .lcc-arow .lcc-aname{flex-direction:column;align-items:flex-start;justify-content:center;gap:.05rem}#lcc-app .lcc-arow .lcc-aname .lcc-cost{text-align:left;white-space:normal;font-size:.72rem}}
+#lcc-app .lcc-packbox>h4.lcc-packsum{margin:0;padding:.75rem .9rem .25rem .9rem;font-size:1rem}
+#lcc-app .lcc-lpnote{margin:.35rem 0 0 0}
+@media (min-width:601px){#lcc-app .lcc-wrow{grid-template-columns:minmax(0,1.1fr) minmax(0,.8fr) minmax(0,1.4fr) minmax(0,.8fr)}}
+@media (max-width:500px){
+#lcc-app .lcc-wrow{display:block}
+#lcc-app .lcc-wrow>.lcc-wname{display:block;margin-bottom:.25rem}
+#lcc-app .lcc-wrow>.lcc-wv{display:grid;grid-template-columns:5rem minmax(0,1fr);align-items:baseline;text-align:left;padding:.15rem 0;column-gap:.5rem}
+#lcc-app .lcc-wrow>.lcc-wv>.lcc-spect{grid-row:1/span 2}
+#lcc-app .lcc-wrow>.lcc-wv>b{font-size:1.1rem}
+#lcc-app .lcc-wrow>.lcc-wv>small{grid-column:2}
+}
+#lcc-app .lcc-npcc.blank .lcc-npcdel{display:none}
+#lcc-app .lcc-npcpic.has{overflow:visible}
+#lcc-app button.lcc-npcx{top:-.55rem;right:-.55rem;width:1.6rem;height:1.6rem;font-size:1rem;box-shadow:0 1px 3px rgba(0,0,0,.15);background:var(--light)}
+@media (max-width:600px){
+#lcc-app .lcc-npcpic:not(.has){width:5.5rem;height:6.6rem;min-height:0;flex-direction:column;justify-content:center;padding:0;text-align:center}
+#lcc-app button.lcc-npcx{width:2rem;height:2rem;top:-.6rem;right:-.6rem}
+#lcc-app .lcc-rank .lcc-rname{overflow-wrap:anywhere;min-width:0;padding-right:.35rem}
+#lcc-app .lcc-filters{grid-template-columns:1fr 1fr}
+#lcc-app .lcc-filters>.lcc-toggle[data-act="locked"]{grid-column:1/-1}
+#lcc-app .lcc-filters #lcc-treebtn .lcc-toggle{font-size:.84rem;padding-left:.3rem;padding-right:.3rem}
+}
+@media (max-width:600px){#lcc-app #lcc-treebtn{display:contents}}
 </style>
 
 <script>
@@ -1205,6 +1259,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     var a = field(t, "Armour");
     if (a && (m = /([+\-]?\d+)/.exec(a))) it.armour = +m[1];
     it.weight = field(t, "Weight") || "";
+    it.attackAct = field(t, "Attack") || ""; it.dtype = field(t, "Type") || "";
     if (cat === "Packs") { var pm = /includes:\s*\n([\s\S]*?)(?:\n\s*\n|\n-{3}|$)/i.exec(t); it.contents = pm ? pm[1].split("\n").map(function (x) { return x.replace(/^\s*[-*]\s*/, "").trim(); }).filter(Boolean) : []; }
     it.armourType = e.has("light") ? "Light" : e.has("medium") ? "Medium" : e.has("heavy") ? "Heavy" : null;
     return it;
@@ -1342,6 +1397,28 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       if (p && e && num(p) != null && num(e) != null) return Math.round((num(p) + num(e)) / 2) + " years";
       return p && p.lifespan ? p.lifespan : "";
     }
+    function attrSub(txt) {
+      var used = [];
+      var out = String(txt || "").replace(new RegExp("([+\\-\u2212])?\\s*\\b(" + ATTRS.join("|") + ")\\b", "g"), function (m, sg, at) { var v = C.attr[at] || 0; if (sg === "-" || sg === "\u2212") v = -v; used.push(ABBR[at] + " " + sgn(C.attr[at] || 0)); return sg ? (v < 0 ? "\u2212 " + (-v) : v ? "+ " + v : "") : String(v); });
+      return { txt: out.replace(/\s+/g, " ").replace(/\s+$/, "").replace(/\(\s+/g, "(").replace(/\s+\)/g, ")"), calc: used.join(", ") };
+    }
+    function weaponInfo(it) {
+      var d = attrSub(it.damage.replace(/ Damage$/i, "")), types = it.dtype ? it.dtype.replace(/\s*Damage\s*$/i, "").split(/\s+or\s+/i).map(function (x) { return x.trim(); }).filter(Boolean) : [];
+      var props = (it.props || "").split(/,\s*(?![^()]*\))/).map(function (x) { x = x.trim(); var m = /^([^(]+?)\s*(?:\((.*)\))?$/.exec(x); return m ? { name: m[1].trim(), extra: m[2] ? attrSub(m[2]).txt : "" } : null; }).filter(function (x) { return x && x.name; });
+      return { act: it.attackAct.trim(), dice: d.txt, dcalc: d.calc, types: types, props: props };
+    }
+    function wDamageHtml(w) {
+      if (!w.dice) return "\u2014";
+      if (!w.types.length) return esc(w.dice);
+      return esc(w.dice) + " " + w.types.map(function (tp, i) { var last = i === w.types.length - 1; return a(tp + " Damage", last ? tp + " Damage" : tp); }).join(" or ");
+    }
+    function wDamageMd(w, inTable) {
+      if (!w.dice) return "";
+      var sep = inTable ? "\\|" : "|";
+      return w.dice + (w.types.length ? " " + w.types.map(function (tp, i) { var ttl = tp + " Damage", last = i === w.types.length - 1; return D.byTitle[ttl.toLowerCase()] ? OB + ttl + (last ? "" : sep + tp) + CB : (last ? ttl : tp); }).join(" or ") : "");
+    }
+    function wPropsHtml(w) { return w.props.map(function (p) { return (D.byTitle[p.name.toLowerCase()] ? a(p.name, p.name) : esc(p.name)) + (p.extra ? " (" + esc(p.extra) + ")" : ""); }).join(", "); }
+    function wPropsMd(w) { return w.props.map(function (p) { return (D.byTitle[p.name.toLowerCase()] ? OB + p.name + CB : p.name) + (p.extra ? " (" + p.extra + ")" : ""); }).join(", "); }
     function isGem(it) { return !!(it && it.tags && (it.tags.indexOf("gemstone") >= 0 || it.tags.indexOf("gem") >= 0 || it.tags.indexOf("treasure") >= 0)); }
     function coinKg(title) { var e = D.byTitle[title.toLowerCase()], m = e && /Weight\W*([\d.]+)\s*(kg|grams?|g)\b/i.exec(e.text()); return m ? (/kg/i.test(m[2]) ? +m[1] : +m[1] / 1000) : 0.03; }
     function coinSplit() { var c = Math.max(0, Math.round((RULES.gold - C.gold) * 100)); return [ ["Gold Coin", Math.floor(c / 100), 1], ["Silver Coin", Math.floor((c % 100) / 10), 0.1], ["Copper Coin", c % 10, 0.01] ].filter(function (x) { return x[1] > 0; }).map(function (x) { return { title: x[0], n: x[1], gp: x[2], kg: coinKg(x[0]) }; }); }
@@ -1666,16 +1743,16 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var mod = function (v) { return '<span class="lcc-amod' + (v ? "" : " zero") + '">' + sgn(v || 0) + "</span>"; };
       h += '<div class="lcc-attrs"><div class="lcc-arow lcc-ahead"><span>Attribute</span><span class="lcc-acell">' + (pb ? "Bought" : "Value") + '</span><span>Size</span><span title="From Increased Attribute and similar talents"><span class="lcc-hd-lg">Increased</span><span class="lcc-hd-sm">Inc.</span></span><span>Total</span></div>';
       ATTRS.forEach(function (x) {
-        var cell;
+        var cell, costTxt = "";
         if (!pb) {
           cell = arr ? '<select data-sa="' + x + '" class="lcc-auto" aria-label="' + x + '"><option value="">—</option>' + arr.map(function (v, i) { var taken = used[i] && used[i] !== x; return '<option value="' + i + '"' + (String(S.sa[x]) === String(i) ? " selected" : "") + (taken ? " disabled" : "") + ">" + sgn(v) + "</option>"; }).join("") + "</select>" : '<span class="lcc-muted">choose an array</span>';
         } else {
           var v = S.pb[x] || 0;
           var upCost = v >= RULES.pbMax ? null : (RULES.pbCost[String(v + 1)] || 0) - (RULES.pbCost[String(v)] || 0);
-          cell = stepper("pb", 'data-attr="' + x + '"', v, v > RULES.pbMin, upCost != null && upCost <= left, sgn(v), "lowest value " + sgn(RULES.pbMin), upCost == null ? "highest value" : "not enough points left") + '<small class="lcc-cost">' + (function () { var net = (RULES.pbCost[String(v)] || 0) - (RULES.pbCost["0"] || 0); var a1 = (net > 0 ? net + " spent" : net < 0 ? -net + " back" : "") + (v <= RULES.pbMin ? " (min)" : upCost == null ? " (max)" : ""), b1 = upCost == null || left <= 0 ? "" : "+1 costs " + upCost; return [a1.trim(), b1].filter(Boolean).join(" \u00b7 "); })() + "</small>";
+          cell = stepper("pb", 'data-attr="' + x + '"', v, v > RULES.pbMin, upCost != null && upCost <= left, sgn(v), "lowest value " + sgn(RULES.pbMin), upCost == null ? "highest value" : "not enough points left"); costTxt = (function () { var net = (RULES.pbCost[String(v)] || 0) - (RULES.pbCost["0"] || 0); var a1 = (net > 0 ? net + " spent" : net < 0 ? -net + " back" : "") + (v <= RULES.pbMin ? " (min)" : upCost == null ? " (max)" : ""), b1 = upCost == null || left <= 0 ? "" : "+1 costs " + upCost; return [a1.trim(), b1].filter(Boolean).join(" \u00b7 "); })();
         }
         var over = C.attr[x] > C.limit[x];
-        h += '<div class="lcc-arow"><span class="lcc-aname">' + a(x) + ' <span class="lcc-abbr">' + ABBR[x] + '</span></span><span class="lcc-acell">' + cell + "</span>" + mod(C.adj[x]) + mod(C.inc[x]) + '<span class="lcc-atotal"><b class="' + (over ? "lcc-bad" : "") + '">' + sgn(C.attr[x]) + "</b>" + (oneLimit ? "" : "<small>limit " + sgn(C.limit[x]) + "</small>") + "</span></div>";
+        h += '<div class="lcc-arow"><span class="lcc-aname"><span>' + a(x) + ' <span class="lcc-abbr">' + ABBR[x] + "</span></span>" + (costTxt ? '<small class="lcc-cost">' + esc(costTxt) + "</small>" : "") + '</span><span class="lcc-acell">' + cell + "</span>" + mod(C.adj[x]) + mod(C.inc[x]) + '<span class="lcc-atotal"><b class="' + (over ? "lcc-bad" : "") + '">' + sgn(C.attr[x]) + "</b>" + (oneLimit ? "" : "<small>limit " + sgn(C.limit[x]) + "</small>") + "</span></div>";
       });
       h += '</div><p class="lcc-hint lcc-alegend">Size comes from your ancestry\u2019s size; Increased<span class="lcc-hd-sm"> (Inc.)</span> comes from talents such as Increased Attribute.</p>';
       body("attr", h);
@@ -1729,7 +1806,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     function lpBar() {
       var need = Math.max(0, RULES.ancestryLp - C.ancLp), lpLeft = LPT() - C.lp;
       var cell = function (cls, label, val) { return '<span class="lcc-lpcell ' + cls + '"><small>' + label + "</small><b>" + val + "</b></span>"; };
-      return '<div class="lcc-lpmeter">' + cell(lpLeft < 0 ? "lcc-bad" : lpLeft ? (need ? "lcc-warn" : "lcc-neutral") : "lcc-ok", lpLeft < 0 ? "LP over budget" : "LP left", (lpLeft < 0 ? -lpLeft : lpLeft) + " of " + LPT() + (lvl() > 1 ? " (level " + lvl() + ")" : "")) + cell(need ? "lcc-warn" : "lcc-ok", "Ancestry, min " + RULES.ancestryLp, C.ancLp + " LP") + "</div>";
+      return '<div class="lcc-lpmeter">' + cell(lpLeft < 0 ? "lcc-bad" : lpLeft ? (need ? "lcc-warn" : "lcc-neutral") : "lcc-ok", lpLeft < 0 ? "LP over budget" : "LP left", (lpLeft < 0 ? -lpLeft : lpLeft) + " of " + LPT() + (lvl() > 1 ? " (level " + lvl() + ")" : "")) + cell(need ? "lcc-warn" : "lcc-ok", "Ancestry, min " + RULES.ancestryLp, C.ancLp + " LP") + "</div>" + (lpLeft > 0 && !need ? '<p class="lcc-hint lcc-lpnote">' + plural(lpLeft, "LP") + " unspent; you can keep " + (lpLeft === 1 ? "it" : "them") + " for later.</p>" : "");
     }
     function ancOf(t) { var mine = [S.primary, S.extra].filter(Boolean); var hit = null; (t.req.groups || []).forEach(function (g) { g.forEach(function (it) { if (it.type === "ancestry" && mine.indexOf(it.name) >= 0 && !hit) hit = it.name; }); }); return hit; }
     function hasChoices(t) { return !!(t.attrChoice || t.skillPractice || t.options.length); }
@@ -1817,7 +1894,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var byGroup = {}, mineT = {};
       S.talents.forEach(function (x) { var tt = T(x.title); if (tt) mineT[groupOf(tt) + "|" + treeOf(tt)] = 1; });
       var lockedG = {};
-      list.forEach(function (t) { var why = addBlock(t); if (why) { locked++; lockedG[groupOf(t)] = (lockedG[groupOf(t)] || 0) + 1; } if (why && !show) return; var k = groupOf(t) + "|" + treeOf(t); (byGroup[k] = byGroup[k] || []).push({ t: t, why: why }); shown++; });
+      list.forEach(function (t) { if (groupOf(t) === "Other Talents") return; var why = addBlock(t); if (why) { locked++; lockedG[groupOf(t)] = (lockedG[groupOf(t)] || 0) + 1; } if (why && !show) return; var k = groupOf(t) + "|" + treeOf(t); (byGroup[k] = byGroup[k] || []).push({ t: t, why: why }); shown++; });
       var isAncT = function (k) { return byGroup[k].some(function (o) { return o.t.isAncestry; }); };
       var gName = function (k) { return k.split("|")[0]; }, tName = function (k) { return k.split("|").slice(1).join("|"); };
       var lastG = /^(Other|Narrative) Talents$/;
@@ -1842,7 +1919,6 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         });
         rows.push("</details>");
       });
-      if (!show && !q) Object.keys(lockedG).filter(function (gn) { return !order.some(function (k) { return gName(k) === gn; }); }).sort().forEach(function (gn) { rows.push('<button type="button" class="lcc-tgh shut lcc-tgh-locked" data-act="locked" title="Show locked talents"><span><span class="lcc-tgcaret" aria-hidden="true"></span>' + esc(gn) + "</span><span>0 available \u00b7 " + lockedG[gn] + " locked</span></button>"); });
       var empty = !rows.length ? '<p class="lcc-hint">' + (locked && !show ? "Every matching talent is locked. Press “Show locked” to see what each one needs." : "No talents match your search.") + "</p>" : "";
       var visT = order.filter(function (g) { return !groupShut(gName(g)); });
       var allOpen = visT.length && visT.every(function (g) { var ot = (S.ui.openTrees || {})[g]; return ot == null ? byGroup[g].some(function (o) { return o.t.isAncestry; }) : ot; });
@@ -1950,15 +2026,13 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       document.getElementById("lcc-gearbar").innerHTML = '<div class="lcc-bar"><span class="lcc-pill ' + (left < 0 ? "lcc-bad" : "lcc-ok") + '"><b>' + left + "</b> of " + RULES.gold + ' gp left</span></div>';
       var packs = D.items.filter(function (it) { return it.cat === "Packs"; });
       var ownPack = packs.filter(function (it) { return (S.gear[it.slug] || 0) > 0; });
-      var pbox = document.getElementById("lcc-packs"), prevOwn = pbox.getAttribute("data-own"), wasOpen = pbox.querySelector("details") ? pbox.querySelector("details").open : !ownPack.length;
-      if (prevOwn === "0" && ownPack.length) wasOpen = false;
-      pbox.setAttribute("data-own", String(ownPack.length));
-      pbox.innerHTML = packs.length ? '<details class="lcc-packbox"' + (wasOpen ? " open" : "") + '><summary><span class="lcc-packsum">Quick Start: Packs</span>' + (ownPack.length ? '<span class="lcc-packok">\u2713 ' + ownPack.map(function (it) { return esc(it.title); }).join(", ") + " in your gear</span>" : "") + '</summary><p class="lcc-hint">A pack bundles the basic adventuring kit in one purchase. Buy one and add anything else from the shop below.</p><div class="lcc-packs">' + packs.map(function (it) {
-        var have = (S.gear[it.slug] || 0) > 0, cant = !have && it.price != null && it.price > left;
+      var pbox = document.getElementById("lcc-packs"), refund = sum(ownPack.map(function (it) { return (it.price || 0) * (S.gear[it.slug] || 0); }));
+      pbox.innerHTML = packs.length ? '<div class="lcc-packbox"><h4 class="lcc-packsum">Quick Start: Packs</h4><p class="lcc-hint">A pack bundles the basic adventuring kit in one purchase. You can have one pack; choosing another swaps it. Add anything else from the shop below.</p><div class="lcc-packs">' + packs.map(function (it) {
+        var have = (S.gear[it.slug] || 0) > 0, swap = !have && ownPack.length > 0, cant = !have && it.price != null && it.price > left + (swap ? refund : 0);
         return '<div class="lcc-pack' + (have ? " on" : "") + '"><span class="lcc-packname">' + a(it.slug) + (have ? ' <span class="lcc-pill lcc-ok">in your gear</span>' : "") + "</span>" +
           (it.contents && it.contents.length ? '<span class="lcc-packlist">' + it.contents.map(esc).join(", ") + "</span>" : "") + '<span class="lcc-packprice">' + (it.price == null ? "no price" : it.price + "\u00a0gp") + "</span>" +
-          '<button type="button" class="lcc-toggle lcc-packbtn" data-act="qty" data-s="' + esc(it.slug) + '" data-d="' + (have ? "-1" : "1") + '"' + (cant ? " disabled" : "") + ' aria-label="' + (have ? "Remove " : "Buy ") + esc(it.title) + '">' + (have ? "Remove" : "Buy") + "</button></div>";
-      }).join("") + "</div></details>" : "";
+          '<button type="button" class="lcc-toggle lcc-packbtn" data-act="' + (swap ? "packswap" : "qty") + '" data-s="' + esc(it.slug) + '" data-d="' + (have ? "-1" : "1") + '"' + (cant ? " disabled" : "") + ' aria-label="' + (have ? "Remove " : swap ? "Swap to " : "Buy ") + esc(it.title) + '">' + (have ? "Remove" : swap ? "Swap" : "Buy") + "</button></div>";
+      }).join("") + "</div></div>" : "";
       var h = "", coins = coinSplit();
       if (owned.length || coins.length) {
         var gk = gearKg(), cap = carryCap(), over = gk.kg > cap;
@@ -2106,9 +2180,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         if (/Finesse/.test(pr)) an = A.Strength >= A.Precision ? "Strength" : "Precision";
         else an = (/Ranged|Ammunition/.test(pr) || /Bow|Crossbow|Sling/i.test(it.category)) ? "Precision" : "Strength";
         var m = C.ranks.Martial || 0;
-        var vers = /Versatile \(([^)]+)\)/.exec(pr || "");
-        var dmg = it.damage ? it.damage.replace(/ Damage$/, "") : "", dshort = (/^\S+/.exec(dmg) || [""])[0];
-        add(it.title, "Attack with " + it.title, sgn(A[an] + m), ABBR[an] + " " + cv(A[an]) + " + Martial Rank " + m, dmg ? dmg.toLowerCase() + (vers ? " (" + vers[1] + "\u00a0two-handed)" : "") : "", "Attack");
+        var w = weaponInfo(it);
+        add(it.title, "Attack with " + it.title, sgn(A[an] + m), ABBR[an] + " " + cv(A[an]) + " + Martial Rank " + m, w.dice ? w.dice + (w.types.length ? " " + w.types.join(" or ") + " Damage" : "") : "", "Attack");
+        st.list[st.list.length - 1].weapon = w;
       });
       [arm, sh].forEach(function (it) {
         if (!it) return;
@@ -2188,7 +2262,9 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var res = st.list.filter(function (x) { return x.res; });
       if (res.length) h += '<div class="lcc-minibox lcc-resbox"><span class="lcc-boxh">' + a("Resource", "Resources") + '</span><div class="lcc-resgrid">' + res.map(function (x) { var lk = D.byTitle[x.title.toLowerCase()] ? x.title : D.byTitle[(x.label || "").toLowerCase()] ? x.label : x.title; return '<span class="lcc-armv"><span class="lcc-stitle">' + a(lk, shortLabel(x)) + "</span><b>" + esc(x.value) + "</b><small>" + calcHtml(x.calc) + "</small></span>"; }).join("") + "</div></div>";
       var rest = st.list.filter(function (x) { return !x.res && !/(Save DC|Attack Modifier)$/.test(x.title) && !(/ Rank$/.test(x.label || "") && C.ranks[x.title] != null) && ["Armour Class", "Protective", "Evasion Class", "Hit Point Maximum", "Hit Die", "Walking Speed", "Carrying Capacity"].indexOf(x.title) < 0; });
-      if (rest.length) h += '<div class="lcc-minibox lcc-weapons"><span class="lcc-boxh">Weapon Attacks</span>' + rest.map(function (x) { return '<div class="lcc-wrow"><span class="lcc-wname">' + (D.byTitle[x.title.toLowerCase()] ? a(x.title, x.title) : esc(x.title)) + '</span><span class="lcc-wv"><span class="lcc-spect">Attack</span><b>' + esc(x.value) + '</b><small>' + calcHtml(x.calc) + '</small></span><span class="lcc-wv"><span class="lcc-spect">Damage</span><span class="lcc-wdmg">' + esc(String(x.after || "\u2014").replace(/-/g, "\u2011")) + "</span></span></div>"; }).join("") + "</div>";
+      if (rest.length) h += '<div class="lcc-minibox lcc-weapons"><span class="lcc-boxh">Weapon Attacks</span>' + rest.map(function (x) {
+        var w = x.weapon, pr = w && w.props.length ? '<small class="lcc-wprops"><span class="lcc-spect">Properties</span>' + wPropsHtml(w) + "</small>" : "";
+        return '<div class="lcc-wrow"><span class="lcc-wname">' + (D.byTitle[x.title.toLowerCase()] ? a(x.title, x.title) : esc(x.title)) + pr + '</span><span class="lcc-wv"><span class="lcc-spect">Attack</span><b>' + esc(x.value) + '</b><small>' + calcHtml(x.calc) + '</small></span><span class="lcc-wv"><span class="lcc-spect">Damage</span><span class="lcc-wdmg">' + (w ? wDamageHtml(w) : esc(String(x.after || "\u2014"))) + "</span>" + (w && w.dice ? "<small>" + esc(w.dcalc || "no attribute bonus") + "</small>" : "") + '</span><span class="lcc-wv"><span class="lcc-spect">Action</span><span class="lcc-wdmg">' + (w && w.act ? (D.byTitle[w.act.toLowerCase()] ? a(w.act, w.act) : esc(w.act)) : "\u2014") + "</span></span></div>"; }).join("") + "</div>";
       h += specialLines(st);
       if (st.warn.length) h += st.warn.map(function (w) { return '<div class="lcc-msg lcc-warn">' + esc(w) + "</div>"; }).join("");
       body("stats", h);
@@ -2725,7 +2801,11 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       srow(link("Walking Speed"), stOf("Walking Speed"));
       if (stOf("Carrying Capacity")) srow(link("Carrying Capacity"), stOf("Carrying Capacity"));
       st.list.filter(function (x) { return x.res; }).forEach(function (x) { var lb = shortLabel(x); srow(x.title === lb ? link(x.title) : OB + x.title + "\\|" + lb + CB, x); });
-      st.list.filter(function (x) { return /^Attack with /.test(x.label); }).forEach(function (x) { out.push("| " + link(x.title) + " attack | " + cell(x.calc) + " | " + cell(x.value + (x.after ? " \u00b7 " + x.after : "")) + " |"); });
+      var wRows = st.list.filter(function (x) { return /^Attack with /.test(x.label); });
+      if (wRows.length) {
+        out.push("", "| Weapon | Attack | Damage | Action | Properties |", "| --- | :-: | --- | :-: | --- |");
+        wRows.forEach(function (x) { var w = x.weapon || { dice: "", types: [], props: [], act: "" }; out.push("| " + link(x.title) + " | " + x.value + " | " + (w.dice ? wDamageMd(w, true) : "\u2014") + " | " + (w.act ? (D.byTitle[w.act.toLowerCase()] ? OB + w.act + CB : w.act) : "\u2014") + " | " + (w.props.length ? wPropsMd(w) : "\u2014") + " |"); });
+      }
       st.warn.forEach(function (w) { out.push("", "> [!warning] " + w); });
       out.push("", "### Talents", "", "| Talent | Qty | Total LP |", "| --- | :-: | :-: |");
       if (S.extra) out.push("| " + link(S.extra) + " (additional ancestry) | 1 | " + RULES.extraAncestryLp + " |");
@@ -2814,7 +2894,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     };
     var STORY_BIG = ["story", "Story", "Describe how your character was raised, who raised them, and what their life was like. Include the key moments that shaped them. What led them to become an adventurer?"];
     var STORY_THEMES = ["themes", "Themes", "What themes do you want to explore through {name}?", 3];
-    function nameHint(t) { var nm = S.name.trim(); return t.replace(/\{Name\}/g, nm || "your character").replace(/\{name\}/g, nm || "your character").replace(/^your character/, "Your character"); }
+    function nameHint(t) { var nm = S.name.trim(); if (nm) t = t.replace(/\byour character\b/g, nm).replace(/\bYour character\b/g, nm); return t.replace(/\{Name\}/g, nm || "your character").replace(/\{name\}/g, nm || "your character").replace(/^your character/, "Your character"); }
     function storyObj() {
       var s = S.story = S.story && typeof S.story === "object" ? S.story : {};
       ["pitch", "look", "personality", "story", "themes"].forEach(function (k) { if (typeof s[k] !== "string") s[k] = ""; });
@@ -2834,8 +2914,8 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       n = n || {};
       var ex = ["", "", "", ""];
       var f = function (k, label, ph) { return '<label class="lcc-npcf"><span class="lcc-npcl">' + label + '</span><input type="text" data-npc="' + i + '" data-f="' + k + '" value="' + esc(n[k] || "") + '" placeholder="' + esc(ph || "") + '"></label>'; };
-      var pic = n.pic ? '<div class="lcc-npcpic has"><img src="' + n.pic + '" alt="Picture of ' + esc(n.name || "NPC") + '"><span class="lcc-npcpicbtns"><label class="lcc-filebtn lcc-smallbtn">Replace picture<input type="file" accept="image/*" data-npcpic="' + i + '"></label><button type="button" class="lcc-remove lcc-smallbtn" data-act="npcpicdel" data-i="' + i + '" aria-label="Remove picture of ' + esc(n.name || "this person") + '">Remove picture</button></span></div>' : '<label class="lcc-npcpic"><input type="file" accept="image/*" data-npcpic="' + i + '"><span>Add picture</span><small>optional</small></label>';
-      return '<div class="lcc-npcc' + (npcBlank(n) && i < 4 ? " blank" : "") + '"><div class="lcc-npchd"><span class="lcc-npcno">Person ' + (i + 1) + '</span><button type="button" class="lcc-remove lcc-npcdel" data-act="npcdel" data-i="' + i + '" aria-label="Remove person ' + (i + 1) + '">Remove person</button></div><div class="lcc-npcbody">' + pic + '<div class="lcc-npcfields">' + f("name", "Name", ex[0]) + f("rel", "Relation", ex[1]) + f("where", "Where are they now?", ex[2]) +
+      var pic = n.pic ? '<div class="lcc-npcpic has"><label class="lcc-npcimg" title="Click to replace the picture"><img src="' + n.pic + '" alt="Picture of ' + esc(n.name || "NPC") + ' (click to replace)"><input type="file" accept="image/*" data-npcpic="' + i + '" aria-label="Replace picture of ' + esc(n.name || "this NPC") + '"></label><button type="button" class="lcc-npcx" data-act="npcpicdel" data-i="' + i + '" aria-label="Remove picture of ' + esc(n.name || "this NPC") + '" title="Remove picture">\u00d7</button></div>' : '<label class="lcc-npcpic"><input type="file" accept="image/*" data-npcpic="' + i + '"><span>Add picture</span><small>optional</small></label>';
+      return '<div class="lcc-npcc' + (npcBlank(n) && i < 4 ? " blank" : "") + '"><div class="lcc-npcbody">' + pic + '<div class="lcc-npcfields"><div class="lcc-npcrow1">' + f("name", "Name", ex[0]) + '<button type="button" class="lcc-remove lcc-npcdel" data-act="npcdel" data-i="' + i + '" aria-label="Remove NPC ' + (i + 1) + (n.name ? " (" + esc(n.name) + ")" : "") + '">Remove NPC</button></div>' + f("rel", "Relation", ex[1]) + f("where", "Where are they now?", ex[2]) +
         '<label class="lcc-npcf lcc-npcdesc"><span class="lcc-npcl">Description</span><textarea rows="3" data-npc="' + i + '" data-f="desc">' + esc(n.desc || "") + "<\/textarea></label></div></div></div>";
     }
     function renderStory(force) {
@@ -2844,7 +2924,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var h = '<div id="lcc-storywrap" data-sig="' + sig + '"><h4>Portrait</h4>' + portraitBox();
       STORY_TXT.forEach(function (d) { h += storyArea(d[0], d[1], d[2], d[3], s[d[0] ]); });
       h += '<div class="lcc-stsec"><h4>Trivia</h4><div class="lcc-trivia">' + TRIVIA.map(function (q, i) { return '<label class="lcc-trow"><span>' + esc(q) + '</span><input type="text" data-trivia="' + i + '" value="' + esc(s.trivia[i] || "") + '"></label>'; }).join("") + "</div></div>";
-      h += '<div class="lcc-stsec"><h4>People in Your Story</h4><p class="lcc-hint">List the NPCs who matter to your character. In addition to family members, include someone outside the family who is on good terms with your character and someone who opposes them.</p><div class="lcc-npcs2" id="lcc-npcs" data-n="' + rows.length + '">' + rows.map(npcCard).join("") + '</div><button type="button" class="lcc-toggle lcc-npcadd" data-act="npcadd">Add a person</button></div>';
+      h += '<div class="lcc-stsec"><h4>NPCs in Your Story</h4><p class="lcc-hint" data-namehint="List the NPCs who matter to your character. In addition to family members, include someone outside the family who is on good terms with your character and someone who opposes them.">' + esc(nameHint("List the NPCs who matter to your character. In addition to family members, include someone outside the family who is on good terms with your character and someone who opposes them.")) + '</p><div class="lcc-npcs2" id="lcc-npcs" data-n="' + rows.length + '">' + rows.map(npcCard).join("") + '</div><button type="button" class="lcc-toggle lcc-npcadd" data-act="npcadd">Add an NPC</button></div>';
       h += storyArea(STORY_BIG[0], STORY_BIG[1], STORY_BIG[2], 10, s.story);
       h += storyArea(STORY_THEMES[0], STORY_THEMES[1], STORY_THEMES[2], STORY_THEMES[3], s.themes);
       h += storyList("goals") + storyList("knives") + storyList("secrets");
@@ -3024,7 +3104,8 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
         var kind = b.getAttribute("data-kind"), key = b.getAttribute("data-k"), d = +b.getAttribute("data-d");
         S[kind][key] = Math.max(0, (S[kind][key] || 0) + d); if (!S[kind][key]) delete S[kind][key]; commit();
       }
-      else if (act === "qty") { var s = b.getAttribute("data-s"); S.gear[s] = Math.max(0, (S.gear[s] || 0) + (+b.getAttribute("data-d"))); if (!S.gear[s]) delete S.gear[s]; commit(); }
+      else if (act === "packswap") { var ps2 = b.getAttribute("data-s"); D.items.forEach(function (it) { if (it.cat === "Packs" && it.slug !== ps2) delete S.gear[it.slug]; }); S.gear[ps2] = 1; commit(); }
+      else if (act === "qty") { var s = b.getAttribute("data-s"); S.gear[s] = Math.max(0, (S.gear[s] || 0) + (+b.getAttribute("data-d"))); if (D.itemBySlug[s] && D.itemBySlug[s].cat === "Packs") S.gear[s] = Math.min(1, S.gear[s]); if (!S.gear[s]) delete S.gear[s]; commit(); }
       else if (act === "chip") {
         var ck = b.getAttribute("data-key"), cs = b.getAttribute("data-s");
         var arr = b.getAttribute("data-kind") === "prep" ? (S.prepared[ck] = S.prepared[ck] || []) : ((S.picks[ck] = S.picks[ck] || { alt: 0, items: [] }).items);
