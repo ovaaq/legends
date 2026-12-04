@@ -18,4 +18,4 @@ _You don’t just cut them. You teach their blood how to escape._
 
 ---
 
-#talent #innate #vampire #offensive #control
+#talent #innate #vampire #offensive #control #utility

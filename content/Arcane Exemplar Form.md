@@ -11,5 +11,5 @@ Benefit.
 
 ---
 
-#talent #crafting
+#talent #crafting #defensive
 [[Talent]]

@@ -11,5 +11,5 @@ x
 
 ---
 
-#talent #pact #angelic #spellcasting #support
+#talent #pact #angelic #spellcasting
 [[Talent]] [[Pact Talent]]

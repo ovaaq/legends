@@ -23,5 +23,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #beast #spellcasting #mobility #utility
+#talent #spiritual #beast #spellcasting
 [[Talent]] [[Spiritual Talent]]

@@ -18,5 +18,5 @@ This [[Talent]] can be taken once, and you can't form a pact with any other enti
 
 ---
 
-#talent #pact #angelic #utility
+#talent #pact #angelic
 [[Talent]] [[Pact Talent]][[Root Talent]]

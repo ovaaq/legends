@@ -11,7 +11,7 @@ Benefit.
 
 ---
 
-#talent #divine #light #offensive
+#talent #divine #light #offensive #control
 [[Talent]]
 
 **Requirement**: [[Follower of Light]]

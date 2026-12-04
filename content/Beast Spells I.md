@@ -33,5 +33,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #beast #spellcasting #utility #offensive
+#talent #spiritual #beast #spellcasting
 [[Talent]] [[Spiritual Talent]]

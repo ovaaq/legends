@@ -13,5 +13,5 @@ Benefit.
 
 ---
 
-#talent #divine #control
+#talent #divine #magical #control
 [[Talent]]

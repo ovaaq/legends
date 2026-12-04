@@ -64,5 +64,5 @@ Based on your chosen archangel aspect, the following spells are added to your [[
 
 ---
 
-#talent #pact #angelic #spellcasting #offensive
+#talent #pact #angelic #spellcasting
 [[Talent]] [[Pact Talent]]

@@ -11,5 +11,5 @@ _You have learned that your own vitality can be sacrificed for greater power._
 
 ---
 
-#talent #utility
+#talent #spellcasting #utility
 [[Talent]]

@@ -34,5 +34,5 @@ These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical 
 
 ---
 
-#talent #general #utility
+#talent #general
 [[Talent]]
