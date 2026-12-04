@@ -5,6 +5,8 @@ _Flavour text_.
 
 Choose either two [[Cantrip|Cantrips]] or one [[Spell]] from the [[Innate Spell List]] and add them to your [[Learned Spell List]].
 
+You can take this [[Talent]] multiple times.
+
 **Tree**:: [[Innate Talent Tree]]
 **Group**:: [[Innate Talent]]
 **Following**::

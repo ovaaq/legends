@@ -5,6 +5,8 @@ _Flavour text_.
 
 You can prepare one additional [[Prepared Spiritual Spells]].
 
+You can take this [[Talent]] multiple times.
+
 **Tree**:: [[Spiritual Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**::

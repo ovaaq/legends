@@ -5,6 +5,8 @@ _Flavour text_.
 
 Select two unlocked [[Martial Technique|Martial Techniques]] and add them to your [[Learned Martial Techniques]].
 
+You can take this [[Talent]] multiple times.
+
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Compound Technique]]

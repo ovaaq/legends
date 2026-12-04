@@ -5,6 +5,8 @@ _Flavour text_.
 
 You can prepare two additional [[Prepared Arcane Spells]].
 
+You can take this [[Talent]] multiple times.
+
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]
 **Following**::
