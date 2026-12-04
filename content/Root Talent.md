@@ -69,6 +69,7 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 ### General
 
-|Root Talent1|Tree|Cost|Unlocks|
+|Root Talent2|Tree|Cost|Unlocks|
 |---|---|---|---|
+|[[00 - Inbox/Features new more\|Features new more]]|||—|
 |[[00 - Inbox/Untitled 3\|Untitled 3]]|||—|

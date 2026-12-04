@@ -14,5 +14,5 @@ _\*When someone makes a [[Melee Attack]] towards you._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #defensive
 [[Martial Technique]]
