@@ -19,8 +19,8 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Divination Spells I.md\|Divination Spells I]] |

@@ -12,8 +12,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 

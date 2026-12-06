@@ -17,8 +17,8 @@ While the target is [[Charmed]], you have [[Advantage]] on [[Animal Handling]] [
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                         |
-| ----------------------------------------------------------------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
 | [[Angelic Spells I.md\|Angelic Spells I]] |
 | [[Beast Spells I.md\|Beast Spells I]]     |
 | [[Harmony Spells I.md\|Harmony Spells I]] |

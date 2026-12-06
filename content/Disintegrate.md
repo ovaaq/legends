@@ -16,8 +16,8 @@ If the target is a [[Non-magical]] [[Object]] or a creation of magical force, it
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Spacetime Spells VI.md\|Spacetime Spells VI]] |
 
 ---

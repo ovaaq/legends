@@ -12,8 +12,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]       |
 | [[Life Spells I.md\|Life Spells I]]             |

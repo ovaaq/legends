@@ -12,8 +12,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                       |
-| --------------------------------------------------------------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
 | [[Innate Spells I.md\|Innate Spells I]] |
 
 ---

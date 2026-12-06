@@ -6,14 +6,14 @@ _[[1st Level Spell]]_
 **Range**:: Touch
 **Duration**:: Instant
 
-**Effect::** You conjure necrotic energy toward a [Creature](Creature). Make a [[Touch Spell Attack]] against the target. On a hit, the target takes 4d6 [[Necrotic Damage]].
+**Effect::** You conjure necrotic energy toward a [Creature](Creature.md). Make a [[Touch Spell Attack]] against the target. On a hit, the target takes 4d6 [[Necrotic Damage]].
 
 **Upcasting::** For each additional mana spent, the damage increases by 1d6.
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Afterlife Spells I.md\|Afterlife Spells I]] |
 | [[Angelic Spells I.md\|Angelic Spells I]]     |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]   |

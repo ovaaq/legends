@@ -16,8 +16,8 @@ While [[Charmed]] by this spell, the target is [[Friendly]] toward you. When the
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Elven Spells I.md\|Elven Spells I]]           |

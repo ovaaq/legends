@@ -18,8 +18,8 @@ The [[Spell]] ends when the suggestion is completed or if you or your allies dam
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                           |
-| ------------------------------------------------------------------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
 | [[Harmony Spells II.md\|Harmony Spells II]] |
 
 ---

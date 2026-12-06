@@ -14,8 +14,8 @@ If you target an [[Object]] held or worn by a hostile [[Creature]], that [[Creat
 
 **Type**:: [[Projection Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Innate Spells I.md\|Innate Spells I]]         |

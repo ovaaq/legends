@@ -19,8 +19,8 @@ A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[War Spells III.md\|War Spells III]]             |
 

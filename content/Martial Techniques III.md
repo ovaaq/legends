@@ -5,8 +5,8 @@ _Flavour text_.
 
 The following [[3rd Level Martial technique|3rd Level Martial techniques]] are unlocked. Select two and add them to your [[Learned Martial Techniques]].
 
-| 3rd Level Martial Techniques                                                | Execution | Stamina | Range | Weapon |
-| --------------------------------------------------------------------------- | --------- | ------- | ----- | ------ |
+| 3rd Level Martial Techniques                                     | Execution | Stamina | Range | Weapon |
+| ---------------------------------------------------------------- | --------- | ------- | ----- | ------ |
 | [[Adrenaline Rush.md\|Adrenaline Rush]]       | -        | -      | -    | -     |
 | [[Daring Rescue.md\|Daring Rescue]]           | -        | -      | -    | -     |
 | [[Destructive Strike.md\|Destructive Strike]] | -        | -      | -    | -     |

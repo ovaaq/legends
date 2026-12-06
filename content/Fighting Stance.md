@@ -7,8 +7,8 @@ _Flavour text_.
 
 Learn two [[Fighting Stance|Fighting Stances]] from the list below. You can always use any stances you have already learned.
 
-| Fighting Stances                                                            |
-| --------------------------------------------------------------------------- |
+| Fighting Stances                                                 |
+| ---------------------------------------------------------------- |
 | [[Aggressive Stance.md\|Aggressive Stance]]   |
 | [[Balanced Stance.md\|Balanced Stance]]       |
 | [[Defensive Stance.md\|Defensive Stance]]     |

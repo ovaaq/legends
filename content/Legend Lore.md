@@ -14,8 +14,8 @@ _\*A 4-[[Karat]] [[Moonstone]], consumed by the [[Spell]]._
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Afterlife Spells V.md\|Afterlife Spells V]] |
 | [[Knowledge Spells V.md\|Knowledge Spells V]] |
 

@@ -16,8 +16,8 @@ In addition, unsecured objects that are completely within the area of effect are
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Elemental Spells I.md\|Elemental Spells I]]   |

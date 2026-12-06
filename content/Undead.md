@@ -4,8 +4,8 @@ _[[Creature]]_
 
 [[Resistance]]: [[Necrotic Damage]]
 
-| Creature                                                        | Threat | HP | Armour | Evasion | Speed               |
-| --------------------------------------------------------------- | ------ | -- | ------ | ------- | ------------------- |
+| Creature                                             | Threat | HP | Armour | Evasion | Speed               |
+| ---------------------------------------------------- | ------ | -- | ------ | ------- | ------------------- |
 | [[Skeleton.md\|Skeleton]]         | 1      | 15 | 10     | 12      | 6 metres            |
 | [[Will-o’-Wisp.md\|Will-o’-Wisp]] | 1      | 8  | 8      | 16      | 10 [[Flying Speed]] |
 | [[Zombie.md\|Zombie]]             | 1      | 27 | 8      | 8       | 4 metres            |

@@ -15,8 +15,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                   |
-| ----------------------------------------------------------------- |
+| Related Talents                                        |
+| ------------------------------------------------------ |
 | [[War Spells II.md\|War Spells II]] |
 
 ---

@@ -5,8 +5,8 @@ _Lore dump._
 
 Learn two [[Advanced Fighting Stance|Advanced Fighting Stances]] from the list below.
 
-| Fighting Stances                                                        |
-| ----------------------------------------------------------------------- |
+| Fighting Stances                                             |
+| ------------------------------------------------------------ |
 | [[Aiming Stance.md\|Aiming Stance]]       |
 | [[Brutal Stance.md\|Brutal Stance]]       |
 | [[Duelling Stance.md\|Duelling Stance]]   |

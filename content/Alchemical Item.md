@@ -7,35 +7,35 @@ Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison
 | Alchemical Item                                                               | Cost | Weight | Duration |
 | ----------------------------------------------------------------------------- | ---- | ------ | -------- |
 | [[98 - Meta/Templates/Alchemical Item Template.md\|Alchemical Item Template]] | -   | 0.1 kg | -       |
-| [[Alchemist's Fire.md\|Alchemist's Fire]]       | 1 gp | 0.1 kg | Instant  |
-| [[Alchemist's Frost.md\|Alchemist's Frost]]     | 1 gp | 0.1 kg | Instant  |
-| [[Alkahest.md\|Alkahest]]                       | 1 gp | 0.1 kg | Instant  |
-| [[Common Acid.md\|Common Acid]]                 | 1 gp | 0.1 kg | Instant  |
-| [[Dragonfire Vial.md\|Dragonfire Vial]]         | 1 gp | 0.1 kg | Instant  |
-| [[Freeze Powder.md\|Freeze Powder]]             | -   | 0.1 kg | -       |
-| [[Glue Vial.md\|Glue Vial]]                     | 1 gp | 0.1 kg | Instant  |
-| [[Leidenfrost.md\|Leidenfrost]]                 | 1 gp | 0.1 kg | Instant  |
-| [[Liquid Lightning.md\|Liquid Lightning]]       | 1 gp | 0.1 kg | Instant  |
-| [[Magical Ink.md\|Magical Ink]]                 | 1 gp | 0.1 kg | Instant  |
-| [[Oil Flask.md\|Oil Flask]]                     | 1 gp | 0.1 kg | Instant  |
-| [[Skyflare.md\|Skyflare]]                       | 1 gp | 0.1 kg | Instant  |
-| [[Smoke Powder.md\|Smoke Powder]]               | 1 gp | 0.1 kg | Instant  |
-| [[Solvent.md\|Solvent]]                         | 1 gp | 0.1 kg | Instant  |
-| [[Thunderboom Stick.md\|Thunderboom Stick]]     | 1 gp | 0.1 kg | Instant  |
+| [[Alchemist's Fire.md\|Alchemist's Fire]]                  | 1 gp | 0.1 kg | Instant  |
+| [[Alchemist's Frost.md\|Alchemist's Frost]]                | 1 gp | 0.1 kg | Instant  |
+| [[Alkahest.md\|Alkahest]]                                  | 1 gp | 0.1 kg | Instant  |
+| [[Common Acid.md\|Common Acid]]                            | 1 gp | 0.1 kg | Instant  |
+| [[Dragonfire Vial.md\|Dragonfire Vial]]                    | 1 gp | 0.1 kg | Instant  |
+| [[Freeze Powder.md\|Freeze Powder]]                        | -   | 0.1 kg | -       |
+| [[Glue Vial.md\|Glue Vial]]                                | 1 gp | 0.1 kg | Instant  |
+| [[Leidenfrost.md\|Leidenfrost]]                            | 1 gp | 0.1 kg | Instant  |
+| [[Liquid Lightning.md\|Liquid Lightning]]                  | 1 gp | 0.1 kg | Instant  |
+| [[Magical Ink.md\|Magical Ink]]                            | 1 gp | 0.1 kg | Instant  |
+| [[Oil Flask.md\|Oil Flask]]                                | 1 gp | 0.1 kg | Instant  |
+| [[Skyflare.md\|Skyflare]]                                  | 1 gp | 0.1 kg | Instant  |
+| [[Smoke Powder.md\|Smoke Powder]]                          | 1 gp | 0.1 kg | Instant  |
+| [[Solvent.md\|Solvent]]                                    | 1 gp | 0.1 kg | Instant  |
+| [[Thunderboom Stick.md\|Thunderboom Stick]]                | 1 gp | 0.1 kg | Instant  |
 
-| Poison & Antidote                                                       | Cost | Weight | Duration        |
-| ----------------------------------------------------------------------- | ---- | ------ | --------------- |
+| Poison & Antidote                                            | Cost | Weight | Duration        |
+| ------------------------------------------------------------ | ---- | ------ | --------------- |
 | [[Common Antidote.md\|Common Antidote]]   | 1 gp | 0.1 kg | Instant         |
 | [[Common Poison.md\|Common Poison]]       | 1 gp | 0.1 kg | Instant         |
 | [[Dreamdust.md\|Dreamdust]]               | 1 gp | 0.1 kg | 2 days, 4 hours |
 | [[Knockout Drops.md\|Knockout Drops]]     | 1 gp | 0.1 kg | 2 Hours         |
 | [[Oil of Confusion.md\|Oil of Confusion]] | 1 gp | 0.1 kg | Instant         |
-| [[98 - Meta/Templates/Poison Template.md\|Poison Template]]             | 1 gp | 0.1 kg | Instant         |
+| [[98 - Meta/Templates/Poison Template.md\|Poison Template]]  | 1 gp | 0.1 kg | Instant         |
 | [[Sightbane.md\|Sightbane]]               | 1 gp | 0.1 kg | Instant         |
 | [[Venomous Oil.md\|Venomous Oil]]         | 1 gp | 0.1 kg | 1 minute        |
 
-| Potion                                                                                        | Cost | Weight | Duration   |
-| --------------------------------------------------------------------------------------------- | ---- | ------ | ---------- |
+| Potion                                                                             | Cost | Weight | Duration   |
+| ---------------------------------------------------------------------------------- | ---- | ------ | ---------- |
 | [[Anti-Potion.md\|Anti-Potion]]                                 | -   | -     | 1 week     |
 | [[Beast Scent Potion.md\|Beast Scent Potion]]                   | -   | -     | 1 week     |
 | [[Darkvision Potion.md\|Darkvision Potion]]                     | -   | -     | 1 week     |
@@ -56,7 +56,7 @@ Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison
 | [[Luck Potion.md\|Luck Potion]]                                 | -   | -     | 1 week     |
 | [[Mana Potion.md\|Mana Potion]]                                 | -   | -     | 1 week     |
 | [[Panacea.md\|Panacea]]                                         | 1 gp | 0.1 kg | Instant    |
-| [[98 - Meta/Templates/Potion Template.md\|Potion Template]]                                   | 1 gp | 0.1 kg | Instant    |
+| [[98 - Meta/Templates/Potion Template.md\|Potion Template]]                        | 1 gp | 0.1 kg | Instant    |
 | [[Recovery Potion.md\|Recovery Potion]]                         | -   | 0.1 kg | Instant    |
 | [[Regeneration Potion.md\|Regeneration Potion]]                 | -   | -     | 1 week     |
 | [[Resistance Potion.md\|Resistance Potion]]                     | -   | -     | 1 week     |
@@ -81,21 +81,21 @@ Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison
 | Alchemical Items                                                              |
 | ----------------------------------------------------------------------------- |
 | [[98 - Meta/Templates/Alchemical Item Template.md\|Alchemical Item Template]] |
-| [[Alchemist's Fire.md\|Alchemist's Fire]]       |
-| [[Alchemist's Frost.md\|Alchemist's Frost]]     |
-| [[Alkahest.md\|Alkahest]]                       |
-| [[Common Acid.md\|Common Acid]]                 |
-| [[Dragonfire Vial.md\|Dragonfire Vial]]         |
-| [[Freeze Powder.md\|Freeze Powder]]             |
-| [[Glue Vial.md\|Glue Vial]]                     |
-| [[Leidenfrost.md\|Leidenfrost]]                 |
-| [[Liquid Lightning.md\|Liquid Lightning]]       |
-| [[Magical Ink.md\|Magical Ink]]                 |
-| [[Oil Flask.md\|Oil Flask]]                     |
-| [[Skyflare.md\|Skyflare]]                       |
-| [[Smoke Powder.md\|Smoke Powder]]               |
-| [[Solvent.md\|Solvent]]                         |
-| [[Thunderboom Stick.md\|Thunderboom Stick]]     |
+| [[Alchemist's Fire.md\|Alchemist's Fire]]                  |
+| [[Alchemist's Frost.md\|Alchemist's Frost]]                |
+| [[Alkahest.md\|Alkahest]]                                  |
+| [[Common Acid.md\|Common Acid]]                            |
+| [[Dragonfire Vial.md\|Dragonfire Vial]]                    |
+| [[Freeze Powder.md\|Freeze Powder]]                        |
+| [[Glue Vial.md\|Glue Vial]]                                |
+| [[Leidenfrost.md\|Leidenfrost]]                            |
+| [[Liquid Lightning.md\|Liquid Lightning]]                  |
+| [[Magical Ink.md\|Magical Ink]]                            |
+| [[Oil Flask.md\|Oil Flask]]                                |
+| [[Skyflare.md\|Skyflare]]                                  |
+| [[Smoke Powder.md\|Smoke Powder]]                          |
+| [[Solvent.md\|Solvent]]                                    |
+| [[Thunderboom Stick.md\|Thunderboom Stick]]                |
 
 **Use on others**
 [[Antidote Vial]]

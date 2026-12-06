@@ -15,8 +15,8 @@ The spell is blocked by 30 centimetres of stone, dirt, or wood; 2 centimetres of
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                                     |
-| ----------------------------------------------------------------------------------- |
+| Related Talents                                                          |
+| ------------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]]       |
 | [[Draconic Spells I.md\|Draconic Spells I]]           |
 | [[Knowledge Spells I.md\|Knowledge Spells I]]         |

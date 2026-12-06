@@ -2,12 +2,12 @@ _[[1st Level Ki Technique]]_
 
 **Execution**:: [[Double Action]]
 **Ki**:: 1
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-**Effect**:: You blast Ki at a [[Creature]] within range. Make a [[Ranged Attack]] against the target. On a hit, the target takes 3d8 [[Bludgeoning Damage]].
+**Effect**:: You regain [[Hit Point|Hit Points]] equal to 3d8.
 
 ---
 
-#ki_technique #1st
+#ki_technique #1st #defensive
 [[Martial Technique]]

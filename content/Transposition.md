@@ -12,8 +12,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 
 ---

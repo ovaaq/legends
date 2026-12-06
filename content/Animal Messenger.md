@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                       |
-| --------------------------------------------------------------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
 | [[Beast Spells II.md\|Beast Spells II]] |
 
 ---

@@ -14,8 +14,8 @@ If you score a [[Critical Hit]], the target’s [[Walking Speed]] is reduced by 
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                                     |
-| ----------------------------------------------------------------------------------- |
+| Related Talents                                                          |
+| ------------------------------------------------------------------------ |
 | [[Draconic Spells I.md\|Draconic Spells I]]           |
 | [[Elemental Spells I.md\|Elemental Spells I]]         |
 | [[Innate Spells I.md\|Innate Spells I]]               |

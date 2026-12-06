@@ -19,8 +19,8 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                           |
-| ------------------------------------------------------------------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
 | [[Harmony Spells II.md\|Harmony Spells II]] |
 
 ---

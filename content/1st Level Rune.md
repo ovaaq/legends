@@ -1,41 +1,52 @@
 [[Rune]]
 
-| 1st Level Rune                                                              | Item                                                                 |
-| --------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| 1st Level Rune                                                   | Item                                                                 |
+| ---------------------------------------------------------------- | -------------------------------------------------------------------- |
 | [[Rune of Ammunition.md\|Rune of Ammunition]] | [[Bow]] or [[Crossbow]]                                              |
-| [[Rune of Health.md\|Rune of Health]]         | [[Armour.md\|Armour]]                  |
-| [[Rune of Might.md\|Rune of Might]]           | [[Weapon.md\|Weapon]]                  |
-| [[Rune of Protection.md\|Rune of Protection]] | [[Armour.md\|Armour]]                  |
+| [[Rune of Health.md\|Rune of Health]]         | [[Armour.md\|Armour]]                             |
+| [[Rune of Magic.md\|Rune of Magic]]           | [[Weapon.md\|Weapon]]                             |
+| [[Rune of Might.md\|Rune of Might]]           | [[Weapon.md\|Weapon]]                             |
+| [[Rune of Protection.md\|Rune of Protection]] | [[Armour.md\|Armour]]                             |
 | [[Rune of Reactivity.md\|Rune of Reactivity]] | [[Weapon]] or [[Armour]]                                             |
-| [[Rune of Repulsion.md\|Rune of Repulsion]]   | [[Shield.md\|Shield]]                  |
+| [[Rune of Repulsion.md\|Rune of Repulsion]]   | [[Shield.md\|Shield]]                             |
 | [[Rune of Returning.md\|Rune of Returning]]   | [[Object]] less than 10kg                                            |
-| [[Rune of Strength.md\|Rune of Strength]]     | [[Armour.md\|Armour]]                  |
+| [[Rune of Strength.md\|Rune of Strength]]     | [[Armour.md\|Armour]]                             |
 | [[Rune of Swiftness.md\|Rune of Swiftness]]   | Shoes                                                                |
 | [[Rune of Vitality.md\|Rune of Vitality]]     | Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]] |
 
-Rune of Magic
+[[Rune of Magic]]
 [[Rune of Repulsion]]
 [[Rune of Returning]]
 [[Rune of Ammunition]]
 [[Rune of Health]]
-Rune of Storage
 [[Rune of Reactivity]]
+
+[[Rune of Storage]]
+[[Rune of Water Breathing]]
+[[Rune of Flight]]
+[[Rune of Fire]]
+[[Rune of Ice]]
+[[Rune of Thunder]]
+[[Rune of Courage]]
+[[Rune of Spellbreaking]]
+[[Rune of Lightning]]
+
 Rune of Message
-Rune of Water Breathing
+
 Rune of Defence
 Rune of Breaking
 Rune of Dragon Slaying
-Rune of Flight
+
 [[Rune of Swiftness]]
 Rune of Fiend Slaying
-Rune of Fire
+
 Rune of Fury
 Rune of Striking
 Rune of Speed
 Rune of Stone
-Rune of Courage
+
 Rune of Luck
-Rune of Spellbreaking
+
 Rune of Accuracy
 
 | Current                    | Better name          |

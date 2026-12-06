@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
 | [[Life Spells II.md\|Life Spells II]]           |
 | [[Spell Runes.md\|Spell Runes]]                 |

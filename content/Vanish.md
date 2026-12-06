@@ -16,8 +16,8 @@ At the start of your next [[Turn]], you return to an unoccupied space of your ch
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 

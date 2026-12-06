@@ -12,8 +12,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]       |
 

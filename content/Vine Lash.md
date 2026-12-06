@@ -13,8 +13,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                           |
-| ------------------------------------------------------------------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
 | [[Nature Spells I.md\|Nature Spells I]]     |
 | [[Symbiote Spells I.md\|Symbiote Spells I]] |
 

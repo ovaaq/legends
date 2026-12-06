@@ -12,8 +12,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents                                                                     |
-| ----------------------------------------------------------------------------------- |
+| Related Talents                                                          |
+| ------------------------------------------------------------------------ |
 | [[Innate Spells I.md\|Innate Spells I]]               |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |
 

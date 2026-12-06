@@ -12,8 +12,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
 | [[War Spells II.md\|War Spells II]]             |
 

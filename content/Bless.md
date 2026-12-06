@@ -12,8 +12,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Life Spells I.md\|Life Spells I]]             |
 | [[War Spells I.md\|War Spells I]]               |

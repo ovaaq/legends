@@ -16,8 +16,8 @@ The [[Spell]] ends if the steed takes damage or you dismiss it as an [[Action]].
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 | [[Beast Spells III.md\|Beast Spells III]]         |
 

@@ -14,8 +14,8 @@ An affected [[Creature]] is aware of the spell and can thus avoid answering ques
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells II.md\|Afterlife Spells II]] |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |

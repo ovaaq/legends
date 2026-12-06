@@ -21,8 +21,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                         |
-| ----------------------------------------------------------------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
 | [[Nature Spells II.md\|Nature Spells II]] |
 
 ---

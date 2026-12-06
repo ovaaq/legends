@@ -1,5 +1,5 @@
-| Special Skills                                                |
-| ------------------------------------------------------------- |
+| Special Skills                                     |
+| -------------------------------------------------- |
 | [[Alchemy.md\|Alchemy]]         |
 | [[Artifice.md\|Artifice]]       |
 | [[Channelling.md\|Channelling]] |

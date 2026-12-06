@@ -17,8 +17,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                       |
-| --------------------------------------------------------------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
 | [[Elven Spells I.md\|Elven Spells I]]   |
 | [[Nature Spells I.md\|Nature Spells I]] |
 

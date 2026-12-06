@@ -18,8 +18,8 @@ If you cast this [[Spell]] multiple times, you can have up to three of its effec
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                                     |
-| ----------------------------------------------------------------------------------- |
+| Related Talents                                                          |
+| ------------------------------------------------------------------------ |
 | [[Divine Spellcasting.md\|Divine Spellcasting]]       |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |
 

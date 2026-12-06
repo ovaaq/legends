@@ -12,8 +12,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                         |
-| ----------------------------------------------------------------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
 | [[Harmony Spells I.md\|Harmony Spells I]] |
 | [[Life Spells I.md\|Life Spells I]]       |
 

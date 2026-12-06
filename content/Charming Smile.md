@@ -14,8 +14,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                         |
-| ----------------------------------------------------------------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
 | [[Angelic Spells I.md\|Angelic Spells I]] |
 | [[Harmony Spells I.md\|Harmony Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]]   |

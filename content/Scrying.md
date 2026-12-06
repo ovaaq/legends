@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Spacetime Spells V.md\|Spacetime Spells V]] |
 
 ---

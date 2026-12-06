@@ -5,8 +5,8 @@ _Flavour text_.
 
 These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical Formula List]]. Additionally, choose one [[Alchemical Formula]] from this list and add it to your [[Alchemy Book]].
 
-| 2nd Level Alchemical Formulas                                                                     |
-| ------------------------------------------------------------------------------------------------- |
+| 2nd Level Alchemical Formulas                                                          |
+| -------------------------------------------------------------------------------------- |
 | [[Amphibian Potion Formula.md\|Amphibian Potion Formula]]           |
 | [[Fire Breathing Potion Formula.md\|Fire Breathing Potion Formula]] |
 | [[Foaming Acid Vial Formula.md\|Foaming Acid Vial Formula]]         |

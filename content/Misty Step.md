@@ -12,8 +12,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Shadow Step.md\|Shadow Step]]               |
 | [[Spacetime Spells I.md\|Spacetime Spells I]] |
 

@@ -18,8 +18,8 @@ Casting [[Summon Familiar]] again does not create another familiar. Instead, it 
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |

@@ -12,8 +12,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells II.md\|Afterlife Spells II]] |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 

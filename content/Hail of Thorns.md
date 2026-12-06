@@ -17,8 +17,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                       |
-| --------------------------------------------------------------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
 | [[Elven Spells I.md\|Elven Spells I]]   |
 | [[Nature Spells I.md\|Nature Spells I]] |
 

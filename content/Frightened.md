@@ -6,7 +6,7 @@ When you become Frightened, you enter one of three states: **Fight, Flight, or F
 
 **Freeze:** You are [Winded](Winded.md) and cannot willingly move closer to the source of your fear. You can still take Actions normally.
 
-**Duration:** Frightened lasts for the duration specified by the effect that caused it. At the end of each of your turns, you can make a [Charisma Saving Throw](Charisma%20Saving%20Throw) to end the condition, unless the effect specifies otherwise.
+**Duration:** Frightened lasts for the duration specified by the effect that caused it. At the end of each of your turns, you can make a [Charisma Saving Throw](Charisma%20Saving%20Throw.md) to end the condition, unless the effect specifies otherwise.
 
 ---
 

@@ -1,7 +1,7 @@
 Talent Groups are broad categories used to organize [[Talent Tree|Talent Trees]]. They help players quickly find [[Talent Tree|Talent Trees]] that align with their character's abilities, playstyle, or theme.
 
-| Talent Group                                                                  | Description                                             |
-| ----------------------------------------------------------------------------- | ------------------------------------------------------- |
+| Talent Group                                                       | Description                                             |
+| ------------------------------------------------------------------ | ------------------------------------------------------- |
 | [[Ancestry Talent.md\|Ancestry Talent]]         | Traits inherited from heritage.                         |
 | [[Arcane Talent.md\|Arcane Talent]]             | Study and manipulation of arcane magic.                 |
 | [[Crafting Talent.md\|Crafting Talent]]         | Creation and modification of items.                     |

@@ -20,8 +20,8 @@ On [[Failure]] the target becomes [[Cursed]]. Choose one [[Minor Curse]].
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 
 ---

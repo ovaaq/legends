@@ -14,8 +14,8 @@ On [[Critical Hit]] target also becomes [[Feeble]] until the start of your next 
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Nature Spells III.md\|Nature Spells III]]       |

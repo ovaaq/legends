@@ -12,8 +12,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 
 ---

@@ -16,8 +16,8 @@ This [[Spell]] doesn't return the [[Corpse|Corpse's]] [[Soul]]. It can't learn n
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 | [[Knowledge Spells III.md\|Knowledge Spells III]] |
 

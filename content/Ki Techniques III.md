@@ -3,10 +3,10 @@
 
 _Flavour text_.
 
-The following [[3rd Level Ki technique|3rd Level Ki techniques]] are unlocked. Select two and add them to your [[Learned Ki Techniques]].
+The following [[3rd Level Ki Technique|3rd Level Ki techniques]] are unlocked. Select two and add them to your [[Learned Ki Techniques]].
 
-| 3rd Level Ki Techniques                                             | Execution        | Ki | Range     |
-| ------------------------------------------------------------------- | ---------------- | -- | --------- |
+| 3rd Level Ki Techniques                                  | Execution        | Ki | Range     |
+| -------------------------------------------------------- | ---------------- | -- | --------- |
 | [[Ultra Instinct.md\|Ultra Instinct]] | [[Free Action]]\* | 3  | 20 metres |
 
 **Tree**:: [[Ki Talent Tree]]

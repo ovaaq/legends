@@ -1,15 +1,15 @@
 Purchasable equipment is divided into categories, shown in the table below.
 
-| Equipment Group                                         | Description                                                                                |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Equipment Group                              | Description                                                                                |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | [[Armour.md\|Armour]]     | Protective gear that reduces damage and increases survivability in combat.                 |
 | [[Clothing.md\|Clothing]] | Everyday attire and specialized garments used for travel, social interaction, performance. |
 | [[Weapon.md\|Weapon]]     | Melee and ranged arms used for combat or hunting.                                          |
 
 There is also premade [[Pack|Packs]] that contain collection of items.
 
-| Pack                                                                                  | Description |
-| ------------------------------------------------------------------------------------- | ----------- |
+| Pack                                                                       | Description |
+| -------------------------------------------------------------------------- | ----------- |
 | [[Explorer’s Pack.md\|Explorer’s Pack]]                 | common gear |
 | [[Explorer's Premium Pack.md\|Explorer's Premium Pack]] | common gear |
 | [[Scholar’s Pack.md\|Scholar’s Pack]]                   | common gear |

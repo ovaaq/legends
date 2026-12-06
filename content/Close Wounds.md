@@ -7,14 +7,14 @@ _[[Cantrip]]_
 **Range**:: 10 metres
 **Duration**:: Instant
 
-**Effect**:: You select one [Creature](Creature) within range and remove the [Bleeding](Bleeding) or [Dying](Dying) condition from it.
+**Effect**:: You select one [Creature](Creature.md) within range and remove the [Bleeding](Bleeding.md) or [Dying](Dying.md) condition from it.
 
 **Upcasting**:: For one additional mana spent you can remove both conditions.
 
 **Type**:: [[Restoration Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Life Spells I.md\|Life Spells I]]             |
 

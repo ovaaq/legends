@@ -15,8 +15,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Restoration Magic]]
 
-| Related Talents                                                     |
-| ------------------------------------------------------------------- |
+| Related Talents                                          |
+| -------------------------------------------------------- |
 | [[Life Spells II.md\|Life Spells II]] |
 
 ---

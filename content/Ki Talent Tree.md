@@ -1,4 +1,4 @@
-- [[Unlocked Ki]]
+- [[Ki Unlocked]]
   - [[Increased Ki]]
   - [[Learn Ki Techniques]]
   - [[Rapid Punches]]

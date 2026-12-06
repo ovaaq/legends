@@ -14,8 +14,8 @@ _\*When a [[Creature]] you can see within range takes [[Elemental Damage]]._
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |

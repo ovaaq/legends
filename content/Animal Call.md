@@ -12,8 +12,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                       |
-| --------------------------------------------------------------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
 | [[Beast Spells I.md\|Beast Spells I]]   |
 | [[Innate Spells I.md\|Innate Spells I]] |
 

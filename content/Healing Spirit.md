@@ -14,8 +14,8 @@ Once per [[Turn]], you can use an [[Action]] to move the [[Spirit]] up to 10 met
 
 **Type**:: [[Restoration Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells II.md\|Afterlife Spells II]] |
 | [[Beast Spells II.md\|Beast Spells II]]         |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |

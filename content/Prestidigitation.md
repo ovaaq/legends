@@ -21,8 +21,8 @@ If you cast this spell multiple times, you can have up to three of its non-Insta
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Life Spells I.md\|Life Spells I]]             |
 

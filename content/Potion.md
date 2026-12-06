@@ -1,7 +1,7 @@
 [[Equipment]], [[Alchemical Item]]
 
-| Potions                                                                                       |
-| --------------------------------------------------------------------------------------------- |
+| Potions                                                                            |
+| ---------------------------------------------------------------------------------- |
 | [[Anti-Potion.md\|Anti-Potion]]                                 |
 | [[Beast Scent Potion.md\|Beast Scent Potion]]                   |
 | [[Darkvision Potion.md\|Darkvision Potion]]                     |
@@ -22,7 +22,7 @@
 | [[Luck Potion.md\|Luck Potion]]                                 |
 | [[Mana Potion.md\|Mana Potion]]                                 |
 | [[Panacea.md\|Panacea]]                                         |
-| [[98 - Meta/Templates/Potion Template.md\|Potion Template]]                                   |
+| [[98 - Meta/Templates/Potion Template.md\|Potion Template]]                        |
 | [[Recovery Potion.md\|Recovery Potion]]                         |
 | [[Regeneration Potion.md\|Regeneration Potion]]                 |
 | [[Resistance Potion.md\|Resistance Potion]]                     |

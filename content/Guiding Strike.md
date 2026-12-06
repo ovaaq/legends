@@ -15,8 +15,8 @@ _\*[[Weapon]]._
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 

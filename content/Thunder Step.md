@@ -19,8 +19,8 @@ You can bring objects with you as long as their total weight does not exceed wha
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 | [[War Spells III.md\|War Spells III]]             |

@@ -5,8 +5,8 @@ _Flavour text_.
 
 These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical Formula List]]. Additionally, choose one [[Alchemical Formula]] from this list and add it to your [[Alchemy Book]].
 
-| 4th Level Alchemical Formulas                                                                       |
-| --------------------------------------------------------------------------------------------------- |
+| 4th Level Alchemical Formulas                                                            |
+| ---------------------------------------------------------------------------------------- |
 | [[Greater Growth Potion Formula.md\|Greater Growth Potion Formula]]   |
 | [[Greater Healing Potion Formula.md\|Greater Healing Potion Formula]] |
 | [[Greater Mana Potion Formula.md\|Greater Mana Potion Formula]]       |

@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                         |
-| ----------------------------------------------------------------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
 | [[Dwarven Spells I.md\|Dwarven Spells I]] |
 | [[Nature Spells I.md\|Nature Spells I]]   |
 | [[War Spells I.md\|War Spells I]]         |

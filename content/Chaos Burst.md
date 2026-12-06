@@ -29,8 +29,8 @@ Choose one of the d12s rolled. The number on that die determines the attack's [[
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                       |
-| --------------------------------------------------------------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
 | [[Innate Spells I.md\|Innate Spells I]] |
 
 ---

@@ -16,8 +16,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Afterlife Spells I.md\|Afterlife Spells I]] |
 
 ---

@@ -14,8 +14,8 @@ _\*You see or hear a [[Creature]] within range casting a [[Spell]]._
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Harmony Spells III.md\|Harmony Spells III]] |
 
 ---

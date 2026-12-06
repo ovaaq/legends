@@ -16,8 +16,8 @@ If the target drops to 0 hit points before this spell ends, you can use a bonus 
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                 |
-| --------------------------------------------------------------- |
+| Related Talents                                      |
+| ---------------------------------------------------- |
 | [[War Spells I.md\|War Spells I]] |
 
 ---

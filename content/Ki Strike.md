@@ -1,13 +1,15 @@
 _[[1st Level Ki Technique]]_
 
-**Execution**:: [[Double Action]]
+**Execution**:: [[Free Action]]\*
 **Ki**:: 1
 **Range**:: 20 metres
 **Duration**:: Instant
 
-**Effect**:: You blast Ki at a [[Creature]] within range. Make a [[Ranged Attack]] against the target. On a hit, the target takes 3d8 [[Bludgeoning Damage]].
+_\*When your [[Unarmed Strike]] hits a [[Creature]]._
+
+**Effect**:: Your [[Unarmed Strike]] deals additional 2d8 damage.
 
 ---
 
-#ki_technique #1st
+#ki_technique #1st #offensive
 [[Martial Technique]]

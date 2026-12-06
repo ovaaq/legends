@@ -12,8 +12,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Restoration Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Life Spells I.md\|Life Spells I]]             |

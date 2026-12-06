@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-The following [[2nd Level Ki technique|2nd Level Ki techniques]] are unlocked. Select two and add them to your [[Learned Ki Techniques]].
+The following [[2nd Level Ki Technique|2nd Level Ki techniques]] are unlocked. Select two and add them to your [[Learned Ki Techniques]].
 
 | 2nd Level Ki Techniques | Execution | Ki | Range |
 | ----------------------- | --------- | -- | ----- |

@@ -19,8 +19,8 @@ Choose any visible [[Creature|Creatures]] to be unaffected by the [[Spell]]. Oth
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Nature Spells III.md\|Nature Spells III]]       |

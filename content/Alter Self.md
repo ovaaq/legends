@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                           |
-| ------------------------------------------------------------------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
 | [[Draconic Spells I.md\|Draconic Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]] |
 

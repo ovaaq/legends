@@ -12,8 +12,8 @@ _\*A 2-[[Karat]] [[Onyx]], consumed by the [[Spell]]._
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 | [[Harmony Spells III.md\|Harmony Spells III]]     |
 | [[Nature Spells III.md\|Nature Spells III]]       |

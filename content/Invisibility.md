@@ -12,8 +12,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Projection Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 | [[Symbiote Spells II.md\|Symbiote Spells II]]   |
 

@@ -1,7 +1,7 @@
 Still under work: [[Blinded]], [[Dying]], [[Frightened]]
 
-| Conditions                                                        |
-| ----------------------------------------------------------------- |
+| Conditions                                             |
+| ------------------------------------------------------ |
 | [[Asleep.md\|Asleep]]               |
 | [[Bleeding.md\|Bleeding]]           |
 | [[Blinded.md\|Blinded]]             |

@@ -14,8 +14,8 @@ The [[Spirit]] shares your [[Turn]], and you can mentally command it to act. If 
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 
 ---

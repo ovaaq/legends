@@ -14,8 +14,8 @@ _\*[[Melee Weapon]]_
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 

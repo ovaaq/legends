@@ -6,18 +6,18 @@ _Giant lore._
 
 Having a giant ancestry you unlock multiple [[Ancestry Talent|Ancestry Talents]] that shape how your character is. These [[Talent|Talent]] are:
 
-| Talent Name                                                             | Cost | Requirements                                                            | Following Talents                                                       |
-| ----------------------------------------------------------------------- | ---- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| Talent Name                                                  | Cost | Requirements                                                 | Following Talents                                            |
+| ------------------------------------------------------------ | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [[Giant Spells I.md\|Giant Spells I]]     | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | [[Giant Spells II.md\|Giant Spells II]]   |
 | [[Giant Spells II.md\|Giant Spells II]]   | 2 LP | [[Giant Spells I.md\|Giant Spells I]]     | [[Giant Spells III.md\|Giant Spells III]] |
 | [[Giant Spells III.md\|Giant Spells III]] | 2 LP | [[Giant Spells II.md\|Giant Spells II]]   | [[Giant Spells IV.md\|Giant Spells IV]]   |
 | [[Giant Spells IV.md\|Giant Spells IV]]   | 2 LP | [[Giant Spells III.md\|Giant Spells III]] | [[Giant Spells V.md\|Giant Spells V]]     |
 | [[Giant Spells V.md\|Giant Spells V]]     | 2 LP | [[Giant Spells IV.md\|Giant Spells IV]]   | [[Giant Spells VI.md\|Giant Spells VI]]   |
-| [[Giant Spells VI.md\|Giant Spells VI]]   | 2 LP | [[Giant Spells V.md\|Giant Spells V]]     | -                                                                      |
-| [[Granite Skin.md\|Granite Skin]]         | 2 LP | [[Dwarven Ancestry]] or [[Giant Ancestry]]                              | -                                                                      |
-| [[Powerful Build.md\|Powerful Build]]     | 1 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                                      |
-| [[Stormcaller.md\|Stormcaller]]           | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                                      |
-| [[Warmblood.md\|Warmblood]]               | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                                      |
+| [[Giant Spells VI.md\|Giant Spells VI]]   | 2 LP | [[Giant Spells V.md\|Giant Spells V]]     | -                                                           |
+| [[Granite Skin.md\|Granite Skin]]         | 2 LP | [[Dwarven Ancestry]] or [[Giant Ancestry]]                   | -                                                           |
+| [[Powerful Build.md\|Powerful Build]]     | 1 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                           |
+| [[Stormcaller.md\|Stormcaller]]           | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                           |
+| [[Warmblood.md\|Warmblood]]               | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                           |
 
 ---
 

@@ -5,8 +5,8 @@ _Flavour text_.
 
 These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical Formula List]]. Additionally, choose one [[Alchemical Formula]] from this list and add it to your [[Alchemy Book]].
 
-| 3rd Level Alchemical Formulas                                                                                 |
-| ------------------------------------------------------------------------------------------------------------- |
+| 3rd Level Alchemical Formulas                                                                      |
+| -------------------------------------------------------------------------------------------------- |
 | [[Anti-Potion Formula.md\|Anti-Potion Formula]]                                 |
 | [[Dragonfire Vial Formula.md\|Dragonfire Vial Formula]]                         |
 | [[Flying Potion Formula.md\|Flying Potion Formula]]                             |

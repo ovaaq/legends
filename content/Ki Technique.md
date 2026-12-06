@@ -24,4 +24,4 @@
 
 [[ following beam]]
 
-[[ mini teleport]]
+[[Ki Step]]

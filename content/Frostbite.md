@@ -16,8 +16,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                           |
-| ------------------------------------------------------------------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
 | [[Draconic Spells I.md\|Draconic Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]]     |
 

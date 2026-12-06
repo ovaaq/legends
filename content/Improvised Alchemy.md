@@ -3,7 +3,7 @@
 
 _You have learned how to improvise use of reagents themselves._
 
-**Combat Alchemy.** Select one [Reagent](Reagent) you possess and one [Creature](Creature) within 4 metres. The target makes a [Constitution Saving Throw](Constitution%20Saving%20Throw). If you choose a curative reagent, no [Saving Throw](Saving%20Throw) is required.
+**Combat Alchemy.** Select one [Reagent](Reagent.md) you possess and one [Creature](Creature.md) within 4 metres. The target makes a [Constitution Saving Throw](Constitution%20Saving%20Throw.md). If you choose a curative reagent, no [Saving Throw](Saving%20Throw.md) is required.
 
 **Critical Success:** No effect.
 **Success:** A target takes half damage.

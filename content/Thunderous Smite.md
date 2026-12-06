@@ -14,8 +14,8 @@ _\*When someone makes an [[Attack]] towards you._
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Elemental Spells I.md\|Elemental Spells I]]   |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 

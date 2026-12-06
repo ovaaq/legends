@@ -14,8 +14,8 @@ You have [[Advantage]] against [[Creature|Creatures]] wearing [[Metallic]] [[Arm
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 
 ---

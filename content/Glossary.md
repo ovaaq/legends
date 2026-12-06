@@ -1,5 +1,5 @@
-| Glossary                                                                                          |
-| ------------------------------------------------------------------------------------------------- |
+| Glossary                                                                               |
+| -------------------------------------------------------------------------------------- |
 | [[Acid Damage.md\|Acid Damage]]                                     |
 | [[Action.md\|Action]]                                               |
 | [[Advantage.md\|Advantage]]                                         |
@@ -21,7 +21,7 @@
 | [[Attack Roll.md\|Attack Roll]]                                     |
 | [[Attribute.md\|Attribute]]                                         |
 | [[Axe.md\|Axe]]                                                     |
-| [[98 - Meta/Archive/Legends Old/Background.md\|Background]]                                       |
+| [[98 - Meta/Archive/Legends Old/Background.md\|Background]]                            |
 | [[Bleeding.md\|Bleeding]]                                           |
 | [[Blinded.md\|Blinded]]                                             |
 | [[Blood Dice.md\|Blood Dice]]                                       |
@@ -99,7 +99,7 @@
 | [[Enchantment Magic.md\|Enchantment Magic]]                         |
 | [[Encounter.md\|Encounter]]                                         |
 | [[Encounter Action.md\|Encounter Action]]                           |
-| [[98 - Meta/Templates/Encounter Action Template.md\|Encounter Action Template]]                   |
+| [[98 - Meta/Templates/Encounter Action Template.md\|Encounter Action Template]]        |
 | [[Entangling.md\|Entangling]]                                       |
 | [[Equipment.md\|Equipment]]                                         |
 | [[Escape.md\|Escape]]                                               |
@@ -125,7 +125,7 @@
 | [[Friendly.md\|Friendly]]                                           |
 | [[Frightened.md\|Frightened]]                                       |
 | [[Gemstone.md\|Gemstone]]                                           |
-| [[01 - Projects/3 Game Master/Gemstones of Magic.md\|Gemstones of Magic]]                         |
+| [[03 - Game Master/Gemstones of Magic.md\|Gemstones of Magic]]                         |
 | [[General Skill.md\|General Skill]]                                 |
 | [[General Skill Modifier.md\|General Skill Modifier]]               |
 | [[Good Rest.md\|Good Rest]]                                         |
@@ -181,7 +181,7 @@
 | [[Loud.md\|Loud]]                                                   |
 | [[Magical.md\|Magical]]                                             |
 | [[Magical Action.md\|Magical Action]]                               |
-| [[01 - Projects/3 Game Master/Magical Essence.md\|Magical Essence]]                               |
+| [[03 - Game Master/Magical Essence.md\|Magical Essence]]                               |
 | [[Magical Material.md\|Magical Material]]                           |
 | [[Mana.md\|Mana]]                                                   |
 | [[Mana Maximum.md\|Mana Maximum]]                                   |

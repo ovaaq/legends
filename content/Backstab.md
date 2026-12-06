@@ -1,4 +1,4 @@
-_[[2nd Level Martial Technique]]_
+_[[2nd Level Martial technique]]_
 
 **Execution**:: **▶▶▶⚡〇**
 **Stamina**:: 0

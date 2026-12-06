@@ -55,5 +55,5 @@ For example, you can use your [[Reaction]] to wait until a [[Creature]] enters y
 |      Action       | Description                                                                      |
 | :---------------: | -------------------------------------------------------------------------------- |
 | [[Dismiss Spell]] | End [[Concentration]] on a spell.                                                |
-|  [[Drop Object]]  | Drop one [Object](Object) you are holding onto the ground within 1 metre of you. |
-|  [[Fall Prone]]   | Fall [Prone](Prone).                                                             |
+|  [[Drop Object]]  | Drop one [Object](Object.md) you are holding onto the ground within 1 metre of you. |
+|  [[Fall Prone]]   | Fall [Prone](Prone.md).                                                             |

@@ -16,8 +16,8 @@ The [[Spell]] ends if you become [[Incapacitated]], [[Muted]], or if the target 
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells II.md\|Afterlife Spells II]] |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Nature Spells II.md\|Nature Spells II]]       |

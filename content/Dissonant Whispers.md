@@ -19,8 +19,8 @@ On a [[Failure]], the target uses its [[Reaction]], to move away from you for it
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Afterlife Spells I.md\|Afterlife Spells I]] |
 
 ---

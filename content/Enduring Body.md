@@ -1,4 +1,4 @@
-**Requirements**:: [[Unlocked Ki]]
+**Requirements**:: [[Ki Unlocked]]
 **Cost**:: 1 LP
 
 _Flavour text_.

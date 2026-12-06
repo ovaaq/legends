@@ -16,8 +16,8 @@ On each of your [[Turn|Turns]], you can use a [[Double Action]] to mentally issu
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
 
 ---

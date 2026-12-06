@@ -102,11 +102,11 @@ Movement Types
 [[Flying]]
 [[Climbing]]
 
-| Encounter Action                                                            | Action Cost                                                       | Description                                                  |
-| --------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------ |
-| [[Carry.md\|Carry]]                           | -                                                                | Carry or drag someone or something while you move.           |
-| [[Inspect.md\|Inspect]]                       | -                                                                | Analyse [[Creature]] or [[Object]], determine illusions etc. |
-| [[Take Cover.md\|Take Cover]]                 | -                                                                | Find cover behind [[Object]], [[Creature]] or buildings.     |
+| Encounter Action                                                 | Action Cost                                            | Description                                                  |
+| ---------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------ |
+| [[Carry.md\|Carry]]                           | -                                                     | Carry or drag someone or something while you move.           |
+| [[Inspect.md\|Inspect]]                       | -                                                     | Analyse [[Creature]] or [[Object]], determine illusions etc. |
+| [[Take Cover.md\|Take Cover]]                 | -                                                     | Find cover behind [[Object]], [[Creature]] or buildings.     |
 | [[Demoralize.md\|Demoralize]]                 | [[Action.md\|Action]]               | -                                                           |
 | [[Draw Weapons.md\|Draw Weapons]]             | [[Action.md\|Action]]               | -                                                           |
 | [[Drink Potion.md\|Drink Potion]]             | [[Action.md\|Action]]               | -                                                           |
@@ -138,51 +138,51 @@ Movement Types
 
 ### Action Lists by Type
 
-| Offensive Action                                      | Action Cost | Description |
-| ----------------------------------------------------- | ----------- | ----------- |
+| Offensive Action                           | Action Cost | Description |
+| ------------------------------------------ | ----------- | ----------- |
 | [[Disarm.md\|Disarm]]   | -          | -          |
 | [[Grapple.md\|Grapple]] | -          | -          |
 | [[Shove.md\|Shove]]     | -          | -          |
 | [[Trip.md\|Trip]]       | -          | -          |
 
-| Defensive Action                                                | Action Cost                                         | Description                                              |
-| --------------------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------------- |
-| [[Dodge.md\|Dodge]]               | -                                                  | -                                                       |
-| [[Hide.md\|Hide]]                 | -                                                  | -                                                       |
-| [[Raise Shield.md\|Raise Shield]] | -                                                  | -                                                       |
+| Defensive Action                                     | Action Cost                              | Description                                              |
+| ---------------------------------------------------- | ---------------------------------------- | -------------------------------------------------------- |
+| [[Dodge.md\|Dodge]]               | -                                       | -                                                       |
+| [[Hide.md\|Hide]]                 | -                                       | -                                                       |
+| [[Raise Shield.md\|Raise Shield]] | -                                       | -                                                       |
 | [[Take Cover.md\|Take Cover]]     | [[Action.md\|Action]] | Find cover behind [[Object]], [[Creature]] or buildings. |
 
-| Magical Action                                                      | Action Cost | Description |
-| ------------------------------------------------------------------- | ----------- | ----------- |
+| Magical Action                                           | Action Cost | Description |
+| -------------------------------------------------------- | ----------- | ----------- |
 | [[Dismiss Spell.md\|Dismiss Spell]]   | -          | -          |
 | [[Identify Magic.md\|Identify Magic]] | -          | -          |
 
-| Movement Action                                                     | Action Cost                                         | Description                                        |
-| ------------------------------------------------------------------- | --------------------------------------------------- | -------------------------------------------------- |
+| Movement Action                                          | Action Cost                              | Description                                        |
+| -------------------------------------------------------- | ---------------------------------------- | -------------------------------------------------- |
 | [[Carry.md\|Carry]]                   | [[Action.md\|Action]] | Carry or drag someone or something while you move. |
-| [[Dash.md\|Dash]]                     | -                                                  | -                                                 |
-| [[Escape.md\|Escape]]                 | -                                                  | -                                                 |
-| [[Fall Prone.md\|Fall Prone]]         | -                                                  | -                                                 |
-| [[Jump.md\|Jump]]                     | -                                                  | -                                                 |
-| [[Sprint.md\|Sprint]]                 | -                                                  | -                                                 |
-| [[Stand Up.md\|Stand Up]]             | -                                                  | -                                                 |
-| [[Unarmed Strike.md\|Unarmed Strike]] | -                                                  | -                                                 |
+| [[Dash.md\|Dash]]                     | -                                       | -                                                 |
+| [[Escape.md\|Escape]]                 | -                                       | -                                                 |
+| [[Fall Prone.md\|Fall Prone]]         | -                                       | -                                                 |
+| [[Jump.md\|Jump]]                     | -                                       | -                                                 |
+| [[Sprint.md\|Sprint]]                 | -                                       | -                                                 |
+| [[Stand Up.md\|Stand Up]]             | -                                       | -                                                 |
+| [[Unarmed Strike.md\|Unarmed Strike]] | -                                       | -                                                 |
 
-| Utility Action                                                              | Action Cost                                                       | Description                                                  |
-| --------------------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------ |
-| [[Coat Weapon.md\|Coat Weapon]]               | -                                                                | -                                                           |
-| [[Deliver Potion.md\|Deliver Potion]]         | -                                                                | -                                                           |
-| [[Demoralize.md\|Demoralize]]                 | -                                                                | -                                                           |
-| [[Disarm Trap.md\|Disarm Trap]]               | -                                                                | -                                                           |
-| [[Draw Weapons.md\|Draw Weapons]]             | -                                                                | -                                                           |
-| [[Drink Potion.md\|Drink Potion]]             | -                                                                | -                                                           |
-| [[Drop Object.md\|Drop Object]]               | -                                                                | -                                                           |
-| [[First Aid.md\|First Aid]]                   | -                                                                | -                                                           |
+| Utility Action                                                   | Action Cost                                            | Description                                                  |
+| ---------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------ |
+| [[Coat Weapon.md\|Coat Weapon]]               | -                                                     | -                                                           |
+| [[Deliver Potion.md\|Deliver Potion]]         | -                                                     | -                                                           |
+| [[Demoralize.md\|Demoralize]]                 | -                                                     | -                                                           |
+| [[Disarm Trap.md\|Disarm Trap]]               | -                                                     | -                                                           |
+| [[Draw Weapons.md\|Draw Weapons]]             | -                                                     | -                                                           |
+| [[Drink Potion.md\|Drink Potion]]             | -                                                     | -                                                           |
+| [[Drop Object.md\|Drop Object]]               | -                                                     | -                                                           |
+| [[First Aid.md\|First Aid]]                   | -                                                     | -                                                           |
 | [[Inspect.md\|Inspect]]                       | [[Double Action.md\|Double Action]] | Analyse [[Creature]] or [[Object]], determine illusions etc. |
-| [[Object Interaction.md\|Object Interaction]] | -                                                                | -                                                           |
-| [[Pick Lock.md\|Pick Lock]]                   | -                                                                | -                                                           |
-| [[Recall Knowledge.md\|Recall Knowledge]]     | -                                                                | -                                                           |
-| [[Search.md\|Search]]                         | -                                                                | -                                                           |
+| [[Object Interaction.md\|Object Interaction]] | -                                                     | -                                                           |
+| [[Pick Lock.md\|Pick Lock]]                   | -                                                     | -                                                           |
+| [[Recall Knowledge.md\|Recall Knowledge]]     | -                                                     | -                                                           |
+| [[Search.md\|Search]]                         | -                                                     | -                                                           |
 
 ---
 

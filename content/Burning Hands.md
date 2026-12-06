@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Angelic Spells I.md\|Angelic Spells I]]       |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |

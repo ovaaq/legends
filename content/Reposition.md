@@ -1,4 +1,4 @@
-_[[3rd Level Martial Technique]]_
+_[[3rd Level Martial technique]]_
 
 **Execution**:: [[Reaction]]
 **Stamina**:: 3

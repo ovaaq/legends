@@ -14,8 +14,8 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]     |
 | [[Elemental Spells I.md\|Elemental Spells I]] |
 | [[Stone Magic.md\|Stone Magic]]               |

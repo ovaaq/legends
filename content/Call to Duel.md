@@ -16,8 +16,8 @@ The spell ends if you attack any other creature, if you cast a spell that target
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                 |
-| --------------------------------------------------------------- |
+| Related Talents                                      |
+| ---------------------------------------------------- |
 | [[War Spells I.md\|War Spells I]] |
 
 ---

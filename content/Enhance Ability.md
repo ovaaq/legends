@@ -12,8 +12,8 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 | [[Life Spells II.md\|Life Spells II]]           |
 | [[Symbiote Spells II.md\|Symbiote Spells II]]   |

@@ -14,8 +14,8 @@ You can cast this spell through [[Solid]] [[Object|Objects]] if you are familiar
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Harmony Spells I.md\|Harmony Spells I]]       |
 | [[Knowledge Spells I.md\|Knowledge Spells I]]   |

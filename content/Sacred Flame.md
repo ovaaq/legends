@@ -15,8 +15,8 @@ _[[Cantrip]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Angelic Spells I.md\|Angelic Spells I]]       |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 

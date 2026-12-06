@@ -12,8 +12,8 @@ _[[3rd Level Spell]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                             |
-| --------------------------------------------------------------------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
 | [[Harmony Spells III.md\|Harmony Spells III]] |
 
 ---

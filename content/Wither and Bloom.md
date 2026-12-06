@@ -19,8 +19,8 @@ In addition, one [[Creature]] of your choice in that area regains [[Hit Point|Hi
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Afterlife Spells II.md\|Afterlife Spells II]] |
 
 ---

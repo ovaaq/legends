@@ -4,8 +4,8 @@ _[[Creature]]_
 
 **Resistance.** [[Physical Damage]]
 
-| Creature                                                        | Threat | HP | Armour | Evasion | Speed               |
-| --------------------------------------------------------------- | ------ | -- | ------ | ------- | ------------------- |
+| Creature                                             | Threat | HP | Armour | Evasion | Speed               |
+| ---------------------------------------------------- | ------ | -- | ------ | ------- | ------------------- |
 | [[Will-o'-Wisp.md\|Will-o'-Wisp]] | 1      | 10 | 8      | 16      | 15 [[Flying Speed]] |
 | [[Will-o’-Wisp.md\|Will-o’-Wisp]] | 1      | 8  | 8      | 16      | 10 [[Flying Speed]] |
 | [[Ghost.md\|Ghost]]               | 2      | 28 | 8      | 13      | 5 [[Flying Speed]]  |

@@ -17,8 +17,8 @@ To discern that you are disguised, a [[Creature]] must take the [[Inspect]] acti
 
 **Type**:: [[Projection Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Elven Spells I.md\|Elven Spells I]]           |

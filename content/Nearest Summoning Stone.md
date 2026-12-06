@@ -18,8 +18,8 @@ You can create a permanent teleportation circle by casting this spell in the sam
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 
 ---

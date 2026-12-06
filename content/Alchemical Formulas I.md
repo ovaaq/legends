@@ -5,8 +5,8 @@ _Flavour text_.
 
 These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical Formula List]]. Additionally, choose one [[Alchemical Formula]] from this list and add it to your [[Alchemy Book]].
 
-| 1st Level Alchemical Formulas                                                                         |
-| ----------------------------------------------------------------------------------------------------- |
+| 1st Level Alchemical Formulas                                                              |
+| ------------------------------------------------------------------------------------------ |
 | [[Alchemist's Fire Formula.md\|Alchemist's Fire Formula]]               |
 | [[Alchemist’s Frost Formula.md\|Alchemist’s Frost Formula]]             |
 | [[Beast Scent Potion Formula.md\|Beast Scent Potion Formula]]           |

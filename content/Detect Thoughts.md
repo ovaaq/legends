@@ -16,8 +16,8 @@ You can also use a [[Double Action]] to detect thinking creatures within range, 
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                               |
-| ----------------------------------------------------------------------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 

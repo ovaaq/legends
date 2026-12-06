@@ -10,7 +10,7 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Druidcraft]]
 - [[Infestation]]
 - [[Thorn Dart]]
-- [[Vine lash]]
+- [[Vine Lash]]
 
 ##### 1st Level Spells
 

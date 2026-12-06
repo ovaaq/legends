@@ -12,8 +12,8 @@ _[[3rd Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                                 |
-| ------------------------------------------------------------------------------- |
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 
 ---

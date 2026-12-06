@@ -22,8 +22,8 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                         |
-| ----------------------------------------------------------------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
 | [[Vampire Spells I.md\|Vampire Spells I]] |
 | [[Warding Spells I.md\|Warding Spells I]] |
 
