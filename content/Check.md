@@ -2,7 +2,7 @@ It’s when you roll a d20 to determine the outcome of an situation. Common chec
 
 - [[Attack Roll]]
 - [[Saving Throw]]
-- [[Skill]] [[Check]]
+- [[Skill Check]]
 
 ---
 

@@ -1,5 +1,5 @@
 **Requirements**:: [[Runes II]] and [[Runecraft]] [[Rank]] 3+
-**Cost**:: 2 LP
+**Cost**:: 3 LP
 
 _Flavour text_.
 

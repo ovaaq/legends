@@ -2,7 +2,7 @@
 | --------------------------------------------------------------------------------- |
 | [[Backstab.md\|Backstab]]                           |
 | [[Bait and Switch.md\|Bait and Switch]]             |
-| [[00 - Inbox/Battle Shout.md\|Battle Shout]]                                      |
+| [[Battle Shout.md\|Battle Shout]]                   |
 | [[Blockade.md\|Blockade]]                           |
 | [[Brute Strike.md\|Brute Strike]]                   |
 | [[Charging Strike.md\|Charging Strike]]             |
@@ -18,7 +18,7 @@
 | [[Feign Death.md\|Feign Death]]                     |
 | [[Feinting Attack.md\|Feinting Attack]]             |
 | [[Glancing Blow.md\|Glancing Blow]]                 |
-| [[00 - Inbox/Heroic Leap.md\|Heroic Leap]]                                        |
+| [[Heroic Leap.md\|Heroic Leap]]                     |
 | [[Intimidating Command.md\|Intimidating Command]]   |
 | [[98 - Meta/Templates/Martial Technique Template.md\|Martial Technique Template]] |
 | [[Opportunity Attack.md\|Opportunity Attack]]       |

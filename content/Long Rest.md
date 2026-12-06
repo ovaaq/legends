@@ -1,67 +1,20 @@
-While resting 8 hours, which 2 hours can be spent doing [[Camp Action]]. Rest of it must be sleeping.
+A Long Rest lasts 8 hours. During this time, you must sleep for at least 6 hours. You can spend up to 2 hours performing [[Camp Action|Camp Actions]]. Sleep can be interrupted.
 
-Each time you [[Long Rest]] you gain [[Hit Point|Hit Points]] equal to [[Hit Point Maximum]] / 3 + [[Constitution]].
+When you complete a [[Long Rest]], you gain the following benefits:
 
-While doing this you gain benefits:
+**Hit Points.** Recover [[Hit Point|Hit Points]] equal to one-third of your [[Hit Point Maximum]] + your [[Constitution]].
 
-- You gain MAX HP / 3 + [[Constitution]] amount of [[Hit Point]]
-- You gain half of your [[Hit Die|Hit Dice]]
-- Many Talent Resources regain
+**Hit Dice.** Regain half your maximum [[Hit Die|Hit Dice]] (rounded down).
 
-If you sleep in Good Condition
+**Talent Resources.** Recover the normal amounts of all applicable [[Resource|Resources]], such as such as [[Mana]], [[Stamina Point|Stamina Points]], [[Spirit Point|Spirit Points]], and [[Faith Point|Faith Points]].
 
-- Your [[Exhausted]] level degreases by one
+#### Resting Conditions
 
-if you sleep in Bad Condition
+The [[Game Master]] determines whether your sleeping conditions grant **Good Conditions** or impose **Bad Conditions**. Normally, sleeping in a comfortable, sheltered, and reasonably warm place, such as a tavern, inn, or home, provides neither. Particularly good or poor sleeping conditions can modify your Long Rest.
 
-- You do not regain [[Hit Die]]
-- Each Talent Resource you gain is halved eg (Mana, Stamina, Spirit Point, Faith Point, etc.)
+**Good Conditions.** Your [[Exhausted]] level decreases by one.
 
-<div style="padding: 1.5rem; border: 1px solid var(--lightgray); border-radius: 8px; background-color: var(--light); max-width: 350px;">
-  <h3 style="margin-top: 0;">Long Rest Recovery</h3>
-
-  <div style="margin-bottom: 10px;">
-    <label style="display: inline-block; width: 120px; font-weight: bold; color: var(--darkgray);">Max HP:</label>
-    <input type="number" id="maxHp" value="50" style="width: 80px; padding: 4px; border: 1px solid var(--gray); border-radius: 4px; background: var(--light); color: var(--dark);">
-  </div>
-
-  <div style="margin-bottom: 20px;">
-    <label style="display: inline-block; width: 120px; font-weight: bold; color: var(--darkgray);">CON Modifier:</label>
-    <input type="number" id="conMod" value="2" style="width: 80px; padding: 4px; border: 1px solid var(--gray); border-radius: 4px; background: var(--light); color: var(--dark);">
-  </div>
-
-  <div style="margin-top: 10px; padding-top: 15px; border-top: 1px solid var(--lightgray);">
-    <span style="font-weight: bold; color: var(--darkgray);">HP Regenerated: </span>
-    <span id="hpResult" style="font-weight: bold; color: var(--tertiary); font-size: 1.2em;">--</span>
-  </div>
-
-  <script>
-    function calculateRest() {
-      // 1. Grab the current numbers from the inputs
-      const max = parseInt(document.getElementById('maxHp').value) || 0;
-      const conInput = document.getElementById('conMod').value;
-      const con = conInput === "" ? 0 : parseInt(conInput);
-      
-      // 2. THE MATH: Regain 50% of Max HP + CON Modifier
-      let regenerated = Math.floor(max * 0.33) + con;
-      
-      // Make sure you don't regenerate below 0 or above Max HP
-      if (regenerated < 0) regenerated = 2;
-      if (regenerated > max) regenerated = max;
-      
-      // 3. Update the text on the screen
-      document.getElementById('hpResult').textContent = regenerated + " HP";
-    }
-
-    // 4. THE TRIGGERS: Automatically calculate when inputs change
-    document.getElementById('maxHp').addEventListener('input', calculateRest);
-    document.getElementById('conMod').addEventListener('input', calculateRest);
-
-    // 5. Run it once immediately so the default values display correctly on page load
-    calculateRest();
-  </script>
-
-</div>
+**Bad Conditions.** You recover only half the normal amounts of [[Hit Point|Hit Points]], [[Hit Die|Hit Dice]], and Talent [[Resource|Resources]].
 
 ---
 

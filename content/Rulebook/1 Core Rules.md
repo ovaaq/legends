@@ -8,11 +8,6 @@
 
 [[Check]]
 
-- [[Saving Throw]]
-- [[Attack Roll]]
-- [[Saving Throw]]
-- [[Skill Check]]
-
 ### Resting
 
 [[Resting]]
