@@ -6,4 +6,4 @@ The [[Weapon]] grants a +1 bonus to [[Attack Roll|Attack Rolls]] and [[Damage Ro
 
 ---
 
-#rune #1st [[Rune]]
+#rune #1st #offensive

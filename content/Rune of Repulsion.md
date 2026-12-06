@@ -6,4 +6,4 @@ The [[Shield]] has 4 charges. While holding it, the wielder can use a [[Reaction
 
 ---
 
-#rune #1st [[Rune]]
+#rune #1st #defensive #control

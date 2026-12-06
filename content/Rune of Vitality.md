@@ -6,4 +6,4 @@ Each time you roll a [Hit Die](Hit%20Die) to regain [[Hit Point|Hit Points]], yo
 
 ---
 
-#rune #1st [[Rune]]
+#rune #1st #defensive

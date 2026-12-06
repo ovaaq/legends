@@ -6,4 +6,4 @@ While wearing this [[Weapon]] or [[Armour]], a [[Creature]] has [[Advantage]] on
 
 ---
 
-#rune #1st [[Rune]]
+#rune #1st #defensive

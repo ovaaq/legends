@@ -6,4 +6,4 @@ While wearing the shoes, your [[Walking Speed]] increases by 2 metres.
 
 ---
 
-#rune #1st [[Rune]]
+#rune #1st #mobility

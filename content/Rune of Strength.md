@@ -6,4 +6,4 @@ While wearing the [[Armour]], your [[Strength]] increases by 1.
 
 ---
 
-#rune #1st [[Rune]]
+#rune #1st #offensive

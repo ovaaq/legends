@@ -24,5 +24,5 @@ These [[Rune|Runes]] are added to your [[Rune List]]. Additionally, choose one [
 
 ---
 
-#talent #crafting #utility
+#talent #crafting
 [[Talent]]
