@@ -14,6 +14,7 @@ Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison
 | [[Dragonfire Vial.md\|Dragonfire Vial]]                    | 1 gp | 0.1 kg | Instant  |
 | [[Freeze Powder.md\|Freeze Powder]]                        | -   | 0.1 kg | -       |
 | [[Glue Vial.md\|Glue Vial]]                                | 1 gp | 0.1 kg | Instant  |
+| [[Healing Salve.md\|Healing Salve]]                        | 1 gp | 0.1 kg | -       |
 | [[Leidenfrost.md\|Leidenfrost]]                            | 1 gp | 0.1 kg | Instant  |
 | [[Liquid Lightning.md\|Liquid Lightning]]                  | 1 gp | 0.1 kg | Instant  |
 | [[Magical Ink.md\|Magical Ink]]                            | 1 gp | 0.1 kg | Instant  |
@@ -88,6 +89,7 @@ Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison
 | [[Dragonfire Vial.md\|Dragonfire Vial]]                    |
 | [[Freeze Powder.md\|Freeze Powder]]                        |
 | [[Glue Vial.md\|Glue Vial]]                                |
+| [[Healing Salve.md\|Healing Salve]]                        |
 | [[Leidenfrost.md\|Leidenfrost]]                            |
 | [[Liquid Lightning.md\|Liquid Lightning]]                  |
 | [[Magical Ink.md\|Magical Ink]]                            |

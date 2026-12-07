@@ -2,8 +2,8 @@ _[[Adventuring Item]], [[Equipment]]_
 
 _Lore._
 
-**Weight**:: 1 Stack
-**Cost**:: 2 gp
+**Weight**:: 3 kg
+**Cost**:: 5 sp
 
 A backpack is a leather pack carried on the back, typically with straps to secure it. A backpack can hold 30 Litres / 6 Stacks of gear.
 

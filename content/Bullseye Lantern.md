@@ -1,8 +1,10 @@
-**Cost**: 1 Gold
-**Weight**: 1 Stack
+_[[Equipment]]_
 
-x
+**Cost**: 1 Gold
+**Weight**: 1 kg
+
+nice lamp
 
 ---
 
-[[Equipment]], [[Adventuring Item]]
+#equipment

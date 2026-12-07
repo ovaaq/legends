@@ -1,9 +1,9 @@
-_[[Adventuring Item]], [[Equipment]]_
+_[[Adventuring Item]]_
 
 _Lore._
 
-**Weight**:: 1 Stack
-**Cost**:: 2 gp
+**Weight**:: 0.1 kg
+**Cost**:: 2 cp
 
 Description.
 

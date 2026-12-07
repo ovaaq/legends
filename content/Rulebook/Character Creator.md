@@ -1217,16 +1217,23 @@ flex-wrap: nowrap;
 }
 #lcc-app .lcc-tgroup {
 border-top: 1px solid var(--lcc-line);
-padding: 0.2rem 0;
+padding: 0;
 }
-/* --- One talent in the browser --- */
+/* --- One talent in the browser ---
+As compact as a taken talent's row: a small + and little air. Phones keep a finger-sized +
+(see the small-screen rules). */
 #lcc-app .lcc-talent {
 display: grid;
-grid-template-columns: 2.2rem 1fr auto;
+grid-template-columns: 1.8rem 1fr auto;
 gap: 0.6rem;
 align-items: start;
-padding: 0.5rem 0;
+padding: 0.2rem 0;
 border-top: 1px dashed var(--lcc-line);
+}
+#lcc-app .lcc-talent > .lcc-add {
+width: 1.8rem;
+height: 1.8rem;
+font-size: 1rem;
 }
 #lcc-app .lcc-talent.blocked .lcc-tname {
 opacity: 0.7;
@@ -1367,19 +1374,22 @@ min-width: 2.4rem;
 #lcc-app .lcc-tgroup > summary::-webkit-details-marker {
 display: none;
 }
+/* The same triangle as a talent group's (.lcc-tgcaret), so both read as "this folds". */
 #lcc-app .lcc-tgroup > summary > span:first-child::before {
-content: "\25B8";
+content: "";
 display: inline-block;
-width: 1.1rem;
-color: var(--lcc-muted);
+width: 0;
+height: 0;
+border-left: 0.32rem solid transparent;
+border-right: 0.32rem solid transparent;
+border-top: 0.42rem solid var(--lcc-muted);
+margin-right: 0.45rem;
+vertical-align: 0.1em;
 transition: transform 0.15s;
-line-height: 1;
-text-align: center;
-transform-origin: 50% 50%;
-margin-right: 0.1rem;
+transform: rotate(-90deg);
 }
 #lcc-app .lcc-tgroup[open] > summary > span:first-child::before {
-transform: rotate(90deg);
+transform: none;
 }
 #lcc-app .lcc-tcount {
 font-weight: normal;
@@ -1405,17 +1415,6 @@ flex: none;
 margin: 0.6rem 0 0.2rem 0;
 font-weight: normal;
 }
-#lcc-app .lcc-tprev {
-flex: 1;
-min-width: 0;
-font-weight: normal;
-font-size: 0.84rem;
-color: var(--lcc-muted);
-white-space: nowrap;
-overflow: hidden;
-text-overflow: ellipsis;
-margin: 0 0.4rem 0 0.6rem;
-}
 #lcc-app .lcc-tgroup > summary > span:first-child {
 flex: none;
 }
@@ -1435,7 +1434,7 @@ border-radius: 0;
 cursor: pointer;
 text-align: left;
 font-family: inherit;
-min-height: 2.4rem;
+min-height: 2rem;
 padding-left: 0;
 padding-right: 0;
 }
@@ -1468,8 +1467,8 @@ display: flex;
 justify-content: space-between;
 align-items: baseline;
 gap: 0.6rem;
-margin: 1.1rem 0 0.1rem 0;
-padding-bottom: 0.3rem;
+margin: 0.55rem 0 0.1rem 0;
+padding-bottom: 0.2rem;
 border-bottom: 2px solid var(--lcc-line);
 font-size: 0.78rem;
 font-weight: 700;
@@ -1491,8 +1490,8 @@ display: none;
 }
 #lcc-app .lcc-tgroup > summary {
 cursor: pointer;
-font-weight: 700;
-padding: 0.45rem 0;
+font-weight: 600;
+padding: 0.3rem 0;
 display: flex;
 justify-content: space-between;
 align-items: center;
@@ -1508,11 +1507,11 @@ display: flex;
 flex-wrap: wrap;
 align-items: center;
 column-gap: 0.4rem;
-min-height: 2.2rem;
+min-height: 1.8rem;
 }
 #lcc-app .lcc-talent > .lcc-cost-pill {
 align-self: start;
-margin-top: 0.45rem;
+margin-top: 0.25rem;
 }
 #lcc-app .lcc-req.met {
 color: var(--lcc-ok);
@@ -1525,9 +1524,6 @@ white-space: nowrap;
 display: inline-flex;
 gap: 0.5rem;
 flex-wrap: wrap;
-}
-#lcc-app .lcc-tgroup[open] > summary .lcc-tprev {
-display: none;
 }
 #lcc-app .lcc-spchoice {
 display: grid;
@@ -1558,9 +1554,11 @@ font-weight: 700;
 color: var(--lcc-muted);
 font-size: 0.9rem;
 }
-/* The pick status stays in one piece: it moves to the next line whole. */
+/* The pick status is a line of its own under the name, on every screen. */
 #lcc-app .lcc-mtpick {
-white-space: nowrap;
+display: block;
+line-height: 1.3;
+padding-bottom: 0.2rem;
 }
 #lcc-app .lcc-mtpick.todo {
 color: var(--lcc-warn);
@@ -1622,19 +1620,14 @@ padding: 0;
 }
 #lcc-app .lcc-tgh {
 margin-top: 0.8rem;
+min-height: 2.4rem;
+padding-bottom: 0.3rem;
 }
 #lcc-app button.lcc-remove {
 min-height: 2.75rem;
 }
 #lcc-app .lcc-tgroup > summary > span:first-child {
 flex: 1 1 auto;
-}
-#lcc-app .lcc-tprev {
-order: 3;
-flex-basis: 100%;
-white-space: normal;
-margin: 0 0 0 1.1rem;
-font-size: 0.8rem;
 }
 #lcc-app .lcc-lpcell {
 padding: 0.4rem 0.5rem;
@@ -1656,12 +1649,18 @@ padding-bottom: 0.35rem;
 #lcc-app .lcc-talent .lcc-tname {
 min-height: 2.5rem;
 }
+#lcc-app .lcc-talent > .lcc-add {
+width: 2.5rem;
+height: 2.5rem;
+font-size: 1.1rem;
+}
 #lcc-app .lcc-cost-pill {
 grid-column: 2;
 justify-self: start;
 }
 #lcc-app .lcc-talent {
 grid-template-columns: 2.5rem minmax(0, 1fr) auto;
+padding: 0.35rem 0;
 }
 #lcc-app .lcc-talent > .lcc-cost-pill {
 grid-column: 3;
@@ -1682,9 +1681,13 @@ max-width: none;
 #lcc-app .lcc-spmany {
 grid-template-columns: 1fr;
 }
+/* every row has the same air above and below, and Remove sits level with the name block */
+#lcc-app .lcc-mytalent {
+padding: 0.5rem 0;
+}
 #lcc-app .lcc-mthead {
 flex-wrap: nowrap;
-align-items: flex-start;
+align-items: center;
 }
 /* Remove sits at the top right of every row. A copy stepper does not fit beside it, so it goes
 on a line of its own under the name. */
@@ -1705,10 +1708,7 @@ flex: none;
 #lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-copies {
 order: 3;
 flex: 1 1 100%;
-margin: 0.1rem 0 0.25rem 0;
-}
-#lcc-app .lcc-mtpick {
-white-space: normal;
+margin: 0.3rem 0 0 0;
 }
 #lcc-app .lcc-mtactions {
 margin-left: auto;
@@ -1722,7 +1722,6 @@ font-size: 0.85rem;
 display: none;
 }
 #lcc-app .lcc-mtline .lcc-mtpick {
-display: block;
 font-size: 0.85rem;
 }
 #lcc-app .lcc-mytalent .lcc-remove {
@@ -1854,6 +1853,9 @@ margin-top: 1rem;
 /* --- Worn armour and shield --- */
 #lcc-app .lcc-worn {
 margin-top: 0.6rem;
+}
+#lcc-app .lcc-worn > .lcc-muted {
+font-size: 0.8rem;
 }
 /* --- Shop --- */
 #lcc-app .lcc-shopbox > summary {
@@ -2088,8 +2090,14 @@ margin-top: 0.15rem;
 #lcc-app .lcc-packshort {
 color: var(--lcc-warn);
 }
+/* Buy Pack and Remove Pack are one button in two states: same width, same lettering. */
 #lcc-app button.lcc-packbtn {
-width: 7.4rem;
+width: 7.8rem;
+min-width: 0;
+padding-left: 0.4rem;
+padding-right: 0.4rem;
+font-size: 0.88rem;
+font-weight: 600;
 }
 /* Small screens and other media. */
 @media (max-width: 600px) {
@@ -2150,7 +2158,7 @@ padding: 0.3rem 0.25rem;
 padding: 0.65rem 0.7rem 0.75rem 0.7rem;
 }
 #lcc-app button.lcc-packbtn {
-width: 6.6rem;
+width: 7rem;
 padding-left: 0.3rem;
 padding-right: 0.3rem;
 }
@@ -2553,6 +2561,14 @@ grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 #lcc-app .lcc-provisional {
 margin-bottom: 0.8rem;
+}
+/* The short weight warning under the Carrying Capacity card: one amber line, as far from the
+cards above as from the box below. */
+#lcc-app p.lcc-carrywarn {
+margin: 0.6rem 0 0.8rem 0;
+font-size: 0.88rem;
+font-weight: 600;
+color: var(--lcc-warn);
 }
 /* Small screens and other media. */
 @media (max-width: 600px) {
@@ -3018,31 +3034,134 @@ min-height: 2.75rem;
 outline: 2px solid color-mix(in srgb, var(--secondary) 55%, transparent);
 outline-offset: 1px;
 }
-/* --- Formatting toolbar and preview of a text section --- */
-#lcc-app .lcc-fmtbar {
-display: flex;
-flex-wrap: wrap;
-gap: 0.3rem;
-margin: 0 0 0.3rem 0;
-}
-#lcc-app button.lcc-fmtbtn {
-min-width: 2.2rem;
-min-height: 2rem;
-margin: 0;
-padding: 0.1rem 0.6rem;
+/* --- Rich text box of a text section, with its formatting buttons under it in one frame --- */
+#lcc-app .lcc-rich {
 border: 1px solid var(--lcc-line);
 border-radius: 6px;
+background: var(--light);
+}
+#lcc-app .lcc-rich:focus-within {
+outline: 2px solid color-mix(in srgb, var(--secondary) 55%, transparent);
+outline-offset: 1px;
+}
+#lcc-app .lcc-richbox {
+box-sizing: border-box;
+padding: 0.5rem 0.65rem;
+font-size: 0.95rem;
+line-height: 1.45;
+color: var(--darkgray);
+white-space: pre-wrap;
+overflow-wrap: anywhere;
+outline: none;
+cursor: text;
+}
+#lcc-app .lcc-richbox > div,
+#lcc-app .lcc-richbox p {
+margin: 0;
+}
+#lcc-app .lcc-richbox ul,
+#lcc-app .lcc-richbox ol {
+margin: 0;
+padding-left: 1.5rem;
+}
+#lcc-app .lcc-richbox ul {
+list-style: disc outside;
+}
+#lcc-app .lcc-richbox ol {
+list-style: decimal outside;
+}
+#lcc-app .lcc-richbox li {
+margin: 0;
+padding: 0;
+}
+#lcc-app .lcc-richbox li::marker {
+color: var(--secondary);
+}
+#lcc-app .lcc-richbox b,
+#lcc-app .lcc-richbox strong {
+font-weight: 700;
+color: inherit;
+}
+#lcc-app .lcc-richbox i,
+#lcc-app .lcc-richbox em {
+font-style: italic;
+}
+/* Titles in a box are plain bold lines, a little larger for the upper levels; the page's own
+heading styles (font, colour, margins) do not belong here. */
+#lcc-app .lcc-richbox h1,
+#lcc-app .lcc-richbox h2,
+#lcc-app .lcc-richbox h3,
+#lcc-app .lcc-richbox h4,
+#lcc-app .lcc-richbox h5,
+#lcc-app .lcc-richbox h6 {
+margin: 0;
+padding: 0;
+border: 0;
+font: inherit;
+font-weight: 700;
+font-size: 1.12em;
+line-height: 1.45;
+color: inherit;
+letter-spacing: 0;
+text-transform: none;
+}
+/* Air above a title is what tells it from a bold line. */
+#lcc-app .lcc-richbox > * + h1,
+#lcc-app .lcc-richbox > * + h2,
+#lcc-app .lcc-richbox > * + h3,
+#lcc-app .lcc-richbox > * + h4,
+#lcc-app .lcc-richbox > * + h5,
+#lcc-app .lcc-richbox > * + h6 {
+margin-top: 0.45em;
+}
+#lcc-app .lcc-richbox h1 {
+font-size: 1.3em;
+}
+#lcc-app .lcc-richbox h2 {
+font-size: 1.2em;
+}
+#lcc-app .lcc-richbox h3 {
+font-size: 1.16em;
+}
+#lcc-app .lcc-fmtbar {
+display: flex;
+gap: 0.15rem;
+padding: 0.2rem 0.3rem;
+border-top: 1px solid var(--lcc-line);
+border-radius: 0 0 5px 5px;
+background: color-mix(in srgb, var(--darkgray) 4%, var(--light));
+}
+#lcc-app button.lcc-fmtbtn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 2rem;
+height: 1.9rem;
+min-width: 0;
+min-height: 0;
+margin: 0;
+padding: 0;
+border: 0;
+border-radius: 4px;
 background: transparent;
 color: var(--darkgray);
 font: inherit;
-font-size: 0.82rem;
+font-size: 1rem;
 font-weight: 600;
 line-height: 1;
 cursor: pointer;
 box-shadow: none;
 }
+#lcc-app button.lcc-fmtbtn svg {
+display: block;
+fill: currentColor;
+}
 #lcc-app button.lcc-fmtbtn:hover {
-border-color: var(--darkgray);
+background: color-mix(in srgb, var(--darkgray) 11%, transparent);
+}
+#lcc-app button.lcc-fmtbtn[aria-pressed="true"] {
+background: color-mix(in srgb, var(--secondary) 14%, transparent);
+color: var(--secondary);
 }
 #lcc-app button.lcc-fmt-bold {
 font-weight: 800;
@@ -3050,63 +3169,13 @@ font-weight: 800;
 #lcc-app button.lcc-fmt-italic {
 font-family: Georgia, "Times New Roman", serif;
 font-style: italic;
-font-size: 0.95rem;
-}
-#lcc-app button.lcc-fmtpreview {
-margin-left: auto;
-}
-#lcc-app button.lcc-fmtpreview[aria-pressed="true"] {
-background: var(--secondary);
-border-color: var(--secondary);
-color: var(--light);
-}
-#lcc-app .lcc-mdpreview {
-display: none;
-margin-top: 0.35rem;
-padding: 0.55rem 0.8rem;
-border-left: 3px solid var(--lcc-line);
-border-radius: 0 6px 6px 0;
-background: color-mix(in srgb, var(--darkgray) 4%, transparent);
-font-size: 0.95rem;
-line-height: 1.45;
-overflow-wrap: anywhere;
-}
-#lcc-app .lcc-mdpreview.on {
-display: block;
-}
-#lcc-app .lcc-mdpreview p,
-#lcc-app .lcc-mdpreview ul,
-#lcc-app .lcc-mdpreview ol {
-margin: 0 0 0.5rem 0;
-}
-#lcc-app .lcc-mdpreview ul,
-#lcc-app .lcc-mdpreview ol {
-padding-left: 1.3rem;
-}
-#lcc-app .lcc-mdpreview > :last-child {
-margin-bottom: 0;
-}
-#lcc-app .lcc-mdh {
-margin: 0.6rem 0 0.25rem 0;
-font-weight: 700;
-line-height: 1.25;
-}
-#lcc-app .lcc-mdpreview > .lcc-mdh:first-child {
-margin-top: 0;
-}
-#lcc-app .lcc-mdh1 {
-font-size: 1.35rem;
-}
-#lcc-app .lcc-mdh2 {
-font-size: 1.2rem;
-}
-#lcc-app .lcc-mdh3 {
-font-size: 1.08rem;
+font-size: 1.1rem;
 }
 #lcc-app .lcc-qfacts {
 display: grid;
 grid-template-columns: 1fr 1fr;
-gap: 0.5rem 1rem;
+gap: 0.7rem 1rem;
+margin-top: 0.6rem;
 }
 #lcc-app .lcc-stlist {
 display: flex;
@@ -3268,8 +3337,11 @@ cursor: pointer;
 margin: 0;
 position: relative;
 }
+/* The site gives every image a margin; here it would push the picture away from its frame and
+from the remove button on its corner. */
 #lcc-app .lcc-picimg img {
 display: block;
+margin: 0;
 }
 #lcc-app .lcc-picimg:hover img,
 #lcc-app .lcc-picimg:focus-within img {
@@ -3402,8 +3474,11 @@ margin-bottom: 0.1rem;
 grid-template-columns: 1fr;
 }
 #lcc-app button.lcc-fmtbtn {
-min-height: 2.4rem;
-min-width: 2.6rem;
+width: 2.75rem;
+height: 2.5rem;
+}
+#lcc-app button.lcc-picx::after {
+inset: -0.55rem;
 }
 #lcc-app .lcc-npcpic,
 #lcc-app .lcc-npcpic.has img {
@@ -4974,7 +5049,8 @@ if (x.type === "anyCasting") return "a Spellcasting talent";
 return x.name;
 }
 /* ---------- state ---------- */
-var APP_VERSION = "1.12";
+/* written into every saved zip; set it to the new version number with every release */
+var APP_VERSION = "1.15";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -5046,7 +5122,6 @@ shopQ: "",
 showLocked: false,
 browse: false,
 navOpen: false,
-preview: {},
 closedGroups: {},
 openTrees: {},
 shopOpen: {}
@@ -5287,6 +5362,7 @@ M = PDF.margin,
 pages = [],
 ops = null,
 y = 0,
+talentAbove = false /* a talent has been drawn on the current page */,
 width = P.w - M.left - M.right;
 function bottom() {
 return M.bottom + (pages.length === 1 ? firstPageLift || 0 : 0);
@@ -5295,6 +5371,7 @@ function newPage() {
 ops = [];
 pages.push(ops);
 y = P.h - M.top;
+talentAbove = false;
 }
 function text(x, yy, str, font, size, color) {
 ops.push(
@@ -5378,7 +5455,7 @@ text(M.left + indent + seg.x, y, seg.text, seg.font, size, color || PDF.colors.i
 /* A block of a card's text: { type: "list", items } or a paragraph
 { label, text }. BLOCK holds its measures; blockHeight() and block() must both use them, as a
 card's height is measured before it is drawn. */
-var BLOCK = { size: 9, lead: 12, listIndent: 12, bullet: 3, afterList: 3, after: 4 };
+var BLOCK = { size: 9, lead: 12, listIndent: 12, bullet: 3, afterList: 7, after: 7 };
 function blockRuns(b) {
 return (b.label ? [{ text: b.label + ".", font: "F2" }] : []).concat([{ text: b.text, font: "F1" }]);
 }
@@ -5420,12 +5497,16 @@ y -= 14;
 text(M.left, y, "TALENTS", "F2", 7.5, PDF.colors.muted);
 y -= 4;
 };
-/* Space above a talent's name and between its last line and the rule under it. */
-var TALENT_GAP = { above: 14, below: 7 };
+/* Space above a talent's name, between its heading and its text, and between its last line and
+the rule under it (on top of the space after the last paragraph). */
+var TALENT_GAP = { above: 17, head: 8, below: 8 };
 this.talent = function (tal) {
-var headH = TALENT_GAP.above + 10 + (tal.meta ? 11 : 0) + (tal.blocks.length ? Math.min(blockHeight(tal.blocks[0]), 40) : 0);
+var headH = TALENT_GAP.above + 15 + (tal.meta ? 11 : 0) + TALENT_GAP.head + (tal.blocks.length ? Math.min(blockHeight(tal.blocks[0]), 40) : 0);
 if (y - headH < bottom()) newPage();
-y -= TALENT_GAP.above;
+/* a rule only between two talents, so none ends a page */
+if (talentAbove) rule(y, PDF.colors.rule, 0.5);
+/* the first talent of a later page starts level with the character's name on page one */
+y -= talentAbove || pages.length === 1 ? TALENT_GAP.above : 3;
 var head = wrap([{ text: tal.name, font: "F2" }], 12.5, width);
 head.forEach(function (ln) {
 y -= 15;
@@ -5434,10 +5515,10 @@ text(M.left + seg.x, y, seg.text, "F2", 12.5, PDF.colors.red);
 });
 });
 if (tal.meta) paragraph([{ text: tal.meta, font: "F1" }], 8.5, 11, 0, PDF.colors.meta);
-y -= 3;
+y -= TALENT_GAP.head;
 tal.blocks.forEach(block);
 y -= TALENT_GAP.below;
-rule(y, PDF.colors.rule, 0.5);
+talentAbove = true;
 };
 /* Number of A5 pages the content fills (before blank padding). */
 this.used = function () {
@@ -6022,114 +6103,236 @@ le16(0)
 return new Blob(parts.concat(central, [end]), { type: "application/zip" });
 }
 /* ---------- Markdown for the Backstory text boxes ----------
-The writer may format the longer texts with Markdown; the story note shows it formatted in
-Obsidian. This file holds the two things the form needs for that: the edits the toolbar buttons
-make to a text, and a preview of the common parts (titles, lists, bold, italic, paragraphs).
-Anything else is shown in the preview as typed. */
-/* Bold and italic inside one line, as HTML. */
+The longer Backstory texts are saved as Markdown, which the story note shows formatted in
+Obsidian. The form never shows the marks: its text boxes are rich text boxes, where bold is
+bold and a list is a list. This file turns saved Markdown into the content of such a box
+(mdToRichHtml) and the content of a box back into Markdown (richToMd).
+One line in the box is one line of the Markdown: a plain line, a title or a list item. An empty
+line stays an empty line. Bold and italic are the only marks inside a line; anything else is
+kept as typed. */
+/* Bold and italic inside one line, as HTML. Stars that do not form a pair stay as typed.
+The line is cut into text and runs of stars; a run can open a mark when text follows it and
+close one when text comes before it. Each closing run is paired with the nearest opening run
+before it: two stars of each make bold, one makes italic. */
 function mdInline(text) {
-return esc(text)
-.replace(/\*\*([^*\s](?:[^*]*[^*\s])?)\*\*/g, "<strong>$1</strong>")
-.replace(/(^|[^*])\*([^*\s](?:[^*]*[^*\s])?)\*(?!\*)/g, "$1<em>$2</em>")
-.replace(/(^|[^\w])_([^_\s](?:[^_]*[^_\s])?)_(?!\w)/g, "$1<em>$2</em>");
+var parts = [],
+stars = /\*+/g,
+last = 0,
+found;
+while ((found = stars.exec(text))) {
+if (found.index > last) parts.push(esc(text.slice(last, found.index)));
+last = found.index + found[0].length;
+var before = text.charAt(found.index - 1),
+after = text.charAt(last);
+parts.push({ n: found[0].length, canOpen: !!after && !/\s/.test(after), canClose: !!before && !/\s/.test(before) });
 }
-/* A text as HTML. Titles become styled lines (class lcc-mdh1 to lcc-mdh6), not real headings, so
-the page outline and the site's heading links stay as they are. */
-function mdToHtml(text) {
+if (last < text.length) parts.push(esc(text.slice(last)));
+function html(part) {
+return typeof part === "string" ? part : new Array(part.n + 1).join("*");
+}
+function openerBefore(i) {
+while (i >= 0 && (typeof parts[i] === "string" || !parts[i].canOpen || !parts[i].n)) i--;
+return i;
+}
+for (var c = 0; c < parts.length; c++) {
+var closer = parts[c];
+if (typeof closer === "string" || !closer.canClose) continue;
+while (closer.n) {
+var o = openerBefore(c - 1);
+if (o < 0) break;
+var opener = parts[o],
+tag = opener.n >= 2 && closer.n >= 2 ? "b" : "i",
+inner = parts
+.slice(o + 1, c)
+.map(html)
+.join("");
+if (!inner) break;
+opener.n -= tag === "b" ? 2 : 1;
+closer.n -= tag === "b" ? 2 : 1;
+parts.splice(o + 1, c - o - 1, "<" + tag + ">" + inner + "</" + tag + ">");
+c = o + 2;
+if (!opener.n) {
+parts.splice(o, 1);
+c--;
+}
+}
+}
+return parts
+.map(html)
+.join("")
+.replace(/(^|[^\w])_([^_\s](?:[^_]*[^_\s])?)_(?!\w)/g, "$1<i>$2</i>");
+}
+/* What one line of Markdown is: { kind, text }. kind is "" for a plain line, "ul" or "ol" for a
+list item, "h1" to "h6" for a title. */
+function mdLine(line) {
+var title = /^(\x23{1,6})\s+(.*)$/.exec(line),
+bullet = /^\s*[-*+]\s+(.*)$/.exec(line),
+numbered = /^\s*\d+[.)]\s+(.*)$/.exec(line);
+if (title) return { kind: "h" + title[1].length, text: title[2] };
+if (bullet) return { kind: "ul", text: bullet[1] };
+if (numbered) return { kind: "ol", text: numbered[1] };
+return { kind: "", text: line };
+}
+function isListKind(kind) {
+return kind === "ul" || kind === "ol";
+}
+/* Markdown as the content of a rich text box: one block per line, list items inside their list.
+An empty line holds a line break, which is what keeps it one line high and lets the cursor in. */
+function mdToRichHtml(text) {
 var html = [],
-paragraph = [],
 list = "";
-function closeParagraph() {
-if (paragraph.length) html.push("<p>" + paragraph.join("<br>") + "</p>");
-paragraph = [];
-}
 function closeList() {
 if (list) html.push("</" + list + ">");
 list = "";
 }
 String(text || "")
 .split(/\r?\n/)
-.forEach(function (line) {
-var title = /^(#{1,6})\s+(.*)$/.exec(line),
-bullet = /^\s*[-*+]\s+(.*)$/.exec(line),
-numbered = /^\s*\d+[.)]\s+(.*)$/.exec(line),
-kind = bullet ? "ul" : numbered ? "ol" : "";
-if (!line.trim() || title || kind) closeParagraph();
-if (!kind) closeList();
-if (title)
-html.push('<div class="lcc-mdh lcc-mdh' + title[1].length + '">' + mdInline(title[2]) + "</div>");
-else if (kind) {
-if (list !== kind) {
-closeList();
-html.push("<" + kind + ">");
-list = kind;
+.forEach(function (raw) {
+var line = mdLine(raw),
+inner = mdInline(line.text) || "<br>",
+tag = isListKind(line.kind) ? "li" : line.kind || "div";
+if (line.kind !== list) closeList();
+if (isListKind(line.kind) && !list) {
+list = line.kind;
+html.push("<" + list + ">");
 }
-html.push("<li>" + mdInline((bullet || numbered)[1]) + "</li>");
-} else if (line.trim()) paragraph.push(mdInline(line.trim()));
+html.push("<" + tag + ">" + inner + "</" + tag + ">");
 });
-closeParagraph();
 closeList();
 return html.join("");
 }
-/* The toolbar edits. Each takes the text and the selection and returns { text, start, end }: the
-new text and what to select in it. */
-/* Puts a mark ("**") around the selection, or takes it away when it is already there. With
-nothing selected it writes a placeholder word and selects it, ready to be typed over. */
-function mdWrap(text, start, end, mark, placeholder) {
-var selected = text.slice(start, end),
-n = mark.length;
-if (selected.length >= 2 * n && selected.slice(0, n) === mark && selected.slice(-n) === mark) {
-selected = selected.slice(n, -n);
-return { text: text.slice(0, start) + selected + text.slice(end), start: start, end: start + selected.length };
-}
-if (text.slice(start - n, start) === mark && text.slice(end, end + n) === mark)
-return { text: text.slice(0, start - n) + selected + text.slice(end + n), start: start - n, end: end - n };
-selected = selected || placeholder;
-return {
-text: text.slice(0, start) + mark + selected + mark + text.slice(end),
-start: start + n,
-end: start + n + selected.length
-};
-}
-/* Starts every selected line with a prefix ("- " for a list, title marks for a title), or takes
-it away when every line already has it. Another list or title mark on the line is replaced. */
-function mdPrefixLines(text, start, end, prefix) {
-var from = text.lastIndexOf("\n", start - 1) + 1,
-to = text.indexOf("\n", end);
-if (to < 0) to = text.length;
-var lines = text.slice(from, to).split("\n"),
-marked = lines.filter(function (line) {
-return line.trim();
-}),
-allHaveIt =
-marked.length > 0 &&
-marked.every(function (line) {
-return line.indexOf(prefix) === 0;
-});
-var changed = lines
-.map(function (line) {
-if (!line.trim() && lines.length > 1) return line;
-if (allHaveIt) return line.slice(prefix.length);
-return prefix + line.replace(/^\s*(?:#{1,6}\s+|[-*+]\s+)/, "");
+var RICH_MD = { b: "**", i: "*" };
+/* Pieces of one line ({ text, b, i }) as Markdown, with the marks named in order (outermost
+first) put around every stretch that has them. The spaces at the ends of a marked stretch go
+outside its marks, as Markdown needs. */
+function piecesToMd(pieces, order) {
+var flag = order[0],
+out = "",
+from = 0;
+if (!flag)
+return pieces
+.map(function (p) {
+return p.text;
 })
-.join("\n");
-return { text: text.slice(0, from) + changed + text.slice(to), start: from, end: from + changed.length };
+.join("");
+while (from < pieces.length) {
+var to = from,
+on = !!pieces[from][flag];
+while (to < pieces.length && !!pieces[to][flag] === on) to++;
+var inner = piecesToMd(pieces.slice(from, to), order.slice(1)),
+cut = /^(\s*)([\s\S]*?)(\s*)$/.exec(inner);
+out += on && cut[2] ? cut[1] + RICH_MD[flag] + cut[2] + RICH_MD[flag] + cut[3] : inner;
+from = to;
 }
-var MD_FORMATS = {
-bold: function (text, start, end) {
-return mdWrap(text, start, end, "**", "bold text");
-},
-italic: function (text, start, end) {
-return mdWrap(text, start, end, "*", "italic text");
-},
-list: function (text, start, end) {
-return mdPrefixLines(text, start, end, "- ");
-},
-/* one level below the story note's own section titles */
-title: function (text, start, end) {
-return mdPrefixLines(text, start, end, "\x23\x23\x23\x23 ");
+return out;
 }
-};
+/* One line as Markdown. Bold goes around italic, except in a stretch that is italic throughout
+and bold only in part: there italic goes around bold. */
+function segmentsToMd(segments) {
+var out = "",
+from = 0;
+function marked(p) {
+return !!(p.b || p.i);
+}
+while (from < segments.length) {
+var to = from;
+while (to < segments.length && marked(segments[to]) === marked(segments[from])) to++;
+var stretch = segments.slice(from, to),
+italicAround =
+stretch.every(function (p) {
+return p.i;
+}) &&
+!stretch.every(function (p) {
+return p.b;
+});
+out += piecesToMd(stretch, italicAround ? ["i", "b"] : ["b", "i"]);
+from = to;
+}
+return out;
+}
+/* Whether an element makes its text bold or italic: true, false, or null when it says nothing. */
+function richMark(el, flag) {
+var tag = el.tagName,
+style = el.style || {},
+weight = style.fontWeight;
+if (flag === "b") {
+if (tag === "B" || tag === "STRONG") return true;
+if (weight) return weight === "bold" || weight === "bolder" || +weight >= 600;
+return null;
+}
+if (tag === "I" || tag === "EM") return true;
+return style.fontStyle ? style.fontStyle === "italic" || style.fontStyle === "oblique" : null;
+}
+/* The content of a rich text box as Markdown. Browsers build that content in their own ways
+(blocks inside blocks, line breaks instead of blocks, styles instead of tags), so this reads
+whatever is there: every block and every line break ends a line. */
+function richToMd(box) {
+var lines = [],
+open = null;
+function line(kind) {
+if (!open) {
+open = { kind: kind, segments: [] };
+lines.push(open);
+}
+return open;
+}
+function endLine() {
+open = null;
+}
+function walk(parent, kind, bold, italic) {
+Array.prototype.forEach.call(parent.childNodes, function (node) {
+if (node.nodeType === 3) {
+node.nodeValue
+.replace(/ /g, " ")
+.replace(/[​﻿\r]/g, "")
+.split("\n")
+.forEach(function (piece, n) {
+if (n) {
+line(kind);
+endLine();
+}
+if (piece) line(kind).segments.push({ text: piece, b: bold, i: italic });
+});
+return;
+}
+if (node.nodeType !== 1) return;
+var tag = node.tagName;
+if (tag === "BR") {
+line(kind);
+return endLine();
+}
+if (/^(DIV|P|BLOCKQUOTE|LI|UL|OL|H[1-6])$/.test(tag)) {
+var inside = kind,
+count = lines.length;
+if (tag === "UL" || tag === "OL") inside = tag.toLowerCase();
+else if (tag === "LI") inside = isListKind(kind) ? kind : "ul";
+else if (tag.charAt(0) === "H") inside = tag.toLowerCase();
+endLine();
+walk(node, inside, bold, italic);
+if (lines.length === count && tag !== "UL" && tag !== "OL") line(inside);
+return endLine();
+}
+var b = richMark(node, "b"),
+i = richMark(node, "i");
+walk(node, kind, b == null ? bold : b, i == null ? italic : i);
+});
+}
+walk(box, "", false, false);
+var out = [],
+number = 0;
+lines.forEach(function (ln, n) {
+var text = segmentsToMd(ln.segments),
+before = lines[n - 1];
+number = ln.kind === "ol" ? number + 1 : 0;
+/* a plain line straight under a list would be read as part of its last item */
+if (before && isListKind(before.kind) && !ln.kind && text.trim()) out.push("");
+if (ln.kind === "ul") text = "- " + text;
+else if (ln.kind === "ol") text = number + ". " + text;
+else if (ln.kind) text = new Array(+ln.kind.charAt(1) + 1).join("\x23") + " " + text;
+out.push(text);
+});
+return out.join("\n");
+}
 /* ---------- the app ---------- */
 function App(root) {
 /* App(root): the character creator mounted on the #lcc-app element.
@@ -6147,6 +6350,7 @@ C = null,
 undoState = null /* copy of S before the last talent removal, for Undo */,
 npcUndo = null /* the last removed NPC and its position, for Undo */,
 storyUndo = null /* the last removed goal, knife or secret, for Undo */,
+picUndo = null /* the last removed picture and whose it was, for Undo */,
 loadBox /* the Load Character box: see setLoadBox() in app/15-load-zip.js */,
 stateBeforeLoad = null /* S before a zip was loaded, for Undo */,
 curStep = "attr" /* the step being read, highlighted in the navigation */,
@@ -7157,6 +7361,11 @@ return Math.max(0, c.base + c.per * (C.attr[c.attr] || 0));
 }
 /* The warning shown in Your Gear and in Calculated Stats while the gear weighs more than the
 character can carry; "" otherwise. */
+/* The same in a few words, for Calculated Stats: the full sentence is in Your Gear. */
+function capacityWarningShort() {
+var over = gearKg().kg - carryCap();
+return over > 0 ? "Your gear weighs " + kgTxt(gearKg().kg) + ": " + kgTxt(over) + " more than you can carry." : "";
+}
 function capacityWarning() {
 var kg = gearKg().kg,
 capacity = carryCap(),
@@ -8052,18 +8261,19 @@ return p.dest;
 ).join(" and ")
 );
 return done
-? '<span class="lcc-mtpick"><span class="lcc-mtdot"> · </span>' +
+? '<span class="lcc-mtpick">' +
 lists +
 ' picks chosen in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">' +
 stepRef("abil") +
 "</button>.</span>"
-: '<span class="lcc-mtpick todo"><span class="lcc-mtdot"> · </span>Choose its ' +
+: '<span class="lcc-mtpick todo">Choose its ' +
 lists +
 ' picks in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">' +
 stepRef("abil") +
 "</button>.</span>";
 }
-/* One taken talent: name · LP · tree, pick status, copy stepper, Remove, and its choices. A talent
+/* One taken talent: name · LP · tree, pick status (a line of its own under them), copy stepper,
+Remove, and its choices. A talent
 that may be taken more than once has the stepper from its first copy on. */
 function talentCardHtml(card) {
 var t = card.t,
@@ -8344,7 +8554,7 @@ available +
 " available</span></button>"
 );
 }
-/* One tree: a summary with the available talents and their costs, then one row per talent.
+/* One tree: its name, then one row per talent when it is open.
 taken = how many of the character's talents come from this tree (shown as "2 taken"). */
 function treeHtml(key, items, open, taken, showLocked) {
 var available = items.filter(function (o) {
@@ -8357,14 +8567,6 @@ return (
 esc(key) +
 '"><summary><span>' +
 esc(treeName(key)) +
-'</span><span class="lcc-tprev">' +
-esc(
-available
-.map(function (o) {
-return o.t.title + " " + o.t.cost + "\u00a0LP";
-})
-.join(", ")
-) +
 '</span><span class="lcc-tcount">' +
 (taken ? '<span class="lcc-pill lcc-ok">' + taken + " taken</span> " : "") +
 (showLocked && available.length < items.length
@@ -8997,6 +9199,13 @@ grams +
 );
 }
 /* An ordinary item (or a gemstone in the pouch): name, quantity stepper, weight, cost. */
+/* What one of several costs and weighs, for the phone's one-line summary: " (2.5 kg, 2 gp each)". */
+function eachTxt(it, n) {
+var parts = [];
+if (itemKg(it) != null) parts.push(weightTxt(it, 1));
+if (it.price != null) parts.push(it.price + " gp");
+return n > 1 && parts.length ? " (" + parts.join(", ") + " each)" : "";
+}
 function gearRowHtml(slug, inPouch, left) {
 var it = D.itemBySlug[slug],
 kg = itemKg(it),
@@ -9011,6 +9220,7 @@ itemNameHtml(it) +
 (kg == null ? "no weight" : weightTxt(it, n)) +
 " · " +
 (it.price == null ? "no price" : round2(it.price * n) + "\u00a0gp") +
+eachTxt(it, n) +
 "</span>" +
 '</td><td class="n">' +
 stepperHtml({
@@ -9260,7 +9470,8 @@ return i && /^−/.test(p) ? p : i ? "+ " + p : p;
 st.list   one entry per stat: { title, label, value, calc, kind, after, pre, weapon }; kind is
 "core" (health, defence, movement), "resource", "rank", "formula" (save DCs and attack
 modifiers) or "weapon"
-st.warn   warnings about worn gear and weight
+st.warn   warnings about worn armour and shield
+st.carryWarn  the warning that the gear weighs more than the Carrying Capacity, or ""
 st.saves  saving throws: [{ title, attr, value, calc }]
 st.specials  special skills grouped by tradition (see specialStats)
 Numbers the note's frontmatter needs: hp, restHp, hitDice, deathSave, ac, ec, protective,
@@ -9443,7 +9654,7 @@ kind: "core",
 value: capacity + " kg",
 calc: carry.base + " + " + carry.per + " × " + ABBR[carry.attr] + " " + fmtNum(C.attr[carry.attr] || 0)
 });
-if (capacityWarning()) st.warn.push(capacityWarning());
+st.carryWarn = capacityWarning();
 }
 /* The sources of one named rank or resource: every owned talent whose list (t.ranks or t.resources)
 gives some of it. */
@@ -9977,16 +10188,17 @@ attributeStripHtml(st) +
 armourBoxHtml(st) +
 evasionBoxHtml(by["Evasion Class"]) +
 "</div>" +
+/* each warning sits under what it is about: the armour box, the Carrying Capacity card */
+st.warn.map(statWarningHtml).join("") +
 coreCardsHtml(st, by) +
+(st.carryWarn ? '<p class="lcc-carrywarn">' + esc(capacityWarningShort()) + "</p>" : "") +
 resourcesBoxHtml(st) +
 specialSkillsHtml(st) +
-weaponsBoxHtml(st) +
-st.warn
-.map(function (w) {
-return '<div class="lcc-msg lcc-warn">' + esc(w) + "</div>";
-})
-.join("")
+weaponsBoxHtml(st)
 );
+}
+function statWarningHtml(warning) {
+return '<div class="lcc-msg lcc-warn">' + esc(warning) + "</div>";
 }
 /* One tile per attribute, with its saving throw underneath when it has one. */
 function attributeStripHtml(st) {
@@ -11418,15 +11630,33 @@ esc(field.title) +
 : "")
 );
 }
-/* The formatting buttons above a text box. Each writes Markdown into the box (core/10-markdown.js),
-which the story note shows formatted in Obsidian; Preview shows the same under the box. */
+/* The formatting buttons under a text box, as symbols. Each formats the selection of its box
+(richCommand in app/19-events.js); the box shows the result at once and saves it as Markdown. */
+var ICON_ATTRS = ' viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"';
 var FORMAT_BUTTONS = [
-{ format: "bold", label: "B", title: "Bold" },
-{ format: "italic", label: "I", title: "Italic" },
-{ format: "list", label: "• List", title: "Bulleted list" },
-{ format: "title", label: "Title", title: "Title" }
+{ format: "bold", symbol: "B", title: "Bold", keys: "Ctrl+B" },
+{ format: "italic", symbol: "I", title: "Italic", keys: "Ctrl+I" },
+{
+format: "list",
+symbol:
+"<svg" +
+ICON_ATTRS +
+'><circle cx="3.5" cy="5" r="1.5"/><circle cx="3.5" cy="10" r="1.5"/><circle cx="3.5" cy="15" r="1.5"/>' +
+'<rect x="7.5" y="4.1" width="10.5" height="1.8" rx="0.9"/><rect x="7.5" y="9.1" width="10.5" height="1.8" rx="0.9"/>' +
+'<rect x="7.5" y="14.1" width="10.5" height="1.8" rx="0.9"/></svg>',
+title: "Bulleted list"
+},
+{
+format: "title",
+symbol:
+"<svg" +
+ICON_ATTRS +
+'><rect x="8.5" y="3.5" width="10" height="2.2"/><rect x="12.4" y="3.5" width="2.2" height="13"/>' +
+'<rect x="1.5" y="8.7" width="6" height="1.8"/><rect x="3.6" y="8.7" width="1.8" height="7.8"/></svg>',
+title: "Title"
+}
 ];
-function formatBarHtml(key, previewOn) {
+function formatBarHtml(key) {
 return (
 '<div class="lcc-fmtbar" role="toolbar" aria-label="Formatting">' +
 FORMAT_BUTTONS.map(function (b) {
@@ -11437,43 +11667,33 @@ b.format +
 dataAttrs({ act: "formatText", key: key, format: b.format }) +
 ' title="' +
 b.title +
+(b.keys ? " (" + b.keys + ")" : "") +
 '" aria-label="' +
 b.title +
-'">' +
-b.label +
+'" aria-pressed="false">' +
+b.symbol +
 "</button>"
 );
 }).join("") +
-'<button type="button" class="lcc-fmtbtn lcc-fmtpreview"' +
-dataAttrs({ act: "togglePreview", key: key }) +
-' aria-pressed="' +
-(previewOn ? "true" : "false") +
-'">Preview</button></div>'
+"</div>"
 );
 }
-function previewHtml(text) {
-return String(text || "").trim() ? mdToHtml(text) : '<p class="lcc-muted">Nothing to preview yet.</p>';
-}
+/* A text section: a rich text box with its formatting buttons under it, in one frame. The box
+holds the saved Markdown as formatted text (core/10-markdown.js). */
 function storyAreaHtml(field, value) {
-var previewOn = !!S.ui.preview[field.key];
 return (
 '<div class="lcc-stsec">' +
 sectionHeadHtml(field) +
-formatBarHtml(field.key, previewOn) +
-'<textarea rows="' +
-field.rows +
-'" data-story="' +
+'<div class="lcc-rich"><div class="lcc-richbox" contenteditable="true" role="textbox" aria-multiline="true" data-story="' +
 field.key +
 '" aria-label="' +
 esc(field.title) +
-'">' +
-esc(value || "") +
-'<\/textarea><div class="lcc-mdpreview' +
-(previewOn ? " on" : "") +
-'" data-preview="' +
-field.key +
-'">' +
-(previewOn ? previewHtml(value) : "") +
+'" style="min-height: calc(' +
+field.rows * 1.45 +
+'em + 1rem)">' +
+mdToRichHtml(value) +
+"</div>" +
+formatBarHtml(field.key) +
 "</div></div>"
 );
 }
@@ -11973,7 +12193,7 @@ return f.type === "npcs" && !npcList().length;
 function storyFieldSelector(f, i) {
 if (f.type === "list") return "textarea[data-storylist='" + f.key + "'][data-index='" + (i || 0) + "']";
 if (f.type === "npcs") return npcFieldSelector(S.npcs[0], "name");
-return "textarea[data-story='" + f.key + "']";
+return "[data-story='" + f.key + "']";
 }
 function npcFieldSelector(n, field) {
 return "[data-npc='" + S.npcs.indexOf(n) + "'][data-field='" + field + "']";
@@ -12860,17 +13080,12 @@ return sgn(A[x]);
 ),
 ""
 ];
-out = out.concat(
-noteSkillTables(),
-noteSpecialSkills(st),
-noteSaves(st),
-noteStatTable(st),
-noteWeapons(st)
-);
+out = out.concat(noteSkillTables(), noteSpecialSkills(st), noteSaves(st), noteStatTable(st));
+/* armour warnings go with the statistics; the weight warning goes under the Equipment table */
 st.warn.forEach(function (w) {
-out.push("", "> [!warning] " + w);
+out.push("> [!warning] " + w, "");
 });
-return out;
+return out.concat(noteWeapons(st));
 }
 function noteSkillTables() {
 var A = C.attr,
@@ -13150,6 +13365,7 @@ kg != null ? mdKg(weightTxt(it, n)) : ""
 });
 }
 out.push(mdRow(["**Total weight**", "", "", "**" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg"]), "");
+if (capacityWarning()) out.push("> [!warning] " + capacityWarning(), "");
 return out;
 }
 /* An item's row: name (with its worn or carried mark), quantity, cost, weight. */
@@ -13381,7 +13597,7 @@ NOTE_FILES.stats +
 "- **" +
 base +
 NOTE_FILES.story +
-"**: the background to fill in (pitch, look, personality, story, NPCs, goals, knives, secrets, themes and quick facts). Hand it to your GM when it is done.",
+"**: the background: pitch, look, personality, story, NPCs, goals, knives, secrets, themes and quick facts. Parts left empty can be written later, here or in Obsidian. Hand it to your GM when it is done.",
 npcList().length
 ? "- **One note per NPC** (" +
 npcFileNames()
@@ -13998,46 +14214,210 @@ npcUndo = null;
 redrawNpcs();
 hideToast();
 }
-function removeNpcPicture(button) {
-var row = S.npcs[dataNum(button, "data-index")];
-if (row) row.pic = "";
+/* Removing a picture is one tap on a small button, so it can be undone. */
+function pictureRemoved(undo) {
+picUndo = undo;
 saveState(S);
 renderStory(true);
+toast('Picture removed. <button type="button" class="lcc-linkbtn" data-act="undoPictureRemoval">Undo</button>');
+}
+function removeNpcPicture(button) {
+var row = S.npcs[dataNum(button, "data-index")];
+if (!row || !row.pic) return;
+var pic = row.pic;
+row.pic = "";
+pictureRemoved({ npc: row, pic: pic });
 }
 function removePortrait() {
+var pic = S.portrait;
 S.portrait = "";
+pictureRemoved({ pic: pic });
+}
+function undoPictureRemoval() {
+if (!picUndo) return;
+if (!picUndo.npc) S.portrait = picUndo.pic;
+else if (S.npcs.indexOf(picUndo.npc) >= 0) picUndo.npc.pic = picUndo.pic;
+picUndo = null;
 saveState(S);
-var box = document.getElementById("lcc-portrait");
-if (box) box.outerHTML = portraitBoxHtml();
+renderStory(true);
+hideToast();
 }
-/* --- Backstory formatting toolbar --- */
-function storyPreview(key) {
-return root.querySelector("[data-preview='" + key + "']");
+/* --- Backstory rich text boxes ---
+The boxes are edited by the browser itself (contenteditable), and formatting goes through the
+browser's own editing commands, so undo and redo keep working. What the browser builds is read
+back as Markdown after every change (richToMd) and tidied when the box is left. */
+function richBoxOf(el) {
+return el && el.closest ? el.closest("[data-story]") : null;
 }
-function refreshPreview(key, text) {
-var preview = storyPreview(key);
-if (preview && S.ui.preview[key]) preview.innerHTML = previewHtml(text);
+/* Which block the cursor is in: "h1" to "h6", "ul", "ol", or "" for a plain line. */
+function richBlockKind() {
+if (document.queryCommandState("insertUnorderedList")) return "ul";
+if (document.queryCommandState("insertOrderedList")) return "ol";
+var tag = String(document.queryCommandValue("formatBlock") || "").toLowerCase();
+return /^h[1-6]$/.test(tag) ? tag : "";
 }
-/* Applies a toolbar button to the selection of its text box, as if it had been typed. */
-function formatText(button) {
-var key = button.getAttribute("data-key"),
-box = root.querySelector("textarea[data-story='" + key + "']");
-if (!box) return;
-var edit = MD_FORMATS[button.getAttribute("data-format")](box.value, box.selectionStart, box.selectionEnd);
-box.value = edit.text;
-box.focus();
-box.setSelectionRange(edit.start, edit.end);
-autoGrow(box);
-typeStoryField(box, key);
+function richPlainLine() {
+var kind = richBlockKind();
+if (kind === "ul") document.execCommand("insertUnorderedList");
+else if (kind === "ol") document.execCommand("insertOrderedList");
+else if (kind) document.execCommand("formatBlock", false, "div");
 }
-function togglePreview(button) {
-var key = button.getAttribute("data-key"),
-preview = storyPreview(key),
-on = (S.ui.preview[key] = !S.ui.preview[key]);
-saveState(S);
+function richInTitle() {
+return richBlockKind().charAt(0) === "h";
+}
+/* What each formatting button does to the selection, and whether it is on there. A title is bold
+as a whole, so Bold does nothing in one. */
+var RICH_COMMANDS = {
+bold: {
+run: function () {
+if (!richInTitle()) document.execCommand("bold");
+},
+on: function () {
+return !richInTitle() && document.queryCommandState("bold");
+}
+},
+italic: {
+run: function () {
+document.execCommand("italic");
+},
+on: function () {
+return document.queryCommandState("italic");
+}
+},
+list: {
+run: function () {
+if (richBlockKind() !== "ul") richPlainLine();
+document.execCommand("insertUnorderedList");
+},
+on: function () {
+return richBlockKind() === "ul";
+}
+},
+/* a title is one level below the story note's own section titles */
+title: {
+run: function () {
+var isTitle = richInTitle();
+richPlainLine();
+if (!isTitle) document.execCommand("formatBlock", false, "h4");
+},
+on: richInTitle
+}
+};
+/* Shows on the buttons of a box which formats apply where the cursor is. */
+function refreshFormatBar(box, off) {
+var here = !off && document.activeElement === box;
+Array.prototype.forEach.call(box.parentNode.querySelectorAll(".lcc-fmtbtn"), function (button) {
+var on = here && RICH_COMMANDS[button.getAttribute("data-format")].on();
 button.setAttribute("aria-pressed", on ? "true" : "false");
-preview.classList.toggle("on", on);
-preview.innerHTML = on ? previewHtml(S.story[key]) : "";
+});
+}
+function richCommand(box, format) {
+if (document.activeElement !== box) box.focus();
+RICH_COMMANDS[format].run();
+saveStoryBox(box);
+refreshFormatBar(box);
+}
+function formatText(button) {
+var box = root.querySelector("[data-story='" + button.getAttribute("data-key") + "']");
+if (box) richCommand(box, button.getAttribute("data-format"));
+}
+function richSelect(node, from, to) {
+var range = document.createRange(),
+selection = window.getSelection();
+range.setStart(node, from);
+range.setEnd(node, to);
+selection.removeAllRanges();
+selection.addRange(range);
+}
+/* Marks typed by hand turn into formatting at once: "- ", "1. " or title marks and a space at
+the start of a plain line, and a pair of stars around words. Returns true when it changed the
+box. (Marks that arrive in another way, such as pasted text, turn when the box is left.) */
+function richAutoFormat(box, typed) {
+var selection = window.getSelection(),
+node = selection && selection.isCollapsed ? selection.anchorNode : null;
+if (!node || node.nodeType !== 3 || !box.contains(node)) return false;
+var at = selection.anchorOffset,
+before = node.nodeValue.slice(0, at).replace(/ /g, " "),
+lineStart = /^(?:([-*+])|(\d+)[.)]|(\x23{1,6})) $/.exec(before),
+pair = /(\*{1,3})([^*\s](?:[^*]*[^*\s])?)\1$/.exec(before),
+plainLine = !node.previousSibling && (node.parentNode === box || (node.parentNode.parentNode === box && node.parentNode.tagName === "DIV"));
+if (typed === " " && lineStart && plainLine) {
+richSelect(node, 0, at);
+document.execCommand("delete");
+if (lineStart[3]) document.execCommand("formatBlock", false, "h" + lineStart[3].length);
+else document.execCommand(lineStart[2] ? "insertOrderedList" : "insertUnorderedList");
+return true;
+}
+if (typed !== "*" || !pair || before.charAt(pair.index - 1) === "*") return false;
+var marks = pair[1].length,
+wanted = (marks !== 1 ? ["bold"] : []).concat(marks !== 2 ? ["italic"] : []);
+richSelect(node, pair.index, at);
+document.execCommand("insertText", false, pair[2]);
+selection = window.getSelection();
+node = selection.anchorNode;
+at = selection.anchorOffset;
+if (!node || node.nodeType !== 3 || at < pair[2].length) return true;
+richSelect(node, at - pair[2].length, at);
+wanted = wanted.filter(function (command) {
+return !RICH_COMMANDS[command].on() && !(command === "bold" && richInTitle());
+});
+wanted.forEach(function (command) {
+document.execCommand(command);
+});
+/* what is typed next is not part of the marked words */
+window.getSelection().collapseToEnd();
+wanted.forEach(function (command) {
+if (document.queryCommandState(command)) document.execCommand(command);
+});
+return true;
+}
+/* Ctrl+B and Ctrl+I (Cmd on a Mac) in a text box. Underline has no Markdown, so Ctrl+U does nothing. */
+var RICH_KEYS = { b: "bold", i: "italic", u: "" };
+function onKeyDown(ev) {
+var box = richBoxOf(ev.target),
+key = String(ev.key || "").toLowerCase();
+if (!box || !(ev.ctrlKey || ev.metaKey) || ev.altKey || ev.shiftKey || !(key in RICH_KEYS)) return;
+ev.preventDefault();
+if (RICH_KEYS[key]) richCommand(box, RICH_KEYS[key]);
+}
+/* Pasted text comes in as plain text, so no fonts, colours or sizes from elsewhere get in. */
+function onPaste(ev) {
+var box = richBoxOf(ev.target),
+clip = ev.clipboardData || window.clipboardData;
+if (!box || !clip) return;
+ev.preventDefault();
+document.execCommand("insertText", false, String(clip.getData("text") || "").replace(/\r\n?/g, "\n"));
+}
+/* Formats that Markdown cannot keep (underline, colours, alignment), which some phones and
+browser menus offer on any editable text, are not applied. */
+function onBeforeInput(ev) {
+var format = /^format(.*)$/.exec(ev.inputType || "");
+if (format && richBoxOf(ev.target) && format[1] !== "Bold" && format[1] !== "Italic") ev.preventDefault();
+}
+/* A formatting button must not take the cursor out of its text box. */
+function onMouseDown(ev) {
+if (ev.target.closest && ev.target.closest(".lcc-fmtbtn")) ev.preventDefault();
+}
+function onFocusIn(ev) {
+var box = richBoxOf(ev.target);
+if (!box) return;
+/* a new line is a block of its own in every browser, and formats are tags, not styles */
+document.execCommand("defaultParagraphSeparator", false, "div");
+document.execCommand("styleWithCSS", false, false);
+refreshFormatBar(box);
+}
+/* Leaving a box (not for its own buttons) redraws it from its Markdown, so that it shows exactly
+what was saved: marks that were pasted or typed in pieces become formatting here. */
+function onFocusOut(ev) {
+var box = richBoxOf(ev.target);
+if (!box || (ev.relatedTarget && box.parentNode.contains(ev.relatedTarget))) return;
+var html = mdToRichHtml(saveStoryBox(box));
+if (box.innerHTML !== html) box.innerHTML = html;
+refreshFormatBar(box, true);
+}
+function onSelectionMove(ev) {
+var box = richBoxOf(ev.target);
+if (box) refreshFormatBar(box);
 }
 /* --- loading a saved zip --- */
 function undoLoad() {
@@ -14132,9 +14512,9 @@ undoStoryItem: undoStoryItem /* data-index, data-key */,
 addNpc: addNpc,
 removeNpc: removeNpc /* data-index */,
 undoNpcRemoval: undoNpcRemoval,
+undoPictureRemoval: undoPictureRemoval,
 removeNpcPicture: removeNpcPicture /* data-index */,
 formatText: formatText /* data-key, data-format */,
-togglePreview: togglePreview /* data-key */,
 removePortrait: removePortrait,
 /* loading, saving */
 loadZip: applyLoad,
@@ -14273,13 +14653,28 @@ saveState(S);
 redraw();
 }, 150);
 }
-/* Backstory text boxes save at once and refresh the reminders on Save Character; the box being
-typed in is never redrawn. */
-function typeStoryField(el, key) {
-S.story[key] = el.value;
+/* Backstory text boxes save at once, as Markdown, and refresh the reminders on Save Character; the
+box being typed in is never redrawn. Returns the Markdown. */
+function saveStoryBox(box) {
+var text = (S.story[box.getAttribute("data-story")] = richToMd(box));
 saveState(S);
-refreshPreview(key, el.value);
 renderCheck();
+return text;
+}
+/* formatting makes changes of its own, which arrive here as typing; they are saved once, at the end */
+var richBusy = false;
+function typeStoryField(box, key, ev) {
+if (richBusy) return;
+richBusy = true;
+try {
+if (ev.inputType === "insertText") richAutoFormat(box, ev.data);
+/* an emptied box starts again as plain text, not as the title or list its first line was */
+if (/^delete/.test(ev.inputType || "") && !box.textContent && richBlockKind()) richPlainLine();
+} finally {
+richBusy = false;
+}
+saveStoryBox(box);
+refreshFormatBar(box);
 }
 function typeStoryListItem(el, key) {
 S.story[key][dataNum(el, "data-index")] = el.value;
@@ -14291,8 +14686,8 @@ S.story.facts[key] = el.value;
 saveState(S);
 renderCheck();
 }
-/* Typing: the first attribute the field carries decides the handler, called with the field and
-that attribute's value. */
+/* Typing: the first attribute the field carries decides the handler, called with the field, that
+attribute's value and the event. */
 var INPUT_HANDLERS = [
 ["data-text", typeCharacterField],
 ["data-npc", typeNpcField],
@@ -14313,7 +14708,7 @@ return searchLater(renderShop);
 }
 for (var i = 0; i < INPUT_HANDLERS.length; i++)
 if (el.hasAttribute(INPUT_HANDLERS[i][0]))
-return INPUT_HANDLERS[i][1](el, el.getAttribute(INPUT_HANDLERS[i][0]));
+return INPUT_HANDLERS[i][1](el, el.getAttribute(INPUT_HANDLERS[i][0]), ev);
 }
 /* --- open/close, drag and drop, links --- */
 /* Remembers which shop categories and talent trees are open (not while searching). */
@@ -14350,6 +14745,8 @@ if (zone) zone.classList.remove("over");
 function onDrop(ev) {
 var zone = dropTarget(ev),
 file = ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0];
+/* a file dropped on a text box is not put into the text (a browser would add the picture) */
+if (file && richBoxOf(ev.target)) return ev.preventDefault();
 if (!zone) return;
 ev.preventDefault();
 zone.classList.remove("over");
@@ -14373,6 +14770,14 @@ if (!FIELD_SIZING) setTimeout(growAll, 0);
 });
 root.addEventListener("change", onChange);
 root.addEventListener("input", onInput);
+root.addEventListener("keydown", onKeyDown);
+root.addEventListener("paste", onPaste);
+root.addEventListener("beforeinput", onBeforeInput);
+root.addEventListener("mousedown", onMouseDown);
+root.addEventListener("focusin", onFocusIn);
+root.addEventListener("focusout", onFocusOut);
+root.addEventListener("keyup", onSelectionMove);
+root.addEventListener("mouseup", onSelectionMove);
 root.addEventListener("toggle", onToggle, true);
 root.addEventListener("dragover", onDragOver);
 root.addEventListener("dragleave", onDragLeave);

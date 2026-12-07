@@ -85,7 +85,6 @@
 | [[Bell.md\|Bell]]                                                    | -     | -   |
 | [[Brewer’s Kit.md\|Brewer’s Kit]]                                    | -     | -   |
 | [[Bucket.md\|Bucket]]                                                | -     | -   |
-| [[Bullseye Lantern.md\|Bullseye Lantern]]                            | -     | -   |
 | [[Caltrops.md\|Caltrops]]                                            | -     | -   |
 | [[Candle.md\|Candle]]                                                | -     | -   |
 | [[Carpenter’s Tools.md\|Carpenter’s Tools]]                          | -     | -   |
@@ -167,7 +166,6 @@
 | [[Bell.md\|Bell]]                                                    |
 | [[Brewer’s Kit.md\|Brewer’s Kit]]                                    |
 | [[Bucket.md\|Bucket]]                                                |
-| [[Bullseye Lantern.md\|Bullseye Lantern]]                            |
 | [[Caltrops.md\|Caltrops]]                                            |
 | [[Candle.md\|Candle]]                                                |
 | [[Carpenter’s Tools.md\|Carpenter’s Tools]]                          |
