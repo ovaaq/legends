@@ -25,6 +25,8 @@ and lcc-hb- analysis charts; lcc-npc- and lcc-st- the backstory; lcc-cheat- the 
 --lcc-warn: #8a5a00;
 --lcc-line: color-mix(in srgb, var(--darkgray) 14%, transparent);
 --lcc-border: color-mix(in srgb, var(--darkgray) 25%, transparent);
+--lcc-todo: #c98a00 /* amber for "to do" markers and open-items messages */;
+--lcc-todo-strong: #b07a00;
 --lcc-soft: color-mix(in srgb, var(--secondary) 6%, var(--light));
 --lcc-r: 10px;
 font-size: 0.95rem;
@@ -226,8 +228,8 @@ margin: 0 0 0.4rem 0;
 border-radius: 8px;
 padding: 0.6rem 0.85rem;
 margin: 0.5rem 0;
-background: color-mix(in srgb, #c98a00 7%, var(--light));
-border: 1px solid color-mix(in srgb, #c98a00 30%, transparent);
+background: color-mix(in srgb, var(--lcc-todo) 7%, var(--light));
+border: 1px solid color-mix(in srgb, var(--lcc-todo) 30%, transparent);
 font-size: 0.88rem;
 }
 #lcc-app .lcc-msg.lcc-warn {
@@ -395,7 +397,7 @@ color: var(--lcc-muted);
 background: var(--lcc-ok);
 }
 #lcc-app .lcc-num.todo {
-background: #b07a00;
+background: var(--lcc-todo-strong);
 }
 #lcc-app .lcc-num.info {
 background: color-mix(in srgb, var(--darkgray) 45%, var(--light));
@@ -539,6 +541,10 @@ background: color-mix(in srgb, var(--darkgray) 7%, transparent);
 color: var(--lcc-warn);
 background: color-mix(in srgb, var(--lcc-warn) 11%, transparent);
 }
+/* Utility: keeps a short value (a price, a weight) on one line. */
+#lcc-app .lcc-nw {
+white-space: nowrap;
+}
 /* Small screens and other media. */
 @media (hover: none) {
 #lcc-app a.lcc-link:hover {
@@ -579,20 +585,15 @@ position: relative;
 padding-top: 0;
 }
 #lcc-app .lcc-top .lcc-reset {
-margin-top: 0.1rem;
 position: absolute;
 top: -0.45rem;
 right: 0;
-min-height: 2.2rem;
 margin: 0;
 padding: 0.2rem 0;
 align-self: auto;
 }
 #lcc-app .lcc-subhead .lcc-muted {
 font-size: 0.82rem;
-}
-#lcc-app .lcc-hidesm {
-display: none;
 }
 }
 /* Sticky progress bar and step menu. */
@@ -673,9 +674,9 @@ color: var(--lcc-muted);
 font-weight: normal;
 }
 #lcc-app .lcc-navstep.todo {
-border-color: #c98a00;
+border-color: var(--lcc-todo);
 color: #8a5a00;
-background: color-mix(in srgb, #c98a00 10%, var(--light));
+background: color-mix(in srgb, var(--lcc-todo) 10%, var(--light));
 border-style: dashed;
 }
 #lcc-app .lcc-navstep.info {
@@ -809,40 +810,40 @@ grid-template-rows: none;
 }
 }
 /* Load Character drop zone. */
-#lcc-app .lcc-resumehead {
+#lcc-app .lcc-loadhead {
 display: block;
 }
-#lcc-app .lcc-resumehead .lcc-hint {
+#lcc-app .lcc-loadhead .lcc-hint {
 margin: 0;
 }
-#lcc-app .lcc-resume.over .lcc-resumedrop {
+#lcc-app .lcc-load.over .lcc-loaddrop {
 border-color: var(--secondary);
 background: color-mix(in srgb, var(--secondary) 5%, var(--light));
 }
-#lcc-app .lcc-resumeconfirm {
+#lcc-app .lcc-loadconfirm {
 margin-top: 0.6rem;
 }
-#lcc-app .lcc-resumebtns {
+#lcc-app .lcc-loadbtns {
 display: flex;
 gap: 0.5rem;
 flex-wrap: wrap;
 margin-top: 0.6rem;
 }
-#lcc-app .lcc-resume .lcc-msg {
+#lcc-app .lcc-load .lcc-msg {
 margin-top: 0.6rem;
 margin-bottom: 0;
 }
-#lcc-app .lcc-resume {
+#lcc-app .lcc-load {
 padding-top: 0.6rem;
 padding-bottom: 0.6rem;
 }
-#lcc-app .lcc-resumedrop {
+#lcc-app .lcc-loaddrop {
 position: relative;
 margin-top: 0;
 min-height: 0;
 padding: 0.7rem 1rem;
 }
-#lcc-app .lcc-resumedrop b {
+#lcc-app .lcc-loaddrop b {
 font-size: 1.02rem;
 }
 /* Step 1: name, level and attributes. */
@@ -851,8 +852,9 @@ display: grid;
 grid-template-columns: minmax(8rem, 1fr) 9.5rem 3.6rem 4.6rem 3.6rem;
 gap: 0.5rem;
 align-items: center;
-padding: 0.35rem 0;
+padding: 0.35rem 0 1.15rem 0;
 border-bottom: 1px solid var(--lcc-line);
+position: relative;
 }
 #lcc-app .lcc-ahead {
 font-size: 0.75rem;
@@ -860,7 +862,6 @@ font-weight: 700;
 text-transform: uppercase;
 letter-spacing: 0.04em;
 color: var(--lcc-muted);
-padding-top: 0;
 }
 #lcc-app .lcc-ahead span:not(:first-child),
 #lcc-app .lcc-atotal {
@@ -874,9 +875,6 @@ display: block;
 font-size: 0.76rem;
 color: var(--lcc-muted);
 line-height: 1.2;
-}
-#lcc-app td.lcc-addcell {
-width: 2.8rem;
 }
 #lcc-app .lcc-ahead span:nth-child(2) {
 text-align: center;
@@ -901,11 +899,8 @@ color: var(--lcc-muted);
 text-align: center;
 justify-self: center;
 }
-#lcc-app .lcc-arow {
-padding-bottom: 1.15rem;
-position: relative;
-}
 #lcc-app .lcc-arow.lcc-ahead {
+padding-top: 0;
 padding-bottom: 0.35rem;
 }
 #lcc-app .lcc-acell {
@@ -913,15 +908,6 @@ display: flex;
 flex-direction: column;
 align-items: center;
 position: relative;
-}
-#lcc-app .lcc-acell .lcc-cost {
-position: absolute;
-left: -1rem;
-right: -1rem;
-top: 100%;
-text-align: center;
-white-space: nowrap;
-margin-top: 0.05rem;
 }
 #lcc-app .lcc-aname .lcc-abbr {
 white-space: nowrap;
@@ -949,10 +935,6 @@ display: inline;
 text-align: right;
 white-space: nowrap;
 margin: 0;
-}
-#lcc-app .lcc-shoptbl td.lcc-addcell {
-width: 2.75rem;
-padding-left: 0;
 }
 /* Small screens and other media. */
 @media (max-width: 600px) {
@@ -1025,7 +1007,7 @@ letter-spacing: 0.04em;
 #lcc-app .lcc-ranks {
 display: grid;
 grid-template-columns: 1fr;
-gap: 0 1.6rem;
+gap: 0 1.2rem;
 }
 #lcc-app .lcc-ranks.two {
 grid-template-columns: 1fr 1fr;
@@ -1075,8 +1057,10 @@ white-space: nowrap;
 #lcc-app .lcc-rname a.lcc-link {
 font-weight: 400;
 }
+/* The two narrow columns leave the name room for the longest skill ("Animal Handling Awa") on one
+line, so every row of the table has the same height. */
 #lcc-app .lcc-rank.inc {
-grid-template-columns: minmax(0, 1fr) 6.6rem 2.6rem 2.6rem;
+grid-template-columns: minmax(0, 1fr) 6.6rem 2.4rem 2.4rem;
 gap: 0.3rem;
 }
 #lcc-app .lcc-ranks.two .lcc-rank.inc .lcc-rname .lcc-abbr {
@@ -1112,7 +1096,7 @@ color: var(--lcc-ok);
 cursor: pointer;
 text-decoration: underline dotted;
 text-underline-offset: 3px;
-min-height: 2.2rem;
+min-height: 2.1rem;
 justify-self: center;
 }
 #lcc-app .lcc-rinc.none {
@@ -1128,8 +1112,16 @@ line-height: inherit;
 white-space: nowrap;
 margin-left: 0.15rem;
 }
+/* The "ranks left" pill again, under a long rank table: phones only. */
+#lcc-app .lcc-subfoot {
+display: none;
+margin: 0.5rem 0 0 0;
+}
 /* Small screens and other media. */
 @media (max-width: 600px) {
+#lcc-app .lcc-subfoot {
+display: flex;
+}
 #lcc-app .lcc-rname {
 font-size: 0.92rem;
 }
@@ -1173,11 +1165,22 @@ border-bottom: 0;
 grid-template-columns: 1fr;
 }
 #lcc-app .lcc-rank.inc {
-grid-template-columns: minmax(0, 1fr) 7.9rem 2.3rem 2.5rem;
+grid-template-columns: minmax(0, 1fr) 7.6rem 2.1rem 2.5rem;
 gap: 0.25rem;
 }
 #lcc-app .lcc-ranks:not(.two) .lcc-rank.inc {
-grid-template-columns: minmax(0, 1fr) 7.9rem 2.3rem 2.5rem;
+grid-template-columns: minmax(0, 1fr) 7.6rem 2.1rem 2.5rem;
+}
+/* One column on phones: if a name still needs a second line on a very narrow screen, every row
+of the table grows with it instead of one row standing out. */
+#lcc-app .lcc-rcol {
+display: grid;
+grid-template-columns: minmax(0, 1fr);
+grid-template-rows: auto;
+grid-auto-rows: 1fr;
+}
+#lcc-app .lcc-rcol.second {
+grid-template-rows: none;
 }
 #lcc-app .lcc-ranks:not(.two) .lcc-rhead.inc .lcc-hd-lg {
 display: none;
@@ -1188,7 +1191,7 @@ display: inline;
 #lcc-app .lcc-rank .lcc-rname {
 overflow-wrap: anywhere;
 min-width: 0;
-padding-right: 0.35rem;
+padding-right: 0.2rem;
 }
 #lcc-app .lcc-rname .lcc-abbr,
 #lcc-app .lcc-ranks.two .lcc-rank.inc .lcc-rname .lcc-abbr {
@@ -1347,7 +1350,7 @@ text-overflow: ellipsis;
 font-size: 1rem;
 }
 #lcc-app .lcc-lpcell.lcc-warn {
-background: color-mix(in srgb, #c98a00 8%, var(--light));
+background: color-mix(in srgb, var(--lcc-todo) 8%, var(--light));
 }
 #lcc-app .lcc-lpcell.lcc-warn b {
 color: var(--lcc-warn);
@@ -1563,20 +1566,6 @@ color: var(--lcc-warn);
 #lcc-app .lcc-mtpick .lcc-linkbtn {
 font-style: italic;
 }
-#lcc-app .lcc-trow {
-display: flex;
-flex-direction: column;
-gap: 0.2rem;
-margin: 0;
-font-size: 0.88rem;
-font-weight: 600;
-color: var(--darkgray);
-}
-#lcc-app .lcc-trow input {
-width: 100%;
-margin: 0;
-font-weight: 400;
-}
 #lcc-app .lcc-lpcell.lcc-neutral b {
 color: var(--darkgray);
 }
@@ -1729,7 +1718,7 @@ display: grid;
 gap: 0.5rem;
 grid-template-columns: 1fr 1fr;
 }
-#lcc-app .lcc-filters > .lcc-toggle[data-act="locked"] {
+#lcc-app .lcc-filters > .lcc-toggle[data-act="toggleLocked"] {
 grid-column: 1/-1;
 }
 #lcc-app .lcc-filters #lcc-treebtn .lcc-toggle {
@@ -1841,9 +1830,6 @@ font-size: 0.92rem;
 }
 }
 /* Step 6: premade packs, shop and your gear. */
-#lcc-app .lcc-nw {
-white-space: nowrap;
-}
 #lcc-app #lcc-cart table + .lcc-grid {
 margin-top: 1rem;
 }
@@ -2033,16 +2019,18 @@ letter-spacing: 0;
 font-weight: 500;
 }
 #lcc-app .lcc-packbtn.on:hover {
-filter: brightness(1.08);
+background: color-mix(in srgb, var(--lcc-ok) 8%, transparent);
 }
 #lcc-app .lcc-pack.on .lcc-packname {
 color: var(--lcc-ok, #2f6b3a);
 }
 /* --- Pack extras --- */
+/* Extras sit in a nested list under the pack, set off by a rule on the left. */
 #lcc-app ul.lcc-pxlist {
 list-style: none;
-padding: 0;
-margin: 0.35rem 0 0 0;
+padding: 0 0 0 0.8rem;
+margin: 0;
+border-left: 2px solid var(--lcc-line);
 display: grid;
 grid-template-columns: repeat(2, minmax(0, 1fr));
 column-gap: 1.2rem;
@@ -2060,43 +2048,12 @@ border-bottom: 1px dotted var(--lcc-line);
 #lcc-app .lcc-pxitem.has .lcc-pxname {
 font-weight: 600;
 }
-#lcc-app .lcc-pxstep {
-display: inline-flex;
-align-items: center;
-gap: 0.25rem;
-flex: none;
-}
 #lcc-app .lcc-pxn {
 font-weight: 700;
 color: var(--lcc-ok);
 font-size: 0.82rem;
 min-width: 1.6rem;
 text-align: right;
-}
-#lcc-app button.lcc-pxbtn {
-width: 1.7rem;
-height: 1.7rem;
-min-width: 0;
-min-height: 0;
-padding: 0;
-border-radius: 999px;
-border: 1px solid color-mix(in srgb, var(--darkgray) 30%, transparent);
-background: transparent;
-color: var(--darkgray);
-font-size: 1rem;
-line-height: 1;
-cursor: pointer;
-display: inline-flex;
-align-items: center;
-justify-content: center;
-}
-#lcc-app button.lcc-pxbtn:disabled {
-opacity: 0.35;
-cursor: default;
-}
-#lcc-app button.lcc-pxbtn:not(:disabled):hover {
-border-color: var(--secondary);
-color: var(--secondary);
 }
 #lcc-app .lcc-packbox,
 #lcc-app .lcc-shopbox,
@@ -2146,11 +2103,6 @@ padding-top: 0;
 #lcc-app tr.lcc-packsub:has(+ tr.lcc-pxrow) > td {
 border-bottom: 0;
 }
-#lcc-app ul.lcc-pxlist {
-margin-top: 0;
-padding-left: 0.8rem;
-border-left: 2px solid var(--lcc-line);
-}
 #lcc-app .lcc-pxsummary {
 margin: 0.3rem 0 0.2rem 0;
 font-size: 0.85rem;
@@ -2170,6 +2122,9 @@ margin-top: 0.1rem;
 min-height: 2.2rem;
 font-size: 0.88rem;
 }
+#lcc-app .lcc-pxactions .lcc-packremove {
+margin-left: auto;
+}
 #lcc-app .lcc-packqty {
 align-items: center;
 gap: 0.6rem;
@@ -2186,9 +2141,9 @@ white-space: nowrap;
 width: 7.4rem;
 }
 #lcc-app button.lcc-packbtn.on {
-background: var(--lcc-ok);
+background: transparent;
 border-color: var(--lcc-ok);
-color: #fff;
+color: var(--lcc-ok);
 font-weight: 700;
 box-shadow: none;
 }
@@ -2198,8 +2153,15 @@ box-shadow: none;
 row-gap: 0.8rem;
 }
 #lcc-app .lcc-pack {
-grid-template-columns: minmax(0, 1fr) auto auto;
-grid-template-areas: "n p b" "l l l";
+/* the price goes under the name, so names stay on one line */
+grid-template-columns: minmax(0, 1fr) auto;
+grid-template-areas: "n b" "p b" "l l";
+}
+#lcc-app .lcc-packprice {
+text-align: left;
+min-width: 0;
+font-size: 0.88rem;
+color: var(--lcc-muted);
 }
 #lcc-app .lcc-packitems {
 columns: 1;
@@ -2217,6 +2179,21 @@ margin-top: 0.1rem;
 font-size: 0.88rem;
 color: var(--darkgray);
 }
+/* The Qty column is exactly as wide as a stepper, so the steppers end at the card's edge like the
+extras' steppers under the pack. */
+#lcc-app .lcc-geartbl th.n,
+#lcc-app .lcc-geartbl td.n {
+width: 7.9rem;
+padding-left: 0;
+padding-right: 0;
+}
+/* Only the Treasure Pouch so far: nothing has a quantity yet. */
+#lcc-app .lcc-geartbl.noqty th {
+display: none;
+}
+#lcc-app .lcc-packsub .lcc-gmeta {
+margin-top: 0;
+}
 #lcc-app .lcc-geartot.over .lcc-gmeta b {
 color: var(--lcc-bad);
 }
@@ -2232,10 +2209,6 @@ padding: 0.3rem 0.25rem;
 }
 #lcc-app .lcc-pxitem {
 min-height: 2.75rem;
-}
-#lcc-app button.lcc-pxbtn {
-width: 2.4rem;
-height: 2.4rem;
 }
 #lcc-app .lcc-packbox,
 #lcc-app .lcc-shopbox,
@@ -2259,6 +2232,13 @@ grid-template-columns: 1fr;
 #lcc-app ul.lcc-pxlist {
 grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+}
+#lcc-app td.lcc-addcell {
+width: 2.8rem;
+}
+#lcc-app .lcc-shoptbl td.lcc-addcell {
+width: 2.75rem;
+padding-left: 0;
 }
 /* Step 7: calculated stats, special skills and weapon attacks. */
 #lcc-app .lcc-stats {
@@ -2298,10 +2278,6 @@ margin-top: 0.1rem;
 margin-top: 0.15rem;
 color: var(--darkgray);
 font-size: 0.88rem;
-}
-#lcc-app .lcc-saveline .lcc-stitle {
-display: inline;
-margin-right: 0.2rem;
 }
 /* --- Attribute and save tiles --- */
 #lcc-app .lcc-attrline {
@@ -2431,6 +2407,7 @@ margin-top: 0;
 }
 #lcc-app .lcc-specials > .lcc-boxh {
 margin-bottom: 0.1rem;
+border-bottom: 0;
 }
 #lcc-app .lcc-spect {
 font-size: 0.76rem;
@@ -2480,9 +2457,6 @@ gap: 0.5rem 1rem;
 margin-top: 0.2rem;
 grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
 }
-#lcc-app .lcc-specials > .lcc-boxh {
-border-bottom: 0;
-}
 #lcc-app .lcc-wname {
 font-weight: 700;
 align-self: start;
@@ -2501,7 +2475,7 @@ text-align: center;
 }
 /* --- Special Skills table --- */
 #lcc-app .lcc-sgrid > * {
-padding: 0.5rem 0;
+padding: 0.5rem;
 border-top: 1px solid var(--lcc-line);
 min-width: 0;
 }
@@ -2569,15 +2543,30 @@ min-width: 0;
 #lcc-app .lcc-stat .lcc-calc {
 overflow-wrap: break-word;
 }
+/* Cards in one row of the grid share three row tracks (title, value, calculation), so their values
+line up even when one title needs two lines, and no card keeps an empty line for a second one.
+The space between card rows is a margin, because a row gap would also open up inside each card. */
+@supports (grid-template-rows: subgrid) {
+#lcc-app .lcc-corestats {
+row-gap: 0;
+}
+#lcc-app .lcc-corestats > .lcc-stat {
+display: grid;
+grid-template-rows: subgrid;
+grid-row: span 3;
+align-content: start;
+min-height: 0;
+margin-bottom: 0.55rem;
+}
+#lcc-app .lcc-corestats > .lcc-stat > .lcc-calc {
+min-height: 1.66rem;
+}
+}
 #lcc-app .lcc-sgrid {
 display: grid;
 grid-template-columns: minmax(0, 1.1fr) repeat(var(--n), minmax(0, 1fr));
 align-items: start;
 column-gap: 0;
-}
-#lcc-app .lcc-sgrid > * {
-padding-left: 0.5rem;
-padding-right: 0.5rem;
 }
 #lcc-app .lcc-sgrid > .lcc-sh:first-child,
 #lcc-app .lcc-sgrid > .lcc-sname {
@@ -2585,12 +2574,11 @@ padding-left: 0;
 }
 #lcc-app .lcc-wrow {
 display: grid;
-gap: 0.3rem 1rem;
+gap: 0.3rem 0;
 align-items: start;
 padding: 0.4rem 0;
 border-top: 1px solid var(--lcc-line);
 grid-template-columns: minmax(0, 1.1fr) repeat(3, minmax(0, 1fr));
-column-gap: 0;
 }
 #lcc-app .lcc-wrow > * {
 padding-left: 0.5rem;
@@ -2620,8 +2608,7 @@ color: var(--lcc-muted);
 }
 #lcc-app .lcc-weapons {
 display: block;
-margin: 0 0 0.8rem 0;
-margin-top: 0.75rem;
+margin: 0.75rem 0 0.8rem 0;
 }
 #lcc-app .lcc-whead {
 font-size: 0.72rem;
@@ -2642,6 +2629,9 @@ border-top: 1px solid var(--lcc-line);
 margin: 0 0 0.8rem 0;
 grid-template-columns: repeat(3, minmax(0, 1fr));
 }
+#lcc-app .lcc-provisional {
+margin-bottom: 0.8rem;
+}
 /* Small screens and other media. */
 @media (max-width: 600px) {
 #lcc-app .lcc-armgrid .lcc-armv > .lcc-stitle {
@@ -2653,11 +2643,14 @@ align-items: flex-start;
 grid-template-columns: repeat(3, minmax(0, 1fr));
 column-gap: 0.5rem;
 }
-/* Two lines reserved for every stat title, so neighbouring cards' values line up. */
+/* Older browsers without subgrid: two lines reserved for every stat title, so neighbouring
+cards' values line up. */
+@supports not (grid-template-rows: subgrid) {
 #lcc-app .lcc-stat > .lcc-stitle {
 min-height: 2.9em;
 display: flex;
 align-items: flex-start;
+}
 }
 #lcc-app .lcc-attrline {
 grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -2840,14 +2833,14 @@ fill: var(--lcc-muted);
 /* --- Role Profile radar --- */
 #lcc-app .lcc-radgrid {
 fill: none;
-stroke: color-mix(in srgb, var(--darkgray) 20%, transparent);
-stroke-width: 0.9;
+stroke: color-mix(in srgb, var(--darkgray) 28%, transparent);
+stroke-width: 1.1;
 }
 #lcc-app .lcc-radshape {
 fill: var(--secondary);
 fill-opacity: 0.18;
 stroke: var(--secondary);
-stroke-width: 2;
+stroke-width: 2.5;
 stroke-linejoin: round;
 }
 #lcc-app .lcc-raddot {
@@ -2878,9 +2871,11 @@ font-size: 0.86rem;
 display: flex;
 flex-direction: column;
 }
+/* Label size in the chart's own units: small enough that the side labels leave the hexagon most
+of the card's width. */
 #lcc-app .lcc-radlbl {
 fill: var(--lcc-muted);
-font-size: 17px;
+font-size: 15px;
 }
 #lcc-app .lcc-angrid {
 display: grid;
@@ -2978,9 +2973,6 @@ font-size: 1.05rem;
 #lcc-app .lcc-donutwrap {
 flex-wrap: wrap;
 }
-#lcc-app .lcc-radlbl {
-font-size: 17px;
-}
 #lcc-app .lcc-hbar {
 grid-template-columns: 1fr;
 gap: 0.1rem;
@@ -3022,6 +3014,24 @@ max-width: 14rem;
 }
 }
 /* Step 9: backstory, quick facts and NPCs. */
+/* One Quick Facts question with its answer field. */
+/* A Quick Facts question above its answer; the answer sits at the bottom, so the two boxes of a
+row line up when one question wraps. */
+#lcc-app .lcc-factrow {
+display: flex;
+flex-direction: column;
+justify-content: flex-end;
+gap: 0.2rem;
+margin: 0;
+font-size: 0.88rem;
+font-weight: 600;
+color: var(--darkgray);
+}
+#lcc-app .lcc-factrow input {
+width: 100%;
+margin: 0;
+font-weight: 400;
+}
 #lcc-app .lcc-npcs {
 display: flex;
 flex-direction: column;
@@ -3103,7 +3113,7 @@ min-height: 2.75rem;
 outline: 2px solid color-mix(in srgb, var(--secondary) 55%, transparent);
 outline-offset: 1px;
 }
-#lcc-app .lcc-trivia {
+#lcc-app .lcc-facts {
 display: grid;
 grid-template-columns: 1fr 1fr;
 gap: 0.5rem 1rem;
@@ -3118,6 +3128,23 @@ display: grid;
 grid-template-columns: 1.6rem minmax(0, 1fr) 2.4rem;
 gap: 0.4rem;
 align-items: start;
+}
+/* A box with a name (Goals: Now, Long run): the name sits above the box, in the box's own column,
+and the number stays beside the box, so the boxes of every list start at the same place. */
+#lcc-app .lcc-stitem.named {
+row-gap: 0.15rem;
+}
+#lcc-app .lcc-stitem.named > .lcc-stname {
+grid-column: 2 / -1;
+grid-row: 1;
+font-size: 0.78rem;
+font-weight: 600;
+color: var(--lcc-muted);
+}
+#lcc-app .lcc-stitem.named > .lcc-stnum,
+#lcc-app .lcc-stitem.named > textarea,
+#lcc-app .lcc-stitem.named > .lcc-stdel {
+grid-row: 2;
 }
 #lcc-app .lcc-stnum {
 font-weight: 700;
@@ -3288,6 +3315,9 @@ opacity: 0;
 width: 1px;
 height: 1px;
 }
+#lcc-app .lcc-npcxl {
+display: none;
+}
 #lcc-app button.lcc-npcx:hover {
 background: var(--light);
 border-color: var(--darkgray);
@@ -3320,25 +3350,21 @@ cursor: pointer;
 display: flex;
 align-items: center;
 justify-content: center;
-top: -0.55rem;
-right: -0.55rem;
+top: 0.3rem;
+right: 0.3rem;
+background: var(--light);
 width: 1.6rem;
 height: 1.6rem;
 font-size: 1rem;
 box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
 background: var(--light);
 }
-#lcc-app .lcc-stadditem {
-align-items: center;
-}
-#lcc-app .lcc-stadditem .lcc-stnum {
-padding-top: 0;
-opacity: 0.7;
-}
 #lcc-app button.lcc-stadd {
 margin: 0;
 display: flex;
 align-items: center;
+justify-content: center;
+gap: 0.4rem;
 width: 100%;
 min-height: 2.6rem;
 padding: 0.4rem 0.75rem;
@@ -3359,7 +3385,6 @@ color: var(--secondary);
 background: color-mix(in srgb, var(--secondary) 4%, transparent);
 }
 #lcc-app button.lcc-npcadd {
-justify-content: center;
 min-height: 3rem;
 margin-top: 0.2rem;
 }
@@ -3383,6 +3408,14 @@ display: flex;
 flex-direction: column;
 justify-content: flex-end;
 }
+#lcc-app .lcc-npcnote {
+display: none;
+grid-column: 1/-1;
+margin: -0.2rem 0 0;
+}
+#lcc-app .lcc-npcc.nostance .lcc-npcnote {
+display: block;
+}
 /* Small screens and other media. */
 @media (max-width: 600px) {
 #lcc-app .lcc-portrait {
@@ -3396,7 +3429,7 @@ font-weight: 600;
 color: var(--lcc-muted);
 margin-bottom: 0.1rem;
 }
-#lcc-app .lcc-trivia {
+#lcc-app .lcc-facts {
 grid-template-columns: 1fr;
 }
 #lcc-app .lcc-npcpic,
@@ -3446,17 +3479,36 @@ justify-content: center;
 padding: 0;
 text-align: center;
 }
+/* On the small picture a corner button would cover the face and sit inside the tap-to-replace
+area, so removing is a text button under the picture. */
 #lcc-app button.lcc-npcx {
-width: 2rem;
+position: static;
+width: 100%;
 height: 2rem;
-top: -0.6rem;
-right: -0.6rem;
+gap: 0.25rem;
+border: 0;
+border-radius: 0;
+background: none;
+box-shadow: none;
+font-size: 0.8rem;
+color: var(--lcc-muted);
+text-decoration: underline;
+text-underline-offset: 2px;
+}
+#lcc-app .lcc-npcxl {
+display: inline;
 }
 #lcc-app .lcc-npcpic:not(.has),
 #lcc-app .lcc-npcpic.has,
 #lcc-app .lcc-npcpic.has img {
 width: 4.4rem;
 height: 5.3rem;
+}
+#lcc-app .lcc-npcpic.has {
+height: auto;
+}
+#lcc-app .lcc-npcbody:has(.lcc-npcpic.has) .lcc-npcrow1 {
+min-height: 7.3rem;
 }
 #lcc-app .lcc-npcpic:not(.has) {
 padding: 0.4rem;
@@ -3489,11 +3541,6 @@ padding-left: 5.1rem;
 min-height: 5.3rem;
 box-sizing: border-box;
 }
-#lcc-app .lcc-npcfields > .lcc-npcf .lcc-npcl {
-white-space: nowrap;
-overflow: hidden;
-text-overflow: ellipsis;
-}
 #lcc-app .lcc-npcrow1 > .lcc-npcdel {
 min-height: 0;
 height: 2.75rem;
@@ -3505,7 +3552,12 @@ min-width: 0;
 #lcc-app .lcc-npcrow3 {
 grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 }
-#lcc-app .lcc-npcrow3 > .lcc-npcf:last-child {
+#lcc-app .lcc-npcrow3 > .lcc-npcnote {
+order: 1;
+margin: -0.3rem 0 0;
+}
+#lcc-app .lcc-npcrow3 > .lcc-npcf:last-of-type {
+order: 2;
 grid-column: 1/-1;
 }
 #lcc-app .lcc-npcdel-top {
@@ -3526,28 +3578,23 @@ flex: 1 1 auto;
 }
 }
 /* Step 10: checks, cheat sheet and export. */
-#lcc-app .lcc-saveh {
-flex-basis: 100%;
-}
-#lcc-app .lcc-saveline {
-display: flex;
-flex-wrap: wrap;
-gap: 0.3rem 1rem;
-align-items: baseline;
-margin-top: 0.8rem;
-padding: 0.55rem 0.7rem;
-border: 1px solid var(--lcc-line);
-border-radius: 8px;
-font-size: 0.9rem;
-margin: 0 0 0.8rem 0;
-}
 #lcc-app .lcc-export-btn {
 margin-top: 0.25rem;
 }
-#lcc-app .lcc-optline {
-display: block;
-margin-top: 0.3rem;
-font-size: 0.85rem;
+/* Optional backstory reminders inside the green "Ready" box: rows like the Still open list. */
+#lcc-app .lcc-optional {
+margin-top: 0.5rem;
+font-size: 0.9rem;
+}
+#lcc-app .lcc-optional ul.lcc-todo {
+margin-bottom: 0;
+}
+#lcc-app .lcc-optional ul.lcc-todo li {
+border-top-color: color-mix(in srgb, var(--lcc-ok) 22%, transparent);
+}
+#lcc-app .lcc-optional .lcc-todorow {
+min-height: 2.4rem;
+padding: 0.35rem 0.1rem;
 }
 #lcc-app .lcc-cheat {
 margin-top: 1.1rem;
@@ -3568,7 +3615,7 @@ margin: 0.4rem 0 0.7rem 0;
 cursor: pointer;
 font-weight: 600;
 display: block;
-padding: 0.5rem 0;
+padding: 0.6rem 0;
 list-style: none;
 }
 #lcc-app .lcc-cheatlist {
@@ -3639,7 +3686,7 @@ margin: 0.4rem 0;
 }
 #lcc-app ul.lcc-todo li {
 margin: 0;
-border-top: 1px solid color-mix(in srgb, #c98a00 22%, transparent);
+border-top: 1px solid color-mix(in srgb, var(--lcc-todo) 22%, transparent);
 }
 #lcc-app .lcc-todorow {
 display: flex;
@@ -3692,6 +3739,12 @@ flex-basis: 100%;
 #lcc-app .lcc-todorow span:not(.lcc-chev) {
 flex: 1 1 0;
 }
+}
+#lcc-app .lcc-cheatcount {
+display: block;
+margin-left: 0.85rem;
+font-weight: normal;
+font-size: 0.85rem;
 }
 /* Toast messages. */
 #lcc-app .lcc-toast.show {
@@ -3800,6 +3853,28 @@ CB = "\x5D\x5D";
 /* Two colons (a Dataview inline field) and a code fence, for the same reason. */
 var C2 = "\x3a\x3a",
 BT3 = "\x60\x60\x60";
+/* Shop categories. An item's category is the first tag it has, in this order. */
+var CAT = {
+SHIELDS: "Shields",
+ARMOUR: "Armour",
+WEAPONS: "Weapons",
+PACKS: "Packs",
+KITS: "Kits & Tools",
+POTIONS: "Potions",
+ALCHEMY: "Alchemical Items",
+GEAR: "Adventuring Gear"
+};
+var ITEM_CATEGORIES = [
+["shield", CAT.SHIELDS],
+["armour", CAT.ARMOUR],
+["weapon", CAT.WEAPONS],
+["pack", CAT.PACKS],
+["kit", CAT.KITS],
+["potion", CAT.POTIONS],
+["alchemical_item", CAT.ALCHEMY]
+];
+/* Shown wherever the character has no name yet. */
+var UNNAMED = "Unnamed Character";
 var ATTRS = [
 "Strength",
 "Precision",
@@ -3857,15 +3932,15 @@ baseEc: 10,
 attrLimit: 5,
 restHpDiv: 3
 };
-/* Increased Health table (Con -> hit die, hit points). */
+/* Increased Health table: from this Constitution up, the hit die and the hit points per talent. */
 var HEALTH = [
-[0, "d4", 2],
-[1, "d4", 3],
-[2, "d6", 4],
-[3, "d8", 5],
-[4, "d10", 6],
-[5, "d12", 7],
-[6, "d12", 8]
+{ minCon: 0, die: "d4", hp: 2 },
+{ minCon: 1, die: "d4", hp: 3 },
+{ minCon: 2, die: "d6", hp: 4 },
+{ minCon: 3, die: "d8", hp: 5 },
+{ minCon: 4, die: "d10", hp: 6 },
+{ minCon: 5, die: "d12", hp: 7 },
+{ minCon: 6, die: "d12", hp: 8 }
 ];
 var NUMW = {
 one: 1,
@@ -3883,17 +3958,37 @@ twelve: 12,
 a: 1,
 an: 1
 };
-var PICK_TAGS = [
-"spell",
-"alchemical_formula",
-"rune",
-"schema",
-"martial_technique",
-"ki_technique",
-"fighting_stance"
+/* The kinds of thing a talent lets the player pick. tag: the rules tag such an item carries.
+words: how a talent's text names the kind; they are tried in this order, so "ki technique" comes
+before "technique" and "cantrip" before "spell". label, plural: what the form calls one of them
+and a group of them. cantrip: for spells, whether the kind is only cantrips or only levelled spells. */
+var PICK_KINDS = [
+{ tag: "spell", words: /cantrip/, label: "Cantrip", plural: "Cantrips", cantrip: true },
+{ tag: "alchemical_formula", words: /formula/, label: "Alchemical Formula", plural: "Alchemical Formulas" },
+{ tag: "rune", words: /rune/, label: "Rune", plural: "Runes" },
+{ tag: "schema", words: /schema/, label: "Schema", plural: "Schemas" },
+{ tag: "ki_technique", words: /ki technique/, label: "Ki Technique", plural: "Ki Techniques" },
+{ tag: "martial_technique", words: /technique/, label: "Martial Technique", plural: "Martial Techniques" },
+{ tag: "fighting_stance", words: /stance/, label: "Fighting Stance", plural: "Fighting Stances" },
+{ tag: "spell", words: /spell/, label: "Spell", plural: "Spells", cantrip: false }
 ];
+/* Each tag once: an entry with one of these tags is something a talent can hand out. */
+var PICK_TAGS = [];
+PICK_KINDS.forEach(function (kind) {
+if (PICK_TAGS.indexOf(kind.tag) < 0) PICK_TAGS.push(kind.tag);
+});
+var MAX_SPELL_LEVEL = 9;
+/* talent.maxCopies of a talent the rules let you take any number of times. */
+var UNLIMITED_COPIES = 99;
+/* Shown, on the page and in the note, for a weapon whose rules page gives no attack action. */
+var NOT_STATED = "not stated";
+/* A coin's weight when its rules page states none. */
+var DEFAULT_COIN_KG = 0.03;
+/* How long a notification stays (milliseconds); afterHover = once the pointer or focus has left it. */
+var TOAST_MS = { short: 6000, normal: 10000, long: 20000, afterHover: 4000 };
 var CASTING_EXCLUDE = { Martial: 1, Alchemy: 1, Runecraft: 1, Artifice: 1 };
-/* GM copy: every export is also POSTed to this endpoint (Apps Script web app) so a copy lands in the GM's Drive. Empty string = off. */
+/* GM copy: every export is also POSTed to this endpoint (Apps Script web app) so a copy lands in the GM's
+Drive. Empty string = off. */
 var GM_UPLOAD_URL =
 typeof window !== "undefined" && typeof window.LCC_GM_UPLOAD === "string"
 ? window.LCC_GM_UPLOAD
@@ -3926,7 +4021,7 @@ n = round2(n);
 return (n >= 0 ? "+" : "−") + Math.abs(n);
 }
 function field(text, name) {
-var re = new RegExp("(?:^|\\n)[ \\t]*" + name + ":" + ":[ \\t]*([^\\n]*)", "i");
+var re = new RegExp("(?:^|\\n)[ \\t]*" + name + C2 + "[ \\t]*([^\\n]*)", "i");
 var m = re.exec(text);
 return m ? m[1].trim() : null;
 }
@@ -3951,6 +4046,11 @@ function sum(a) {
 return a.reduce(function (x, y) {
 return x + y;
 }, 0);
+}
+/* A spell's level from its tags ("1st" to "9th"); 0 for a cantrip or a spell without a level tag. */
+function spellLevel(entry) {
+for (var level = 1; level <= MAX_SPELL_LEVEL; level++) if (entry.has(ordinalTag(level))) return level;
+return 0;
 }
 function ordinalTag(n) {
 return n === 1 ? "1st" : n === 2 ? "2nd" : n === 3 ? "3rd" : n + "th";
@@ -4026,6 +4126,10 @@ var bin = "";
 for (var i = 0; i < b.length; i += 8192) bin += String.fromCharCode.apply(null, b.subarray(i, i + 8192));
 return "data:" + type + ";base64," + btoa(bin);
 }
+/* Sorts objects with a title A–Z. */
+function compareTitles(p, q) {
+return p.title.localeCompare(q.title);
+}
 /* ---------- rules data from the index ---------- */
 function Entry(e) {
 this.slug = e.slug;
@@ -4044,6 +4148,54 @@ return this._text;
 Entry.prototype.has = function (t) {
 return this.tags.indexOf(t) >= 0;
 };
+/* Each reader looks at one page and adds it to D if it is that kind of page. */
+var SKILL_LIST_PAGE = /^(general skills?|expertises?|expert skills?)$/i;
+var ENTRY_READERS = [
+function talent(e, D) {
+if (!e.has("talent")) return;
+var t = parseTalent(e, D);
+if (!t) return;
+D.talents.push(t);
+D.talentByTitle[t.title.toLowerCase()] = t;
+},
+function ancestry(e, D) {
+if (e.has("talent") || !e.has("ancestry") || e.has("keyword") || !(e.has("common") || e.has("rare")))
+return;
+var a = parseAncestry(e);
+D.ancestries.push(a);
+D.ancByTitle[a.title.toLowerCase()] = a;
+},
+function generalSkill(e, D) {
+if (!e.has("general_skill") || SKILL_LIST_PAGE.test(e.title) || /template/i.test(e.title)) return;
+var modifier = field(e.text(), "Modifier") || "";
+D.skills.push({
+title: e.title,
+attr:
+ATTRS.filter(function (a) {
+return modifier.indexOf(a) >= 0;
+})[0] || null
+});
+},
+function expertise(e, D) {
+if (e.has("expert_skill") && !SKILL_LIST_PAGE.test(e.title) && !/template/i.test(e.title))
+D.experts.push({ title: e.title });
+},
+function save(e, D) {
+if (/ Saving Throw$/.test(e.title) && !/^Death /.test(e.title) && e.has("keyword"))
+D.saves.push({ title: e.title, attr: e.title.split(" ")[0] });
+},
+function item(e, D) {
+var it = parseItem(e);
+if (!it) return;
+D.items.push(it);
+D.itemBySlug[it.slug] = it;
+},
+function formula(e, D) {
+if (!/(Save DC|Attack Modifier)$/.test(e.title)) return;
+var f = parseFormula(e);
+if (f) D.formulas.push(f);
+}
+];
 function buildData(index) {
 var D = {
 bySlug: {},
@@ -4074,63 +4226,21 @@ return D.bySlug[k];
 readRules(D);
 all.forEach(function (e) {
 if (/^\s*</.test(e.text()) || e.has("template")) return;
-if (e.has("talent")) {
-var t = parseTalent(e, D);
-if (t) {
-D.talents.push(t);
-D.talentByTitle[t.title.toLowerCase()] = t;
-}
-} else if (e.has("ancestry") && !e.has("keyword") && (e.has("common") || e.has("rare"))) {
-var a = parseAncestry(e);
-D.ancestries.push(a);
-D.ancByTitle[a.title.toLowerCase()] = a;
-}
-if (
-e.has("general_skill") &&
-!/^(general skills?|expertises?|expert skills?)$/i.test(e.title) &&
-!/template/i.test(e.title)
-) {
-var mod = field(e.text(), "Modifier") || "";
-var attr =
-ATTRS.filter(function (a) {
-return mod.indexOf(a) >= 0;
-})[0] || null;
-D.skills.push({ title: e.title, attr: attr });
-}
-if (
-e.has("expert_skill") &&
-!/^(general skills?|expertises?|expert skills?)$/i.test(e.title) &&
-!/template/i.test(e.title)
-)
-D.experts.push({ title: e.title });
-if (/ Saving Throw$/.test(e.title) && !/^Death /.test(e.title) && e.has("keyword")) {
-D.saves.push({ title: e.title, attr: e.title.split(" ")[0] });
-}
-var it = parseItem(e);
-if (it) {
-D.items.push(it);
-D.itemBySlug[it.slug] = it;
-}
-if (/(Save DC|Attack Modifier)$/.test(e.title)) {
-var f = parseFormula(e);
-if (f) D.formulas.push(f);
-}
+ENTRY_READERS.forEach(function (read) {
+read(e, D);
 });
-var sortT = function (a, b) {
-return a.title.localeCompare(b.title);
-};
-D.talents.sort(sortT);
-D.ancestries.sort(sortT);
-D.skills.sort(sortT);
-D.experts.sort(sortT);
+});
+D.talents.sort(compareTitles);
+D.ancestries.sort(compareTitles);
+D.skills.sort(compareTitles);
+D.experts.sort(compareTitles);
 D.saves.sort(function (p, q) {
 return ATTRS.indexOf(p.attr) - ATTRS.indexOf(q.attr);
 });
-D.items.sort(sortT);
+D.items.sort(compareTitles);
 D.talents.forEach(function (t) {
-t.ranks.forEach(function (r) {
-var rn = r[0];
-if (!isSkill(D, rn)) D.rankNames[rn] = 1;
+t.ranks.forEach(function (gain) {
+if (!isSkill(D, gain.name)) D.rankNames[gain.name] = 1;
 });
 });
 var titles = [];
@@ -4392,7 +4502,7 @@ if (!costMatch) {
 D.issues.push(e.title + ": no LP cost found");
 return null;
 }
-var T = {
+var talent = {
 slug: e.slug,
 title: e.title,
 entry: e,
@@ -4400,7 +4510,6 @@ cost: +costMatch[1],
 reqText: field(t, "Requirements") || field(t, "Requirement") || "",
 tree: decode(field(t, "Tree") || ""),
 group: decode(field(t, "Group") || ""),
-following: field(t, "Following") || field(t, "Following Talents") || "",
 ranks: [],
 ec: 0,
 speed: 0,
@@ -4420,20 +4529,20 @@ addsLists: [],
 maxCopies: 1,
 exclusivePact: /can['’]t form a pact with any other entity/i.test(t)
 };
-T.isAncestry = /Ancestry Talent/i.test(T.group) || e.has("ancestry");
-if (!T.group) T.group = T.isAncestry ? "Ancestry Talent" : "Other";
-parseCopyLimit(T, t);
-parseFlatBonuses(T, t);
-parseResources(T, t, D);
-parseChoices(T, t);
-parseSpellRules(T, t, e, D);
-return T;
+talent.isAncestry = /Ancestry Talent/i.test(talent.group) || e.has("ancestry");
+if (!talent.group) talent.group = talent.isAncestry ? "Ancestry Talent" : "Other";
+parseCopyLimit(talent, t);
+parseFlatBonuses(talent, t);
+parseResources(talent, t, D);
+parseChoices(talent, t);
+parseSpellRules(talent, t, e, D);
+return talent;
 }
 /* How often the talent can be taken: once (default), a fixed number, per level, or without limit. */
-function parseCopyLimit(T, t) {
+function parseCopyLimit(talent, t) {
 var m = /can be taken (once|twice|thrice|(\d+|[a-z]+) times)/i.exec(t);
 if (m) {
-T.maxCopies = m[1] === "once" ? 1 : m[1] === "twice" ? 2 : m[1] === "thrice" ? 3 : num(m[2]) || 1;
+talent.maxCopies = m[1] === "once" ? 1 : m[1] === "twice" ? 2 : m[1] === "thrice" ? 3 : num(m[2]) || 1;
 return;
 }
 m =
@@ -4441,8 +4550,8 @@ m =
 t
 );
 if (m) {
-T.perLevel = !m[1] ? 1 : /three|thrice/i.test(m[1]) ? 3 : 2;
-T.maxCopies = 99;
+talent.perLevel = !m[1] ? 1 : /three|thrice/i.test(m[1]) ? 3 : 2;
+talent.maxCopies = UNLIMITED_COPIES;
 return;
 }
 if (
@@ -4450,69 +4559,69 @@ if (
 t
 )
 )
-T.maxCopies = 99;
+talent.maxCopies = UNLIMITED_COPIES;
 }
 /* Ranks, Evasion Class, Walking Speed and Armour Class bonuses, and health/mana increases. */
-function parseFlatBonuses(T, t) {
+function parseFlatBonuses(talent, t) {
 var m,
 re = /Increase (?:your )?([A-Z][A-Za-z]+) Rank by (\d+)/g;
-while ((m = re.exec(t))) T.ranks.push([m[1], +m[2] ]);
-if ((m = /Increase your Evasion Class by (\d+)/i.exec(t))) T.ec = +m[1];
-if ((m = /Increase your Walking Speed by (\d+) metre/i.exec(t))) T.speed = +m[1];
+while ((m = re.exec(t))) talent.ranks.push({ name: m[1], amount: +m[2] });
+if ((m = /Increase your Evasion Class by (\d+)/i.exec(t))) talent.ec = +m[1];
+if ((m = /Increase your Walking Speed by (\d+) metre/i.exec(t))) talent.speed = +m[1];
 if (
 (m = /\+(\d+) bonus to (?:your )?Armour Class/i.exec(t) || /Increase your Armour Class by (\d+)/i.exec(t))
 )
-T.ac = +m[1];
-T.health = /Increase your Hit Point Maximum/i.test(t) && /Hit Die/i.test(t);
-T.mana = /Increase your Mana Maximum by your Sorcery/i.test(t);
+talent.ac = +m[1];
+talent.health = /Increase your Hit Point Maximum/i.test(t) && /Hit Die/i.test(t);
+talent.mana = /Increase your Mana Maximum by your Sorcery/i.test(t);
 }
 /* Resource pools: fixed amounts (Ki Points, Rage Dice...), maximums equal to an attribute, and
 increases of a maximum by an attribute. */
-function parseResources(T, t, D) {
+function parseResources(talent, t, D) {
 var m,
 re =
 /You (?:have|gain) (\d+|[a-z]+)(?: additional)? ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* (?:Points?|Dice|Die))\b/g;
 while ((m = re.exec(t))) {
 var amount = num(m[1]);
-if (amount > 0) T.resources.push([resName(m[2], D), amount]);
+if (amount > 0) talent.resources.push({ name: resName(m[2], D), amount: amount });
 }
 re = /Your ([A-Z][a-z]+(?: Point)?) Maximum equals your ([A-Z][a-z]+)/g;
-while ((m = re.exec(t))) T.resMax.push([m[1], m[2] ]);
+while ((m = re.exec(t))) talent.resMax.push({ name: m[1], attr: m[2] });
 re =
 /Increase your (?!Mana )([A-Z][a-z]+(?: Point)?) Maximum by your ([A-Z][a-z]+) \(minimum (?:increase of )?(\d+)\)/g;
-while ((m = re.exec(t))) T.resInc.push([m[1], m[2], +m[3] ]);
+while ((m = re.exec(t))) talent.resInc.push({ name: m[1], attr: m[2], min: +m[3] });
 }
 /* Choices made when taking the talent: an attribute, Skill Practice skills, or one lettered option. */
-function parseChoices(T, t) {
+function parseChoices(talent, t) {
 var m;
-if ((m = /Increase one of your Attributes by (\d+)/i.exec(t))) T.attrChoice = +m[1];
+if ((m = /Increase one of your Attributes by (\d+)/i.exec(t))) talent.attrChoice = +m[1];
 var one = /Increase the Rank of one of your General Skills or Expertises by (\d+)/i.exec(t);
 if (one) {
 var many = /Increase the Rank of (\w+) different General Skills or Expertises by (\d+)/i.exec(t);
-T.skillPractice = { one: +one[1], many: many ? num(many[1]) : 3, manyBy: many ? +many[2] : 1 };
+talent.skillPractice = { one: +one[1], many: many ? num(many[1]) : 3, manyBy: many ? +many[2] : 1 };
 return;
 }
 if (/(?:Select|Choose) one of the following/i.test(t)) {
 var options = [],
 re = /(?:^|\n)\s*\(?([a-z])\)\s*([^\n]+)/g;
 while ((m = re.exec(t))) options.push(m[1] + ") " + m[2].trim());
-if (options.length > 1) T.options = options;
+if (options.length > 1) talent.options = options;
 }
 }
 /* Spells and techniques: lists the talent adds to, unlocks, picks, prepared spells and extra
 prepared slots (Spell Memory), and which linked pages can be picked. */
-function parseSpellRules(T, t, e, D) {
+function parseSpellRules(talent, t, e, D) {
 var m,
 re = /(?:These|The following) [^.\n]*? (?:are|is) added to your ([A-Z][A-Za-z ]*? List)/g;
-while ((m = re.exec(t))) T.addsLists.push(m[1]);
-T.unlocks = /are unlocked/i.test(t);
-T.picks = parsePicks(t);
+while ((m = re.exec(t))) talent.addsLists.push(m[1]);
+talent.unlocks = /are unlocked/i.test(t);
+talent.picks = parsePicks(t);
 var prep =
 /choose a number of spells from your ([A-Z][A-Za-z ]*?) equal to (\d+) \+ ([A-Z][a-z]+) \+ ([A-Z][a-z]+) Rank and add them to your ([A-Z][A-Za-z ]*?)(?: list)?\./i.exec(
 t
 );
 if (prep)
-T.prepared = {
+talent.prepared = {
 from: prep[1],
 base: +prep[2],
 attr: prep[3],
@@ -4524,9 +4633,9 @@ if ((m = /You can prepare (\w+) additional (Prepared [A-Za-z ]+? Spells)/i.exec(
 var dest = m[2],
 memory = /^(\w+) Spell Memory$/.exec(e.title);
 if (memory) dest = "Prepared " + memory[1] + " Spells";
-T.memory = { n: num(m[1]), dest: dest };
+talent.memory = { n: num(m[1]), dest: dest };
 }
-T.pickLinks = e.links.filter(function (s) {
+talent.pickLinks = e.links.filter(function (s) {
 var x = D.bySlug[s];
 return (
 x &&
@@ -4536,25 +4645,20 @@ return x.has(tag);
 );
 });
 }
+/* What a talent's wording asks the player to pick ("two 1st Level Spells", "a Rune"):
+{ tag, label, level (a spell level or null), cantrip (spells only) }, or null when the words name
+none of PICK_KINDS. */
 function nounKind(noun) {
-var n = (noun || "").toLowerCase(),
-k = null,
-lv = null,
-m;
-if ((m = /(\d)(?:st|nd|rd|th) level/.exec(n))) lv = +m[1];
-if (/cantrip/.test(n)) k = { tag: "spell", cantrip: true, label: "Cantrip" };
-else if (/formula/.test(n)) k = { tag: "alchemical_formula", label: "Alchemical Formula" };
-else if (/rune/.test(n)) k = { tag: "rune", label: "Rune" };
-else if (/schema/.test(n)) k = { tag: "schema", label: "Schema" };
-else if (/ki technique/.test(n)) k = { tag: "ki_technique", label: "Ki Technique" };
-else if (/technique/.test(n)) k = { tag: "martial_technique", label: "Martial Technique" };
-else if (/stance/.test(n)) k = { tag: "fighting_stance", label: "Fighting Stance" };
-else if (/spell/.test(n)) k = { tag: "spell", cantrip: false, label: "Spell" };
-if (k) {
-k.level = lv;
-if (lv) k.label = ordinalTag(lv) + " Level " + k.label;
-}
-return k;
+var words = (noun || "").toLowerCase(),
+level = /(\d)(?:st|nd|rd|th) level/.exec(words),
+kind = PICK_KINDS.filter(function (k) {
+return k.words.test(words);
+})[0];
+if (!kind) return null;
+var asked = { tag: kind.tag, label: kind.label, level: level ? +level[1] : null };
+if (kind.cantrip != null) asked.cantrip = kind.cantrip;
+if (asked.level) asked.label = ordinalTag(asked.level) + " Level " + asked.label;
+return asked;
 }
 function parsePart(s, fallbackNoun) {
 s = s.replace(/^(?:either|unlocked)\s+/i, "").trim();
@@ -4564,62 +4668,88 @@ var k = nounKind(m[2] || fallbackNoun) || nounKind(fallbackNoun);
 if (!k) return null;
 return { n: num(m[1]), kind: k };
 }
+/* The picks a talent asks for, read from sentences such as "Choose two Cantrips from the Arcane
+Spell List and add them to your Spellbook." Each pick is { alts, pool, dest, text }:
+alts  the alternatives ("two cantrips, or one cantrip and one spell"), each a list of parts
+{ n, kind }
+pool  where the items come from: { type: "own" } (the talent's own list),
+{ type: "list", list } (a named list) or { type: "unlocked" } (items already unlocked)
+dest  the list on the character sheet the items are added to
+text  the rules sentence, shown above the choices */
 function parsePicks(t) {
-var out = [];
-var sentences = t.split(/\n|(?<=\.)\s+/);
-sentences.forEach(function (s) {
-s = s.trim();
+var picks = [];
+/* Lines, and the sentences within a line (each full stop stays with its sentence). */
+t.replace(/\.\s+/g, ".\n")
+.split("\n")
+.forEach(function (sentence) {
+var pick = parsePickSentence(sentence.trim());
+if (pick) picks.push(pick);
+});
+return picks;
+}
+function parsePickSentence(s) {
 if (
 !/\b(?:choose|select|learn)\b/i.test(s) ||
 /a number of/i.test(s) ||
 /:\s*$/.test(s) ||
-/:{2}/.test(s)
+s.indexOf(C2) >= 0
 )
-return;
-var vm = /\b(?:Choose|Select|Learn)\s+(.*)$/i.exec(s);
-if (!vm) return;
-var rest = vm[1];
-var dm = /add (?:them|it) to your ([A-Z][A-Za-z ]*?)(?: list)?\.?$/i.exec(rest);
-var pool = null,
-qty = null;
-var lm =
-/^(.*?)\s+from (?:your |the )?(this list|the following list|following list|the list below|list below|[A-Z][A-Za-z ]*? List)\b/i.exec(
-rest
-);
-if (lm) {
-qty = lm[1];
-var src = lm[2].toLowerCase();
-pool = /this list|following|below/.test(src) ? { type: "own" } : { type: "list", list: lm[2] };
-} else if ((lm = /^(.*?)\s+and add (?:them|it) to/i.exec(rest))) {
-qty = lm[1];
-pool = /unlocked/i.test(qty) ? { type: "unlocked" } : { type: "own" };
-}
-if (!pool || !qty) return;
-if (/unlocked/i.test(qty) && pool.type === "own") pool = { type: "unlocked" };
-var dest = dm ? dm[1].trim() : null;
-var fallbackNoun = dest || "";
-if (!dest) {
-var k0 = nounKind(qty);
-dest = k0 ? "Known " + k0.label.replace(/^\d\w\w Level /, "") + "s" : "Choices";
-}
-if (/^Learned Spells?(?: List)?$/i.test(dest) && pool.list) {
-var tr = /^(\w+) Spell List$/i.exec(pool.list);
-if (tr) dest = "Learned " + tr[1] + " Spells";
-}
-var alts = qty
+return null;
+var verb = /\b(?:Choose|Select|Learn)\s+(.*)$/i.exec(s),
+source = verb && pickSource(verb[1]);
+if (!source) return null;
+var named = /add (?:them|it) to your ([A-Z][A-Za-z ]*?)(?: list)?\.?$/i.exec(verb[1]),
+namedDest = named ? named[1].trim() : "",
+alts = source.quantity
 .split(/\s+or\s+/i)
 .map(function (alt) {
-return alt.split(/\s+and\s+|,\s*/i).map(function (p) {
-return parsePart(p, fallbackNoun);
+return alt.split(/\s+and\s+|,\s*/i).map(function (part) {
+return parsePart(part, namedDest);
 });
 })
 .filter(function (parts) {
 return parts.length && parts.every(Boolean);
 });
-if (!alts.length) return;
-out.push({ alts: alts, pool: pool, dest: dest, text: s });
-});
-return out;
+if (!alts.length) return null;
+return { alts: alts, pool: source.pool, dest: pickDestination(namedDest, source), text: s };
+}
+/* Splits what follows "Choose" into the quantity text ("two Cantrips") and the pool the items come
+from; null when the sentence names neither a list nor a destination. */
+function pickSource(rest) {
+var quantity,
+pool,
+from =
+/^(.*?)\s+from (?:your |the )?(this list|the following list|following list|the list below|list below|[A-Z][A-Za-z ]*? List)\b/i.exec(
+rest
+);
+if (from) {
+quantity = from[1];
+pool = /this list|following|below/.test(from[2].toLowerCase())
+? { type: "own" }
+: { type: "list", list: from[2] };
+} else {
+var added = /^(.*?)\s+and add (?:them|it) to/i.exec(rest);
+if (!added) return null;
+quantity = added[1];
+pool = { type: "own" };
+}
+if (!quantity) return null;
+if (/unlocked/i.test(quantity) && pool.type === "own") pool = { type: "unlocked" };
+return { quantity: quantity, pool: pool };
+}
+/* The sheet list a pick fills: the one its sentence names, otherwise "Known <kind>s" from what is
+picked. Spells learned from a tradition's spell list go to that tradition's Learned list. */
+function pickDestination(namedDest, source) {
+var dest = namedDest;
+if (!dest) {
+var kind = nounKind(source.quantity);
+dest = kind ? "Known " + kind.label.replace(/^\d\w\w Level /, "") + "s" : "Choices";
+}
+if (/^Learned Spells?(?: List)?$/i.test(dest) && source.pool.list) {
+var tradition = /^(\w+) Spell List$/i.exec(source.pool.list);
+if (tradition) dest = "Learned " + tradition[1] + " Spells";
+}
+return dest;
 }
 function parseItem(e) {
 var groups = ["equipment", "alchemical_item", "potion", "adventuring_item", "kit", "pack"];
@@ -4636,26 +4766,14 @@ var price = null,
 m;
 if (priceS && (m = /(\d+(?:\.\d+)?)\s*(gp|sp|cp)/i.exec(priceS)))
 price = +m[1] * { gp: 1, sp: 0.1, cp: 0.01 }[m[2].toLowerCase()];
-var cat = e.has("shield")
-? "Shields"
-: e.has("armour")
-? "Armour"
-: e.has("weapon")
-? "Weapons"
-: e.has("pack")
-? "Packs"
-: e.has("kit")
-? "Kits & Tools"
-: e.has("potion")
-? "Potions"
-: e.has("alchemical_item")
-? "Alchemical Items"
-: "Adventuring Gear";
+var cat = ITEM_CATEGORIES.filter(function (c) {
+return e.has(c[0]);
+})[0];
 var it = {
 slug: e.slug,
 title: e.title,
 price: price,
-cat: cat,
+shopCategory: cat ? cat[1] : CAT.GEAR,
 tags: e.tags,
 armour: null,
 props: field(t, "Properties") || "",
@@ -4668,7 +4786,7 @@ if (a && (m = /([+\-]?\d+)/.exec(a))) it.armour = +m[1];
 it.weight = field(t, "Weight") || "";
 it.attackAct = field(t, "Attack") || "";
 it.dtype = field(t, "Type") || "";
-if (cat === "Packs") {
+if (it.shopCategory === CAT.PACKS) {
 var pm = /includes:\s*\n([\s\S]*?)(?:\n\s*\n|\n-{3}|$)/i.exec(t);
 it.contents = pm
 ? pm[1]
@@ -4692,78 +4810,120 @@ var m = new RegExp(escapeRegExp(e.title) + "\\s*=\\s*([^\\n]+)").exec(t);
 if (!m) return null;
 return { title: e.title, expr: m[1].trim() };
 }
-/* ---------- requirements ---------- */
-function parseReq(text, D) {
-var s = (text || "").replace(/\s+/g, " ").trim();
-if (!s || s === "-" || /^none$/i.test(s)) return { groups: [] };
+/* ---------- requirements ----------
+A talent's "Requirements" line is parsed once, when the rules load (buildData), into
+{ groups: [ [item, ...], ...] }
+The talent may be taken when every item of at least one group holds: "A and B or C" gives
+[ [A, B], [C] ]. No requirement gives { groups: [] }. A line that is not understood gives
+{ bad: true, groups: [] }; such a talent stays locked and is listed in D.issues.
+An item is one of
+{ type: "rank", name, n }      "Arcane Rank 2", "Any Arcane Rank 2+"
+{ type: "patron" }             "Patron", "Has Patron"
+{ type: "list", name }         "Arcane Spell List must not be empty"
+{ type: "learned", name }      "Learned Arcane Spells has Spells"
+{ type: "talent", name }       the title of a talent
+{ type: "ancestry", name }     the title of an ancestry
+{ type: "anyCasting" }         the word "Spellcasting": any Spellcasting talent
+unmetRequirementText (app/02-derived.js) checks the items against the character. */
+/* Requirement wordings with a fixed shape; item(match) builds the item. Titles are matched after
+these, from D.reqNames. */
+var REQUIREMENT_PATTERNS = [
+{
+pattern: /^(?:Any )?([A-Z][A-Za-z]+) Rank (\d+)\+?/,
+item: function (m) {
+return { type: "rank", name: m[1], n: +m[2] };
+}
+},
+{
+pattern: /^(?:Has )?Patron\b/i,
+item: function () {
+return { type: "patron" };
+}
+},
+{
+pattern: /^([A-Z][A-Za-z ]*? List) must not be empty/,
+item: function (m) {
+return { type: "list", name: m[1] };
+}
+},
+{
+pattern: /^(Learned [A-Za-z ]+?) has Spells?/,
+item: function (m) {
+return { type: "learned", name: m[1] };
+}
+}
+];
+/* The talent or ancestry title (or "Spellcasting") that text starts with, as a whole word.
+D.reqNames is sorted longest first, so "Arcane Spellcasting" wins over "Arcane". */
+function leadingRequirementName(text, D) {
+var lower = text.toLowerCase();
+return D.reqNames.filter(function (known) {
+var length = known.name.length;
+return lower.substr(0, length) === known.name.toLowerCase() && !/[A-Za-z0-9]/.test(text.charAt(length));
+})[0];
+}
+/* Splits a requirement line into its items and the connectives between them ("and", "or", ",").
+Returns null when some part of the line is not understood. */
+function requirementTokens(line, D) {
 var items = [],
-conns = [],
-pos = 0,
-m;
-while (pos < s.length) {
-var r = s.slice(pos);
-if ((m = /^\s+/.exec(r))) {
-pos += m[0].length;
+connectives = [],
+pos = 0;
+while (pos < line.length) {
+var rest = line.slice(pos),
+space = /^\s+/.exec(rest),
+word = /^(and|or)\b/i.exec(rest);
+if (space) {
+pos += space[0].length;
 continue;
 }
-if (r[0] === "," || r[0] === ";") {
-conns.push(",");
+if (rest[0] === "," || rest[0] === ";") {
+connectives.push(",");
 pos++;
 continue;
 }
-if ((m = /^(and|or)\b/i.exec(r))) {
-conns.push(m[1].toLowerCase());
-pos += m[0].length;
+if (word) {
+connectives.push(word[1].toLowerCase());
+pos += word[0].length;
 continue;
 }
-if ((m = /^(?:Any )?([A-Z][A-Za-z]+) Rank (\d+)\+?/.exec(r))) {
-items.push({ type: "rank", name: m[1], n: +m[2] });
-pos += m[0].length;
+var fixed = null,
+match = null;
+for (var i = 0; i < REQUIREMENT_PATTERNS.length && !match; i++) {
+fixed = REQUIREMENT_PATTERNS[i];
+match = fixed.pattern.exec(rest);
+}
+if (match) {
+items.push(fixed.item(match));
+pos += match[0].length;
 continue;
 }
-if ((m = /^(?:Has )?Patron\b/i.exec(r))) {
-items.push({ type: "patron" });
-pos += m[0].length;
-continue;
+var known = leadingRequirementName(rest, D);
+if (!known) return null;
+items.push({ type: known.type, name: known.name });
+pos += known.name.length;
 }
-if ((m = /^([A-Z][A-Za-z ]*? List) must not be empty/.exec(r))) {
-items.push({ type: "list", name: m[1] });
-pos += m[0].length;
-continue;
+return { items: items, connectives: connectives };
 }
-if ((m = /^(Learned [A-Za-z ]+?) has Spells?/.exec(r))) {
-items.push({ type: "learned", name: m[1] });
-pos += m[0].length;
-continue;
-}
-var hit = null,
-low = r.toLowerCase();
-for (var i = 0; i < D.reqNames.length; i++) {
-var nm = D.reqNames[i],
-L = nm.name.length;
-if (low.substr(0, L) === nm.name.toLowerCase() && !/[A-Za-z0-9]/.test(r.charAt(L))) {
-hit = nm;
-break;
-}
-}
-if (hit) {
-items.push({ type: hit.type, name: hit.name });
-pos += hit.name.length;
-continue;
-}
-return { bad: true, groups: [] };
-}
-if (!items.length) return { bad: true, groups: [] };
-var hasOr = conns.indexOf("or") >= 0,
-hasAnd = conns.indexOf("and") >= 0;
-var allAnc = items.every(function (x) {
-return x.type === "ancestry";
+function parseReq(text, D) {
+var line = (text || "").replace(/\s+/g, " ").trim();
+if (!line || line === "-" || /^none$/i.test(line)) return { groups: [] };
+var tokens = requirementTokens(line, D);
+if (!tokens || !tokens.items.length) return { bad: true, groups: [] };
+var items = tokens.items,
+connectives = tokens.connectives,
+hasOr = connectives.indexOf("or") >= 0,
+hasAnd = connectives.indexOf("and") >= 0,
+onlyAncestries = items.every(function (item) {
+return item.type === "ancestry";
 });
-var commaAs = (hasOr && !hasAnd) || (!hasOr && !hasAnd && allAnc) ? "or" : "and";
-var groups = [ [items[0] ] ];
+/* What a comma means depends on the rest of the line. "A, B or C" is a list of alternatives, and
+so is a plain list of ancestries ("Dwarven Ancestry, Elven Ancestry": a character has one or
+two). In every other line ("A, B and C", "A, B") a comma means "and". */
+var commaMeans = (hasOr && !hasAnd) || (!hasOr && !hasAnd && onlyAncestries) ? "or" : "and",
+groups = [ [items[0] ] ];
 for (var j = 1; j < items.length; j++) {
-var c = conns[j - 1] === "," ? commaAs : conns[j - 1] || "and";
-if (c === "or") groups.push([items[j] ]);
+var connective = connectives[j - 1] === "," ? commaMeans : connectives[j - 1] || "and";
+if (connective === "or") groups.push([items[j] ]);
 else groups[groups.length - 1].push(items[j]);
 }
 return { groups: groups };
@@ -4777,7 +4937,35 @@ if (x.type === "anyCasting") return "a Spellcasting talent";
 return x.name;
 }
 /* ---------- state ---------- */
-var APP_VERSION = "1.11";
+var APP_VERSION = "1.12";
+/* The saved character, S: everything the player chose and nothing that is computed.
+v                 version of this save format
+name, player, level
+method            "pb" (point buy) or "sa" (standard array)
+pb                point buy: attribute name -> value bought
+saName, sa        standard array: the chosen array's name, and attribute name -> position in
+that array of the value placed on it
+primary, extra    titles of the primary and the additional ancestry ("" when none)
+saves, skills, expertise    title -> ranks bought
+talents           the taken talents, one entry per copy, in the order they were added:
+{ id, title, choice }
+choice holds what the talent asks the player to choose, if anything:
+{ attr }                    an attribute to increase
+{ mode: "one", skill }      Skill Practice on one skill
+{ mode: "many", skills }    Skill Practice spread over several skills
+{ option }                  one lettered option
+nextId            id for the next talent copy
+picks             pick key (talent copy id and pick number, see pickKey) ->
+{ alt, items }: which alternative was chosen, and the slugs picked
+prepared          name of a prepared list -> slugs of the spells prepared in it
+gear              item slug -> quantity owned
+armour, shield    slug of the worn armour and the carried shield ("" when none)
+cheat             talent title -> true or false, when the player ticked or unticked it for the
+cheat sheet by hand
+portrait          the portrait as a data URL ("" when none)
+npcs              NPC cards: { name, rel, where, stance, status, faction, desc, pic }
+story             Backstory answers by STORY_FIELDS key (see freshStory)
+ui                screen state that is not exported (see freshUi) */
 function freshState() {
 var pb = {};
 ATTRS.forEach(function (a) {
@@ -4806,6 +4994,7 @@ gear: {},
 armour: "",
 shield: "",
 cheat: {},
+portrait: "",
 story: freshStory(),
 ui: freshUi()
 };
@@ -4815,7 +5004,7 @@ function freshUi() {
 return {
 q: "",
 shopQ: "",
-showBlocked: false,
+showLocked: false,
 browse: false,
 navOpen: false,
 packExtrasOpen: false,
@@ -4844,10 +5033,10 @@ return String((n || {})[k] || "").trim();
 /* Old saves started with 4 NPC cards and 3 knife slots; drop the untouched extras. */
 function trimBlankRows(s) {
 if (Array.isArray(s.npcs)) while (s.npcs.length > 1 && isBlankNpc(s.npcs[s.npcs.length - 1])) s.npcs.pop();
-var st = s.story;
-if (st && typeof st === "object")
+var story = s.story;
+if (story && typeof story === "object")
 storyFieldsOfType("list").forEach(function (f) {
-var list = st[f.key];
+var list = story[f.key];
 if (Array.isArray(list))
 while (list.length > 1 && !String(list[list.length - 1] || "").trim()) list.pop();
 });
@@ -4881,22 +5070,17 @@ if (Array.isArray(story.trivia)) {
 story.trivia.forEach(function (answer, i) {
 var key = LEGACY_TRIVIA_KEYS[i];
 if (!String(answer || "").trim() || !key) return;
-if (key === "regret") appendStory(story, "story", "Greatest regret: " + answer);
-else if (key === "peeve") appendStory(story, "personality", "Pet peeve: " + answer);
+if (REMOVED_FACTS[key]) moveRemovedFact(story, key, answer);
 else if (!story.facts[key]) story.facts[key] = answer;
 });
 delete story.trivia;
 }
 if (story.facts.peeve != null) {
-if (String(story.facts.peeve).trim())
-appendStory(story, "personality", "Pet peeve: " + story.facts.peeve);
+moveRemovedFact(story, "peeve", story.facts.peeve);
 delete story.facts.peeve;
 }
 }
-/* Adds a paragraph to a text section (used to keep answers to questions that were removed). */
-function appendStory(story, key, text) {
-story[key] = (story[key] ? story[key] + "\n\n" : "") + text;
-}
+/* The character saved in this browser (brought up to date), or a new empty one. */
 function loadState() {
 try {
 var s = JSON.parse(localStorage.getItem(STORE) || "null");
@@ -5051,14 +5235,18 @@ return String.fromCharCode(c);
 function pdfNum(n) {
 return round2(n).toString();
 }
-/* Lays out a document of talents onto A5 pages; each page is a list of content-stream operators. */
-function CheatLayout() {
+/* Lays out a document of talents onto A5 pages; each page is a list of content-stream operators.
+firstPageLift raises the bottom of the first page by that many points, to end it earlier. */
+function CheatLayout(firstPageLift) {
 var P = PDF.page,
 M = PDF.margin,
 pages = [],
 ops = null,
 y = 0,
 width = P.w - M.left - M.right;
+function bottom() {
+return M.bottom + (pages.length === 1 ? firstPageLift || 0 : 0);
+}
 function newPage() {
 ops = [];
 pages.push(ops);
@@ -5132,7 +5320,7 @@ if (line.length) lines.push(line);
 return lines;
 }
 function need(h) {
-if (y - h < M.bottom) newPage();
+if (y - h < bottom()) newPage();
 }
 function paragraph(runs, size, lead, indent, color) {
 wrap(runs, size, width - indent).forEach(function (ln) {
@@ -5143,35 +5331,33 @@ text(M.left + indent + seg.x, y, seg.text, seg.font, size, color || PDF.colors.i
 });
 });
 }
+/* A block of a card's text: { type: "list", items }, { type: "table", rows } or a paragraph
+{ label, text }. BLOCK holds its measures; blockHeight() and block() must both use them, as a
+card's height is measured before it is drawn. */
+var BLOCK = { size: 9, tableSize: 8.5, lead: 12, listIndent: 12, bullet: 3, afterList: 3, after: 4 };
+function blockRuns(b) {
+return (b.label ? [{ text: b.label + ".", font: "F2" }] : []).concat([{ text: b.text, font: "F1" }]);
+}
 function blockHeight(b) {
-var size = 9,
-lead = 12;
 if (b.type === "list")
 return (
 b.items.reduce(function (h, it) {
-return h + wrap([{ text: it, font: "F1" }], size, width - 12).length * lead;
-}, 0) + 3
+var lines = wrap([{ text: it, font: "F1" }], BLOCK.size, width - BLOCK.listIndent);
+return h + lines.length * BLOCK.lead;
+}, 0) + BLOCK.afterList
 );
-if (b.type === "table") return b.rows.length * lead + 4;
-return (
-wrap(
-(b.label ? [{ text: b.label + ".", font: "F2" }] : []).concat([{ text: b.text, font: "F1" }]),
-size,
-width
-).length *
-lead +
-4
-);
+if (b.type === "table") return b.rows.length * BLOCK.lead + BLOCK.after;
+return wrap(blockRuns(b), BLOCK.size, width).length * BLOCK.lead + BLOCK.after;
 }
 function block(b) {
 if (b.type === "list") {
 b.items.forEach(function (it) {
-need(12);
+need(BLOCK.lead);
 var y0 = y;
-paragraph([{ text: it, font: "F1" }], 9, 12, 12);
-text(M.left + 3, y0 - 12, "•", "F1", 9, PDF.colors.red);
+paragraph([{ text: it, font: "F1" }], BLOCK.size, BLOCK.lead, BLOCK.listIndent);
+text(M.left + BLOCK.bullet, y0 - BLOCK.lead, "•", "F1", BLOCK.size, PDF.colors.red);
 });
-y -= 3;
+y -= BLOCK.afterList;
 return;
 }
 if (b.type === "table") {
@@ -5183,22 +5369,17 @@ return r.length;
 ),
 cw = width / cols;
 b.rows.forEach(function (r, ri) {
-need(12);
-y -= 12;
+need(BLOCK.lead);
+y -= BLOCK.lead;
 r.forEach(function (cell, ci) {
-text(M.left + ci * cw, y, cell, ri === 0 ? "F2" : "F1", 8.5, PDF.colors.ink);
+text(M.left + ci * cw, y, cell, ri === 0 ? "F2" : "F1", BLOCK.tableSize, PDF.colors.ink);
 });
 });
-y -= 4;
+y -= BLOCK.after;
 return;
 }
-paragraph(
-(b.label ? [{ text: b.label + ".", font: "F2" }] : []).concat([{ text: b.text, font: "F1" }]),
-9,
-12,
-0
-);
-y -= 4;
+paragraph(blockRuns(b), BLOCK.size, BLOCK.lead, 0);
+y -= BLOCK.after;
 }
 this.header = function (title, subtitle) {
 newPage();
@@ -5216,7 +5397,7 @@ y -= 4;
 };
 this.talent = function (tal) {
 var headH = 18 + (tal.meta ? 11 : 0) + (tal.blocks.length ? Math.min(blockHeight(tal.blocks[0]), 40) : 0);
-if (y - headH < M.bottom) newPage();
+if (y - headH < bottom()) newPage();
 y -= 8;
 var head = wrap([{ text: tal.name, font: "F2" }], 12.5, width);
 head.forEach(function (ln) {
@@ -5231,10 +5412,15 @@ tal.blocks.forEach(block);
 y -= 2;
 rule(y, PDF.colors.rule, 0.5);
 };
-/* Finishes the pages: paper tint, page numbers, blank pages up to a whole sheet (see sheetSides). */
+/* Number of A5 pages the content fills (before blank padding). */
 this.used = function () {
 return pages.length;
 };
+/* Points still free at the end of the last page. */
+this.spaceLeft = function () {
+return y - M.bottom;
+};
+/* Finishes the pages: paper tint, page numbers, blank pages up to a whole sheet (see sheetSides). */
 this.pages = function (footer) {
 var used = pages.length;
 while (pages.length < sheetPageCount(pages.length)) pages.push([]);
@@ -5270,29 +5456,38 @@ sides.push([2 * k + 1, n - 2 - 2 * k]);
 }
 return sides;
 }
-/* Number of A5 pages the content fills (before blank padding). */
+/* Lays the header and every talent out on A5 pages. Two pages are printed side by side on one
+sheet, so when the second would be mostly empty the first ends earlier and both are about
+equally full. */
 function layoutCheat(doc) {
-var lay = new CheatLayout();
+function layout(firstPageLift) {
+var lay = new CheatLayout(firstPageLift);
 lay.header(doc.title, doc.subtitle);
 doc.talents.forEach(function (t) {
 lay.talent(t);
 });
 return lay;
 }
+var lay = layout(0);
+if (lay.used() !== 2) return lay;
+var balanced = layout(lay.spaceLeft() / 2);
+return balanced.used() === 2 ? balanced : lay;
+}
 function cheatPageCount(doc) {
 return layoutCheat(doc).used();
 }
-/* Builds the booklet PDF. doc = {title, subtitle, footer, talents: [{name, meta, blocks}]}. Returns Uint8Array. */
+/* Builds the booklet PDF. doc = {title, subtitle, footer, talents: [{name, meta, blocks}]}. Returns
+Uint8Array. */
 function buildCheatPdf(doc) {
 var pages = layoutCheat(doc).pages(doc.footer),
-S = PDF.sheet,
-P = PDF.page,
-dx = (S.w - 2 * P.w) / 2;
-var objs = [],
+sheet = PDF.sheet,
+page = PDF.page,
+dx = (sheet.w - 2 * page.w) / 2;
+var objects = [],
 fontIds = {};
 function add(body) {
-objs.push(body);
-return objs.length;
+objects.push(body);
+return objects.length;
 }
 add("<< /Type /Catalog /Pages 2 0 R >>");
 add(null); /* page tree, filled in below */
@@ -5310,16 +5505,16 @@ var kids = [];
 sheetSides(pages.length).forEach(function (side) {
 var stream = side
 .map(function (pi, slot) {
-return "q 1 0 0 1 " + pdfNum(dx + slot * P.w) + " 0 cm\n" + pages[pi] + "\nQ";
+return "q 1 0 0 1 " + pdfNum(dx + slot * page.w) + " 0 cm\n" + pages[pi] + "\nQ";
 })
 .join("\n");
 var cid = add("<< /Length " + stream.length + " >>\nstream\n" + stream + "\nendstream");
 kids.push(
 add(
 "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 " +
-pdfNum(S.w) +
+pdfNum(sheet.w) +
 " " +
-pdfNum(S.h) +
+pdfNum(sheet.h) +
 "] /Resources << /Font << " +
 fontRes +
 " >> >> /Contents " +
@@ -5328,7 +5523,7 @@ cid +
 )
 );
 });
-objs[1] =
+objects[1] =
 "<< /Type /Pages /Kids [" +
 kids
 .map(function (id) {
@@ -5343,14 +5538,14 @@ var info = add(
 );
 var out = "%PDF-1.4\n",
 offsets = [];
-objs.forEach(function (body, i) {
+objects.forEach(function (body, i) {
 offsets.push(out.length);
 out += i + 1 + " 0 obj\n" + body + "\nendobj\n";
 });
 var xref = out.length;
 out +=
 "xref\n0 " +
-(objs.length + 1) +
+(objects.length + 1) +
 "\n0000000000 65535 f \n" +
 offsets
 .map(function (o) {
@@ -5359,7 +5554,7 @@ return ("000000000" + o).slice(-10) + " 00000 n \n";
 .join("");
 out +=
 "trailer\n<< /Size " +
-(objs.length + 1) +
+(objects.length + 1) +
 " /Root 1 0 R /Info " +
 info +
 " 0 R >>\nstartxref\n" +
@@ -5373,14 +5568,23 @@ return bytes;
 /* ---------- backstory fields ----------
 One list drives the Backstory step, the exported story note and loading that note back.
 In hints, {name} becomes the character's name (or "your character" while it is empty).
-type: "text" (one text box), "list" (one box per item, "Add <noun>"), "npcs", "facts". */
+type: "text" (one text box), "list" (one box per item, "Add <noun>"), "npcs", "facts".
+subtitle: shown in brackets after the title on the page.
+lead (text): a line starting with this word is the one the hint asks for; the note writes the
+word in bold. When the line is missing, Save Character reminds the player and the note writes
+the word with leadHint in italics, so the gap shows.
+namedBoxes (list): names for the first boxes instead of numbers; the note writes them in bold.
+An empty named box next to a filled one is written with its hint in italics, like a missing lead. */
+/* The sections the step's opening line asks for first ("Short on time? Fill in ..."), the most
+useful to the GM first. Save Character reminds the player of each one that is still empty. */
+var STORY_SHORT_LIST = ["forGm", "pitch", "npcs", "goals", "knives"];
 var STORY_FIELDS = [
 {
 key: "pitch",
 type: "text",
 title: "Pitch",
 rows: 3,
-hint: "Sum up {name} in one or two sentences: who they are and what they want. Think of it as how you would introduce them to the table."
+hint: "Sum up {name} in one or two sentences: what they are and what they want. Think of it as how you would introduce them to the table. Habits and flaws go under Personality."
 },
 {
 key: "look",
@@ -5401,14 +5605,16 @@ key: "story",
 type: "text",
 title: "Story",
 rows: 10,
-hint: "Tell {name}’s story so far in a few short paragraphs. Focus on two or three moments that shaped them, end with why they became an adventurer, and finish with one thing still unresolved for the campaign to pick up."
+lead: "Unresolved:",
+leadHint: "One loose end for the campaign to pick up: an open question or something left unfinished.",
+hint: "Tell {name}’s story so far in a few short paragraphs: two or three moments that shaped them, then why they became an adventurer. Last, on its own line starting with \u201cUnresolved:\u201d, name one loose end the campaign can pick up: a question {name} cannot answer yet or something left unfinished, not a goal you list below."
 },
 {
 key: "npcs",
 type: "npcs",
 title: "NPCs in Your Story",
 noteTitle: "NPCs",
-hint: "List the people who matter to {name}: family, a friend or mentor, and someone who opposes them. Three to five is plenty; write each description so it makes sense on its own."
+hint: "List the people who matter to {name}: family, a friend or mentor, and someone who opposes them. Three to five is plenty. Write each description in the third person, using {name}\u2019s name instead of \u201cI\u201d or \u201cme\u201d, so it still makes sense when the GM reads that NPC\u2019s note on its own."
 },
 {
 key: "goals",
@@ -5416,22 +5622,30 @@ type: "list",
 title: "Goals & Motivations",
 noun: "goal",
 startWith: 2,
-hint: "What drives {name}? One goal per box: start with something they want right now, then something they want in the long run. The best goals name a person, place or thing in the world."
+namedBoxes: [
+{ name: "Now", hint: "Something {name} wants right now, why it matters and what stands in the way." },
+{
+name: "Long run",
+hint: "Something {name} wants in the long run, why it matters and what stands in the way."
+}
+],
+hint: "What drives {name}? One goal per box: start with something they want right now, then something they want in the long run. For each, say why it matters to them and what stands in the way. The best goals name a person, place or thing in the world."
 },
 {
 key: "knives",
 type: "list",
 title: "Knives",
 noun: "knife",
-hint: "Knives are hooks you hand to the GM on purpose. One per box: a person, place, thing or ideal {name} cares about, and why it matters to them. It can be one of the NPCs above. The GM can threaten, twist or use it against them."
+hint: "Knives are hooks you hand to the GM on purpose. One per box: a person, place, thing, promise or debt that {name} cares about or cannot walk away from, and why it matters, for example \u201ca sister’s inn that still owes money to the wrong people\u201d. It can be one of the NPCs above. A goal is what {name} chases; a knife is what {name} could lose. Pick things the GM could actually threaten, twist or put in danger in play. Two or three is plenty."
 },
 {
 key: "secrets",
 type: "list",
 title: "Secrets",
+subtitle: "GM only",
 noteTitle: "Secrets (GM only)",
 noun: "secret",
-hint: "These are for your GM only. One secret per box: the secret, who else knows it, and what would happen if it came out."
+hint: "These are for your GM only. They are saved in your story note, so share that note with your GM, not with the other players. One secret per box: the secret, who else knows it, and what would happen if it came out. It can also be something true about {name} that {name} does not know yet."
 },
 {
 key: "themes",
@@ -5445,33 +5659,47 @@ key: "forGm",
 type: "text",
 title: "For the GM",
 rows: 3,
-hint: "What do you want from this campaign as a player? Name the kinds of scenes you enjoy most (fights, puzzles, intrigue, exploration, character drama), one thing you hope will happen to {name}, and anything you would rather not see at the table."
+hint: "What do you want from this campaign as a player? Name the kinds of scenes you enjoy most (fights, puzzles, intrigue, exploration, character drama), one scene or moment you hope {name} gets to have, how much you want {name}’s backstory to come up in play, and anything you would rather not see at the table."
 },
 { key: "facts", type: "facts", title: "Quick Facts", subtitle: "optional", oldTitles: ["Trivia"] }
 ];
 /* Quick Facts questions. "old" is the wording used before version 1.11, so older saves still load. */
+/* The questions that give the GM a hook come first. */
 var QUICK_FACTS = [
-{ key: "born", q: "Where was {name} born?", old: "Where were you born?" },
-{ key: "grewUp", q: "Where did {name} grow up?", old: "Where did you grow up?" },
-{ key: "age", q: "How old is {name}?", old: "How old are you?" },
+{ key: "group", q: "Which group, guild, order or clan does {name} belong to, or owe something to?" },
+{ key: "never", q: "What would {name} never do, whatever the cost?" },
+{ key: "fear", q: "What is {name}’s greatest fear?", old: "What is your greatest fear?" },
 { key: "profession", q: "What is {name}’s profession?", old: "What is your profession?" },
 { key: "faith", q: "What is {name}’s faith or belief?", old: "What is your faith or belief?" },
-{ key: "fear", q: "What is {name}’s greatest fear?", old: "What is your greatest fear?" },
-{ key: "never", q: "What would {name} never do, whatever the cost?" },
-{ key: "group", q: "Which group, guild, order or clan does {name} belong to, or owe something to?" }
+{ key: "born", q: "Where was {name} born?", old: "Where were you born?" },
+{ key: "grewUp", q: "Where did {name} grow up?", old: "Where did you grow up?" },
+{ key: "age", q: "How old is {name}?", old: "How old are you?" }
 ];
-/* Before 1.11 the facts were an array in this order; "regret" was dropped (its answer moves into Story). */
+/* Before 1.11 the facts were an array in this order. */
 var LEGACY_TRIVIA_KEYS = ["born", "grewUp", "age", "profession", "faith", "fear", "regret", "peeve"];
-var LEGACY_REGRET_QUESTION = "What is your greatest regret?";
-/* The pet-peeve question was replaced in version 1.11; older answers move into Personality. */
-var LEGACY_PEEVE_QUESTIONS = ["What is {name}’s biggest pet peeve?", "What is your biggest pet peeve?"];
+/* Questions that were removed (greatest regret, replaced in 1.11: pet peeve). An older save's answer
+moves into the text section "to", after the label; "questions" are the wordings a note may have. */
+var REMOVED_FACTS = {
+regret: { to: "story", label: "Greatest regret", questions: ["What is your greatest regret?"] },
+peeve: {
+to: "personality",
+label: "Pet peeve",
+questions: ["What is {name}’s biggest pet peeve?", "What is your biggest pet peeve?"]
+}
+};
+/* Adds the answer as a paragraph to the text section that took the question's place. */
+function moveRemovedFact(story, key, answer) {
+var removed = REMOVED_FACTS[key];
+if (!String(answer || "").trim()) return;
+story[removed.to] = (story[removed.to] ? story[removed.to] + "\n\n" : "") + removed.label + ": " + answer;
+}
 var NPC_STANCES = ["Ally", "Neutral", "Enemy"];
 var NPC_STATUSES = ["Alive", "Dead", "Unknown"];
 /* Until the player chooses, stance and status are guessed from the free-text Relation and
 "Where are they now?" (older saves have neither field). When nothing gives a clear hint they stay
 unset (""), so a default is never exported as if the player had chosen it. */
 function guessNpcStance(relation) {
-if (/\b(enemy|rival|nemesis|foe|arch)/i.test(relation || "")) return "Enemy";
+if (/\b(enemy|nemesis|foe|arch-?enemy)/i.test(relation || "")) return "Enemy";
 if (
 /\b(friend|ally|mentor|teacher|master|father|mother|parent|brother|sister|sibling|son|daughter|wife|husband|spouse|partner|uncle|aunt|cousin|grand)/i.test(
 relation || ""
@@ -5481,7 +5709,7 @@ return "Ally";
 return "";
 }
 function guessNpcStatus(where) {
-if (/\b(dead|died|deceased|killed|passed)\b/i.test(where || "")) return "Dead";
+if (/\b(dead|died|deceased|killed|passed|buried|grave|tomb)\b/i.test(where || "")) return "Dead";
 if (/\b(unknown|missing|lost|disappeared|\?)/i.test(where || "")) return "Unknown";
 return String(where || "").trim() ? "Alive" : "";
 }
@@ -5495,6 +5723,47 @@ return NPC_STANCES.indexOf(n.stance) >= 0 ? n.stance : guessNpcStance(n.rel);
 }
 function npcStatusOf(n) {
 return NPC_STATUSES.indexOf(n.status) >= 0 ? n.status : guessNpcStatus(n.where);
+}
+/* A named NPC without a stance: its note cannot say whose ally or enemy it is. */
+function npcNeedsStance(n) {
+return !!String(n.name || "").trim() && !npcStance(n);
+}
+/* A description written as the character ("Taught me the forge") reads wrongly in the NPC's own note. */
+var FIRST_PERSON_RE = /\b(?:I|[Mm]e|[Mm]y|[Mm]yself)\b/;
+/* A text field's lead line ("Unresolved: ..."): bold in the note, plain again when loaded. A text
+without one gets the lead with its hint in italics in the note, which loading leaves out again. */
+function hasLead(text, lead) {
+return new RegExp("^\\s*" + escapeRegExp(lead), "im").test(text);
+}
+function boldLead(text, lead) {
+return lead ? text.replace(new RegExp("^" + escapeRegExp(lead), "im"), "**" + lead + "**") : text;
+}
+function plainLead(text, lead) {
+return lead ? text.split("**" + lead + "**").join(lead) : text;
+}
+function missingLeadLine(field, hint) {
+return "**" + field.lead + "** *" + hint + "*";
+}
+function withoutMissingLead(text, field) {
+if (!field.lead) return text;
+var bold = "**" + field.lead + "**";
+return text
+.split("\n")
+.filter(function (line) {
+line = line.trim();
+return !(line.indexOf(bold) === 0 && isItalicLine(line.slice(bold.length)));
+})
+.join("\n")
+.trim();
+}
+/* A whole line in italics: a hint the note shows in place of an answer. */
+function isItalicLine(text) {
+return /^\*[^*][\s\S]*\*$/.test(text.trim());
+}
+/* The name of list box i ("Now"), or "" for a numbered box. */
+function boxName(field, i) {
+var box = (field.namedBoxes || [])[i];
+return box ? box.name : "";
 }
 function storyField(key) {
 return STORY_FIELDS.filter(function (f) {
@@ -5514,9 +5783,43 @@ return String(n || "")
 .trim();
 }
 /* ---------- exported note format ----------
-Headings and table headers of the exported stats note. The export writes them and loading a zip
-looks them up, so both sides must use these. "find" is the start of a header row: loading
-searches for it, so older notes with extra or renamed columns after it still load. */
+What the export writes and loading a zip looks up again: file names, headings, table headers
+and marker texts. Both sides must take them from here. */
+/* The files of a saved character, after the character's file name (fileBase). */
+var NOTE_FILES = {
+stats: "_stats.md" /* the character sheet */,
+story: "_story.md" /* the background */,
+savedState: ".creator-data.json" /* the form's own copy of the character, read by Load Character */
+};
+/* A pattern for the file whose name ends with one of NOTE_FILES. */
+function noteFilePattern(kind) {
+return new RegExp(escapeRegExp(NOTE_FILES[kind]) + "$");
+}
+/* A section heading in both notes: "### Statistics", "### Pitch". */
+var NOTE_SECTION = "### ";
+/* The portrait embedded in the story note; 279 is the width Obsidian shows it at. */
+function portraitEmbed(dataUrl) {
+return "![279](" + dataUrl + ")";
+}
+var PORTRAIT_EMBED_RE = /!\x5B[^\x5D]*\x5D\((data:image\/[a-z]+;base64,[A-Za-z0-9+\/=]+)\)/;
+/* A text as a quoted YAML value for the frontmatter. */
+function yamlQuote(s) {
+return '"' + String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
+}
+/* One table row; an empty cell is written as a single space. */
+function mdRow(cells) {
+return (
+"|" +
+cells
+.map(function (cell) {
+return cell === "" || cell == null ? " " : " " + cell + " ";
+})
+.join("|") +
+"|"
+);
+}
+/* Table headers. "find" is the start of a header row: loading searches for it, so older notes with
+extra or renamed columns after it still load. */
 var NOTE_TABLES = {
 talents: { find: "| Talent |", head: "| Talent | Qty | Total LP |", rule: "| --- | :-: | :-: |" },
 skills: { find: "| Skill |", head: "| Skill | Rank | Bonus |", rule: "| --- | :-: | :-: |" },
@@ -5528,28 +5831,51 @@ find: "| Weapon |",
 head: "| Weapon | Action | Attack | Damage | Properties |",
 rule: "| --- | :-: | :-: | --- | --- |"
 },
+/* a column per formula kind the character has (SPECIAL_COLUMNS) follows these two */
+specials: { head: "| Special Skill | Rank |", rule: "| --- | :-: |" },
 spells: { find: "| Name |", head: "| Name | Level |", rule: "| --- | :-: |" },
 items: { find: "| Item |", head: "| Item | Qty | Cost | Weight |", rule: "| --- | :-: | :-: | :-: |" },
 npcs: { find: "| Name | Relation |" },
 facts: { find: "| Question |", head: "| Question | Answer |", rule: "| --- | --- |" }
 };
 var NOTE_HEADINGS = {
-statistics: "### Statistics",
-talents: "### Talents",
-spells: "### Spells & Techniques",
-equipment: "### Equipment"
+statistics: NOTE_SECTION + "Statistics",
+talents: NOTE_SECTION + "Talents",
+spells: NOTE_SECTION + "Spells & Techniques",
+equipment: NOTE_SECTION + "Equipment",
+analysis: NOTE_SECTION + "Analysis"
 };
+/* Marker texts inside lines and cells: the export writes them and loading searches for them. */
+var NOTE_MARKS = {
+ancestry: "**Ancestry:**" /* starts the line under Statistics that links the ancestries */,
+extraAncestry: "(additional ancestry)" /* after the second ancestry in the Talents table */,
+worn: "(worn)" /* after the armour that is worn, in the Equipment table */,
+carried: "(carried)" /* after the shield that is carried */,
+preparedColumn: "Prepared" /* extra column of a spell table; a prepared spell has preparedYes in it */,
+preparedYes: "Yes",
+treasurePouch: "Treasure Pouch" /* the Equipment row above the coins and gems */,
+extraSuffix: " extra" /* after "+1" in the Qty cell of a pack item bought on top of the pack */,
+stanceNotSet: "not set" /* Stance cell of an NPC whose stance was not chosen */,
+npcDescription: "##### Description" /* heading in an NPC note */,
+emptyText: "x" /* what the NPC template shows for an empty description */
+};
+/* "All 5 prepared": written above a spell table, instead of a Prepared column, when every spell is
+prepared. */
+var ALL_PREPARED_RE = /All \d+ prepared/;
+function allPreparedText(count) {
+return "All " + count + " prepared";
+}
 /* Prefix of a sub-item row (pack contents, treasure pouch). */
 var NOTE_SUBROW = "\u2003↳ ";
 /* Columns of the NPC table in the story note; loading reads them by name, so older notes still load. */
 var NPC_COLUMNS = [
-["Name", "name"],
-["Relation", "rel"],
-["Stance", "stance"],
-["Status", "status"],
-["Faction", "faction"],
-["Where are they now?", "where"],
-["Description", "desc"]
+{ title: "Name", field: "name" },
+{ title: "Relation", field: "rel" },
+{ title: "Stance", field: "stance" },
+{ title: "Status", field: "status" },
+{ title: "Faction", field: "faction" },
+{ title: "Where are they now?", field: "where" },
+{ title: "Description", field: "desc" }
 ];
 /* ---------- ZIP files ----------
 A minimal reader and writer, so the form needs no library: the writer stores files uncompressed;
@@ -5699,72 +6025,39 @@ Flow: a change updates S, then commit() re-checks the rules (enforce), recompute
 var D = null,
 S = loadState(),
 C = null,
-notice = "" /* message shown after a talent was removed automatically */,
 undoState = null /* copy of S before the last talent removal, for Undo */,
 npcUndo = null /* the last removed NPC and its position, for Undo */,
 storyUndo = null /* the last removed goal, knife or secret, for Undo */,
-resume /* the Load Character box: see setResume() in app/11-load-zip.js */,
-resumePrev = null /* S before a zip was loaded, for Undo */,
+loadBox /* the Load Character box: see setLoadBox() in app/15-load-zip.js */,
+stateBeforeLoad = null /* S before a zip was loaded, for Undo */,
 curStep = "attr" /* the step being read, highlighted in the navigation */,
 exporting = false /* a Save Character is in progress */,
 toastTimer = null,
 searchTimer = null,
 npcTimer = null,
 stepObserver = null;
+function clampLevel(level) {
+return Math.max(1, Math.min(RULES.maxLevel, parseInt(level, 10) || 1));
+}
 /* Character level, clamped to 1..maxLevel. */
 function lvl() {
-return Math.max(1, Math.min(RULES.maxLevel, parseInt(S.level, 10) || 1));
+return clampLevel(S.level);
 }
 /* Total Legend Points at a level (20 at level 1, +5 per level). */
 function totalLp(level) {
 return RULES.lp + RULES.lpPerLevel * ((level || lvl()) - 1);
 }
-root.innerHTML =
-'<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-muted">Loading the rules from this site…</p></div>';
-loadIndex()
-.then(function (idx) {
-D = buildData(idx);
-if (!D.talents.length) throw new Error("No talents found in the site index.");
-clampPb();
-attachEvents();
-skeleton();
-enforce();
-renderAll();
-refinePointBuyFromPage();
-})
-.catch(function (err) {
-if (window.console) console.error(err);
-root.innerHTML =
-'<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-bad">Could not load the rules: ' +
-esc(err && err.message) +
-"</p></div>";
-});
-/* The search index flattens tables, so the point-buy cost table read from it can be incomplete.
-The Point Buy page itself has the real table: fetch it after the form is up, and redraw if it differs. */
-function refinePointBuyFromPage() {
-var entry = D.byTitle["point buy"];
-if (!entry || !window.fetch || !window.DOMParser) return;
-fetch(href(entry.slug))
-.then(function (r) {
-return r.ok ? r.text() : "";
-})
-.then(function (html) {
-var table = html && costTableFromHtml(html);
-if (table && JSON.stringify(table) !== JSON.stringify(RULES.pbCost)) {
-setCostTable(table);
-clampPb();
-renderAll();
-}
-})
-.catch(function () {});
-}
+/* The parsed talent with this title, or undefined for a title the rules do not have. Every entry
+of S.talents has one: enforce() first drops talents that left the rules (removeInvalidTalents),
+and loading only adds known talents. So code that walks S.talents does not check the result. */
 function T(title) {
 return D.talentByTitle[String(title).toLowerCase()];
 }
 function anc(title) {
 return title ? D.ancByTitle[String(title).toLowerCase()] : null;
 }
-/* Derived numbers (attributes, ranks, LP, gold) and enforce(), which keeps S within the rules. Part of App(root); shared state in app/01-main.js. */
+/* Derived numbers (attributes, ranks, LP, gold) and enforce(), which keeps S within the rules. Part of
+App(root); shared state in app/01-main.js. */
 function baseAttrs() {
 var b = {};
 if (S.method === "sa" && RULES.arrays[S.saName]) {
@@ -5779,49 +6072,52 @@ b[a] = S.pb[a] || 0;
 });
 return b;
 }
+/* Copies of each talent by lower-case title, leaving out one copy (to check whether removing it
+would break another talent's requirement). */
 function talentCounts(excludeId) {
 var h = {};
-S.talents.forEach(function (x) {
-if (x.id !== excludeId) h[x.title.toLowerCase()] = (h[x.title.toLowerCase()] || 0) + 1;
+S.talents.forEach(function (taken) {
+if (taken.id !== excludeId) h[taken.title.toLowerCase()] = (h[taken.title.toLowerCase()] || 0) + 1;
 });
 return h;
 }
-/* Ranks a talent copy gives: its fixed ranks plus the skills chosen for Skill Practice. [ [name, n], ...] */
-function talentRankGains(x, t) {
+/* Ranks a talent copy gives: its fixed ranks plus the skills chosen for Skill Practice.
+[{ name, amount }, ...] */
+function talentRankGains(taken, t) {
 var gains = t.ranks.slice(),
 practice = t.skillPractice,
-c = x.choice;
-if (practice && c) {
-if (c.mode === "many")
-(c.skills || []).forEach(function (name) {
-if (name) gains.push([name, practice.manyBy]);
+choice = taken.choice;
+if (practice && choice) {
+if (choice.mode === "many")
+(choice.skills || []).forEach(function (name) {
+if (name) gains.push({ name: name, amount: practice.manyBy });
 });
-else if (c.skill) gains.push([c.skill, practice.one]);
+else if (choice.skill) gains.push({ name: choice.skill, amount: practice.one });
 }
 return gains;
 }
-/* Ranks from all talents (except one copy, when checking whether it may be removed): r for
-special skills and saves, sk for general skills and expertise. */
+/* Ranks from all talents (except one copy, when checking whether it may be removed): ranks for
+special skills and saves, skillBonus for general skills and expertise. */
 function rankTotals(excludeId) {
-var r = {},
-sk = {};
-S.talents.forEach(function (x) {
-if (x.id === excludeId) return;
-talentRankGains(x, T(x.title)).forEach(function (g) {
-var store = isSkill(D, g[0]) ? sk : r;
-store[g[0] ] = (store[g[0] ] || 0) + g[1];
+var ranks = {},
+skillBonus = {};
+S.talents.forEach(function (taken) {
+if (taken.id === excludeId) return;
+talentRankGains(taken, T(taken.title)).forEach(function (gain) {
+var store = isSkill(D, gain.name) ? skillBonus : ranks;
+store[gain.name] = (store[gain.name] || 0) + gain.amount;
 });
 });
-return { r: r, sk: sk };
+return { ranks: ranks, skillBonus: skillBonus };
 }
 /* "Increased by Skill Practice +1, ..." for a skill's tooltip. */
 function incFrom(skill) {
 var sources = [];
-S.talents.forEach(function (x) {
-var t = T(x.title),
+S.talents.forEach(function (taken) {
+var t = T(taken.title),
 n = 0;
-talentRankGains(x, t).forEach(function (g) {
-if (g[0] === skill) n += g[1];
+talentRankGains(taken, t).forEach(function (gain) {
+if (gain.name === skill) n += gain.amount;
 });
 if (n) sources.push(t.title + " +" + n);
 });
@@ -5830,13 +6126,17 @@ return "Increased by " + sources.join(", ");
 function lifespanTxt() {
 var p = anc(S.primary),
 e = anc(S.extra),
-num = function (x) {
+lifespanYears = function (x) {
 var m = x && x.lifespan && /(\d[\d,]*)/.exec(x.lifespan);
 return m ? +m[1].replace(/,/g, "") : null;
 };
-if (p && e && num(p) != null && num(e) != null) return Math.round((num(p) + num(e)) / 2) + " years";
+if (p && e && lifespanYears(p) != null && lifespanYears(e) != null)
+return Math.round((lifespanYears(p) + lifespanYears(e)) / 2) + " years";
 return p && p.lifespan ? p.lifespan : "";
 }
+/* Puts the character's numbers in place of attribute names in a rules formula ("8 + Strength"
+becomes "8 + 2"). A sign in front of the name is kept in mind: "- Agility" with Agility -1
+becomes "+ 1", and an attribute of 0 after a sign disappears. calc lists the attributes used. */
 function attrSub(txt) {
 var used = [];
 var out = String(txt || "").replace(
@@ -5855,10 +6155,10 @@ calc: used.join(", ")
 }
 /* What the player chose for a talent (attribute, skills, option, picked spells), as short strings.
 nameFn formats a note name, itemFn a picked item's slug (links in the note, plain text in the PDF). */
-function talentChoices(t, instances, nameFn, itemFn) {
+function talentChoices(t, copies, nameFn, itemFn) {
 var out = [];
-instances.forEach(function (x) {
-var c = x.choice || {};
+copies.forEach(function (taken) {
+var c = taken.choice;
 if (c.attr) out.push(c.attr + " +" + t.attrChoice);
 if (t.skillPractice)
 out.push(
@@ -5875,13 +6175,23 @@ return nameFn(n) + " +" + t.skillPractice.manyBy;
 );
 if (c.option) out.push(shortOption(c.option));
 t.picks.forEach(function (spec, si) {
-var its = ((S.picks[pickKey(x.id, si)] || {}).items || []).filter(function (q) {
+var its = ((S.picks[pickKey(taken.id, si)] || {}).items || []).filter(function (q) {
 return D.bySlug[q];
 });
-if (its.length) out.push(its.map(itemFn).join(", "));
+if (its.length) out.push(groupedPicksText(its, itemFn));
 });
 });
 return out.filter(Boolean);
+}
+/* "Cantrips: Acid Splash, Light · 1st Level: Alarm" (one group: just the list). */
+function groupedPicksText(slugs, itemFn) {
+var groups = grouped(slugs);
+if (groups.length === 1) return groups[0].items.map(itemFn).join(", ");
+return groups
+.map(function (g) {
+return g.label.replace(/ Spells$/, "") + ": " + g.items.map(itemFn).join(", ");
+})
+.join(" \u00b7 ");
 }
 function maxOf(t) {
 return t.perLevel ? Math.max(1, t.perLevel * lvl()) : t.maxCopies;
@@ -5896,10 +6206,9 @@ return m;
 function namedLists(excludeId) {
 var lists = {},
 unlocked = [];
-S.talents.forEach(function (x) {
-if (x.id === excludeId) return;
-var t = T(x.title);
-if (!t) return;
+S.talents.forEach(function (taken) {
+if (taken.id === excludeId) return;
+var t = T(taken.title);
 t.addsLists.forEach(function (l) {
 lists[l] = uniq((lists[l] || []).concat(t.pickLinks));
 });
@@ -5915,141 +6224,146 @@ i = SIZES.indexOf(s);
 if (e && e.sizeStep && i >= 0) s = SIZES[Math.min(SIZES.length - 1, i + e.sizeStep)];
 return s;
 }
+/* C: everything derived from S, rebuilt after each change (see app/01-main.js). */
 function compute() {
-var c = {};
+var c = {},
+ranks = rankTotals(null),
+lists = namedLists(null);
+computeAttributes(c);
+c.ranks = ranks.ranks;
+c.skillBonus = ranks.skillBonus;
+computeTalentBonuses(c);
+computeLp(c);
+c.goldSpent = round2(
+sum(
+Object.keys(S.gear).map(function (s) {
+var it = D.itemBySlug[s];
+return it && it.price ? it.price * S.gear[s] : 0;
+})
+)
+);
+c.lists = lists.lists;
+c.unlocked = lists.unlocked;
+return c;
+}
+/* base (bought or array), size adjustment (adj), talent increases (inc), total (attr) and limit. */
+function computeAttributes(c) {
 c.base = baseAttrs();
 c.size = characterSize();
-var adj = SIZE_ADJ[c.size] || {};
+c.adj = SIZE_ADJ[c.size] || {};
 c.attr = {};
 c.limit = {};
 c.inc = {};
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (t && t.attrChoice && x.choice && x.choice.attr)
-c.inc[x.choice.attr] = (c.inc[x.choice.attr] || 0) + t.attrChoice;
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+if (t.attrChoice && taken.choice && taken.choice.attr)
+c.inc[taken.choice.attr] = (c.inc[taken.choice.attr] || 0) + t.attrChoice;
 });
 ATTRS.forEach(function (a) {
-c.limit[a] = RULES.attrLimit + (adj[a] || 0);
-c.attr[a] = (c.base[a] == null ? 0 : c.base[a]) + (adj[a] || 0) + (c.inc[a] || 0);
+c.limit[a] = RULES.attrLimit + (c.adj[a] || 0);
+c.attr[a] = (c.base[a] == null ? 0 : c.base[a]) + (c.adj[a] || 0) + (c.inc[a] || 0);
 });
-c.adj = adj;
-var rt = rankTotals(null);
-c.ranks = rt.r;
-c.skillBonus = rt.sk;
-var p = anc(S.primary),
-e = anc(S.extra);
-c.speed = ((p && p.speed) || 0) + ((e && e.speedBonus) || 0);
+}
+/* Speed, AC, EC, health and mana talents, and resource pools. */
+function computeTalentBonuses(c) {
+var main = anc(S.primary),
+extra = anc(S.extra);
+c.speed = ((main && main.speed) || 0) + ((extra && extra.speedBonus) || 0);
 c.ac = 0;
 c.ec = 0;
 c.health = 0;
 c.mana = 0;
 c.res = {};
 c.resMax = [];
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (!t) return;
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
 c.speed += t.speed;
 c.ac += t.ac;
 c.ec += t.ec;
 if (t.health) c.health++;
 if (t.mana) c.mana++;
-t.resources.forEach(function (r) {
-c.res[r[0] ] = (c.res[r[0] ] || 0) + r[1];
+t.resources.forEach(function (resource) {
+c.res[resource.name] = (c.res[resource.name] || 0) + resource.amount;
 });
-t.resMax.forEach(function (r) {
-c.resMax.push(r);
+c.resMax = c.resMax.concat(t.resMax);
 });
-});
-var lp = 0,
-ancLp = 0;
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (!t) return;
-lp += t.cost;
-if (t.isAncestry) ancLp += t.cost;
-});
-if (S.extra) {
-lp += RULES.extraAncestryLp;
-ancLp += RULES.extraAncestryLp;
 }
-c.lp = lp;
-c.ancLp = ancLp;
-c.otherLp = lp - ancLp;
-c.gold = 0;
-Object.keys(S.gear).forEach(function (s) {
-var it = D.itemBySlug[s];
-if (it && it.price) c.gold += it.price * S.gear[s];
+/* LP spent in all (lpSpent), on ancestry (ancLp, the additional ancestry included) and on the rest. */
+function computeLp(c) {
+c.lpSpent = S.extra ? RULES.extraAncestryLp : 0;
+c.ancLp = c.lpSpent;
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+c.lpSpent += t.cost;
+if (t.isAncestry) c.ancLp += t.cost;
 });
-c.gold = round2(c.gold);
-var L = namedLists(null);
-c.lists = L.lists;
-c.unlocked = L.unlocked;
-return c;
+c.otherLp = c.lpSpent - c.ancLp;
 }
+/* null when the character meets talent t's requirement (see core/04-requirements.js for its
+shape), otherwise a sentence saying what is missing. excludeId leaves one taken talent out of
+the count: when checking whether that talent may stay, it must not satisfy its own requirement. */
 function unmetRequirementText(t, excludeId) {
 if (t.req.bad) return "Requirement not recognised: “" + t.reqText + "”";
 if (!t.req.groups.length) return null;
-var h = talentCounts(excludeId),
-rr = rankTotals(excludeId).r,
-L = null;
-var ancs = [S.primary, S.extra].filter(Boolean).map(function (x) {
-return x.toLowerCase();
+var takenCount = talentCounts(excludeId),
+ranks = rankTotals(excludeId).ranks,
+lists = null /* worked out only if a "list" item asks for it */,
+ancestries = [S.primary, S.extra].filter(Boolean).map(function (title) {
+return title.toLowerCase();
 });
-function ok(x) {
-if (x.type === "talent") return !!h[x.name.toLowerCase()];
-if (x.type === "ancestry") return ancs.indexOf(x.name.toLowerCase()) >= 0;
-if (x.type === "rank") return (x.name === "Spellcasting" ? castingRank(rr) : rr[x.name] || 0) >= x.n;
-if (x.type === "anyCasting")
-return Object.keys(h).some(function (k) {
-return / spellcasting$/.test(k);
+function otherTalentsSome(test) {
+return S.talents.some(function (taken) {
+return taken.id !== excludeId && test(T(taken.title));
 });
-if (x.type === "patron")
-return S.talents.some(function (y) {
-var u = T(y.title);
-return y.id !== excludeId && u && (u.exclusivePact || / Servitude$/.test(u.title));
-});
-if (x.type === "list") {
-L = L || namedLists(excludeId);
-return (L.lists[x.name] || []).length > 0;
 }
-if (x.type === "learned")
-return S.talents.some(function (y) {
-var u = T(y.title);
-return (
-y.id !== excludeId &&
-u &&
-u.picks.some(function (p) {
-return p.dest.toLowerCase() === x.name.toLowerCase();
-})
-);
+function holds(item) {
+if (item.type === "talent") return !!takenCount[item.name.toLowerCase()];
+if (item.type === "ancestry") return ancestries.indexOf(item.name.toLowerCase()) >= 0;
+if (item.type === "rank")
+return (item.name === "Spellcasting" ? castingRank(ranks) : ranks[item.name] || 0) >= item.n;
+if (item.type === "anyCasting")
+return Object.keys(takenCount).some(function (title) {
+return / spellcasting$/.test(title);
+});
+if (item.type === "patron")
+return otherTalentsSome(function (other) {
+return other.exclusivePact || / Servitude$/.test(other.title);
+});
+if (item.type === "list") {
+lists = lists || namedLists(excludeId).lists;
+return (lists[item.name] || []).length > 0;
+}
+if (item.type === "learned")
+return otherTalentsSome(function (other) {
+return other.picks.some(function (pick) {
+return pick.dest.toLowerCase() === item.name.toLowerCase();
+});
 });
 return false;
 }
-var pass = t.req.groups.some(function (g) {
-return g.every(ok);
-});
-if (pass) return null;
-var g0 =
-t.req.groups.length === 1
-? t.req.groups[0].filter(function (x) {
-return !ok(x);
+function allOf(group) {
+return group.map(itemLabel).join(" and ");
+}
+if (
+t.req.groups.some(function (group) {
+return group.every(holds);
 })
-: null;
+)
+return null;
+/* one group: name only what is still missing; alternatives: name them all */
+if (t.req.groups.length === 1)
 return (
 "Needs " +
-(g0
-? g0.map(itemLabel).join(" and ")
-: t.req.groups
-.map(function (g) {
-return g.map(itemLabel).join(" and ");
+allOf(
+t.req.groups[0].filter(function (item) {
+return !holds(item);
 })
-.join(" or "))
+)
 );
+return "Needs " + t.req.groups.map(allOf).join(" or ");
 }
 function whyCannotAdd(t) {
-var count = S.talents.filter(function (x) {
-return x.title === t.title;
-}).length;
+var count = copiesOf(t.title);
 if (count >= maxOf(t))
 return t.perLevel
 ? "Already taken " +
@@ -6061,20 +6375,35 @@ plural(maxOf(t), "time") +
 ? "Already taken (can be taken once)"
 : "Already taken " + plural(maxOf(t), "time");
 if (t.exclusivePact) {
-var other = S.talents.filter(function (x) {
-var u = T(x.title);
-return u && u.exclusivePact && x.title !== t.title;
+var other = S.talents.filter(function (taken) {
+var u = T(taken.title);
+return u.exclusivePact && taken.title !== t.title;
 })[0];
 if (other) return "You already have a pact (" + other.title + ")";
 }
 var r = unmetRequirementText(t, null);
 if (r) return r;
-if (C.lp + t.cost > totalLp()) return "Not enough LP (" + (totalLp() - C.lp) + " left)";
+if (C.lpSpent + t.cost > totalLp()) return "Not enough LP (" + (totalLp() - C.lpSpent) + " left)";
 if (!t.isAncestry && C.otherLp + t.cost > totalLp() - RULES.ancestryLp)
 return "Only " + (totalLp() - RULES.ancestryLp) + " LP may go to non-ancestry talents";
 return null;
 }
 /* --- shared queries: used by several steps, the note and the checks --- */
+/* What a worn armour or shield asks of the character: Strength for Heavy gear, and a training
+talent (when that talent exists in the rules). Used by Starting Equipment and the stat warnings. */
+function gearRequirements(it) {
+var heavy = propN(it.props, "Heavy") || 0,
+isShield = it.shopCategory === CAT.SHIELDS,
+training = isShield ? "Shield Training" : it.armourType ? it.armourType + " Armour Training" : null;
+if (training && !T(training)) training = null;
+return {
+heavy: heavy,
+strongEnough: !heavy || C.attr.Strength >= heavy,
+training: training,
+trained: !training || copiesOf(training) > 0,
+isShield: isShield
+};
+}
 function isExpertise(name) {
 return D.experts.some(function (q) {
 return q.title === name;
@@ -6084,6 +6413,10 @@ return q.title === name;
 function rankTotal(kind, title) {
 return (S[kind][title] || 0) + (C.skillBonus[title] || 0);
 }
+/* A general skill's bonus: its attribute plus its rank. */
+function skillBonusTotal(sk) {
+return (sk.attr ? C.attr[sk.attr] : 0) + rankTotal("skills", sk.title);
+}
 /* "Arcane Spell Save DC" -> "Arcane": the tradition a formula belongs to. */
 function traditionOf(formulaTitle) {
 return formulaTitle.replace(/ (Spell )?(Save DC|Attack Modifier)$/, "");
@@ -6092,29 +6425,38 @@ return formulaTitle.replace(/ (Spell )?(Save DC|Attack Modifier)$/, "");
 function withoutParens(label) {
 return label.replace(/\s*\(.*\)\s*$/, "");
 }
+/* Every copy of a talent the character has taken (talents can be taken several times). */
+function talentCopies(title) {
+return S.talents.filter(function (taken) {
+return taken.title === title;
+});
+}
 function copiesOf(title) {
-return S.talents.filter(function (x) {
-return x.title === title;
-}).length;
+return talentCopies(title).length;
 }
 /* Talent titles in the order they were added, one per talent. */
 function ownedTalentTitles() {
 return uniq(
-S.talents.map(function (x) {
-return x.title;
+S.talents.map(function (taken) {
+return taken.title;
 })
 ).filter(function (x) {
 return T(x);
 });
 }
-/* Owned item slugs, sorted by item name. */
+/* Expertises the character has a rank in, bought or from talents. */
+function ownedExpertise() {
+return D.experts.filter(function (x) {
+return S.expertise[x.title] || C.skillBonus[x.title];
+});
+}
 function ownedItemSlugs() {
 return Object.keys(S.gear)
 .filter(function (q) {
 return S.gear[q] > 0 && D.itemBySlug[q];
 })
 .sort(function (x, y) {
-return byTitle(D.itemBySlug[x], D.itemBySlug[y]);
+return compareTitles(D.itemBySlug[x], D.itemBySlug[y]);
 });
 }
 function wornArmour() {
@@ -6136,13 +6478,18 @@ return hit;
 function hasChoices(t) {
 return !!(t.attrChoice || t.skillPractice || t.options.length);
 }
+/* A talent without a tree or group: the group is not listed in Add Talents; the tree sorts last. */
+var OTHER_GROUP = "Other Talents",
+OTHER_TREE = "Other Talents";
+/* The talent group, always ending in "Talents" whatever the page wrote ("Combat", "Combat Talent"). */
 function groupOf(t) {
 if (t.isAncestry) return "Ancestry Talents";
 var g = (t.group || "").trim();
-if (!g) return "Other Talents";
+if (!g) return OTHER_GROUP;
 return g.replace(/ Talents?$/, "") + " Talents";
 }
-var OTHER_TREE = "Other Talents";
+/* The tree a talent is listed under. An ancestry talent goes under its ancestry ("Dwarf Talents");
+one shared by several ancestries keeps the tree name its page gives. */
 function treeOf(t) {
 if (t.isAncestry) {
 var an = ancOf(t);
@@ -6152,12 +6499,20 @@ var tr = (t.tree || "").replace(/\s+/g, " ").trim();
 if (!tr) return t.isAncestry ? "Ancestry Talents" : OTHER_TREE;
 return t.isAncestry && /Ancestry/.test(tr) && !/,|&/.test(tr) ? tr + " Talents" : tr;
 }
+/* True when the Spells & Techniques step has something to choose or prepare. */
+function hasAbilityPicks() {
+return (
+S.talents.some(function (taken) {
+return T(taken.title).picks.length > 0;
+}) || preparedSpecs().length > 0
+);
+}
 function preparedSpecs() {
 var out = [],
 seen = {};
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (t && t.prepared && !seen[t.prepared.dest]) {
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+if (t.prepared && !seen[t.prepared.dest]) {
 seen[t.prepared.dest] = 1;
 out.push(t.prepared);
 }
@@ -6169,11 +6524,11 @@ function pickKey(id, index) {
 return id + ":" + index;
 }
 function pickTalent(key) {
-return instById(key.split(":")[0]);
+return takenById(key.split(":")[0]);
 }
 function pickSpec(key) {
-var inst = pickTalent(key),
-t = inst && T(inst.title);
+var taken = pickTalent(key),
+t = taken && T(taken.title);
 return (t && t.picks[+key.split(":")[1] ]) || null;
 }
 /* How many items a pick still needs: the chosen alternative's total minus what is picked. */
@@ -6188,7 +6543,8 @@ return Math.max(0, total - ((pick && pick.items) || []).length);
 }
 /* Brings S back in line with the rules after any change, so the render functions only read it:
 drops talents whose requirements are no longer met, then picks, prepared spells, choices and
-worn gear that no longer apply, and fills in the empty records the form edits. */
+worn gear that no longer apply, and fills in the empty records the form edits.
+Returns the titles of talents it removed. */
 function enforce() {
 var removed = removeInvalidTalents();
 C = compute();
@@ -6197,37 +6553,46 @@ cleanPrepared();
 cleanChoices();
 cleanWornGear();
 C = compute();
-if (removed.length)
-notice = "Removed because their requirements are no longer met: " + uniq(removed).join(", ") + ".";
 saveState(S);
+return uniq(removed);
 }
-/* The first talent that breaks a rule: unknown, taken too often, a second exclusive pact, or an
-unmet requirement. Removing one can invalidate another, so this repeats until none is left. */
+function removedMessage(removed) {
+return removed.length
+? "Removed because their requirements are no longer met: " + removed.join(", ") + "."
+: "";
+}
+/* The first talent that breaks a rule: taken too often, a second exclusive pact, or an unmet
+requirement. Removing one can invalidate another, so this repeats until none is left. */
 function firstInvalidTalent() {
 var seenPact = false,
 counts = {};
 for (var i = 0; i < S.talents.length; i++) {
-var x = S.talents[i],
-t = T(x.title);
-if (!t) return x;
+var taken = S.talents[i],
+t = T(taken.title);
 counts[t.title] = (counts[t.title] || 0) + 1;
-if (counts[t.title] > maxOf(t)) return x;
+if (counts[t.title] > maxOf(t)) return taken;
 if (t.exclusivePact) {
-if (seenPact) return x;
+if (seenPact) return taken;
 seenPact = true;
 }
-if (unmetRequirementText(t, x.id)) return x;
+if (unmetRequirementText(t, taken.id)) return taken;
 }
 return null;
 }
+/* Drops talents the rules no longer have, then talents that break a rule. Returns their titles. */
 function removeInvalidTalents() {
 var removed = [];
+S.talents = S.talents.filter(function (taken) {
+if (T(taken.title)) return true;
+removed.push(taken.title);
+return false;
+});
 for (var guard = 0; guard < 200; guard++) {
 var bad = firstInvalidTalent();
 if (!bad) break;
 removed.push(bad.title);
-S.talents = S.talents.filter(function (y) {
-return y !== bad;
+S.talents = S.talents.filter(function (taken) {
+return taken !== bad;
 });
 }
 return removed;
@@ -6237,10 +6602,10 @@ function cleanPicks() {
 Object.keys(S.picks).forEach(function (k) {
 if (!pickSpec(k)) delete S.picks[k];
 });
-S.talents.forEach(function (x) {
-var t = T(x.title);
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
 t.picks.forEach(function (spec, si) {
-var key = pickKey(x.id, si),
+var key = pickKey(taken.id, si),
 pick = (S.picks[key] = S.picks[key] || { alt: 0, items: [] }),
 pool = poolFor(spec, t);
 if (pick.alt >= spec.alts.length) pick.alt = 0;
@@ -6268,27 +6633,25 @@ return pool.indexOf(s) >= 0;
 }
 /* An attribute chosen for a talent is cleared if it would go over the attribute's limit. */
 function cleanChoices() {
-S.talents.forEach(function (x) {
-var t = T(x.title);
-x.choice = x.choice || {};
-if (t.attrChoice && x.choice.attr && C.attr[x.choice.attr] > C.limit[x.choice.attr]) x.choice.attr = "";
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+taken.choice = taken.choice || {};
+var attr = t.attrChoice && taken.choice.attr;
+if (attr && C.attr[attr] > C.limit[attr]) taken.choice.attr = "";
 });
 }
 /* Worn armour and the carried shield must still be owned. */
 function cleanWornGear() {
 var owns = function (slug) {
 return S.gear[slug] > 0 && D.itemBySlug[slug];
-};
-if (
-S.armour &&
-!(owns(S.armour) && D.itemBySlug[S.armour].cat === "Armour" && D.itemBySlug[S.armour].armour != null)
-)
-S.armour = "";
-if (S.shield && !(owns(S.shield) && D.itemBySlug[S.shield].cat === "Shields")) S.shield = "";
+},
+armour = S.armour && owns(S.armour);
+if (S.armour && !(armour && armour.shopCategory === CAT.ARMOUR && armour.armour != null)) S.armour = "";
+if (S.shield && !(owns(S.shield) && D.itemBySlug[S.shield].shopCategory === CAT.SHIELDS)) S.shield = "";
 }
-function instById(id) {
-return S.talents.filter(function (x) {
-return String(x.id) === String(id);
+function takenById(id) {
+return S.talents.filter(function (taken) {
+return String(taken.id) === String(id);
 })[0];
 }
 /* Ranks bought in one of S.saves, S.skills or S.expertise. */
@@ -6302,7 +6665,7 @@ return store[k] || 0;
 }
 /* Gold not yet spent, in gp, to two decimals. */
 function goldLeft() {
-return round2(RULES.gold - C.gold);
+return round2(RULES.gold - C.goldSpent);
 }
 function shortOption(o) {
 var x = String(o || "")
@@ -6311,11 +6674,368 @@ var x = String(o || "")
 m = /^([^.:]{2,32})[.:]\s/.exec(x);
 return m ? m[1] : x.length > 60 ? x.slice(0, 57) + "\u2026" : x;
 }
+/* A wikilink to a rules page when it exists ([ [Title] ] or [ [Title|label] ]); otherwise plain text. */
+function mdLink(title, label) {
+var e = D.byTitle[String(title).toLowerCase()];
+if (!e) return label || title;
+return OB + e.title + (label && label !== e.title ? "|" + label : "") + CB;
+}
 function slugLink(slug) {
 var e = D.bySlug[slug];
 return e ? noteLink(e.title) : slug;
 }
-/* Shared UI: links, page skeleton, toast, step navigation, steppers. Part of App(root); shared state in app/01-main.js. */
+/* --- names: the NPCs that have one, {name} in texts, file names --- */
+/* S.npcs and S.story are always complete (see upgradeState in core/05-state.js). */
+function npcList() {
+return S.npcs.filter(function (n) {
+return n && String(n.name || "").trim();
+});
+}
+/* Fills {name} placeholders; once the character has a name it also replaces "your character". */
+function nameHint(text) {
+var name = S.name.trim();
+if (name) text = text.replace(/\byour character\b/g, name).replace(/\bYour character\b/g, name);
+return text
+.replace(/\{Name\}/g, name || "your character")
+.replace(/\{name\}/g, name || "your character")
+.replace(/^your character/, "Your character");
+}
+function namePart(x) {
+return String(x || "")
+.toLowerCase()
+.replace(/[\\\/:*?"<>|#^\x5B\x5D.,']/g, "")
+.trim()
+.replace(/\s+/g, "_");
+}
+/* Base for note and folder names inside the zip: name_player (no level, so links survive levelling up). */
+function fileBase() {
+return [namePart(S.name) || "character", namePart(S.player)].filter(Boolean).join("_");
+}
+/* The stats or story note's name without ".md", as links to it are written. */
+function noteName(kind) {
+return fileBase() + NOTE_FILES[kind].replace(/\.md$/, "");
+}
+/* Base for downloaded files (zip, cheat sheet): name_level_player. */
+function zipBase() {
+return [namePart(S.name) || "character", String(lvl()), namePart(S.player)].filter(Boolean).join("_");
+}
+/* --- point buy --- */
+/* Keeps saved point-buy values inside the allowed range (the cost table can change). */
+function clampPb() {
+ATTRS.forEach(function (x) {
+var v = S.pb[x] || 0;
+if (v < RULES.pbMin || v > RULES.pbMax) S.pb[x] = Math.max(RULES.pbMin, Math.min(RULES.pbMax, v));
+});
+}
+function pbSpent() {
+return sum(
+ATTRS.map(function (x) {
+return RULES.pbCost[String(S.pb[x] || 0)] || 0;
+})
+);
+}
+/* Pick data: which spells and techniques a talent's pick may take, what is already taken, and the
+prepared-spell slots. Used by enforce(), the Spells & Techniques step, loading, the checks and the
+note. Part of App(root); shared state in app/01-main.js. */
+/* Whether the rules page slug is of the kind a pick asks for (tag, cantrip or not, level). */
+function matchKind(slug, k) {
+var e = D.bySlug[slug];
+if (!e || !e.has(k.tag)) return false;
+if (k.tag === "spell" && k.cantrip != null && e.has("cantrip") !== k.cantrip) return false;
+/* a spell without a level tag is offered at every level */
+if (k.level && spellLevel(e) && spellLevel(e) !== k.level) return false;
+return true;
+}
+/* The slugs a pick may choose from: the talent's own links, everything the character has
+unlocked, or a named list, narrowed to the kinds the pick allows. */
+function poolFor(spec, t) {
+var base =
+spec.pool.type === "own"
+? t.pickLinks
+: spec.pool.type === "unlocked"
+? C.unlocked
+: C.lists[spec.pool.list] || [];
+var kinds = [];
+spec.alts.forEach(function (a) {
+a.forEach(function (p) {
+kinds.push(p.kind);
+});
+});
+return base.filter(function (s) {
+return kinds.some(function (k) {
+return matchKind(s, k);
+});
+});
+}
+/* The slugs other picks have already put into the same place (a spellbook, a list of known
+techniques), so this pick does not offer them again. */
+function destTaken(dest, exceptKey) {
+var out = {};
+Object.keys(S.picks).forEach(function (k) {
+if (k === exceptKey) return;
+var spec = pickSpec(k);
+if (spec && spec.dest.toLowerCase() === dest.toLowerCase())
+(S.picks[k].items || []).forEach(function (s) {
+out[s] = 1;
+});
+});
+return out;
+}
+/* The spells that can be prepared: what the picks put into the spellbook, or else every spell
+on the list the character casts from. */
+function preparedPool(ps) {
+if (/spellbook/i.test(ps.from)) {
+var all = [];
+Object.keys(S.picks).forEach(function (k) {
+var spec = pickSpec(k);
+if (spec && spec.dest.toLowerCase() === ps.from.toLowerCase()) all = all.concat(S.picks[k].items || []);
+});
+return uniq(all);
+}
+return (C.lists[ps.from] || []).filter(function (s) {
+var e = D.bySlug[s];
+return e && e.has("spell");
+});
+}
+/* Extra prepared slots from Spell Memory talents for this list: [{title, n}] in the order taken. */
+function memoryBonus(ps) {
+var byTitle = {},
+out = [];
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+if (!t.memory || t.memory.dest.toLowerCase() !== ps.dest.toLowerCase()) return;
+if (!byTitle[t.title]) out.push((byTitle[t.title] = { title: t.title, n: 0 }));
+byTitle[t.title].n += t.memory.n;
+});
+return out;
+}
+/* Prepared slots: base + attribute + rank + Spell Memory. */
+function preparedMax(ps) {
+return (
+ps.base +
+(C.attr[ps.attr] || 0) +
+(C.ranks[ps.rank] || 0) +
+sum(
+memoryBonus(ps).map(function (m) {
+return m.n;
+})
+)
+);
+}
+function memSources(ps) {
+return memoryBonus(ps)
+.map(function (m) {
+return " + " + esc(m.title) + " " + m.n;
+})
+.join("");
+}
+/* Slots a prepared spell takes: half for a cantrip when the list allows two cantrips per slot. */
+function cantripWeight(ps, slug) {
+var e = D.bySlug[slug];
+return ps.cantripHalf && e && e.has("cantrip") ? 0.5 : 1;
+}
+function preparedUsed(ps, list) {
+return sum(
+list.map(function (s) {
+return cantripWeight(ps, s);
+})
+);
+}
+/* The heading a picked item is listed under. The keys are sorted as text and give the order:
+"0" cantrips, "1" to "9" spell levels, "9z" spells without a level, "m..." techniques and
+other kinds, "z" anything unknown. */
+function itemGroup(s) {
+var e = D.bySlug[s];
+if (!e) return { key: "z", label: "Other" };
+if (e.has("spell")) {
+var level = spellLevel(e);
+if (e.has("cantrip")) return { key: "0", label: "Cantrips" };
+if (level) return { key: String(level), label: ordinalTag(level) + " Level Spells" };
+return { key: "9z", label: "Spells" };
+}
+var kind = PICK_KINDS.filter(function (k) {
+return e.has(k.tag);
+})[0];
+return kind ? { key: "m" + kind.tag, label: kind.plural } : { key: "m", label: "Options" };
+}
+/* The slugs as [{label, items}], groups in itemGroup's order and items by title. */
+function grouped(list) {
+var g = {},
+order = [];
+list.forEach(function (s) {
+var k = itemGroup(s);
+if (!g[k.key]) {
+g[k.key] = { label: k.label, items: [] };
+order.push(k.key);
+}
+g[k.key].items.push(s);
+});
+order.sort();
+return order.map(function (k) {
+var x = g[k];
+x.items.sort(function (p, q) {
+return D.bySlug[p].title.localeCompare(D.bySlug[q].title);
+});
+return x;
+});
+}
+/* Gear data: weights, the owned pack and its extras, leftover coins and gems, carrying capacity.
+Used by the Starting Equipment step, the stats, loading and the note. Part of App(root); shared
+state in app/01-main.js. */
+function itemKg(it) {
+var m = /([\d.]+)\s*(kg|stacks?)\b/i.exec(String((it && it.weight) || ""));
+if (!m) return null;
+return /kg/i.test(m[2]) ? +m[1] : +m[1] * RULES.stackKg;
+}
+/* Pack contents as [{label, name, slug}]; slug is the shop item when one exists. */
+function packEntries(it) {
+return ((it && it.contents) || []).map(function (c) {
+var nm = withoutParens(c),
+shop = D.items.filter(function (x) {
+return x.shopCategory !== CAT.PACKS && x.title.toLowerCase() === nm.toLowerCase();
+})[0];
+return { label: c, name: nm, slug: shop ? shop.slug : "" };
+});
+}
+/* The pack the character owns, if any (only one at a time). */
+function ownedPack() {
+return (
+D.items.filter(function (x) {
+return x.shopCategory === CAT.PACKS && (S.gear[x.slug] || 0) > 0;
+})[0] || null
+);
+}
+/* Shop items bought on top of the owned pack's contents: shown inside the pack row. */
+function packExtras() {
+var pk = ownedPack(),
+out = {};
+if (pk)
+packEntries(pk).forEach(function (e) {
+if (e.slug && (S.gear[e.slug] || 0) > 0) out[e.slug] = S.gear[e.slug];
+});
+return out;
+}
+/* What the extras add to the pack's row: their cost in gp and weight in kg. */
+function packExtrasTotals(extras) {
+var totals = { cost: 0, kg: 0 };
+Object.keys(extras).forEach(function (slug) {
+var item = D.itemBySlug[slug];
+totals.cost += (item.price || 0) * extras[slug];
+totals.kg += (itemKg(item) || 0) * extras[slug];
+});
+return totals;
+}
+/* The pack row's cost and weight split into the pack and the extras bought on top of it:
+{ cost: "1 gp pack + 2 gp extras", kg: "4.5 kg pack + 0.5 kg extras" }, each "" when the extras
+add nothing to it. The page and the note both show it, so the row can be checked. */
+function packSplit(pack, added) {
+var packKg = itemKg(pack);
+return {
+cost: added.cost ? (pack.price || 0) + " gp pack + " + round2(added.cost) + " gp extras" : "",
+kg: added.kg && packKg != null ? kgTxt(packKg) + " pack + " + kgTxt(added.kg) + " extras" : ""
+};
+}
+/* "5 kg (4.5 kg pack + 0.5 kg extras)", or just the total when there is no split. */
+function withSplit(total, split) {
+return total + (split ? " (" + split + ")" : "");
+}
+/* Your Gear in the order it is listed, on the page and in the note: items (the pack among them),
+then the treasure pouch with the leftover coins and any gemstones. Pack extras are part of the
+pack's row, so they are not in items. */
+function gearGroups() {
+var owned = ownedItemSlugs(),
+extras = packExtras(),
+gems = owned.filter(function (slug) {
+return isGem(D.itemBySlug[slug]);
+});
+return {
+items: owned.filter(function (slug) {
+return gems.indexOf(slug) < 0 && !extras[slug];
+}),
+extras: extras,
+gems: gems,
+coins: coinSplit()
+};
+}
+function isGem(it) {
+return !!(
+it &&
+it.tags &&
+(it.tags.indexOf("gemstone") >= 0 || it.tags.indexOf("gem") >= 0 || it.tags.indexOf("treasure") >= 0)
+);
+}
+function coinKg(title) {
+var e = D.byTitle[title.toLowerCase()],
+m = e && /Weight\W*([\d.]+)\s*(kg|grams?|g)\b/i.exec(e.text());
+return m ? (/kg/i.test(m[2]) ? +m[1] : +m[1] / 1000) : DEFAULT_COIN_KG;
+}
+function coinSplit() {
+var c = Math.max(0, Math.round((RULES.gold - C.goldSpent) * 100));
+return [
+{ title: "Gold Coin", n: Math.floor(c / 100) },
+{ title: "Silver Coin", n: Math.floor((c % 100) / 10) },
+{ title: "Copper Coin", n: c % 10 }
+]
+.filter(function (coin) {
+return coin.n > 0;
+})
+.map(function (coin) {
+return { title: coin.title, n: coin.n, kg: coinKg(coin.title) };
+});
+}
+function coinsKg() {
+return sum(
+coinSplit().map(function (x) {
+return x.kg * x.n;
+})
+);
+}
+function kgTxt(v) {
+return (v >= 1 || v === 0 ? Math.round(v * 10) / 10 : round2(v)) + "\u00a0kg";
+}
+function carryCap() {
+var c = RULES.carry;
+return Math.max(0, c.base + c.per * (C.attr[c.attr] || 0));
+}
+/* The warning shown in Your Gear and in Calculated Stats while the gear weighs more than the
+character can carry; "" otherwise. */
+function capacityWarning() {
+var kg = gearKg().kg,
+capacity = carryCap(),
+carry = RULES.carry;
+if (kg <= capacity) return "";
+return (
+"Your gear weighs " +
+kgTxt(kg) +
+", more than your Carrying Capacity of " +
+capacity +
+"\u00a0kg (" +
+carry.base +
+" + " +
+carry.per +
+" × " +
+carry.attr +
+"). Drop something or raise " +
+carry.attr +
+"."
+);
+}
+function gearKg() {
+var tot = 0,
+unknown = [];
+Object.keys(S.gear).forEach(function (q) {
+var it = D.itemBySlug[q],
+n = S.gear[q];
+if (!it || !(n > 0)) return;
+var w = itemKg(it);
+if (w == null) unknown.push(it.title);
+else tot += w * n;
+});
+tot += coinsKg();
+return { kg: round2(tot), unknown: unknown };
+}
+/* Shared UI: links, page skeleton, toast, step navigation, steppers. Part of App(root); shared state in
+app/01-main.js. */
 function href(slug) {
 return rootPath() + slug.split("/").map(encodeURIComponent).join("/");
 }
@@ -6332,7 +7052,7 @@ esc(text || e.title) +
 "</a>"
 );
 }
-/* The numbered form steps, in order; num is the step number shown. card() builds each one. */
+/* The numbered form steps, in order; num is the step number shown. stepCardHtml() builds each one. */
 var STEPS = [
 { id: "attr", title: "Attributes" },
 { id: "anc", title: "Ancestry" },
@@ -6348,9 +7068,18 @@ var STEPS = [
 STEPS.forEach(function (s, i) {
 s.num = i + 1;
 });
+function stepById(id) {
+return STEPS.filter(function (s) {
+return s.id === id;
+})[0];
+}
+/* "step 4" for texts that point at another step, so they follow the order of STEPS. */
+function stepRef(id) {
+return "step\u00a0" + stepById(id).num;
+}
 /* A step card: numbered heading with a status pill ("lcc-<id>-sub"), and a body ("lcc-<id>-body")
 that the step's render function fills. bodyHtml is the body's fixed part, if it has one. */
-function card(step, bodyHtml) {
+function stepCardHtml(step, bodyHtml) {
 return (
 '<section class="lcc-card" id="lcc-' +
 step.id +
@@ -6367,45 +7096,24 @@ step.id +
 "</div></section>"
 );
 }
-/* The fixed parts of the steps whose content is drawn in several independent pieces. */
-var STEP_BODIES = {
-tal: function () {
-return (
-'<div id="lcc-lp"></div><div id="lcc-tal-notice"></div><div id="lcc-mine"></div><div id="lcc-full"></div><div id="lcc-add"><h4>Add Talents</h4><div class="lcc-bar lcc-filters"><input type="search" id="lcc-q" placeholder="Search talents…" title="Searches talent names, trees and rules text" class="lcc-grow" value="' +
-esc(S.ui.q) +
-'"><button type="button" id="lcc-blocked" class="lcc-toggle' +
-(S.ui.showBlocked ? " on" : "") +
-'" data-act="locked" aria-pressed="' +
-(S.ui.showBlocked ? "true" : "false") +
-'">Show locked</button><span id="lcc-treebtn"></span></div><div id="lcc-browser"></div></div>'
-);
-},
-gear: function () {
-return (
-'<div id="lcc-gearbar"></div><div id="lcc-packs"></div><div class="lcc-shopbox" id="lcc-shopbox"><h4 class="lcc-shoph" id="lcc-shopsum">Shop</h4><input type="search" id="lcc-shopq" placeholder="Search items…" value="' +
-esc(S.ui.shopQ) +
-'"><div id="lcc-shop"></div></div><div id="lcc-cart"></div>'
-);
-},
-export: function () {
-return '<div id="lcc-check"></div><button class="lcc-primary lcc-export-btn" data-act="export">Save Character</button><p class="lcc-hint">Downloads <code class="lcc-zipname">character.zip</code>, containing a folder for your Obsidian vault. It includes your character sheet, a story note to fill in, a separate note for each NPC, and a README.</p><p class="lcc-hint">Unzip the folder into your vault and keep <code class="lcc-zipname">character.zip</code>. To edit your character later, load the saved file using the option at the top of this page.</p><div class="lcc-cheat" id="lcc-cheat"></div>';
-}
-};
+/* The fixed part of a step's body, for steps whose content is drawn in several independent pieces.
+Each function lives in its step's file. */
+var STEP_BODIES = { tal: talentsBodyHtml, gear: gearBodyHtml, export: saveBodyHtml };
 /* Builds the whole form: navigation, Load Character, name and level, then one card per step. */
 function skeleton() {
 root.innerHTML =
 '<nav class="lcc-nav" id="lcc-nav"></nav>' +
-'<section class="lcc-card lcc-resume" id="lcc-resume">' +
-resumeHtml() +
+'<section class="lcc-card lcc-load" id="lcc-load">' +
+loadBoxHtml() +
 "</section>" +
 '<section class="lcc-card" id="lcc-who"><div class="lcc-top"><div class="lcc-grid lcc-whogrid lcc-grow">' +
 textFieldHtml("name", "Character name") +
 textFieldHtml("player", "Player") +
 '<div><label for="lcc-f-level">Level</label><select id="lcc-f-level" data-set="level">' +
 levelOptionsHtml() +
-'</select></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Reset</button></div><div id="lcc-notice"></div></section>' +
+'</select></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Reset</button></div></section>' +
 STEPS.map(function (step) {
-return card(step, STEP_BODIES[step.id] && STEP_BODIES[step.id]());
+return stepCardHtml(step, STEP_BODIES[step.id] && STEP_BODIES[step.id]());
 }).join("");
 watchSteps();
 }
@@ -6432,23 +7140,22 @@ esc(ph || "") +
 '"></div>'
 );
 }
+/* Shows a notification for ms milliseconds (TOAST_MS; normal when left out). */
 function toast(html, ms) {
-var host = document.getElementById("lcc-app"),
-el = document.getElementById("lcc-toast");
-if (!host) return;
+var el = document.getElementById("lcc-toast");
 if (!el) {
 el = document.createElement("div");
 el.id = "lcc-toast";
 el.className = "lcc-toast";
 el.setAttribute("role", "status");
 el.setAttribute("aria-live", "polite");
-host.appendChild(el);
+root.appendChild(el);
 var pause = function () {
 clearTimeout(toastTimer);
 },
 restart = function () {
 clearTimeout(toastTimer);
-toastTimer = setTimeout(hideToast, 4000);
+toastTimer = setTimeout(hideToast, TOAST_MS.afterHover);
 };
 el.addEventListener("mouseenter", pause);
 el.addEventListener("focusin", pause);
@@ -6458,12 +7165,12 @@ el.addEventListener("focusout", restart);
 el.innerHTML =
 '<div class="lcc-toastmsg">' +
 html +
-'</div><button type="button" class="lcc-toastx" data-act="toastx" aria-label="Close notification">\u00d7</button>';
+'</div><button type="button" class="lcc-toastx" data-act="closeToast" aria-label="Close notification">\u00d7</button>';
 el.classList.remove("show");
 void el.offsetWidth;
 el.classList.add("show");
 clearTimeout(toastTimer);
-toastTimer = setTimeout(hideToast, ms || 10000);
+toastTimer = setTimeout(hideToast, ms || TOAST_MS.normal);
 }
 function hideToast() {
 clearTimeout(toastTimer);
@@ -6478,7 +7185,7 @@ function setStepBody(id, html) {
 var el = document.getElementById("lcc-" + id + "-body");
 if (el) el.innerHTML = html;
 }
-function statusPill(ok, text) {
+function statusPillHtml(ok, text) {
 return '<span class="lcc-status ' + (ok ? "ok" : "todo") + '">' + esc(text) + "</span>";
 }
 var FIELD_SIZING = !!(window.CSS && CSS.supports && CSS.supports("field-sizing", "content"));
@@ -6489,14 +7196,10 @@ el.style.height = el.scrollHeight + 2 + "px";
 }
 function growAll() {
 if (FIELD_SIZING) return;
-Array.prototype.forEach.call(document.querySelectorAll("#lcc-app textarea"), autoGrow);
+Array.prototype.forEach.call(root.querySelectorAll("textarea"), autoGrow);
 }
 function renderAll() {
 C = compute();
-if (notice) {
-toast('<span class="lcc-toastwarn">' + esc(notice) + "</span>", 15000);
-notice = "";
-}
 renderAttrs();
 renderAnc();
 renderBg();
@@ -6528,7 +7231,7 @@ return x.text;
 .join(" ")
 };
 if (id === "gear") {
-var spent = round2(C.gold);
+var spent = round2(C.goldSpent);
 return spent > 0
 ? { tone: "ok", word: "Done", tip: spent + " gp spent" }
 : { tone: resting, word: "Optional", tip: "Optional", quiet: true };
@@ -6542,10 +7245,10 @@ return npcs
 ? { tone: "ok", word: plural(npcs, "NPC"), tip: plural(npcs, "NPC") + " listed" }
 : { tone: resting, word: "Optional", tip: "Optional", quiet: true };
 }
-if (id === "abil" && !document.querySelector("#lcc-abil-body .lcc-pick"))
+if (id === "abil" && !hasAbilityPicks())
 return {
 tone: resting,
-word: S.talents.length ? "Not needed" : "After step 4",
+word: S.talents.length ? "Not needed" : "After " + stepRef("tal"),
 tip: "Appears when a talent grants spells, formulas or techniques",
 quiet: true
 };
@@ -6565,7 +7268,7 @@ all.forEach(function (x) {
 });
 STEPS.forEach(function (s) {
 var own = byStep[s.id] || [],
-st = stepStatus(
+status = stepStatus(
 s.id,
 s.id === "export"
 ? open
@@ -6574,33 +7277,33 @@ return !x.soft;
 }),
 !open.length
 );
-if (st.tone === "todo" && own.length && own[0].short) {
-st.fullWord = st.word;
-st.word = own[0].short;
+if (status.tone === "todo" && own.length && own[0].short) {
+status.fullWord = status.word;
+status.word = own[0].short;
 }
-out[s.id] = st;
+out[s.id] = status;
 });
 return out;
 }
-function navWordClass(st) {
-return st.quiet ? "info" : st.tone;
+function navWordClass(status) {
+return status.quiet ? "info" : status.tone;
 }
-function navItemHtml(step, st) {
+function navItemHtml(step, status) {
 return (
 '<li><button type="button" class="lcc-navitem" data-act="goto" data-to="' +
 step.id +
 '" title="' +
-esc(st.tip) +
+esc(status.tip) +
 '"><span class="lcc-navstep ' +
-st.tone +
+status.tone +
 '">' +
 step.num +
 '</span><span class="lcc-navlabel">' +
 esc(step.title) +
 '</span><span class="lcc-navword ' +
-navWordClass(st) +
+navWordClass(status) +
 '">' +
-esc(st.word) +
+esc(status.word) +
 "</span></button></li>"
 );
 }
@@ -6610,9 +7313,9 @@ var cur =
 STEPS.filter(function (s) {
 return s.id === curStep;
 })[0] || STEPS[0],
-st = statuses[cur.id];
+status = statuses[cur.id];
 var h =
-'<button type="button" class="lcc-navmenu-btn" data-act="navmenu" aria-expanded="' +
+'<button type="button" class="lcc-navmenu-btn" data-act="toggleNavMenu" aria-expanded="' +
 (S.ui.navOpen ? "true" : "false") +
 '"><span>' +
 cur.num +
@@ -6621,9 +7324,9 @@ STEPS.length +
 " · " +
 esc(cur.title) +
 '</span><span class="lcc-navword lcc-menuword ' +
-navWordClass(st) +
+navWordClass(status) +
 '">' +
-esc(st.fullWord || st.word) +
+esc(status.fullWord || status.word) +
 '</span><span class="lcc-caret" aria-hidden="true"></span></button>';
 if (!S.ui.navOpen) return h;
 return (
@@ -6649,9 +7352,10 @@ esc(row.tone === "todo" ? row.tip : row.fullWord || row.word) +
 );
 }
 /* The pill in each card's header: "To do", "Done", or a grey informational word. */
-function cardStatusHtml(id, st) {
-var cls = st.tone === "todo" ? "todo" : id === "export" || (st.tone === "ok" && !st.quiet) ? "ok" : "opt";
-return '<span class="lcc-status ' + cls + '">' + (st.fullWord || st.word) + "</span>";
+function cardStatusHtml(id, status) {
+var done = id === "export" || (status.tone === "ok" && !status.quiet),
+cls = status.tone === "todo" ? "todo" : done ? "ok" : "opt";
+return '<span class="lcc-status ' + cls + '">' + (status.fullWord || status.word) + "</span>";
 }
 function renderNav(openProblems) {
 var statuses = stepStatuses(openProblems);
@@ -6691,19 +7395,6 @@ root.querySelectorAll("section.lcc-card").forEach(function (sec) {
 io.observe(sec);
 });
 }
-function clampPb() {
-ATTRS.forEach(function (x) {
-var v = S.pb[x] || 0;
-if (v < RULES.pbMin || v > RULES.pbMax) S.pb[x] = Math.max(RULES.pbMin, Math.min(RULES.pbMax, v));
-});
-}
-function pbSpent() {
-return sum(
-ATTRS.map(function (x) {
-return RULES.pbCost[String(S.pb[x] || 0)] || 0;
-})
-);
-}
 /* ' data-a="1" data-b="x"' from {a: 1, b: "x"}: values escaped, null and undefined left out. */
 function dataAttrs(data) {
 return Object.keys(data || {})
@@ -6715,16 +7406,17 @@ return " data-" + k + '="' + esc(data[k]) + '"';
 })
 .join("");
 }
-/* A − value + control. o = {act, data, shown, canDown, canUp, whyDown, whyUp}; the buttons carry
-data-act=o.act, data-d=-1/1 and o.data. whyDown/whyUp explain a disabled button. */
-function stepper(o) {
+/* A − value + control. o = {act, data, shown, canDown, canUp, whyDown, whyUp, labelDown, labelUp};
+the buttons carry data-act=o.act, data-delta=-1/1 and o.data. whyDown/whyUp explain a disabled
+button; labelDown/labelUp name the buttons for screen readers ("Decrease"/"Increase" if left out). */
+function stepperHtml(o) {
 var button = function (d, label, can, why) {
 return (
 '<button type="button" class="lcc-sbtn" data-act="' +
 o.act +
 '"' +
 dataAttrs(o.data) +
-' data-d="' +
+' data-delta="' +
 d +
 '" aria-label="' +
 esc(can || !why ? label : label + " (" + why + ")") +
@@ -6738,14 +7430,17 @@ esc(can || !why ? label : label + " (" + why + ")") +
 };
 return (
 '<span class="lcc-stepper">' +
-button(-1, "Decrease", o.canDown, o.whyDown) +
+button(-1, o.labelDown || "Decrease", o.canDown, o.whyDown) +
 "<b>" +
 o.shown +
 "</b>" +
-button(1, "Increase", o.canUp, o.whyUp) +
+button(1, o.labelUp || "Increase", o.canUp, o.whyUp) +
 "</span>"
 );
 }
+/* The Attributes, Ancestry and Background steps: point buy or standard arrays, the ancestries, and
+the ranks in saves, general skills and expertise. Part of App(root); shared state in
+app/01-main.js. */
 /* Point-buy cost of raising an attribute from v to v + 1 (null at the maximum). */
 function pbRaiseCost(v) {
 return v >= RULES.pbMax ? null : (RULES.pbCost[String(v + 1)] || 0) - (RULES.pbCost[String(v)] || 0);
@@ -6863,8 +7558,8 @@ spentNote =
 (v <= RULES.pbMin ? " (min)" : raiseCost == null ? " (max)" : ""),
 nextNote = raiseCost == null || left <= 0 ? "" : "+1 costs " + plural(raiseCost, "point");
 return {
-cell: stepper({
-act: "pb",
+cell: stepperHtml({
+act: "pointBuy",
 data: { attr: x },
 shown: sgn(v),
 canDown: v > RULES.pbMin,
@@ -6936,7 +7631,7 @@ return optionHtml(x.title, x.title, S.primary === x.title);
 })
 .join("") +
 '</select><div class="lcc-hint">Sets size, speed and lifespan.</div></div>';
-var canExtra = C.lp - (S.extra ? RULES.extraAncestryLp : 0) + RULES.extraAncestryLp <= totalLp();
+var canExtra = C.lpSpent - (S.extra ? RULES.extraAncestryLp : 0) + RULES.extraAncestryLp <= totalLp();
 h +=
 '<div><label for="lcc-f-extra">Additional ancestry <span class="lcc-muted">(optional)</span></label><select id="lcc-f-extra" data-set="extra"><option value="">None</option>' +
 D.ancestries
@@ -6971,110 +7666,136 @@ h +=
 esc(C.size) +
 " size adjusts your attributes and their limits: " +
 parts.join(", ") +
-". Already included in step 1.</p>";
+". Already included in " +
+stepRef("attr") +
+".</p>";
 }
 setStepBody("anc", h);
 }
-/* A two-column table of ranks to buy (saves, skills or expertise): bought ranks with a stepper, the
-increase from talents, and the total bonus. cap = the highest rank allowed at creation. */
-function rankTable(kind, list, cap, total, labelFn) {
-var store = S[kind],
-used = ranksSpent(kind),
-left = total - used,
-isExpertise = kind === "expertise",
-atLevel1 = lvl() <= 1;
-var html =
-'<div class="lcc-subhead"><span class="lcc-pill ' +
-budgetPillClass(left) +
-'"><b>' +
-left +
-"</b> of " +
-total +
-" ranks left</span>" +
-(cap ? '<span class="lcc-muted">The maximum rank at character creation is ' + cap + ".</span>" : "") +
-"</div>";
-var row = function (x) {
-var bought = store[x.title] || 0,
-bonus = kind === "saves" ? C.ranks[x.title] || 0 : C.skillBonus[x.title] || 0,
-total = isExpertise ? bought + bonus : (x.attr ? C.attr[x.attr] : 0) + bought + bonus,
-/* At level 1 the cap includes ranks from talents. */
-atCap = cap && (bought >= cap || (atLevel1 && bought + bonus >= cap));
-var increase = bonus
-? '<button type="button" class="lcc-rinc" data-act="incinfo" data-k="' +
-esc(x.title) +
+/* The "+1" in a rank row's Increased column: tapping it shows which talents it comes from. */
+function rankIncreaseHtml(title, bonus) {
+if (!bonus) return '<span class="lcc-rinc none">+0</span>';
+return (
+'<button type="button" class="lcc-rinc" data-act="showIncrease" data-key="' +
+esc(title) +
 '" title="' +
-esc(incFrom(x.title)) +
+esc(incFrom(title)) +
 '" aria-label="' +
-esc(x.title + ": " + incFrom(x.title)) +
+esc(title + ": " + incFrom(title)) +
 '">+' +
 bonus +
 "</button>"
-: '<span class="lcc-rinc none">+0</span>';
+);
+}
+/* One row of a rank table: name, bought ranks with a stepper, the increase from talents, the total.
+table = { kind, cap, left, labelFn } as set up by rankTableHtml. */
+function rankRowHtml(entry, table) {
+var kind = table.kind,
+cap = table.cap,
+bought = S[kind][entry.title] || 0,
+bonus = kind === "saves" ? C.ranks[entry.title] || 0 : C.skillBonus[entry.title] || 0,
+attribute = kind !== "expertise" && entry.attr ? C.attr[entry.attr] : 0,
+/* At level 1 the cap includes ranks from talents. */
+atCap = cap && (bought >= cap || (lvl() <= 1 && bought + bonus >= cap));
 return (
 '<div class="lcc-rank inc' +
 (bought ? " on" : "") +
 '"><span class="lcc-rname">' +
-linkHtml(x.title, labelFn ? labelFn(x) : x.title) +
-(x.attr && kind !== "saves" ? ' <span class="lcc-abbr">' + ABBR[x.attr] + "</span>" : "") +
+linkHtml(entry.title, table.labelFn ? table.labelFn(entry) : entry.title) +
+(entry.attr && kind !== "saves" ? ' <span class="lcc-abbr">' + ABBR[entry.attr] + "</span>" : "") +
 "</span>" +
-stepper({
+stepperHtml({
 act: "rank",
-data: { kind: kind, k: x.title },
+data: { kind: kind, key: entry.title },
 shown: bought,
 canDown: bought > 0,
-canUp: left > 0 && !atCap,
+canUp: table.left > 0 && !atCap,
 whyDown: "already 0",
 whyUp: atCap ? "maximum rank " + cap : "no ranks left"
 }) +
-increase +
+rankIncreaseHtml(entry.title, bonus) +
 '<b class="lcc-rtotal">' +
-sgn(total) +
+sgn(attribute + bought + bonus) +
 "</b></div>"
 );
-};
-var head =
+}
+/* A rank table with more rows than this repeats its "ranks left" pill below it on phones. */
+var LONG_RANK_LIST = 8;
+var RANK_TABLE_HEAD =
 '<div class="lcc-rank lcc-rhead inc"><span></span><span>Ranks</span>' +
 '<span title="From Skill Practice and similar talents"><span class="lcc-hd-lg">Increased</span><span class="lcc-hd-sm">Inc.</span></span>' +
 "<span>Total</span></div>";
-if (list.length) {
-var half = Math.ceil(list.length / 2),
-cols = list.length > 3 ? [list.slice(0, half), list.slice(half)] : [list];
-html +=
-'<div class="lcc-ranks two">' +
-cols
-.map(function (col, i) {
+/* A table of ranks to buy (kind: "saves", "skills" or "expertise"), in two columns when it has more
+than three rows and otherwise one column as wide as the card, under a "N of M ranks left" pill.
+cap = the highest rank allowed at creation (0 for none); labelFn gives a row a shorter name than
+its title. */
+function rankTableHtml(kind, list, cap, totalRanks, labelFn) {
+var left = totalRanks - ranksSpent(kind),
+table = { kind: kind, cap: cap, left: left, labelFn: labelFn },
+half = Math.ceil(list.length / 2),
+columns = list.length > 3 ? [list.slice(0, half), list.slice(half)] : [list],
+leftPill =
+'<span class="lcc-pill ' +
+budgetPillClass(left) +
+'"><b>' +
+left +
+"</b> of " +
+totalRanks +
+" ranks left</span>";
 return (
-'<div class="lcc-rcol' + (i ? " second" : "") + '">' + head + col.map(row).join("") + "</div>"
+'<div class="lcc-subhead">' +
+leftPill +
+(cap ? '<span class="lcc-muted">The maximum rank at character creation is ' + cap + ".</span>" : "") +
+"</div>" +
+(list.length
+? '<div class="lcc-ranks' +
+(columns.length > 1 ? " two" : "") +
+'">' +
+columns
+.map(function (column, i) {
+return (
+'<div class="lcc-rcol' +
+(i ? " second" : "") +
+'">' +
+RANK_TABLE_HEAD +
+column
+.map(function (entry) {
+return rankRowHtml(entry, table);
+})
+.join("") +
+"</div>"
 );
 })
 .join("") +
-"</div>";
-}
-return html;
+"</div>" +
+/* on a phone a long list scrolls the pill above it out of sight */
+(list.length > LONG_RANK_LIST ? '<div class="lcc-subhead lcc-subfoot">' + leftPill + "</div>" : "")
+: "")
+);
 }
 function renderBg() {
 var h =
 "<h4>Saving Throws " +
 linkHtml("Saving Throw", "rules", "lcc-rules") +
 "</h4>" +
-rankTable("saves", D.saves, 0, RULES.saveRanks, function (x) {
+rankTableHtml("saves", D.saves, 0, RULES.saveRanks, function (x) {
 return x.attr;
 });
 h +=
 "<h4>General Skills " +
 linkHtml("General Skill", "rules", "lcc-rules") +
 "</h4>" +
-rankTable("skills", D.skills, RULES.skillCap, RULES.skillRanks) +
-'<p class="lcc-hint lcc-alegend">Increased (Inc.) comes from talents such as Skill Practice; choose its skills on the talent card in step\u00a04. Click or tap a value to see where it comes from.</p>';
-var ranked = D.experts.filter(function (x) {
-return S.expertise[x.title] || C.skillBonus[x.title];
-});
+rankTableHtml("skills", D.skills, RULES.skillCap, RULES.skillRanks) +
+'<p class="lcc-hint lcc-alegend">Increased (Inc.) comes from talents such as Skill Practice; choose its skills on the talent card in ' +
+stepRef("tal") +
+". Click or tap a value to see where it comes from.</p>";
+var ranked = ownedExpertise();
 var eUsed = ranksSpent("expertise");
 h +=
 "<h4>Expertise " +
 linkHtml("Expertise", "rules", "lcc-rules") +
 "</h4>" +
-rankTable("expertise", ranked, RULES.expCap, RULES.expRanks);
+rankTableHtml("expertise", ranked, RULES.expCap, RULES.expRanks);
 h +=
 '<div class="lcc-addexp"><label for="lcc-addexp">Add an expertise</label><select id="lcc-addexp" data-addexp="1"' +
 (eUsed < RULES.expRanks ? "" : " disabled") +
@@ -7094,10 +7815,24 @@ return optionHtml(x.title, x.title);
 "</div>";
 setStepBody("bg", h);
 }
-/* Step 4: taken talents, their choices, and the Add Talents browser. Part of App(root); shared state in app/01-main.js. */
-function lpBar() {
+/* The Talents step: taken talents, their choices, and the Add Talents browser. Part of App(root); shared
+state in app/01-main.js. */
+/* The fixed part of this step (see STEP_BODIES): LP meter, taken talents, and the Add Talents browser with
+its search and filters. */
+function talentsBodyHtml() {
+return (
+'<div id="lcc-lp"></div><div id="lcc-mine"></div><div id="lcc-full"></div><div id="lcc-add"><h4>Add Talents</h4><div class="lcc-bar lcc-filters"><input type="search" id="lcc-q" placeholder="Search talents…" title="Searches talent names, trees and rules text" class="lcc-grow" value="' +
+esc(S.ui.q) +
+'"><button type="button" id="lcc-locked" class="lcc-toggle' +
+(S.ui.showLocked ? " on" : "") +
+'" data-act="toggleLocked" aria-pressed="' +
+(S.ui.showLocked ? "true" : "false") +
+'">Show locked</button><span id="lcc-treebtn"></span></div><div id="lcc-browser"></div></div>'
+);
+}
+function lpBarHtml() {
 var need = Math.max(0, RULES.ancestryLp - C.ancLp),
-lpLeft = totalLp() - C.lp;
+lpLeft = totalLp() - C.lpSpent;
 var cell = function (cls, label, val) {
 return '<span class="lcc-lpcell ' + cls + '"><small>' + label + "</small><b>" + val + "</b></span>";
 };
@@ -7124,13 +7859,13 @@ with choices gets one card per copy. */
 function talentCards() {
 var cards = [],
 byTitle = {};
-S.talents.forEach(function (x) {
-var t = T(x.title);
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
 if (!hasChoices(t) && byTitle[t.title]) {
-byTitle[t.title].ids.push(x.id);
+byTitle[t.title].ids.push(taken.id);
 return;
 }
-var card = { t: t, x: x, ids: [x.id] };
+var card = { t: t, taken: taken, ids: [taken.id] };
 cards.push(card);
 if (!hasChoices(t)) byTitle[t.title] = card;
 });
@@ -7155,10 +7890,14 @@ return p.dest;
 return done
 ? '<span class="lcc-mtpick"><span class="lcc-mtdot"> · </span>' +
 lists +
-' picks chosen in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">step\u00a05</button>.</span>'
+' picks chosen in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">' +
+stepRef("abil") +
+"</button>.</span>"
 : '<span class="lcc-mtpick todo"><span class="lcc-mtdot"> · </span>Choose its ' +
 lists +
-' picks in <button type="button" class="lcc-linkbtn" data-act="goto" data-to="abil">step\u00a05</button>.</span>';
+' picks in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">' +
+stepRef("abil") +
+"</button>.</span>";
 }
 /* One taken talent: name · LP · tree, pick status, copy stepper, Remove, and its choices. */
 function talentCardHtml(card) {
@@ -7186,9 +7925,9 @@ talentPickStatusHtml(card) +
 '<span class="lcc-mtactions">' +
 (n > 1
 ? '<span class="lcc-copies">' +
-stepper({
-act: "tcopy",
-data: { id: lastId, t: t.title },
+stepperHtml({
+act: "talentCopies",
+data: { id: lastId, title: t.title },
 shown: "×" + n,
 canDown: true,
 canUp: !whyCannotAdd(t)
@@ -7196,13 +7935,13 @@ canUp: !whyCannotAdd(t)
 "</span>"
 : "") +
 '<button type="button" class="lcc-remove"' +
-dataAttrs({ act: n > 1 ? "delall" : "del", id: lastId, t: t.title }) +
+dataAttrs({ act: n > 1 ? "removeAll" : "remove", id: lastId, title: t.title }) +
 ' aria-label="Remove ' +
 esc(t.title) +
 '">Remove' +
 (n > 1 ? " all" : "") +
 "</button></span></div>" +
-choiceUI(card.x, t) +
+choiceHtml(card.taken, t) +
 "</div>"
 );
 }
@@ -7216,7 +7955,7 @@ RULES.extraAncestryLp +
 );
 }
 function renderTalents() {
-document.getElementById("lcc-lp").innerHTML = lpBar();
+document.getElementById("lcc-lp").innerHTML = lpBarHtml();
 var cards = talentCards();
 document.getElementById("lcc-mine").innerHTML = cards.length
 ? '<div class="lcc-mylist">' +
@@ -7228,15 +7967,17 @@ cards.map(talentCardHtml).join("") +
 ? "No talents selected yet. Start with your ancestry talents, as you must spend at least " +
 RULES.ancestryLp +
 " LP on them."
-: 'No talents selected yet. <button type="button" class="lcc-linkbtn" data-act="goto" data-to="anc">Pick an ancestry in step 2</button> to see your ancestry talents, as you must spend at least ' +
+: 'No talents selected yet. <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="anc">Pick an ancestry in ' +
+stepRef("anc") +
+"</button> to see your ancestry talents, as you must spend at least " +
 RULES.ancestryLp +
 " LP on them.") +
 "</p>";
-var full = C.lp >= totalLp();
+var full = C.lpSpent >= totalLp();
 document.getElementById("lcc-full").innerHTML = full
 ? '<div class="lcc-msg lcc-okmsg">All ' +
 totalLp() +
-' LP are spent. Remove a talent above to choose a different one. <button type="button" class="lcc-linkbtn quiet" data-act="browse">' +
+' LP are spent. Remove a talent above to choose a different one. <button type="button" class="lcc-linkbtn quiet" data-act="toggleBrowse">' +
 (S.ui.browse ? "Hide talent list" : "Browse talents anyway") +
 "</button></div>"
 : "";
@@ -7245,27 +7986,27 @@ document.getElementById("lcc-add").style.display = showAdd ? "" : "none";
 if (showAdd) renderBrowser();
 }
 /* The choices a taken talent asks for: an attribute, Skill Practice skills, or one option. */
-function choiceUI(x, t) {
+function choiceHtml(taken, t) {
 var h =
-(t.attrChoice ? attributeChoiceHtml(x, t) : "") +
-(t.skillPractice ? skillPracticeHtml(x, t.skillPractice) : "") +
-(t.options.length ? optionChoiceHtml(x, t) : "");
+(t.attrChoice ? attributeChoiceHtml(taken, t) : "") +
+(t.skillPractice ? skillPracticeHtml(taken, t.skillPractice) : "") +
+(t.options.length ? optionChoiceHtml(taken, t) : "");
 return h ? '<div class="lcc-choicebox">' + h + "</div>" : "";
 }
 /* Attributes that would go over their limit are disabled. */
-function attributeChoiceHtml(x, t) {
+function attributeChoiceHtml(taken, t) {
 return (
 "<label>Attribute to increase by " +
 t.attrChoice +
 '</label><select data-choice="attr" data-id="' +
-x.id +
+taken.id +
 '"><option value="">Choose…</option>' +
 ATTRS.map(function (k) {
-var would = C.attr[k] + (x.choice.attr === k ? 0 : t.attrChoice);
+var would = C.attr[k] + (taken.choice.attr === k ? 0 : t.attrChoice);
 return optionHtml(
 k,
 k + " (" + sgn(C.attr[k]) + ", limit " + sgn(C.limit[k]) + ")",
-x.choice.attr === k,
+taken.choice.attr === k,
 would > C.limit[k]
 );
 }).join("") +
@@ -7273,11 +8014,11 @@ would > C.limit[k]
 );
 }
 /* Skill Practice: +one to a single skill, or +manyBy to several different ones. */
-function skillPracticeHtml(x, practice) {
-var mode = x.choice.mode || "one",
+function skillPracticeHtml(taken, practice) {
+var mode = taken.choice.mode || "one",
 h =
 '<div class="lcc-spchoice"><div><label>Option</label><select data-choice="mode" data-id="' +
-x.id +
+taken.id +
 '">' +
 optionHtml("one", "+" + practice.one + " to one skill or expertise", mode === "one") +
 optionHtml(
@@ -7287,16 +8028,17 @@ mode === "many"
 ) +
 "</select></div>";
 if (mode === "many") {
-var chosen = x.choice.skills || [];
+var chosen = taken.choice.skills || [];
 h += '<div class="lcc-spmany"><label>Skills (+' + practice.manyBy + " each)</label>";
-for (var i = 0; i < practice.many; i++) h += skillSelectHtml(x, practice, chosen[i] || "", "skills", i);
+for (var i = 0; i < practice.many; i++)
+h += skillSelectHtml(taken, practice, chosen[i] || "", "skills", i);
 h += "</div>";
 } else
 h +=
 "<div><label>Skill (+" +
 practice.one +
 ")</label>" +
-skillSelectHtml(x, practice, x.choice.skill || "", "skill") +
+skillSelectHtml(taken, practice, taken.choice.skill || "", "skill") +
 "</div>";
 return h + "</div>";
 }
@@ -7311,12 +8053,13 @@ return p.localeCompare(q);
 }
 /* One skill dropdown. Disabled: skills already chosen in another box, and (at level 1) skills
 this bonus would push over the rank limit. */
-function skillSelectHtml(x, practice, selected, key, index) {
-var mode = x.choice.mode || "one",
+function skillSelectHtml(taken, practice, selected, key, index) {
+var mode = taken.choice.mode || "one",
 bonus = mode === "many" ? practice.manyBy : practice.one,
-fromOtherTalents = rankTotals(x.id).sk;
+fromOtherTalents = rankTotals(taken.id).skillBonus;
 var option = function (name) {
-var takenElsewhere = mode === "many" && (x.choice.skills || []).indexOf(name) >= 0 && selected !== name,
+var takenElsewhere =
+mode === "many" && (taken.choice.skills || []).indexOf(name) >= 0 && selected !== name,
 expertise = isExpertise(name),
 cap = expertise ? RULES.expCap : RULES.skillCap,
 bought = (expertise ? S.expertise[name] : S.skills[name]) || 0,
@@ -7332,9 +8075,9 @@ return (
 '<select data-choice="' +
 key +
 '" data-id="' +
-x.id +
+taken.id +
 '"' +
-(index != null ? ' data-i="' + index + '"' : "") +
+(index != null ? ' data-index="' + index + '"' : "") +
 '><option value="">Choose…</option><optgroup label="General Skills">' +
 sortedTitles(D.skills).map(option).join("") +
 '</optgroup><optgroup label="Expertise">' +
@@ -7342,24 +8085,24 @@ sortedTitles(D.experts).map(option).join("") +
 "</optgroup></select>"
 );
 }
-function optionChoiceHtml(x, t) {
+function optionChoiceHtml(taken, t) {
 return (
 '<label>Choose one</label><select data-choice="option" data-id="' +
-x.id +
+taken.id +
 '"><option value="">Choose…</option>' +
 t.options
 .map(function (o) {
-return optionHtml(o, o.length > 110 ? o.slice(0, 107) + "…" : o, x.choice.option === o);
+return optionHtml(o, o.length > 110 ? o.slice(0, 107) + "…" : o, taken.choice.option === o);
 })
 .join("") +
 "</select>"
 );
 }
 function syncLocked() {
-var cb = document.getElementById("lcc-blocked");
+var cb = document.getElementById("lcc-locked");
 if (cb) {
-cb.classList.toggle("on", !!S.ui.showBlocked);
-cb.setAttribute("aria-pressed", S.ui.showBlocked ? "true" : "false");
+cb.classList.toggle("on", !!S.ui.showLocked);
+cb.setAttribute("aria-pressed", S.ui.showLocked ? "true" : "false");
 }
 }
 function groupShut(g) {
@@ -7418,7 +8161,7 @@ var shut = !q && !!groupShut(group);
 return (
 '<button type="button" class="lcc-tgh' +
 (shut ? " shut" : "") +
-'" data-act="tgroup" data-g="' +
+'" data-act="toggleGroup" data-group="' +
 esc(group) +
 '" aria-expanded="' +
 (shut ? "false" : "true") +
@@ -7431,7 +8174,8 @@ available +
 " available</span></button>"
 );
 }
-/* One tree: a summary with the available talents and their costs, then one row per talent. */
+/* One tree: a summary with the available talents and their costs, then one row per talent.
+taken = how many of the character's talents come from this tree (shown as "2 taken"). */
 function treeHtml(key, items, open, taken, showLocked) {
 var available = items.filter(function (o) {
 return !o.why;
@@ -7452,7 +8196,7 @@ return o.t.title + " " + o.t.cost + "\u00a0LP";
 .join(", ")
 ) +
 '</span><span class="lcc-tcount">' +
-(taken ? '<span class="lcc-pill lcc-ok">taken</span> ' : "") +
+(taken ? '<span class="lcc-pill lcc-ok">' + taken + " taken</span> " : "") +
 (showLocked && available.length < items.length
 ? available.length + " of " + items.length + " available"
 : "") +
@@ -7476,7 +8220,7 @@ t.reqText.replace(/([A-Z][A-Za-z ]*? List) must not be empty/g, "at least one sp
 return (
 '<div class="lcc-talent' +
 (o.why ? " blocked" : "") +
-'"><button type="button" class="lcc-add" data-act="add" data-t="' +
+'"><button type="button" class="lcc-add" data-act="add" data-title="' +
 esc(t.title) +
 '"' +
 (o.why ? " disabled" : "") +
@@ -7486,7 +8230,7 @@ esc(t.title) +
 linkHtml(t.slug) +
 (copies
 ? ' <span class="lcc-pill lcc-ok">' +
-(max > 1 && max < 99
+(max > 1 && max < UNLIMITED_COPIES
 ? "taken " + copies + " of " + max
 : "taken" + (copies > 1 ? " ×" + copies : "")) +
 "</span>"
@@ -7500,7 +8244,8 @@ t.cost +
 " LP</span></div>"
 );
 }
-/* "Expand all trees" and "Expand all groups" toggles, shown when there is more than one tree. */
+/* "Expand all groups" and "Expand all trees" toggles, shown when there is more than one tree.
+Groups come first because trees sit inside them. */
 function treeButtonsHtml(order, isAncestryTree, q) {
 if (order.length < 2 || q) return "";
 var visible = order.filter(function (k) {
@@ -7514,32 +8259,34 @@ return treeIsOpen(k, isAncestryTree(k));
 groups = uniq(order.map(treeGroupName)),
 allShut = groups.length && groups.every(groupShut),
 anyShut = groups.some(groupShut),
-collapse = allOpen && !allShut;
+/* "Expand all trees" also opens the closed groups, so it is offered while any group is shut */
+collapse = allOpen && !anyShut;
 return (
-'<button type="button" class="lcc-toggle" data-act="trees" data-open="' +
-(collapse ? "0" : "1") +
-'">' +
-(collapse ? "Collapse all trees" : "Expand all trees") +
-"</button>" +
-'<button type="button" class="lcc-toggle" data-act="tgroups" data-open="' +
+'<button type="button" class="lcc-toggle" data-act="toggleAllGroups" data-open="' +
 (anyShut ? "1" : "0") +
 '">' +
 (anyShut ? "Expand all groups" : "Collapse all groups") +
+"</button>" +
+'<button type="button" class="lcc-toggle" data-act="toggleAllTrees" data-open="' +
+(collapse ? "0" : "1") +
+'">' +
+(collapse ? "Collapse all trees" : "Expand all trees") +
 "</button>"
 );
 }
 function renderBrowser() {
 var q = S.ui.q.toLowerCase().trim(),
-showLocked = S.ui.showBlocked,
+showLocked = S.ui.showLocked,
 byTree = {},
 takenTrees = {},
 shown = 0,
 locked = 0;
-S.talents.forEach(function (x) {
-takenTrees[treeKey(T(x.title))] = 1;
+S.talents.forEach(function (taken) {
+var tree = treeKey(T(taken.title));
+takenTrees[tree] = (takenTrees[tree] || 0) + 1;
 });
 browserTalents(q).forEach(function (t) {
-if (groupOf(t) === "Other Talents") return;
+if (groupOf(t) === OTHER_GROUP) return;
 var why = whyCannotAdd(t);
 if (why) locked++;
 if (why && !showLocked) return;
@@ -7592,146 +8339,11 @@ rows.join("") +
 : "No talents match your search.") +
 "</p>");
 }
-/* Step 5: spells, techniques and other picks granted by talents. Part of App(root); shared state in app/01-main.js. */
-/* --- pick data: which items a pick may take, and prepared-spell slots --- */
-function matchKind(slug, k) {
-var e = D.bySlug[slug];
-if (!e || !e.has(k.tag)) return false;
-if (k.tag === "spell" && k.cantrip != null && e.has("cantrip") !== k.cantrip) return false;
-if (k.level) {
-var lv = ["1st", "2nd", "3rd", "4th", "5th", "6th", "7th", "8th", "9th"].filter(function (x) {
-return e.has(x);
-})[0];
-if (lv && lv !== ordinalTag(k.level)) return false;
-}
-return true;
-}
-function poolFor(spec, t) {
-var base =
-spec.pool.type === "own"
-? t.pickLinks
-: spec.pool.type === "unlocked"
-? C.unlocked
-: C.lists[spec.pool.list] || [];
-var kinds = [];
-spec.alts.forEach(function (a) {
-a.forEach(function (p) {
-kinds.push(p.kind);
-});
-});
-return base.filter(function (s) {
-return kinds.some(function (k) {
-return matchKind(s, k);
-});
-});
-}
-function destTaken(dest, exceptKey) {
-var out = {};
-Object.keys(S.picks).forEach(function (k) {
-if (k === exceptKey) return;
-var spec = pickSpec(k);
-if (spec && spec.dest.toLowerCase() === dest.toLowerCase())
-(S.picks[k].items || []).forEach(function (s) {
-out[s] = 1;
-});
-});
-return out;
-}
-function preparedPool(ps) {
-if (/spellbook/i.test(ps.from)) {
-var all = [];
-Object.keys(S.picks).forEach(function (k) {
-var spec = pickSpec(k);
-if (spec && spec.dest.toLowerCase() === ps.from.toLowerCase()) all = all.concat(S.picks[k].items || []);
-});
-return uniq(all);
-}
-return (C.lists[ps.from] || []).filter(function (s) {
-var e = D.bySlug[s];
-return e && e.has("spell");
-});
-}
-function preparedMax(ps) {
-var mem = 0;
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (t && t.memory && t.memory.dest.toLowerCase() === ps.dest.toLowerCase()) mem += t.memory.n;
-});
-return ps.base + (C.attr[ps.attr] || 0) + (C.ranks[ps.rank] || 0) + mem;
-}
-function memSources(ps) {
-var by = {},
-ord = [];
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (t && t.memory && t.memory.dest.toLowerCase() === ps.dest.toLowerCase()) {
-if (!by[t.title]) {
-by[t.title] = 0;
-ord.push(t.title);
-}
-by[t.title] += t.memory.n;
-}
-});
-return ord
-.map(function (n) {
-return " + " + esc(n) + " " + by[n];
-})
-.join("");
-}
-function preparedUsed(ps, list) {
-return sum(
-list.map(function (s) {
-var e = D.bySlug[s];
-return ps.cantripHalf && e && e.has("cantrip") ? 0.5 : 1;
-})
-);
-}
-function itemGroup(s) {
-var e = D.bySlug[s];
-if (!e) return { key: "z", label: "Other" };
-if (e.has("spell")) {
-if (e.has("cantrip")) return { key: "0", label: "Cantrips" };
-for (var lv = 1; lv <= 9; lv++)
-if (e.has(ordinalTag(lv))) return { key: String(lv), label: ordinalTag(lv) + " Level Spells" };
-return { key: "9z", label: "Spells" };
-}
-var lab =
-e.tags.filter(function (t) {
-return PICK_TAGS.indexOf(t) >= 0;
-})[0] || "";
-var names = {
-alchemical_formula: "Alchemical Formulas",
-rune: "Runes",
-schema: "Schemas",
-martial_technique: "Martial Techniques",
-ki_technique: "Ki Techniques",
-fighting_stance: "Fighting Stances"
-};
-return { key: "m" + lab, label: names[lab] || "Options" };
-}
-function grouped(list) {
-var g = {},
-order = [];
-list.forEach(function (s) {
-var k = itemGroup(s);
-if (!g[k.key]) {
-g[k.key] = { label: k.label, items: [] };
-order.push(k.key);
-}
-g[k.key].items.push(s);
-});
-order.sort();
-return order.map(function (k) {
-var x = g[k];
-x.items.sort(function (p, q) {
-return D.bySlug[p].title.localeCompare(D.bySlug[q].title);
-});
-return x;
-});
-}
+/* The Spells & Techniques step: spells, techniques and other picks granted by talents (the data
+behind it is in app/03-pick-data.js). Part of App(root); shared state in app/01-main.js. */
 /* A spell or technique toggle. o: { slug, on, disabled, kind: "pick" | "prep", key, tip, replaces }.
 key is the pick key or prepared list; replaces names the pick this one swaps out when the list is full. */
-function chip(o) {
+function chipHtml(o) {
 return (
 '<button type="button" class="lcc-chip' +
 (o.on ? " on" : "") +
@@ -7739,14 +8351,14 @@ return (
 (o.on ? "true" : "false") +
 '"' +
 (o.tip ? ' title="' + esc(o.tip) + '"' : "") +
-dataAttrs({ act: "chip", kind: o.kind, key: o.key, s: o.slug, replace: o.replaces || null }) +
+dataAttrs({ act: "togglePick", kind: o.kind, key: o.key, slug: o.slug, replace: o.replaces || null }) +
 (o.disabled ? " disabled" : "") +
 ">" +
 esc(D.bySlug[o.slug].title) +
 "</button>"
 );
 }
-function countPill(n, max, label) {
+function countPillHtml(n, max, label) {
 var l = max - n;
 return (
 '<span class="lcc-pill ' +
@@ -7762,10 +8374,10 @@ max +
 }
 function renderAbilities() {
 var h = "";
-S.talents.forEach(function (x) {
-var t = T(x.title);
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
 t.picks.forEach(function (spec, si) {
-h += pickCardHtml(t, spec, pickKey(x.id, si));
+h += pickCardHtml(t, spec, pickKey(taken.id, si));
 });
 });
 preparedSpecs().forEach(function (ps) {
@@ -7777,7 +8389,9 @@ h ||
 '<p class="lcc-hint">' +
 (S.talents.length
 ? "None of your talents ask you to choose spells, formulas or techniques."
-: "Spells, formulas and techniques appear here when a talent in step 4 grants them (for example Arcane Spellcasting).") +
+: "Spells, formulas and techniques appear here when a talent in " +
+stepRef("tal") +
+" grants them (for example Arcane Spellcasting).") +
 "</p>"
 );
 }
@@ -7813,103 +8427,126 @@ return plural(p.n, p.kind.label);
 "</div>"
 );
 }
-/* One talent's pick: its rule text, count pills, and the choosable items grouped by level.
-Items already in the same list through another talent are hidden and named underneath. */
-function pickCardHtml(t, spec, key) {
+/* What one talent's pick offers right now:
+pick       the saved pick ({ alt, items })
+alt        the chosen alternative: its parts, e.g. [2 cantrips] or [1 cantrip, 1 spell]
+counts     how many items are picked for each part
+groups     the choosable items by level
+hidden     items left out because another talent already put them in the same list
+taken      the items in that list through other talents
+onlyGroup  per part: the one level group that holds all its items (the part's count pill goes on
+that group), or null when they are spread over several groups */
+function pickView(t, spec, key) {
 var pick = S.picks[key],
 alt = spec.alts[pick.alt],
 taken = destTaken(spec.dest, key),
-fits = function (s) {
-return alt.some(function (p) {
-return matchKind(s, p.kind);
+options = poolFor(spec, t).filter(function (slug) {
+return alt.some(function (part) {
+return matchKind(slug, part.kind);
 });
-},
-counts = alt.map(function (p) {
-return pick.items.filter(function (s) {
-return matchKind(s, p.kind);
-}).length;
 }),
-options = poolFor(spec, t).filter(fits),
-hidden = options.filter(function (s) {
-return taken[s] && pick.items.indexOf(s) < 0;
+hidden = options.filter(function (slug) {
+return taken[slug] && pick.items.indexOf(slug) < 0;
 }),
 groups = grouped(
-options.filter(function (s) {
-return hidden.indexOf(s) < 0;
+options.filter(function (slug) {
+return hidden.indexOf(slug) < 0;
 })
-),
-/* how many level groups hold items of each part; a part in one group gets its pill on that group */
-groupsPerPart = alt.map(function (p) {
-return groups.filter(function (g) {
-return g.items.some(function (s) {
-return matchKind(s, p.kind);
-});
+);
+return {
+pick: pick,
+alt: alt,
+taken: taken,
+groups: groups,
+hidden: hidden,
+counts: alt.map(function (part) {
+return pick.items.filter(function (slug) {
+return matchKind(slug, part.kind);
 }).length;
+}),
+onlyGroup: alt.map(function (part) {
+var holding = groups.filter(function (group) {
+return group.items.some(function (slug) {
+return matchKind(slug, part.kind);
 });
-var h =
+});
+return holding.length === 1 ? holding[0] : null;
+})
+};
+}
+/* One level group of a pick: its heading (with the count pill of the part it holds) and its chips. */
+function pickGroupHtml(view, group, key) {
+var part = -1;
+view.onlyGroup.forEach(function (only, i) {
+if (only === group) part = i;
+});
+var picked = part >= 0 ? view.counts[part] : 0,
+full = part >= 0 && picked >= view.alt[part].n;
+return (
+'<div class="lcc-group-h"><span>' +
+esc(group.label) +
+"</span>" +
+(part >= 0 ? countPillHtml(picked, view.alt[part].n) : "") +
+"</div>" +
+(full && group.items.length > picked
+? '<p class="lcc-swap">All picked. Choosing another replaces your most recent pick here.</p>'
+: "") +
+'<div class="lcc-chips">' +
+group.items
+.map(function (slug) {
+return pickChipHtml(slug, view.pick, view.alt, view.counts, view.taken, key);
+})
+.join("") +
+"</div>"
+);
+}
+/* One talent's pick: its rule text, count pills, and the choosable items grouped by level.
+Items already in the same list through another talent are hidden and named underneath. */
+function pickCardHtml(t, spec, key) {
+var view = pickView(t, spec, key),
+partPills = view.alt
+.map(function (part, i) {
+return view.onlyGroup[i]
+? ""
+: countPillHtml(view.counts[i], part.n, part.kind.label + (part.n === 1 ? "" : "s"));
+})
+.join("");
+return (
 '<div class="lcc-pick"><div class="lcc-pick-head"><span><b>' +
 linkHtml(t.slug) +
 '</b> <span class="lcc-muted">→ ' +
 esc(spec.dest) +
 "</span></span>" +
-(pickNeeded(spec, pick) ? statusPill(false, "To do") : "") +
+(pickNeeded(spec, view.pick) ? statusPillHtml(false, "To do") : "") +
 "</div>" +
 '<div class="lcc-muted lcc-pick-text">' +
 esc(spec.text) +
 "</div>" +
-altChoiceHtml(spec, key, pick);
-var partPills = alt
-.map(function (p, i) {
-return groupsPerPart[i] === 1 ? "" : countPill(counts[i], p.n, p.kind.label + (p.n === 1 ? "" : "s"));
-})
-.join("");
-if (partPills) h += '<div class="lcc-bar">' + partPills + "</div>";
-if (!groups.length)
-h +=
-'<p class="lcc-muted">Nothing to choose from yet' +
+altChoiceHtml(spec, key, view.pick) +
+(partPills ? '<div class="lcc-bar">' + partPills + "</div>" : "") +
+(view.groups.length
+? ""
+: '<p class="lcc-muted">Nothing to choose from yet' +
 (spec.pool.list ? " (your " + esc(spec.pool.list) + " is empty)" : "") +
-".</p>";
-groups.forEach(function (g) {
-var part = -1;
-alt.forEach(function (p, i) {
-if (
-groupsPerPart[i] === 1 &&
-g.items.some(function (s) {
-return matchKind(s, p.kind);
-})
-)
-part = i;
-});
-var full = part >= 0 && counts[part] >= alt[part].n;
-h +=
-'<div class="lcc-group-h"><span>' +
-esc(g.label) +
-"</span>" +
-(part >= 0 ? countPill(counts[part], alt[part].n) : "") +
-"</div>" +
-(full && g.items.length > counts[part]
-? '<p class="lcc-swap">All picked. Choosing another replaces your most recent pick here.</p>'
-: "") +
-'<div class="lcc-chips">' +
-g.items
-.map(function (s) {
-return pickChipHtml(s, pick, alt, counts, taken, key);
+".</p>") +
+view.groups
+.map(function (group) {
+return pickGroupHtml(view, group, key);
 })
 .join("") +
-"</div>";
-});
-if (hidden.length)
-h +=
-'<p class="lcc-swap lcc-dups">Not shown because they are already in your ' +
+(view.hidden.length
+? '<p class="lcc-swap lcc-dups">Not shown because they are already in your ' +
 esc(spec.dest) +
 ": " +
-hidden
-.map(function (s) {
-return esc(D.bySlug[s].title);
+view.hidden
+.map(function (slug) {
+return esc(D.bySlug[slug].title);
 })
 .join(", ") +
-".</p>";
-return h + "</div>";
+".</p>"
+: "") +
+"</div>"
+);
 }
 /* When every part this item could fill is full, choosing it replaces the most recent pick of the
 same kind; the chip is disabled only if there is nothing to replace. */
@@ -7930,7 +8567,7 @@ return matchKind(q, p.kind) && matchKind(slug, p.kind);
 });
 replaces = sameKind[sameKind.length - 1] || "";
 }
-return chip({
+return chipHtml({
 slug: slug,
 on: on,
 disabled: (full && !replaces) || elsewhere,
@@ -7983,10 +8620,10 @@ var h =
 '<div class="lcc-pick"><div class="lcc-pick-head"><span><b>' +
 esc(ps.dest) +
 "</b></span>" +
-(used >= max ? "" : statusPill(false, "To do")) +
+(used >= max ? "" : statusPillHtml(false, "To do")) +
 "</div>" +
 '<div class="lcc-group-h"><span>Prepared slots</span>' +
-countPill(used, max, "used") +
+countPillHtml(used, max, "used") +
 "</div>" +
 '<p class="lcc-swap">Green spells are prepared. Tap one to unprepare it, or tap an outlined one to prepare it.</p>' +
 (math ? '<div class="lcc-pick-math">' + math + "</div>" : "") +
@@ -8013,15 +8650,25 @@ esc(g.label) +
 g.items
 .map(function (s) {
 var on = list.indexOf(s) >= 0,
-weight = ps.cantripHalf && D.bySlug[s].has("cantrip") ? 0.5 : 1;
-return chip({ slug: s, on: on, disabled: !on && used + weight > max, kind: "prep", key: ps.dest });
+weight = cantripWeight(ps, s);
+return chipHtml({ slug: s, on: on, disabled: !on && used + weight > max, kind: "prep", key: ps.dest });
 })
 .join("") +
 "</div>";
 });
 return h + "</div>";
 }
-/* Step 6: premade packs, shop, your gear, worn armour and shield. Part of App(root); shared state in app/01-main.js. */
+/* The Starting Equipment step: premade packs, shop, your gear, worn armour and shield (the data
+behind it is in app/04-gear-data.js). Part of App(root); shared state in app/01-main.js. */
+/* The fixed part of this step (see STEP_BODIES): gold left, premade packs, the shop with its search, and
+Your Gear. */
+function gearBodyHtml() {
+return (
+'<div id="lcc-gearbar"></div><div id="lcc-packs"></div><div class="lcc-shopbox" id="lcc-shopbox"><h4 class="lcc-shoph" id="lcc-shopsum">Shop</h4><input type="search" id="lcc-shopq" placeholder="Search items…" value="' +
+esc(S.ui.shopQ) +
+'"><div id="lcc-shop"></div></div><div id="lcc-cart"></div>'
+);
+}
 function renderGear() {
 var left = goldLeft();
 document.getElementById("lcc-gearbar").innerHTML =
@@ -8035,12 +8682,11 @@ RULES.gold +
 document.getElementById("lcc-packs").innerHTML = packsHtml(left);
 document.getElementById("lcc-cart").innerHTML = yourGearHtml(left);
 renderShop(left);
-setSub("gear", left + " gp left");
 }
 /* --- Premade Packs: one pack at a time; choosing another swaps it (its gold comes back) --- */
 function packsHtml(left) {
 var packs = D.items.filter(function (it) {
-return it.cat === "Packs";
+return it.shopCategory === CAT.PACKS;
 });
 if (!packs.length) return "";
 var owned = packs.filter(function (it) {
@@ -8082,7 +8728,7 @@ linkHtml(it.slug) +
 '" aria-pressed="' +
 (have ? "true" : "false") +
 '"' +
-dataAttrs({ act: swap ? "packswap" : "qty", s: it.slug, d: have ? "-1" : "1" }) +
+dataAttrs({ act: swap ? "swapPack" : "quantity", slug: it.slug, delta: have ? "-1" : "1" }) +
 (cant ? " disabled" : "") +
 ' title="' +
 (have ? "Click to remove this pack" : swap ? "Replaces your current pack" : "") +
@@ -8096,24 +8742,24 @@ dataAttrs({ act: swap ? "packswap" : "qty", s: it.slug, d: have ? "-1" : "1" }) 
 /* --- Your Gear: owned items, the pack with its extras, the treasure pouch, total weight --- */
 function yourGearHtml(left) {
 var owned = ownedItemSlugs(),
-coins = coinSplit();
+gear = gearGroups(),
+coins = gear.coins;
 if (!owned.length && !coins.length) return '<p class="lcc-muted">Nothing bought yet.</p>';
-var extras = packExtras(),
-gems = owned.filter(function (q) {
-return isGem(D.itemBySlug[q]);
-}),
+var extras = gear.extras,
+gems = gear.gems,
 weight = gearKg(),
 cap = carryCap(),
 over = weight.kg > cap;
 var h =
 '<h4 class="lcc-gearh">Your Gear</h4>' +
-'<table class="lcc-geartbl"><tr><th>Item</th><th class="n">Qty</th><th class="r lcc-gw">Weight</th><th class="r lcc-gw">Cost</th></tr>' +
-owned
-.filter(function (q) {
-return gems.indexOf(q) < 0 && !extras[q];
-})
+'<table class="lcc-geartbl' +
+(gear.items.length || gems.length ? "" : " noqty") +
+'"><tr><th>Item</th><th class="n">Qty</th><th class="r lcc-gw">Weight</th><th class="r lcc-gw">Cost</th></tr>' +
+gear.items
 .map(function (q) {
-return D.itemBySlug[q].cat === "Packs" ? packRowHtml(q, extras, left) : gearRowHtml(q, false, left);
+return D.itemBySlug[q].shopCategory === CAT.PACKS
+? packRowHtml(q, extras, left)
+: gearRowHtml(q, false, left);
 })
 .join("") +
 pouchRowHtml(coins) +
@@ -8124,30 +8770,16 @@ return gearRowHtml(q, true, left);
 .join("") +
 '<tr class="lcc-geartot' +
 (over ? " over" : "") +
-'"><td><b>Total weight</b><span class="lcc-gmeta"><b>' +
+'"><td colspan="2"><b>Total weight</b><span class="lcc-gmeta"><b>' +
 kgTxt(weight.kg) +
 "</b> of " +
 cap +
-'\u00a0kg capacity</span></td><td></td><td class="r lcc-gw"><b>' +
+'\u00a0kg capacity</span></td><td class="r lcc-gw"><b>' +
 kgTxt(weight.kg) +
 "</b><small>of " +
 cap +
 '\u00a0kg capacity</small></td><td class="lcc-gw"></td></tr></table>';
-if (over)
-h +=
-'<div class="lcc-msg lcc-warn">Your gear weighs ' +
-kgTxt(weight.kg) +
-", more than your Carrying Capacity of " +
-cap +
-"\u00a0kg (" +
-RULES.carry.base +
-" + " +
-RULES.carry.per +
-" × " +
-RULES.carry.attr +
-"). Drop something or raise " +
-RULES.carry.attr +
-".</div>";
+if (over) h += '<div class="lcc-msg lcc-warn">' + esc(capacityWarning()) + "</div>";
 if (weight.unknown.length)
 h +=
 '<p class="lcc-hint">No weight in the rules for: ' +
@@ -8175,104 +8807,110 @@ Math.round(coinKg("Gold Coin") * 1000) +
 '\u00a0g per coin</small></td><td class="r lcc-gw"><span class="lcc-muted">—</span></td></tr>'
 );
 }
-/* The owned pack: its contents as one line, extras (bought on top of the pack) added to its
-cost and weight, and a toggle that shows the +/- buttons for buying extras. */
+/* The owned pack in Your Gear: a main row whose weight and cost include the extras bought on top
+of the pack, a row with its contents and actions, and the extras list while that is open. */
 function packRowHtml(slug, extras, left) {
-var it = D.itemBySlug[slug],
-entries = packEntries(it),
-kg = itemKg(it) || 0,
-extraCost = 0,
-open = !!S.ui.packExtrasOpen;
-Object.keys(extras).forEach(function (q) {
-var x = D.itemBySlug[q];
-kg += (itemKg(x) || 0) * extras[q];
-extraCost += (x.price || 0) * extras[q];
-});
-extraCost = round2(extraCost);
-var cost = round2((it.price || 0) + extraCost),
-split = extraCost ? (it.price || 0) + " gp pack + " + extraCost + " gp extras" : "";
-var summary = entries
-.map(function (e) {
-var n = extras[e.slug] || 0;
-return n
-? "<b>" + packItemHtml(e.label) + ' <span class="lcc-pxn">+' + n + "</span></b>"
-: packItemHtml(e.label);
-})
-.join(", ");
+var pack = D.itemBySlug[slug],
+added = packExtrasTotals(extras),
+kg = kgTxt((itemKg(pack) || 0) + added.kg),
+cost = round2((pack.price || 0) + added.cost) + " gp",
+split = packSplit(pack, added);
 return (
 '<tr class="lcc-packrow"><td>' +
 linkHtml(slug) +
-'<span class="lcc-gmeta">' +
-kgTxt(kg) +
-" · " +
-cost +
-" gp" +
-(split ? " (" + split + ")" : "") +
-"</span>" +
 '</td><td class="n"><span class="lcc-packqty">1</span></td><td class="r lcc-wt lcc-gw">' +
-kgTxt(kg) +
+kg +
+(split.kg ? "<small>" + split.kg + "</small>" : "") +
 '</td><td class="r lcc-gw">' +
 cost +
-" gp" +
-(split ? "<small>" + split + "</small>" : "") +
+(split.cost ? "<small>" + split.cost + "</small>" : "") +
 "</td></tr>" +
-/* contents and actions on a full-width row, so they are not squeezed into the name column on phones */
-'<tr class="lcc-packsub"><td colspan="4"><p class="lcc-pxsummary">' +
-summary +
+packContentsRowHtml(pack, extras, withSplit(kg, split.kg) + " · " + withSplit(cost, split.cost)) +
+(S.ui.packExtrasOpen ? packExtrasRowHtml(pack, extras, left) : "")
+);
+}
+/* A pack item that has extras, in bold: "Rations (9 + 1)" when the pack states how many it holds,
+otherwise "Backpack + 1 more". */
+function packEntryWithExtrasHtml(entry, extra) {
+var count = /\((\d+)\)\s*$/.exec(entry.label),
+more = '<span class="lcc-pxn">+ ' + extra + (count ? "" : " more") + "</span>";
+return (
+"<b>" +
+(count
+? packItemHtml(entry.label.slice(0, count.index).trim()) + " (" + count[1] + " " + more + ")"
+: packItemHtml(entry.label) + " " + more) +
+"</b>"
+);
+}
+/* Under the pack: its weight and cost (phones only; wider screens have columns for them), its
+contents on one line, the toggle for buying extras, and Remove pack. A full-width row, so they
+are not squeezed into the name column on phones. */
+function packContentsRowHtml(pack, extras, weightAndCost) {
+var open = !!S.ui.packExtrasOpen,
+contents = packEntries(pack)
+.map(function (entry) {
+var extra = extras[entry.slug] || 0;
+return extra ? packEntryWithExtrasHtml(entry, extra) : packItemHtml(entry.label);
+})
+.join(", ");
+return (
+'<tr class="lcc-packsub"><td colspan="4"><span class="lcc-gmeta">' +
+weightAndCost +
+'</span><p class="lcc-pxsummary">' +
+contents +
 "</p>" +
-'<span class="lcc-pxactions"><button type="button" class="lcc-linkbtn" data-act="packextras" aria-expanded="' +
+'<span class="lcc-pxactions"><button type="button" class="lcc-linkbtn" data-act="togglePackExtras" aria-expanded="' +
 (open ? "true" : "false") +
 '">' +
 (open ? "Hide extra items" : "Buy extra items") +
-'</button><button type="button" class="lcc-linkbtn"' +
-dataAttrs({ act: "qty", s: slug, d: "-1" }) +
+'</button><button type="button" class="lcc-remove lcc-packremove"' +
+dataAttrs({ act: "quantity", slug: pack.slug, delta: "-1" }) +
 ' aria-label="Remove ' +
-esc(it.title) +
-'">Remove pack</button></span></td></tr>' +
-(open
-? '<tr class="lcc-pxrow"><td colspan="4"><ul class="lcc-packitems lcc-pxlist" aria-label="Extra ' +
-esc(it.title) +
+esc(pack.title) +
+'">Remove pack</button></span></td></tr>'
+);
+}
+/* The pack's items with a stepper each, for buying extra copies on top of the pack. */
+function packExtrasRowHtml(pack, extras, left) {
+return (
+'<tr class="lcc-pxrow"><td colspan="4"><ul class="lcc-packitems lcc-pxlist" aria-label="Extra ' +
+esc(pack.title) +
 ' items">' +
-entries
-.map(function (e) {
-return packExtraHtml(e, extras[e.slug] || 0, left);
+packEntries(pack)
+.map(function (entry) {
+return packExtraHtml(entry, extras[entry.slug] || 0, left);
 })
 .join("") +
 "</ul></td></tr>"
-: "")
 );
 }
-/* One pack item with − / + buttons for extra copies bought on top of the pack. */
+/* One pack item with its price and the stepper for extra copies (0 = only what the pack holds). */
 function packExtraHtml(entry, extra, left) {
-var x = entry.slug && D.itemBySlug[entry.slug];
-if (!x) return "";
-var canAdd = x.price != null && x.price <= left;
+var item = entry.slug && D.itemBySlug[entry.slug];
+if (!item) return "";
+var priced = item.price != null;
 return (
 '<li class="lcc-pxitem' +
 (extra ? " has" : "") +
 '"><span class="lcc-pxname">' +
-packItemHtml(entry.label) +
-(x.price != null ? ' <small class="lcc-muted">' + x.price + " gp each</small>" : "") +
-'</span><span class="lcc-pxstep">' +
-(extra ? '<span class="lcc-pxn">+' + extra + "</span>" : "") +
-'<button type="button" class="lcc-pxbtn"' +
-dataAttrs({ act: "qty", s: entry.slug, d: "-1" }) +
-' aria-label="One fewer extra ' +
-esc(x.title) +
-'"' +
-(extra ? "" : " disabled") +
-">−</button>" +
-'<button type="button" class="lcc-pxbtn"' +
-dataAttrs({ act: "qty", s: entry.slug, d: "1" }) +
-' aria-label="Buy an extra ' +
-esc(x.title) +
-(x.price != null ? " (" + x.price + " gp)" : "") +
-'"' +
-(canAdd ? "" : " disabled") +
-">+</button></span></li>"
+packItemHtml(entry.name) +
+(priced ? ' <small class="lcc-muted">' + item.price + " gp each</small>" : "") +
+"</span>" +
+stepperHtml({
+act: "quantity",
+data: { slug: entry.slug },
+shown: extra,
+canDown: extra > 0,
+canUp: priced && item.price <= left,
+labelDown: "One fewer extra " + item.title,
+labelUp: "Buy an extra " + item.title + (priced ? " (" + item.price + " gp)" : ""),
+whyDown: "no extras bought",
+whyUp: priced ? "not enough gold" : "no price"
+}) +
+"</li>"
 );
 }
-/* An ordinary item (or a gemstone in the pouch): name, contents, quantity stepper, weight, cost. */
+/* An ordinary item (or a gemstone in the pouch): name, quantity stepper, weight, cost. */
 function gearRowHtml(slug, inPouch, left) {
 var it = D.itemBySlug[slug],
 kg = itemKg(it),
@@ -8288,19 +8926,10 @@ linkHtml(slug) +
 " · " +
 (it.price == null ? "no price" : round2(it.price * n) + "\u00a0gp") +
 "</span>" +
-(it.contents && it.contents.length
-? '<ul class="lcc-packitems">' +
-it.contents
-.map(function (c) {
-return "<li>" + packItemHtml(c) + "</li>";
-})
-.join("") +
-"</ul>"
-: "") +
 '</td><td class="n">' +
-stepper({
-act: "qty",
-data: { s: slug },
+stepperHtml({
+act: "quantity",
+data: { slug: slug },
 shown: n,
 canDown: true,
 canUp: !(it.price && it.price > left)
@@ -8324,10 +8953,10 @@ canUp: !(it.price && it.price > left)
 function wornGearHtml(owned) {
 var armours = owned.filter(function (s) {
 var it = D.itemBySlug[s];
-return it.cat === "Armour" && it.armour != null;
+return it.shopCategory === CAT.ARMOUR && it.armour != null;
 }),
 shields = owned.filter(function (s) {
-return D.itemBySlug[s].cat === "Shields";
+return D.itemBySlug[s].shopCategory === CAT.SHIELDS;
 }),
 choices = function (list, current) {
 return (
@@ -8358,74 +8987,73 @@ var pill = function (txt, cls) {
 return '<span class="lcc-pill' + (cls ? " " + cls : "") + '">' + esc(txt) + "</span>";
 };
 if (armour) {
-pills.push(pill("Base AC " + armour.armour));
 var restricting = propN(armour.props, "Restricting"),
 protective = propN(armour.props, "Protective"),
-heavy = propN(armour.props, "Heavy"),
-training = armour.armourType ? armour.armourType + " Armour Training" : null;
-if (restricting) pills.push(pill("Restricting " + restricting + " (EC −" + restricting + ")"));
+need = gearRequirements(armour);
+pills.push(pill("Base AC " + armour.armour));
+if (restricting) pills.push(pill("Restricting " + restricting + " (EC \u2212" + restricting + ")"));
 if (protective) pills.push(pill("Protective " + protective));
-if (heavy) {
-var strong = C.attr.Strength >= heavy;
+if (need.heavy)
 pills.push(
 pill(
 "Strength " +
-sgn(heavy) +
+sgn(need.heavy) +
 " needed: " +
-(strong ? "met" : "not met (" + sgn(C.attr.Strength) + ")"),
-strong ? "lcc-ok" : "lcc-bad"
+(need.strongEnough ? "met" : "not met (" + sgn(C.attr.Strength) + ")"),
+need.strongEnough ? "lcc-ok" : "lcc-bad"
 )
 );
-}
-if (training && T(training)) {
-var trained = copiesOf(training) > 0;
-pills.push(pill(trained ? "Trained" : "Untrained: no " + training, trained ? "lcc-ok" : "lcc-bad"));
-}
+if (need.training)
+pills.push(
+pill(need.trained ? "Trained" : "Untrained: no " + need.training, need.trained ? "lcc-ok" : "lcc-bad")
+);
 }
 if (shield) pills.push(pill(shield.title + " AC " + sgn(shield.armour)));
 return '<div class="lcc-bar lcc-worn"><span class="lcc-muted">Worn:</span>' + pills.join("") + "</div>";
 }
-/* --- Shop: every item by category; categories open and close (remembered unless searching) --- */
 function renderShop(left) {
 if (left == null) left = goldLeft();
 var q = S.ui.shopQ.toLowerCase().trim(),
 cats = {};
 D.items.forEach(function (it) {
-if (it.cat === "Packs") return;
-if (q && (it.title + " " + it.cat + " " + it.category).toLowerCase().indexOf(q) < 0) return;
-(cats[it.cat] = cats[it.cat] || []).push(it);
-});
-Object.keys(cats).forEach(function (c) {
-cats[c].sort(function (x, y) {
-return x.title.localeCompare(y.title);
-});
+if (it.shopCategory === CAT.PACKS) return;
+if (q && (it.title + " " + it.shopCategory + " " + it.category).toLowerCase().indexOf(q) < 0) return;
+(cats[it.shopCategory] = cats[it.shopCategory] || []).push(it);
 });
 var h = Object.keys(cats)
-.sort(function (x, y) {
-return x.localeCompare(y);
-})
-.map(function (c) {
-var oc = S.ui.shopOpen[c];
+.sort()
+.map(function (cat) {
 return (
 '<details data-shopcat="' +
-esc(c) +
+esc(cat) +
 '"' +
-(q || oc ? " open" : "") +
+(q || S.ui.shopOpen[cat] ? " open" : "") +
 "><summary>" +
-esc(c) +
+esc(cat) +
 ' <span class="lcc-muted">(' +
-cats[c].length +
+cats[cat].length +
 ')</span></summary><table class="lcc-shoptbl">' +
-cats[c]
+cats[cat]
+.sort(compareTitles)
 .map(function (it) {
-var wk = itemKg(it),
-info = it.armour == null ? "" : "AC " + (it.cat === "Shields" ? sgn(it.armour) : it.armour);
+return shopRowHtml(it, left);
+})
+.join("") +
+"</table></details>"
+);
+})
+.join("");
+document.getElementById("lcc-shop").innerHTML = h || '<p class="lcc-muted">Nothing matches.</p>';
+}
+/* + | name (rare, AC) | weight | cost. Items without a price, or too dear, can't be bought. */
+function shopRowHtml(it, left) {
+var kg = itemKg(it),
+info = it.armour == null ? "" : "AC " + (it.shopCategory === CAT.SHIELDS ? sgn(it.armour) : it.armour);
 return (
 '<tr><td class="lcc-addcell"><button type="button" class="lcc-add" aria-label="Buy ' +
 esc(it.title) +
-'" data-act="qty" data-s="' +
-esc(it.slug) +
-'" data-d="1"' +
+'"' +
+dataAttrs({ act: "quantity", slug: it.slug, delta: "1" }) +
 (it.price == null
 ? ' disabled title="Price not in the rules yet"'
 : it.price > left
@@ -8436,115 +9064,21 @@ linkHtml(it.slug) +
 (it.rare ? ' <span class="lcc-muted">rare</span>' : "") +
 (info ? ' <span class="lcc-muted lcc-shopinfo">' + esc(info) + "</span>" : "") +
 '</td><td class="r lcc-shopwt">' +
-(wk != null ? kgTxt(wk) : '<span class="lcc-muted">\u2014</span>') +
+(kg != null ? kgTxt(kg) : '<span class="lcc-muted">\u2014</span>') +
 '</td><td class="r lcc-shopcost">' +
 (it.price == null
 ? '<span class="lcc-muted" title="Price not in the rules yet">no price yet</span>'
 : it.price + "\u00a0gp") +
 "</td></tr>"
 );
-})
-.join("") +
-"</table></details>"
-);
-})
-.join("");
-document.getElementById("lcc-shop").innerHTML = h || '<p class="lcc-muted">Nothing matches.</p>';
-}
-/* --- gear data: weights, the owned pack and its extras, leftover coins --- */
-function itemKg(it) {
-var m = /([\d.]+)\s*(kg|stacks?)\b/i.exec(String((it && it.weight) || ""));
-if (!m) return null;
-return /kg/i.test(m[2]) ? +m[1] : +m[1] * RULES.stackKg;
-}
-/* Pack contents as [{label, name, slug}]; slug is the shop item when one exists. */
-function packEntries(it) {
-return ((it && it.contents) || []).map(function (c) {
-var nm = withoutParens(c),
-shop = D.items.filter(function (x) {
-return x.cat !== "Packs" && x.title.toLowerCase() === nm.toLowerCase();
-})[0];
-return { label: c, name: nm, slug: shop ? shop.slug : "" };
-});
-}
-/* The pack the character owns, if any (only one at a time). */
-function ownedPack() {
-return (
-D.items.filter(function (x) {
-return x.cat === "Packs" && (S.gear[x.slug] || 0) > 0;
-})[0] || null
-);
-}
-/* Shop items bought on top of the owned pack's contents: shown inside the pack row. */
-function packExtras() {
-var pk = ownedPack(),
-out = {};
-if (pk)
-packEntries(pk).forEach(function (e) {
-if (e.slug && (S.gear[e.slug] || 0) > 0) out[e.slug] = S.gear[e.slug];
-});
-return out;
 }
 function packItemHtml(c) {
 var nm = withoutParens(c),
 ce = D.byTitle[nm.toLowerCase()];
 return ce ? linkHtml(ce.title, nm) + esc(c.slice(nm.length)) : esc(c);
 }
-function isGem(it) {
-return !!(
-it &&
-it.tags &&
-(it.tags.indexOf("gemstone") >= 0 || it.tags.indexOf("gem") >= 0 || it.tags.indexOf("treasure") >= 0)
-);
-}
-function coinKg(title) {
-var e = D.byTitle[title.toLowerCase()],
-m = e && /Weight\W*([\d.]+)\s*(kg|grams?|g)\b/i.exec(e.text());
-return m ? (/kg/i.test(m[2]) ? +m[1] : +m[1] / 1000) : 0.03;
-}
-function coinSplit() {
-var c = Math.max(0, Math.round((RULES.gold - C.gold) * 100));
-return [
-["Gold Coin", Math.floor(c / 100), 1],
-["Silver Coin", Math.floor((c % 100) / 10), 0.1],
-["Copper Coin", c % 10, 0.01]
-]
-.filter(function (x) {
-return x[1] > 0;
-})
-.map(function (x) {
-return { title: x[0], n: x[1], gp: x[2], kg: coinKg(x[0]) };
-});
-}
-function coinsKg() {
-return sum(
-coinSplit().map(function (x) {
-return x.kg * x.n;
-})
-);
-}
-function kgTxt(v) {
-return (v >= 1 || v === 0 ? Math.round(v * 10) / 10 : round2(v)) + "\u00a0kg";
-}
-function carryCap() {
-var c = RULES.carry;
-return Math.max(0, c.base + c.per * (C.attr[c.attr] || 0));
-}
-function gearKg() {
-var tot = 0,
-unknown = [];
-Object.keys(S.gear).forEach(function (q) {
-var it = D.itemBySlug[q],
-n = S.gear[q];
-if (!it || !(n > 0)) return;
-var w = itemKg(it);
-if (w == null) unknown.push(it.title);
-else tot += w * n;
-});
-tot += coinsKg();
-return { kg: round2(tot), unknown: unknown };
-}
-/* Step 7: calculated stats (AC, EC, HP, resources, special skills, weapon attacks). Part of App(root); shared state in app/01-main.js. */
+/* The Calculated Stats step (AC, EC, HP, resources, special skills, weapon attacks). Part of App(root);
+shared state in app/01-main.js. */
 /* --- weapons: damage dice and properties, for the page and the note --- */
 function weaponInfo(it) {
 var d = attrSub(it.damage.replace(/ Damage$/i, "")),
@@ -8583,39 +9117,10 @@ return linkHtml(tp + " Damage", last ? tp + " Damage" : tp);
 .join(" or ")
 );
 }
-function wDamageMd(w, inTable) {
-if (!w.dice) return "";
-var sep = inTable ? "\\|" : "|";
-return (
-w.dice +
-(w.types.length
-? " " +
-w.types
-.map(function (tp, i) {
-var ttl = tp + " Damage",
-last = i === w.types.length - 1;
-return D.byTitle[ttl.toLowerCase()] ? OB + ttl + (last ? "" : sep + tp) + CB : last ? ttl : tp;
-})
-.join(" or ")
-: "")
-);
-}
 function wPropsHtml(w) {
 return w.props
 .map(function (p) {
-return (
-(D.byTitle[p.name.toLowerCase()] ? linkHtml(p.name, p.name) : esc(p.name)) +
-(p.extra ? " (" + esc(p.extra) + ")" : "")
-);
-})
-.join(", ");
-}
-function wPropsMd(w) {
-return w.props
-.map(function (p) {
-return (
-(D.byTitle[p.name.toLowerCase()] ? OB + p.name + CB : p.name) + (p.extra ? " (" + p.extra + ")" : "")
-);
+return linkHtml(p.name) + (p.extra ? " (" + esc(p.extra) + ")" : "");
 })
 .join(", ");
 }
@@ -8624,30 +9129,32 @@ function fmtNum(n) {
 n = round2(n);
 return n < 0 ? "−" + Math.abs(n) : String(n);
 }
-/* ["Toughness 2", "Toughness 2"] -> ["Toughness ×2 (2 each)"]: repeated talent parts of a sum shown once. */
-function groupRepeats(parts) {
-var out = [],
-idx = {};
-parts.forEach(function (p) {
-var m = /^(.*\D) (\u2212?\d+)$/.exec(p);
-if (!m) {
-out.push({ raw: p });
-return;
-}
-var k = m[1] + "|" + m[2];
-if (idx[k] != null) {
-out[idx[k] ].n++;
-return;
-}
-idx[k] = out.length;
-out.push({ name: m[1], v: m[2], n: 1 });
-});
-return out.map(function (o) {
-if (o.raw) return o.raw;
-if (o.n === 1) return o.name + " " + o.v;
-return o.name + " \u00d7" + o.n + " (" + o.v + " each)";
+/* The parts of a sum that come from talents are "sources": { title, value }, one per talent copy.
+sourceTexts writes each as "Toughness 2"; groupRepeats shows a repeated one once, as
+"Toughness ×2 (2 each)". */
+function sourceTexts(sources) {
+return sources.map(function (source) {
+return source.title + " " + source.value;
 });
 }
+function groupRepeats(sources) {
+var groups = [],
+indexOf = {};
+sources.forEach(function (source) {
+var key = source.title + "|" + source.value;
+if (indexOf[key] == null) {
+indexOf[key] = groups.length;
+groups.push({ title: source.title, value: source.value, count: 0 });
+}
+groups[indexOf[key] ].count++;
+});
+return groups.map(function (group) {
+return group.count === 1
+? group.title + " " + group.value
+: group.title + " \u00d7" + group.count + " (" + group.value + " each)";
+});
+}
+/* Joins formula parts with "+"; a part that already starts with a minus sign keeps its own. */
 function joinCalc(parts) {
 return parts
 .filter(Boolean)
@@ -8658,12 +9165,16 @@ return i && /^−/.test(p) ? p : i ? "+ " + p : p;
 .replace(/\+ −/g, "− ");
 }
 /* Every stat with its value and the sum behind it, used by the page and the exported note.
-st.list holds one entry per stat: { title, label, value, calc, kind, after, pre, weapon }.
-kind says where the stat is shown: "core" (health, defence, movement), "resource", "rank",
-"formula" (save DCs and attack modifiers) or "weapon". Named numbers the note needs
-(st.hp, st.ac, st.mana, ...) are also kept on st. */
+st.list   one entry per stat: { title, label, value, calc, kind, after, pre, weapon }; kind is
+"core" (health, defence, movement), "resource", "rank", "formula" (save DCs and attack
+modifiers) or "weapon"
+st.warn   warnings about worn gear and weight
+st.saves  saving throws: [{ title, attr, value, calc }]
+st.specials  special skills grouped by tradition (see specialStats)
+Numbers the note's frontmatter needs: hp, restHp, hitDice, deathSave, ac, ec, protective,
+restricting, armTitle, mana, resourceMax (e.g. resourceMax.Stamina). */
 function stats() {
-var st = { warn: [], list: [] };
+var st = { warn: [], list: [], resourceMax: {} };
 addHealthStats(st);
 addDefenceStats(st);
 addMovementStats(st);
@@ -8690,27 +9201,25 @@ weapon: o.weapon
 /* The parsed talents the character owns that match test, one per copy taken. */
 function ownedTalents(test) {
 return S.talents
-.map(function (x) {
-return T(x.title);
+.map(function (taken) {
+return T(taken.title);
 })
-.filter(function (t) {
-return t && test(t);
-});
+.filter(test);
 }
-/* "Title value" parts for a calculation, one per talent copy. */
-function talentParts(talents, valueOf) {
+/* The sources of a sum for these talents (one per copy); valueOf gives each talent's amount. */
+function talentSources(talents, valueOf) {
 return talents.map(function (t) {
-return t.title + " " + valueOf(t);
+return { title: t.title, value: valueOf(t) };
 });
 }
 function addHealthStats(st) {
 var A = C.attr,
-row =
-HEALTH.filter(function (r) {
-return A.Constitution >= r[0];
+health =
+HEALTH.filter(function (row) {
+return A.Constitution >= row.minCon;
 }).pop() || HEALTH[0],
-dieSize = row[1],
-hpPerTalent = row[2],
+dieSize = health.die,
+hpPerTalent = health.hp,
 healthTalents = ownedTalents(function (t) {
 return t.health;
 });
@@ -8722,7 +9231,7 @@ value: st.hp,
 calc: joinCalc(
 [String(RULES.baseHp), "Con " + fmtNum(A.Constitution)].concat(
 groupRepeats(
-talentParts(healthTalents, function () {
+talentSources(healthTalents, function () {
 return hpPerTalent;
 })
 )
@@ -8750,6 +9259,7 @@ diceCount +
 (healthTalents.length ? " + " + healthTalents[0].title + "\u00a0" + healthTalents.length : ""),
 after: "die size " + dieSize + " (Con\u00a0" + sgn(A.Constitution) + ")"
 });
+st.deathSave = A.Constitution; /* the modifier added to the d20 */
 }
 function addDefenceStats(st) {
 var A = C.attr,
@@ -8776,7 +9286,7 @@ calc: joinCalc(
 [
 arm ? arm.title + " " + arm.armour : "unarmoured " + RULES.baseAc,
 sh ? sh.title + " " + fmtNum(sh.armour) : ""
-].concat(talentParts(acTalents, acOf))
+].concat(sourceTexts(talentSources(acTalents, acOf)))
 )
 });
 st.restricting = arm ? propN(arm.props, "Restricting") || 0 : 0;
@@ -8791,7 +9301,7 @@ calc: joinCalc(
 String(RULES.baseEc),
 "Agi " + fmtNum(A.Agility),
 st.restricting ? "− " + arm.title + " Restricting " + st.restricting : ""
-].concat(talentParts(ecTalents, ecOf))
+].concat(sourceTexts(talentSources(ecTalents, ecOf)))
 )
 });
 st.protective = arm ? propN(arm.props, "Protective") : null;
@@ -8809,15 +9319,13 @@ speedTalents = ownedTalents(function (t) {
 return t.speed;
 }),
 carry = RULES.carry,
-capacity = carryCap(),
-gear = gearKg();
-st.init = C.attr.Agility;
+capacity = carryCap();
 if (!main)
 addStat(st, {
 title: "Walking Speed",
 kind: "core",
 value: "—",
-calc: "Pick an ancestry in step\u00a02"
+calc: "Pick an ancestry in " + stepRef("anc")
 });
 else
 addStat(st, {
@@ -8829,9 +9337,11 @@ calc: joinCalc(
 main.title + " " + (main.speed || 0),
 extra && extra.speedBonus ? extra.title + " " + extra.speedBonus : ""
 ].concat(
-talentParts(speedTalents, function (t) {
+sourceTexts(
+talentSources(speedTalents, function (t) {
 return t.speed;
 })
+)
 )
 )
 });
@@ -8841,22 +9351,19 @@ kind: "core",
 value: capacity + " kg",
 calc: carry.base + " + " + carry.per + " × " + ABBR[carry.attr] + " " + fmtNum(C.attr[carry.attr] || 0)
 });
-if (gear.kg > capacity)
-st.warn.push(
-"Your gear weighs " + kgTxt(gear.kg) + ", more than your Carrying Capacity of " + capacity + " kg."
-);
+if (capacityWarning()) st.warn.push(capacityWarning());
 }
-/* Where each talent-given amount of a resource comes from, as "Talent amount" parts. */
-function talentSources(listOf, name) {
-var parts = [];
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (t)
-t[listOf].forEach(function (r) {
-if (r[0] === name) parts.push(t.title + " " + r[1]);
+/* The sources of one named rank or resource: every owned talent whose list (t.ranks or t.resources)
+gives some of it. */
+function gainSources(listOf, name) {
+var sources = [];
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+t[listOf].forEach(function (gain) {
+if (gain.name === name) sources.push({ title: t.title, value: gain.amount });
 });
 });
-return parts;
+return sources;
 }
 /* Mana, then talent resources (Ki, Rage, ...), then attribute-based maximums such as Stamina. */
 function addResourceStats(st) {
@@ -8869,13 +9376,12 @@ return t.mana;
 st.mana = sorcery + manaTalents.length * perManaTalent;
 addStat(st, {
 title: "Mana Maximum",
-label: "Mana",
 kind: "resource",
 value: st.mana,
 calc: joinCalc(
 ["Sor " + fmtNum(sorcery)].concat(
 groupRepeats(
-talentParts(manaTalents, function () {
+talentSources(manaTalents, function () {
 return perManaTalent;
 })
 )
@@ -8890,60 +9396,48 @@ title: name,
 label: resPlural(name),
 kind: "resource",
 value: C.res[name],
-calc: joinCalc(groupRepeats(talentSources("resources", name)))
+calc: joinCalc(groupRepeats(gainSources("resources", name)))
 });
 });
-C.resMax.forEach(function (r) {
-var name = r[0],
-attr = r[1],
+C.resMax.forEach(function (resource) {
+var name = resource.name,
+attr = resource.attr,
 increases = [];
-S.talents.forEach(function (x) {
-var t = T(x.title);
-if (t)
-t.resInc.forEach(function (q) {
-if (q[0] === name) increases.push([t.title, Math.max(q[2], A[q[1] ] || 0)]);
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+t.resInc.forEach(function (inc) {
+if (inc.name === name) increases.push({ title: t.title, value: Math.max(inc.min, A[inc.attr] || 0) });
 });
 });
 var total =
 Math.max(0, A[attr] || 0) +
 sum(
-increases.map(function (q) {
-return q[1];
+increases.map(function (source) {
+return source.value;
 })
 );
-st[name.toLowerCase()] = total;
+st.resourceMax[name] = total;
 addStat(st, {
 title: name + " Maximum",
 kind: "resource",
 value: total,
 calc: joinCalc(
-[ABBR[attr] + " " + fmtNum(A[attr] || 0)].concat(
-groupRepeats(
-increases.map(function (q) {
-return q[0] + " " + q[1];
-})
-)
-)
+[ABBR[attr] + " " + fmtNum(A[attr] || 0)].concat(groupRepeats(increases))
 )
 });
 });
 }
-/* Ranks from talents; st.rankSrc lists the talents behind each rank. */
+/* Ranks from talents, with the talents behind each rank as its calculation. */
 function addRankStats(st) {
-st.rankSrc = {};
 Object.keys(C.ranks)
 .sort()
 .forEach(function (name) {
-var parts = talentSources("ranks", name);
 addStat(st, {
 title: name,
 label: name + " Rank",
 kind: "rank",
 value: C.ranks[name],
-calc: joinCalc(parts)
-});
-st.rankSrc[name] = parts.map(function (q) {
-return q.replace(/ \d+$/, "");
+calc: joinCalc(sourceTexts(gainSources("ranks", name)))
 });
 });
 }
@@ -8954,11 +9448,11 @@ var lower = base.toLowerCase(),
 named = base === rank || new RegExp("\\b" + base + "\\b").test(talentText);
 if (!isSpell) return named;
 return (
-S.talents.some(function (x) {
-var t = T(x.title);
+S.talents.some(function (taken) {
+var t = T(taken.title);
 return (
-x.title.toLowerCase() === lower + " spellcasting" ||
-(t && t.entry.has("spellcasting") && t.entry.has(lower))
+taken.title.toLowerCase() === lower + " spellcasting" ||
+(t.entry.has("spellcasting") && t.entry.has(lower))
 );
 }) ||
 (!T(base + " Spellcasting") && named)
@@ -8968,11 +9462,30 @@ x.title.toLowerCase() === lower + " spellcasting" ||
 attack modifier and save DC. Spell and plain groups of the same rank are merged; ranks without
 any formula still get a line. */
 function specialStats(st) {
+var groups = formulaGroups(st);
+addMartialAttack(groups.Martial);
+mergeSpellGroups(groups);
+var specials = Object.keys(groups)
+.sort()
+.map(function (k) {
+groups[k].cells.sort(function (x, y) {
+return y.atk - x.atk || y.spell - x.spell;
+});
+return groups[k];
+})
+.filter(function (g) {
+return g.relevant;
+});
+return specials.concat(uncoveredRanks(specials));
+}
+/* Every formula the character can use (it needs its rank), grouped by tradition. Relevant formulas
+are also added to st.list. */
+function formulaGroups(st) {
 var groups = {},
 talentText = S.talents
-.map(function (x) {
-var t = T(x.title);
-return t ? t.title + " " + (t.tree || "") + " " + t.entry.text() : "";
+.map(function (taken) {
+var t = T(taken.title);
+return t.title + " " + (t.tree || "") + " " + t.entry.text();
 })
 .join(" ");
 D.formulas.forEach(function (f) {
@@ -8996,70 +9509,57 @@ base: base,
 spell: isSpell,
 rank: rank,
 n: rank ? C.ranks[rank] : null,
-atk: null,
-dc: null,
-atkCalc: "",
-dcCalc: "",
+hasAttack: false,
 relevant: relevant,
 cells: []
 });
 g.cells.push({ title: f.title, val: value, calc: result.calc, atk: isAttack, spell: isSpell });
 if (relevant) addStat(st, { title: f.title, kind: "formula", value: value, calc: result.calc });
-if (isAttack) {
-g.atk = value;
-g.atkCalc = result.calc;
-g.atkTitle = f.title;
-} else {
-g.dc = value;
-g.dcCalc = result.calc;
-g.dcTitle = f.title;
-}
+if (isAttack) g.hasAttack = true;
 if (!g.rank && rank) {
 g.rank = rank;
 g.n = C.ranks[rank];
 }
 });
-addMartialAttack(groups.Martial);
+return groups;
+}
+/* "Pact Spells" folds into "Pact" when both are relevant and share the rank: one row, all cells. */
+function mergeSpellGroups(groups) {
 Object.keys(groups).forEach(function (k) {
 var g = groups[k],
 plain = groups[g.base];
 if (g.spell && g.relevant && plain && plain.relevant && plain.rank === g.rank) {
 plain.cells = g.cells.concat(plain.cells);
-plain.merged = true;
 g.relevant = false;
 }
 });
-var specials = Object.keys(groups)
+}
+/* A line for each rank that no formula group shows. */
+function uncoveredRanks(specials) {
+return Object.keys(C.ranks)
 .sort()
-.map(function (k) {
-groups[k].cells.sort(function (x, y) {
-return y.atk - x.atk || y.spell - x.spell;
-});
-return groups[k];
-})
-.filter(function (g) {
-return g.relevant;
-});
-Object.keys(C.ranks)
-.sort()
-.forEach(function (rank) {
-var covered = specials.some(function (g) {
+.filter(function (rank) {
+return !specials.some(function (g) {
 return g.rank === rank;
 });
-if (!covered) specials.push({ trad: rank, rank: rank, n: C.ranks[rank], atk: null, dc: null });
+})
+.map(function (rank) {
+return { trad: rank, rank: rank, n: C.ranks[rank] };
 });
-return specials;
 }
 /* Martial has no attack formula in the rules index: it uses the better of Precision and Strength. */
 function addMartialAttack(martial) {
-if (!martial || C.ranks.Martial == null || martial.atk != null) return;
+if (!martial || C.ranks.Martial == null || martial.hasAttack) return;
 var A = C.attr,
-attr = (A.Precision || 0) > (A.Strength || 0) ? "Precision" : "Strength",
-value = sgn((A[attr] || 0) + C.ranks.Martial);
-martial.atk = value;
-martial.atkCalc = ABBR[attr] + " " + fmtNum(A[attr] || 0) + " + Martial " + C.ranks.Martial;
-martial.atkTitle = "Weapon Attack Modifier";
-martial.cells.push({ title: martial.atkTitle, val: value, calc: martial.atkCalc, atk: true, spell: false });
+attr = (A.Precision || 0) > (A.Strength || 0) ? "Precision" : "Strength";
+martial.hasAttack = true;
+martial.cells.push({
+title: "Weapon Attack Modifier",
+val: sgn((A[attr] || 0) + C.ranks.Martial),
+calc: ABBR[attr] + " " + fmtNum(A[attr] || 0) + " + Martial " + C.ranks.Martial,
+atk: true,
+spell: false
+});
 }
 /* Finesse weapons use the better of Strength and Precision; ranged weapons use Precision. */
 function weaponAttribute(it) {
@@ -9076,11 +9576,9 @@ Object.keys(S.gear)
 return S.gear[slug] > 0 && D.itemBySlug[slug];
 })
 .filter(function (it) {
-return it && it.cat === "Weapons";
+return it && it.shopCategory === CAT.WEAPONS;
 })
-.sort(function (p, q) {
-return p.title.localeCompare(q.title);
-})
+.sort(compareTitles)
 .forEach(function (it) {
 var attr = weaponAttribute(it),
 w = weaponInfo(it);
@@ -9101,22 +9599,17 @@ function gearWarnings() {
 var warn = [];
 [wornArmour(), wornShield()].forEach(function (it) {
 if (!it) return;
-var heavy = propN(it.props, "Heavy");
-if (heavy && C.attr.Strength < heavy)
-warn.push(it.title + " is Heavy (" + heavy + "): your Strength is " + sgn(C.attr.Strength) + ".");
-var isShield = it.cat === "Shields",
-need = isShield ? "Shield Training" : it.armourType ? it.armourType + " Armour Training" : null;
-var hasIt = S.talents.some(function (x) {
-return x.title === need;
-});
-if (need && T(need) && !hasIt)
+var need = gearRequirements(it);
+if (!need.strongEnough)
+warn.push(it.title + " is Heavy (" + need.heavy + "): your Strength is " + sgn(C.attr.Strength) + ".");
+if (!need.trained)
 warn.push(
 "No " +
-need +
+need.training +
 " for " +
 it.title +
 ": untrained armour stops spellcasting (see " +
-(isShield ? "Shield Training" : "Untrained Armour Penalty") +
+(need.isShield ? "Shield Training" : "Untrained Armour Penalty") +
 ")."
 );
 });
@@ -9129,6 +9622,7 @@ attr = C.attr[s.attr] || 0;
 return {
 title: s.title,
 attr: s.attr,
+rank: rank,
 value: attr + rank,
 calc: ABBR[s.attr] + " " + fmtNum(attr) + " + rank " + rank
 };
@@ -9173,6 +9667,8 @@ calc.push((ABBR[bestW] || bestW) + " " + fmtNum(best));
 if (!usesRank || !okRank) return null;
 return { total: total, calc: joinCalc(calc) };
 }
+/* A formula for a narrow stat card: it may wrap at its operators, but a short term (up to 22
+characters, about one phone line) stays in one piece. */
 function calcHtml(c) {
 return String(c || "")
 .split(/( [+\u2212] |, |; | \u00b7 )/)
@@ -9189,20 +9685,19 @@ return x.label
 .replace(/ Attack Modifier$/, " attack")
 .replace(/ Spell Save DC$/, " DC")
 .replace(/ Save DC$/, " DC")
-.replace(/^Attack with (.*)$/, "$1")
-.replace(/^Mana$/, "Mana Maximum");
+.replace(/^Attack with (.*)$/, "$1");
 }
-function armourBox(st) {
-var ac = st.list.filter(function (x) {
-return x.title === "Armour Class";
-})[0],
-pr = st.protective || 0,
-rs = st.restricting || 0,
-at = st.armTitle;
-var cell = function (lbl, target, val, sub) {
+function armourBoxHtml(st) {
+var statByTitle = statsByTitle(st),
+armourClass = statByTitle["Armour Class"],
+protectiveStat = statByTitle.Protective,
+protectiveValue = st.protective || 0,
+restricting = st.restricting || 0,
+armourTitle = st.armTitle;
+var cell = function (label, target, val, sub) {
 return (
 '<span class="lcc-armv"><span class="lcc-stitle">' +
-linkHtml(target, lbl) +
+linkHtml(target, label) +
 "</span><b>" +
 esc(val) +
 "</b><small>" +
@@ -9219,52 +9714,69 @@ return q.replace(/ /g, "\u00a0");
 };
 return (
 '<div class="lcc-minibox lcc-armourbox"><span class="lcc-boxh">Armour' +
-(at ? ": " + esc(at) : "") +
+(armourTitle ? ": " + esc(armourTitle) : "") +
 '</span><div class="lcc-armgrid">' +
-cell("Armour Class", "Armour Class", ac ? ac.value : "", ac ? ac.calc : "") +
-cell("Protective", "Protective", pr, pr ? at : at ? at + " has none" : "no armour worn") +
+cell(
+"Armour Class",
+"Armour Class",
+armourClass ? armourClass.value : "",
+armourClass ? armourClass.calc : ""
+) +
+cell("Protective", "Protective", protectiveValue, protectiveStat ? protectiveStat.calc : "") +
 cell(
 "Restricting",
 "Restricting",
-rs,
-rs ? "\u2212" + rs + " Evasion Class" : at ? at + " has none" : "no armour worn"
+restricting,
+restricting
+? "\u2212" + restricting + " Evasion Class"
+: armourTitle
+? armourTitle + " has none"
+: "no armour worn"
 ) +
 "</div></div>"
 );
 }
-function specRows(st) {
-var by = {},
-ord = [];
-st.specials.forEach(function (o) {
-var k = o.rank || o.trad;
-if (!by[k]) {
-by[k] = { name: o.rank || o.trad, n: o.rank ? o.n : null, atk: [], sdc: [], dc: [] };
-ord.push(k);
-}
-(o.cells || []).forEach(function (c) {
-(c.atk ? by[k].atk : c.spell ? by[k].sdc : by[k].dc).push(c);
-});
-});
-return ord.map(function (k) {
-return by[k];
-});
-}
-var SPEC_COLS = [
-["atk", "Attack Modifier"],
-["sdc", "Spell Save DC"],
-["dc", "Save DC"]
+/* The columns of the Special Skills table, on the page and in the note. A row keeps the formula
+cells of each column under the column's key. */
+var SPECIAL_COLUMNS = [
+{ key: "attack", title: "Attack Modifier" },
+{ key: "spellSaveDc", title: "Spell Save DC" },
+{ key: "saveDc", title: "Save DC" }
 ];
-function specShort(c) {
-return traditionOf(c.title);
+/* One row per special skill (st.specials grouped by rank, or by tradition when it has no rank):
+{ name, rank (null without one), attack: [cell...], spellSaveDc: [...], saveDc: [...] }. */
+function specialRows(st) {
+var byName = {},
+order = [];
+st.specials.forEach(function (group) {
+var name = group.rank || group.trad;
+if (!byName[name]) {
+byName[name] = { name: name, rank: group.rank ? group.n : null };
+SPECIAL_COLUMNS.forEach(function (column) {
+byName[name][column.key] = [];
+});
+order.push(name);
 }
-function specialLines(st) {
-var rows = specRows(st);
+(group.cells || []).forEach(function (cell) {
+byName[name][cell.atk ? "attack" : cell.spell ? "spellSaveDc" : "saveDc"].push(cell);
+});
+});
+return order.map(function (name) {
+return byName[name];
+});
+}
+/* The columns that have a value in at least one row; the page and the note show only these. */
+function specialColumnsUsed(rows) {
+return SPECIAL_COLUMNS.filter(function (column) {
+return rows.some(function (row) {
+return row[column.key].length;
+});
+});
+}
+function specialSkillsHtml(st) {
+var rows = specialRows(st);
 if (!rows.length) return "";
-var cols = SPEC_COLS.filter(function (c) {
-return rows.some(function (r) {
-return r[c[0] ].length;
-});
-});
+var cols = specialColumnsUsed(rows);
 var cell = function (cs, lab) {
 if (!cs.length) return '<span class="lcc-sv none" data-col="' + esc(lab) + '">\u2013</span>';
 return (
@@ -9277,7 +9789,7 @@ return (
 '<span class="lcc-svi" title="' +
 esc(c.title + ": " + c.calc) +
 '">' +
-(cs.length > 1 ? '<span class="lcc-svl">' + linkHtml(c.title, specShort(c)) + "</span>" : "") +
+(cs.length > 1 ? '<span class="lcc-svl">' + linkHtml(c.title, traditionOf(c.title)) + "</span>" : "") +
 "<b>" +
 esc(c.val) +
 "</b><small>" +
@@ -9290,14 +9802,12 @@ calcHtml(c.calc) +
 );
 };
 return (
-'<div class="lcc-specials lcc-spect' +
-cols.length +
-'"><span class="lcc-boxh">Special Skills</span><div class="lcc-sgrid" style="--n:' +
+'<div class="lcc-specials"><span class="lcc-boxh">Special Skills</span><div class="lcc-sgrid" style="--n:' +
 cols.length +
 '"><span class="lcc-sh">Special Skill</span>' +
 cols
-.map(function (c) {
-return '<span class="lcc-sh c">' + c[1] + "</span>";
+.map(function (column) {
+return '<span class="lcc-sh c">' + column.title + "</span>";
 })
 .join("") +
 rows
@@ -9306,11 +9816,11 @@ return (
 '<span class="lcc-sname"><b>' +
 linkHtml(r.name, r.name) +
 "</b>" +
-(r.n != null ? ' <span class="lcc-muted">Rank\u00a0' + r.n + "</span>" : "") +
+(r.rank != null ? ' <span class="lcc-muted">Rank\u00a0' + r.rank + "</span>" : "") +
 "</span>" +
 cols
-.map(function (c) {
-return cell(r[c[0] ], c[1]);
+.map(function (column) {
+return cell(r[column.key], column.title);
 })
 .join("")
 );
@@ -9319,14 +9829,14 @@ return cell(r[c[0] ], c[1]);
 "</div></div>"
 );
 }
-function statCard(x, extraCls) {
+function statCardHtml(x, extraCls) {
 return (
 '<div class="lcc-stat' +
 (extraCls ? " " + extraCls : "") +
 '"><span class="lcc-stitle" title="' +
 esc(x.label) +
 '">' +
-(D.byTitle[x.title.toLowerCase()] ? linkHtml(x.title, shortLabel(x)) : esc(shortLabel(x))) +
+linkHtml(x.title, shortLabel(x)) +
 "</span><b>" +
 esc(x.value) +
 '</b><span class="lcc-calc">' +
@@ -9364,16 +9874,20 @@ by = statsByTitle(st);
 setStepBody(
 "stats",
 (provisional
-? '<p class="lcc-hint lcc-todo-hint">Provisional: these numbers change as you finish steps 1 and 2.</p>'
+? '<p class="lcc-hint lcc-todo-hint lcc-provisional">Provisional: these numbers change as you finish steps\u00a0' +
+stepById("attr").num +
+" and " +
+stepById("anc").num +
+".</p>"
 : "") +
 attributeStripHtml(st) +
 '<div class="lcc-boxrow">' +
-armourBox(st) +
+armourBoxHtml(st) +
 evasionBoxHtml(by["Evasion Class"]) +
 "</div>" +
-coreCardsHtml(by) +
+coreCardsHtml(st, by) +
 resourcesBoxHtml(st) +
-specialLines(st) +
+specialSkillsHtml(st) +
 weaponsBoxHtml(st) +
 st.warn
 .map(function (w) {
@@ -9427,23 +9941,22 @@ calcHtml(ec.calc) +
 "</small></span></div>"
 );
 }
-/* The core stat cards, with a Death Save card after Hit Die. */
-function coreCardsHtml(by) {
-var deathSave =
-'<div class="lcc-stat"><span class="lcc-stitle">' +
-linkHtml("Death Saving Throw", "Death Save") +
-"</span><b>" +
-sgn(C.attr.Constitution) +
-'</b><span class="lcc-calc">1d20 + Con ' +
-fmtNum(C.attr.Constitution) +
-"</span></div>";
+/* The core stat cards, with a Death Save card after Hit Die (in the note it is a row of the
+Saving Throws table, so it is not one of CORE_STATS). */
+function coreCardsHtml(st, by) {
+var deathSave = statCardHtml({
+title: "Death Saving Throw",
+label: "Death Save",
+value: sgn(st.deathSave),
+calc: "1d20 + Con " + fmtNum(st.deathSave)
+});
 return (
 '<div class="lcc-stats lcc-corestats">' +
 CORE_STATS.filter(function (c) {
 return c.page === "card" && by[c.title];
 })
 .map(function (c) {
-return statCard(by[c.title]) + (c.title === "Hit Die" ? deathSave : "");
+return statCardHtml(by[c.title]) + (c.title === "Hit Die" ? deathSave : "");
 })
 .join("") +
 "</div>"
@@ -9492,18 +10005,19 @@ weapons.map(weaponRowHtml).join("") +
 );
 }
 function weaponRowHtml(x) {
-var w = x.weapon,
-linkOrText = function (title) {
-return D.byTitle[title.toLowerCase()] ? linkHtml(title, title) : esc(title);
-};
+var w = x.weapon;
 return (
 '<div class="lcc-wrow"><span class="lcc-wname">' +
-linkOrText(x.title) +
+linkHtml(x.title, x.title) +
 (w.props.length
 ? '<small class="lcc-wprops"><span class="lcc-spect">Properties</span>' + wPropsHtml(w) + "</small>"
 : "") +
 '</span><span class="lcc-wv"><span class="lcc-spect">Action</span><span class="lcc-wdmg">' +
-(w.act ? linkOrText(w.act) : "—") +
+(w.act
+? linkHtml(w.act, w.act)
+: '<span class="lcc-muted" title="The weapon’s rules page states no attack action">' +
+NOT_STATED +
+"</span>") +
 '</span></span><span class="lcc-wv"><span class="lcc-spect">Attack</span><b>' +
 esc(x.value) +
 "</b><small>" +
@@ -9511,12 +10025,16 @@ calcHtml(x.calc) +
 '</small></span><span class="lcc-wv"><span class="lcc-spect">Damage</span><span class="lcc-wdmg">' +
 wDamageHtml(w) +
 "</span>" +
-(w.dice ? "<small>" + esc(w.dcalc || "no attribute bonus") + "</small>" : "") +
+(w.dice ? "<small>" + esc(w.dcalc || "no attribute in this weapon’s rules") + "</small>" : "") +
 "</span></div>"
 );
 }
-/* Step 8: character analysis (same rules as the Character Analyzer). Part of App(root); shared state in app/01-main.js. */
-var AN = {
+/* The Character Analysis step (same rules as the Character Analyzer). Part of App(root); shared state in
+app/01-main.js. */
+/* The analysis works on LP: every talent spreads its cost over its tags (see lpByTag), and the
+shares below are percentages of the LP that carry such a tag. */
+var ANALYSIS = {
+/* power types: where the character's power comes from (the Source of Power bar) */
 types: [
 { key: "martial", label: "Martial", color: "#166538" },
 { key: "spellcasting", label: "Spellcaster", color: "#9d271d" },
@@ -9532,69 +10050,71 @@ control: "control",
 mobility: "mobility",
 utility: "utility"
 },
+/* a spell source (arcane, divine...) is named in the sentence when it has at least this share
+of the spellcasting LP; with none that large the caster is "eclectic" */
 sourceShare: 30,
+/* a caster or supernatural character is "full" at this share of one power type... */
 pureShare: 70,
+/* ...and a martial one only at this higher share, since most characters own some martial talents */
 fullMartial: 85,
+/* the adjective for a magical (non-spell) source; noFlavour when no source is large enough */
 flavours: { divine: "holy", pact: "eldritch", spiritual: "mystic", innate: "gifted" },
 noFlavour: "supernatural",
+/* how strongly the sentence puts the role focus: min is the share of role LP the top two roles
+hold together; the first band reached is used, and below the last one no focus is named */
 bands: [
 { min: 80, focus: "single-mindedly", neglect: "largely" },
 { min: 65, focus: "heavily", neglect: "largely" },
 { min: 50, focus: "mainly", neglect: "somewhat" }
 ],
+/* Each picked spell, technique, rune, formula or schema counts as this many LP of its own tags
+(a talent costs 3-5 LP and grants several picks, so a pick weighs a small part of it). */
+itemWeight: 0.2,
 /* A second role counts as a focus too when it has at least this share of the top role's points. */
 secondRoleRatio: 0.5,
 /* Classification: below minorShare the second power source doesn't count (pure); at hybridShare
 the third source makes the character a hybrid. */
 minorShare: 20,
 hybridShare: 25,
-/* usesFlavour: the phrase names the supernatural flavour ("holy", "eldritch", ...). badge is
-the short class name. */
+/* usesFlavour: the phrase names the supernatural flavour ("holy", "eldritch", ...). */
 classes: {
 "pure-martial": {
-badge: "Full martial",
 usesFlavour: false,
 phrase: function () {
 return "full martial";
 }
 },
 "pure-spellcasting": {
-badge: "Full caster",
 usesFlavour: false,
 phrase: function (s) {
 return s + "full caster";
 }
 },
 "pure-magical": {
-badge: "Full supernatural",
 usesFlavour: true,
 phrase: function (s, f) {
 return "pure " + f;
 }
 },
 hybrid: {
-badge: "Pure hybrid",
 usesFlavour: true,
 phrase: function (s, f) {
 return f + " martial " + s + "caster";
 }
 },
 "martial-half-caster": {
-badge: "Martial half-caster",
 usesFlavour: false,
 phrase: function (s) {
 return "martial " + s + "half-caster";
 }
 },
 "supernatural-half-caster": {
-badge: "Supernatural caster",
 usesFlavour: true,
 phrase: function (s, f) {
 return f + " " + s + "caster";
 }
 },
 "martial-half-supernatural": {
-badge: "Supernatural martial",
 usesFlavour: true,
 phrase: function (s, f) {
 return f + " martial";
@@ -9614,18 +10134,22 @@ Root: "#6f8a2b",
 Spellcasting: "#9d271d",
 Spiritual: "#2f8f83"
 },
+/* colours for talent groups that have none of their own above, handed out in this order */
 extra: ["#c07a4a", "#4f7d9c", "#b05f86", "#5f6f52", "#6b6257"]
 };
+var POWER_TYPE_KEYS = ANALYSIS.types.map(function (type) {
+return type.key;
+});
 /* Some rules pages tag "spellcaster" where most say "spellcasting"; the analysis treats them as one. */
 function normaliseTags(tags) {
 return tags.map(function (g) {
 return g === "spellcaster" ? "spellcasting" : g;
 });
 }
-function anTags(t) {
+function analysisTags(t) {
 return normaliseTags(t.entry.tags);
 }
-function anGroup(t) {
+function talentGroupName(t) {
 var g = String(t.group || "")
 .replace(/\s+/g, " ")
 .trim();
@@ -9633,16 +10157,16 @@ if (!g || g === "Other") g = t.isAncestry ? "Ancestry Talent" : "No group";
 return g.replace(/ Talents?$/i, "");
 }
 /* Each taken talent once, with how many copies were taken and its analysis tags. */
-function anPicks() {
+function analysedTalents() {
 return ownedTalentTitles().map(function (title) {
 var t = T(title);
-return { t: t, copies: copiesOf(title), tags: anTags(t) };
+return { t: t, copies: copiesOf(title), tags: analysisTags(t) };
 });
 }
 function itemGiver(t) {
 return !!(t.picks.length || t.addsLists.length || t.unlocks);
 }
-function anItems() {
+function analysedPicks() {
 var seen = {},
 out = [];
 var addI = function (slug) {
@@ -9650,7 +10174,7 @@ var e = D.bySlug[slug];
 if (!e || seen[slug]) return;
 seen[slug] = 1;
 out.push({
-t: { title: e.title, cost: 0.2, group: "", item: true },
+t: { title: e.title, cost: ANALYSIS.itemWeight, group: "", item: true },
 copies: 1,
 tags: normaliseTags(e.tags)
 });
@@ -9665,40 +10189,36 @@ if (/spell list$/i.test(ps.from)) (C.lists[ps.from] || []).forEach(addI);
 });
 return out;
 }
-/* Talents that grant spells or techniques keep only their power-source tags; their picks count instead. */
-var AN_SRC = ["martial", "spellcasting", "magical"];
-function anBasis() {
-return anPicks()
+/* Talents that grant spells or techniques keep only their power-type tags; their picks count instead. */
+function analysisEntries() {
+return analysedTalents()
 .map(function (p) {
 return itemGiver(p.t)
 ? {
 t: p.t,
 copies: p.copies,
 tags: p.tags.filter(function (g) {
-return AN_SRC.indexOf(g) >= 0;
+return POWER_TYPE_KEYS.indexOf(g) >= 0;
 })
 }
 : p;
 })
-.concat(anItems());
+.concat(analysedPicks());
 }
-function anSplit(keys, only) {
-var totals = {},
-counted = [],
-skipped = [];
+/* Spreads every analysed talent's LP (cost × copies) evenly over those of its tags that are in
+keys; talents with none of them are left out. only(entry) limits which talents count.
+Returns { totals: LP per key, percent: share per key, total }. */
+function lpByTag(keys, only) {
+var totals = {};
 keys.forEach(function (k) {
 totals[k] = 0;
 });
-anBasis().forEach(function (p) {
+analysisEntries().forEach(function (p) {
 if (only && !only(p)) return;
 var hits = keys.filter(function (k) {
 return p.tags.indexOf(k) >= 0;
 });
-if (!hits.length) {
-skipped.push(p.t.title);
-return;
-}
-counted.push(p.t.title);
+if (!hits.length) return;
 var share = (p.t.cost * p.copies) / hits.length;
 hits.forEach(function (k) {
 totals[k] += share;
@@ -9713,7 +10233,7 @@ percent = {};
 keys.forEach(function (k) {
 percent[k] = total ? (totals[k] / total) * 100 : 0;
 });
-return { totals: totals, percent: percent, total: total, counted: counted, skipped: skipped };
+return { totals: totals, percent: percent, total: total };
 }
 /* keys sorted by value, largest first; ties keep their original order. */
 function sortByValueDesc(keys, valueOf) {
@@ -9728,68 +10248,77 @@ return valueOf(y[0]) - valueOf(x[0]) || x[1] - y[1];
 return x[0];
 });
 }
-function anClassify(pc) {
-var o = sortByValueDesc(
-AN.types.map(function (t) {
-return t.key;
+/* The key of ANALYSIS.classes that fits the percentages of the three power types:
+- "pure-<type>" when the largest type dominates (a martial needs fullMartial; a caster or
+supernatural character needs pureShare, or a second type below minorShare);
+- "hybrid" when even the smallest type reaches hybridShare;
+- otherwise a mix named after the two largest types. */
+function classifyPowerType(percent) {
+var bySize = sortByValueDesc(POWER_TYPE_KEYS, function (key) {
+return percent[key];
 }),
-function (k) {
-return pc[k];
-}
-);
-var first = o[0],
-second = o[1],
-third = o[2];
+first = bySize[0],
+second = bySize[1],
+third = bySize[2];
 if (first === "martial") {
-if (pc.martial >= AN.fullMartial) return "pure-martial";
-} else if (pc[first] >= AN.pureShare || pc[second] < AN.minorShare) return "pure-" + first;
-if (pc[third] >= AN.hybridShare) return "hybrid";
+if (percent.martial >= ANALYSIS.fullMartial) return "pure-martial";
+} else if (percent[first] >= ANALYSIS.pureShare || percent[second] < ANALYSIS.minorShare)
+return "pure-" + first;
+if (percent[third] >= ANALYSIS.hybridShare) return "hybrid";
 var pair = [first, second];
 if (pair.indexOf("martial") >= 0 && pair.indexOf("spellcasting") >= 0) return "martial-half-caster";
 if (pair.indexOf("magical") >= 0 && pair.indexOf("spellcasting") >= 0) return "supernatural-half-caster";
 return "martial-half-supernatural";
 }
-function anBySize(src) {
+/* The spell sources with any LP, largest first. split is an lpByTag result over ANALYSIS.sources. */
+function sourcesLargestFirst(split) {
 return sortByValueDesc(
-AN.sources.filter(function (s) {
-return src.totals[s] > 0;
+ANALYSIS.sources.filter(function (s) {
+return split.totals[s] > 0;
 }),
 function (s) {
-return src.totals[s];
+return split.totals[s];
 }
 );
 }
-function anSourceWord(src) {
-if (!src.total) return "";
-var n = anBySize(src).filter(function (s) {
-return src.percent[s] >= AN.sourceShare;
+/* The spell sources named in the sentence: the one or two with at least sourceShare
+("arcane", "arcane-divine"), "eclectic" when none is that large, "" for a non-caster. */
+function spellSourceWord(split) {
+if (!split.total) return "";
+var named = sourcesLargestFirst(split).filter(function (s) {
+return split.percent[s] >= ANALYSIS.sourceShare;
 });
-return n.length ? n.slice(0, 2).join("-") : "eclectic";
+return named.length ? named.slice(0, 2).join("-") : "eclectic";
 }
-function anFlavour(ms) {
-var n = anBySize(ms)
+/* The adjective for the character's magical (non-spell) talents: "holy", "eldritch mystic", or
+noFlavour ("supernatural") when no source with a flavour reaches sourceShare. */
+function magicFlavour(split) {
+var named = sourcesLargestFirst(split)
 .filter(function (s) {
-return AN.flavours[s] && ms.percent[s] >= AN.sourceShare;
+return ANALYSIS.flavours[s] && split.percent[s] >= ANALYSIS.sourceShare;
 })
 .slice(0, 2);
-return n.length
-? n
+return named.length
+? named
 .map(function (s) {
-return AN.flavours[s];
+return ANALYSIS.flavours[s];
 })
 .join(" ")
-: AN.noFlavour;
+: ANALYSIS.noFlavour;
 }
-function anLabel(key, source, flavour) {
-var c = AN.classes[key],
-shown = c.usesFlavour && AN.flavours[source] === flavour ? "" : source;
+/* The class phrase of the sentence, e.g. "arcane full caster". The source word is left out when
+the flavour already says it ("holy" for divine). */
+function classPhrase(key, source, flavour) {
+var c = ANALYSIS.classes[key],
+shown = c.usesFlavour && ANALYSIS.flavours[source] === flavour ? "" : source;
 return c
 .phrase(shown ? shown + " " : "", flavour)
 .replace(/\s+/g, " ")
 .trim();
 }
-function anList(w) {
-return w.length <= 1 ? w.join("") : w.slice(0, -1).join(", ") + " and " + w[w.length - 1];
+function wordList(words) {
+if (words.length <= 1) return words.join("");
+return words.slice(0, -1).join(", ") + " and " + words[words.length - 1];
 }
 /* Which roles the character focuses on: the top role (and a close second), how much of the total
 the top two hold (band: "heavily", "mainly"...), and the weakest roles. */
@@ -9797,21 +10326,21 @@ function roleFocus(roles) {
 var val = function (r) {
 return roles.totals[r];
 },
-sorted = sortByValueDesc(AN.roles, val),
+sorted = sortByValueDesc(ANALYSIS.roles, val),
 share = roles.percent[sorted[0] ] + roles.percent[sorted[1] ],
 band =
-AN.bands.filter(function (b) {
+ANALYSIS.bands.filter(function (b) {
 return share >= b.min;
 })[0] || null,
 best = val(sorted[0]),
-top = AN.roles.filter(function (r) {
+top = ANALYSIS.roles.filter(function (r) {
 return val(r) === best;
 });
 if (top.length === 1) {
 var next = val(sorted[1]);
-if (next > 0 && next >= best * AN.secondRoleRatio)
+if (next > 0 && next >= best * ANALYSIS.secondRoleRatio)
 top = top.concat(
-AN.roles.filter(function (r) {
+ANALYSIS.roles.filter(function (r) {
 return val(r) === next;
 })
 );
@@ -9819,7 +10348,7 @@ return val(r) === next;
 top.sort(function (x, y) {
 return val(y) - val(x);
 });
-var others = AN.roles.filter(function (r) {
+var others = ANALYSIS.roles.filter(function (r) {
 return top.indexOf(r) < 0;
 }),
 lowestValue = others.length ? Math.min.apply(null, others.map(val)) : 0,
@@ -9828,7 +10357,6 @@ return val(r) === lowestValue;
 });
 return {
 top: top,
-share: share,
 band: band,
 lowest: lowest,
 lowestValue: lowestValue,
@@ -9836,53 +10364,39 @@ everythingElse: lowest.length === others.length
 };
 }
 function analyse() {
-var types = anSplit(
-AN.types.map(function (t) {
-return t.key;
-})
-);
-var sources = anSplit(AN.sources, function (p) {
+var types = lpByTag(POWER_TYPE_KEYS);
+var sources = lpByTag(ANALYSIS.sources, function (p) {
 return p.tags.indexOf("spellcasting") >= 0;
 });
-var magic = anSplit(AN.sources, function (p) {
+var magic = lpByTag(ANALYSIS.sources, function (p) {
 return p.tags.indexOf("magical") >= 0;
 });
-var roles = anSplit(AN.roles);
-var key = types.total ? anClassify(types.percent) : null,
-flavour = anFlavour(magic),
-source = anSourceWord(sources);
-var label = key ? anLabel(key, source, flavour) : "character",
+var roles = lpByTag(ANALYSIS.roles);
+var key = types.total ? classifyPowerType(types.percent) : null,
+flavour = magicFlavour(magic),
+source = spellSourceWord(sources);
+var label = key ? classPhrase(key, source, flavour) : "character",
 focus = roles.total ? roleFocus(roles) : null;
-var rp = pct100(
-AN.roles.map(function (k) {
+var rolePoints = pct100(
+ANALYSIS.roles.map(function (k) {
 return roles.totals[k];
 })
 );
 roles.points = {};
-AN.roles.forEach(function (k, i) {
-roles.points[k] = rp[i];
+ANALYSIS.roles.forEach(function (k, i) {
+roles.points[k] = rolePoints[i];
 });
-return {
-types: types,
-sources: sources,
-magic: magic,
-roles: roles,
-key: key,
-source: source,
-flavour: flavour,
-label: label,
-focus: focus
-};
+return { types: types, roles: roles, label: label, focus: focus };
 }
-function anRoleWords(rs, html) {
-var t = anList(
-rs.map(function (r) {
-return AN.roleNouns[r];
+function roleWords(roles, html) {
+var text = wordList(
+roles.map(function (r) {
+return ANALYSIS.roleNouns[r];
 })
 );
-return html ? "<b>" + esc(t) + "</b>" : t;
+return html ? "<b>" + esc(text) + "</b>" : text;
 }
-function anSentence(r, html) {
+function analysisSentence(r, html) {
 var label = cap1(r.label),
 b = function (x) {
 return html ? "<b>" + esc(x) + "</b>" : x;
@@ -9893,11 +10407,11 @@ return html ? esc(x) : x;
 if (!r.focus) return e(label) + ".";
 var f = r.focus;
 if (!f.band) return e(label) + " " + b("jack of all trades") + ".";
-var out = e(label + " " + f.band.focus + " focusing on ") + anRoleWords(f.top, html) + ".";
+var out = e(label + " " + f.band.focus + " focusing on ") + roleWords(f.top, html) + ".";
 var verb = f.lowestValue === 0 ? "Neglecting" : cap1(f.band.neglect) + " neglecting";
 if (f.lowest.length >= 3 && f.everythingElse) out += " " + e(verb + " ") + b("everything else") + ".";
 else if (f.lowest.length >= 4) {
-var kept = AN.roles.filter(function (role) {
+var kept = ANALYSIS.roles.filter(function (role) {
 return f.top.indexOf(role) < 0 && f.lowest.indexOf(role) < 0;
 });
 out +=
@@ -9905,9 +10419,9 @@ out +=
 e(verb + " ") +
 b(
 "everything but " +
-anList(
+wordList(
 kept.map(function (role) {
-return AN.roleNouns[role];
+return ANALYSIS.roleNouns[role];
 })
 )
 ) +
@@ -9916,10 +10430,12 @@ return AN.roleNouns[role];
 out +=
 " " +
 e(cap1(f.lowestValue === 0 ? "entirely" : f.band.neglect) + " neglecting ") +
-anRoleWords(f.lowest, html) +
+roleWords(f.lowest, html) +
 ".";
 return out;
 }
+/* Whole percentages of vals that add up to exactly 100 (largest-remainder rounding), so the role
+points never sum to 99 or 101. All zeros when vals has no total. */
 function pct100(vals) {
 var tot = sum(vals);
 if (!tot)
@@ -9946,14 +10462,14 @@ out[i]++;
 });
 return out;
 }
-function anGroupColors(groups) {
+function colorsForGroups(groups) {
 var out = {},
 i = 0;
 groups
 .slice()
 .sort()
 .forEach(function (g) {
-out[g] = AN.groupColors[g] || AN.extra[i++ % AN.extra.length];
+out[g] = ANALYSIS.groupColors[g] || ANALYSIS.extra[i++ % ANALYSIS.extra.length];
 });
 return out;
 }
@@ -9963,20 +10479,20 @@ var steps = [1, 2, 3, 4, 5, 6, 8, 10, 12, 15, 20, 25, 30, 40, 50, 60, 80, 100];
 for (var i = 0; i < steps.length; i++) if (steps[i] >= v) return steps[i];
 return Math.ceil(v / 50) * 50;
 }
-/* --- chart data and geometry shared by the page and the exported pictures (app/10) --- */
+/* --- chart data and geometry shared by the page and the exported pictures (app/12-analysis-images.js) --- */
 /* Talents per talent group, largest first, with each group's colour. */
-function groupCounts(picks) {
+function groupCounts(talents) {
 var counts = {},
 total = 0;
-picks.forEach(function (p) {
-var g = anGroup(p.t);
+talents.forEach(function (p) {
+var g = talentGroupName(p.t);
 counts[g] = (counts[g] || 0) + p.copies;
 total += p.copies;
 });
 return {
 counts: counts,
 total: total,
-colors: anGroupColors(Object.keys(counts)),
+colors: colorsForGroups(Object.keys(counts)),
 order: Object.keys(counts).sort(function (x, y) {
 return counts[y] - counts[x] || x.localeCompare(y);
 })
@@ -10003,17 +10519,20 @@ offset += len;
 return arc;
 });
 }
+/* Where a value of zero sits on a radar spoke, as a share of the radius: a small inner ring, not
+the centre, so a profile with one strong role still shows a shape and its dots do not pile up. */
+var RADAR_HUB = 0.1;
 /* A radar chart with one spoke per role, starting at the top and going clockwise. max is the
 value at the outer ring. */
 function radarGeometry(cx, cy, R, max) {
-var step = 360 / AN.roles.length;
+var step = 360 / ANALYSIS.roles.length;
 function at(i, v) {
 var ang = ((-90 + i * step) * Math.PI) / 180,
-d = (v / max) * R;
+d = (RADAR_HUB + (1 - RADAR_HUB) * (v / max)) * R;
 return [cx + d * Math.cos(ang), cy + d * Math.sin(ang)];
 }
 function pointsText(valueOf) {
-return AN.roles
+return ANALYSIS.roles
 .map(function (k, i) {
 return at(i, valueOf(k))
 .map(function (v) {
@@ -10045,7 +10564,7 @@ function radarMax(points) {
 return niceMax(
 Math.max.apply(
 null,
-AN.roles.map(function (k) {
+ANALYSIS.roles.map(function (k) {
 return points[k];
 })
 )
@@ -10057,61 +10576,164 @@ if (r.focus && r.focus.top.indexOf(k) >= 0) return "top";
 if (r.focus && r.focus.band && r.focus.lowest.indexOf(k) >= 0) return "low";
 return "";
 }
+/* --- one drawing per chart, styled for the page (CSS classes) or a picture (inline colours) --- */
+/* Donut circles. o: {cx, cy, r, width, gap, rotateEach, titles}. The page rotates the whole group
+and adds hover titles; the picture rotates each circle (no group element). */
+function donutSvg(groups, o) {
+return donutArcs(groups, o.r, o.gap)
+.map(function (a) {
+return (
+'<circle cx="' +
+o.cx +
+'" cy="' +
+o.cy +
+'" r="' +
+o.r +
+'" fill="none" stroke="' +
+a.color +
+'" stroke-width="' +
+o.width +
+'" stroke-dasharray="' +
+a.dasharray +
+'" stroke-dashoffset="' +
+a.dashoffset +
+'"' +
+(o.rotateEach ? ' transform="rotate(-90 ' + o.cx + " " + o.cy + ')"' : "") +
+(o.titles
+? "><title>" +
+esc(a.group) +
+": " +
+groups.counts[a.group] +
+" (" +
+groupPercent(groups, a.group) +
+"%)</title></circle>"
+: "/>")
+);
+})
+.join("");
+}
+/* The role radar: rings, spokes, the shape, its corner dots and the labels.
+o: {cx, cy, R, labelAt (× max), labelDy, style}; style holds the attribute text for grid, shape,
+dot and label(emphasis), so the page can use classes and the picture inline colours. */
+function radarSvg(r, o) {
+var points = r.roles.points,
+max = radarMax(points),
+radar = radarGeometry(o.cx, o.cy, o.R, max),
+style = o.style;
+return (
+[0, 0.25, 0.5, 0.75, 1]
+.map(function (fraction) {
+return '<polygon points="' + radar.ring(fraction) + '"' + style.grid + "/>";
+})
+.join("") +
+ANALYSIS.roles
+.map(function (k, i) {
+var end = radar.at(i, max);
+return (
+'<line x1="' +
+o.cx +
+'" y1="' +
+o.cy +
+'" x2="' +
+end[0].toFixed(1) +
+'" y2="' +
+end[1].toFixed(1) +
+'"' +
+style.grid +
+"/>"
+);
+})
+.join("") +
+'<polygon points="' +
+radar.shape(points) +
+'"' +
+style.shape +
+"/>" +
+ANALYSIS.roles
+.map(function (k, i) {
+var p = radar.at(i, points[k]);
+return '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '"' + style.dot + "/>";
+})
+.join("") +
+ANALYSIS.roles
+.map(function (k, i) {
+var p = radar.at(i, max * o.labelAt);
+return (
+'<text x="' +
+p[0].toFixed(1) +
+'" y="' +
+(p[1] + o.labelDy).toFixed(1) +
+'" text-anchor="' +
+radar.anchor(p) +
+'"' +
+style.label(roleEmphasis(r, k)) +
+">" +
+cap1(ANALYSIS.roleNouns[k]) +
+" " +
+points[k] +
+"</text>"
+);
+})
+.join("")
+);
+}
 /* --- the page --- */
 function renderAnalysis() {
-var picks = anPicks();
-if (!picks.length) {
+var talents = analysedTalents();
+if (!talents.length) {
 setStepBody(
 "ana",
-'<p class="lcc-hint">Add talents in step 4 and this step describes the kind of character they make: martial, spellcaster or magical, which talent groups you lean on, and which roles you fill.</p>'
+'<p class="lcc-hint">Add talents in ' +
+stepRef("tal") +
+" and this step describes the kind of character they make: martial, spellcaster or magical, which talent groups you lean on, and which roles you fill.</p>"
 );
 return;
 }
 var r = analyse(),
-groups = groupCounts(picks);
+groups = groupCounts(talents);
 setStepBody(
 "ana",
 '<div class="lcc-ana"><div class="lcc-anbox lcc-ansent"><p class="lcc-antext">' +
-anSentence(r, true) +
+analysisSentence(r, true) +
 "</p></div>" +
 sourceOfPowerHtml(r.types) +
 '<div class="lcc-angrid">' +
 talentGroupsHtml(groups) +
 roleProfileHtml(r) +
 "</div>" +
-anTreeChart(picks, groups.colors) +
+treeChartHtml(talents, groups.colors) +
 "</div>"
 );
 }
-function sourceOfPowerHtml(ty) {
+function sourceOfPowerHtml(types) {
 var h =
 '<div class="lcc-anbox lcc-antype"><div class="lcc-anhead"><span class="lcc-boxh">Source of Power</span></div>';
-if (!ty.total)
+if (!types.total)
 return (
 h + '<p class="lcc-hint">None of these talents is tagged martial, spellcasting or magical.</p></div>'
 );
 var pct = function (t) {
-return Math.round(ty.percent[t.key]);
+return Math.round(types.percent[t.key]);
 };
 return (
 h +
 '<div class="lcc-anbar" role="img" aria-label="' +
 esc(
-AN.types
+ANALYSIS.types
 .map(function (t) {
 return t.label + " " + pct(t) + "%";
 })
 .join(", ")
 ) +
 '">' +
-AN.types
+ANALYSIS.types
 .filter(function (t) {
-return ty.totals[t.key] > 0;
+return types.totals[t.key] > 0;
 })
 .map(function (t) {
 return (
 '<span style="width:' +
-ty.percent[t.key].toFixed(2) +
+types.percent[t.key].toFixed(2) +
 "%;background:" +
 t.color +
 '" title="' +
@@ -10124,7 +10746,7 @@ pct(t) +
 .join("") +
 "</div>" +
 '<div class="lcc-anlegend">' +
-AN.types
+ANALYSIS.types
 .map(function (t) {
 return (
 '<span><i style="background:' + t.color + '"></i>' + t.label + " <b>" + pct(t) + "%</b></span>"
@@ -10137,29 +10759,7 @@ return (
 function talentGroupsHtml(groups) {
 var size = 150,
 c = size / 2,
-arcs = donutArcs(groups, 62, 1.5)
-.map(function (a) {
-return (
-'<circle cx="' +
-c +
-'" cy="' +
-c +
-'" r="62" fill="none" stroke="' +
-a.color +
-'" stroke-width="26" stroke-dasharray="' +
-a.dasharray +
-'" stroke-dashoffset="' +
-a.dashoffset +
-'"><title>' +
-esc(a.group) +
-": " +
-groups.counts[a.group] +
-" (" +
-groupPercent(groups, a.group) +
-"%)</title></circle>"
-);
-})
-.join("");
+arcs = donutSvg(groups, { cx: c, cy: c, r: 62, width: 26, gap: 1.5, titles: true });
 return (
 '<div class="lcc-anbox"><span class="lcc-boxh">Talent Groups<small class="lcc-muted lcc-boxsub">by number of talents</small></span><div class="lcc-donutwrap"><svg viewBox="0 0 ' +
 size +
@@ -10203,76 +10803,35 @@ groupPercent(groups, g) +
 );
 }
 function roleProfileHtml(r) {
-var ro = r.roles,
+var roles = r.roles,
 h = '<div class="lcc-anbox"><div class="lcc-anhead"><span class="lcc-boxh">Role Profile</span></div>';
-if (!ro.total)
+if (!roles.total)
 return (
 h +
 '<p class="lcc-hint">None of these talents has a role tag (offensive, defensive, support, control, mobility or utility) yet.</p></div>'
 );
-var max = radarMax(ro.points),
-centre = 160,
-radar = radarGeometry(centre, centre, 126, max);
-var svg =
-[0.25, 0.5, 0.75, 1]
-.map(function (fraction) {
-return '<polygon points="' + radar.ring(fraction) + '" class="lcc-radgrid"/>';
-})
-.join("") +
-AN.roles
-.map(function (k, i) {
-var end = radar.at(i, max);
-return (
-'<line x1="' +
-centre +
-'" y1="' +
-centre +
-'" x2="' +
-end[0].toFixed(1) +
-'" y2="' +
-end[1].toFixed(1) +
-'" class="lcc-radgrid"/>'
-);
-})
-.join("") +
-'<polygon points="' +
-radar.shape(ro.points) +
-'" class="lcc-radshape"/>' +
-AN.roles
-.map(function (k, i) {
-var p = radar.at(i, ro.points[k]);
-return (
-'<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="3.5" class="lcc-raddot"/>'
-);
-})
-.join("") +
-AN.roles
-.map(function (k, i) {
-var p = radar.at(i, max * 1.14);
-return (
-'<text x="' +
-p[0].toFixed(1) +
-'" y="' +
-(p[1] + 4).toFixed(1) +
-'" text-anchor="' +
-radar.anchor(p) +
-'" class="lcc-radlbl ' +
-roleEmphasis(r, k) +
-'">' +
-cap1(AN.roleNouns[k]) +
-" " +
-ro.points[k] +
-"</text>"
-);
-})
-.join("");
+var svg = radarSvg(r, {
+cx: 160,
+cy: 160,
+R: 126,
+labelAt: 1.14,
+labelDy: 4,
+style: {
+grid: ' class="lcc-radgrid"',
+shape: ' class="lcc-radshape"',
+dot: ' r="4.5" class="lcc-raddot"',
+label: function (emphasis) {
+return ' class="lcc-radlbl ' + emphasis + '"';
+}
+}
+});
 return (
 h +
-'<svg class="lcc-radar" viewBox="-64 -4 448 328" role="img" aria-label="Role profile, points out of 100: ' +
+'<svg class="lcc-radar" viewBox="-44 0 408 320" role="img" aria-label="Role profile, points out of 100: ' +
 esc(
-AN.roles
+ANALYSIS.roles
 .map(function (k) {
-return AN.roleNouns[k] + " " + ro.points[k];
+return ANALYSIS.roleNouns[k] + " " + roles.points[k];
 })
 .join(", ")
 ) +
@@ -10281,52 +10840,52 @@ svg +
 "</svg></div>"
 );
 }
-function anTrees(picks) {
-var lp = {},
-grp = {},
+function lpPerTree(talents) {
+var lpByTree = {},
+groupByTree = {},
 total = 0;
-picks.forEach(function (p) {
-var tr = treeOf(p.t)
+talents.forEach(function (p) {
+var tree = treeOf(p.t)
 .replace(/ Talent Tree$/i, "")
 .replace(/ Talents$/i, "")
 .replace(/ Ancestry$/i, ""),
-v = p.t.cost * p.copies;
-lp[tr] = (lp[tr] || 0) + v;
-total += v;
-if (!grp[tr]) grp[tr] = anGroup(p.t);
+spent = p.t.cost * p.copies;
+lpByTree[tree] = (lpByTree[tree] || 0) + spent;
+total += spent;
+if (!groupByTree[tree]) groupByTree[tree] = talentGroupName(p.t);
 });
-var keys = Object.keys(lp).sort(function (x, y) {
-return lp[y] - lp[x] || x.localeCompare(y);
+var trees = Object.keys(lpByTree).sort(function (x, y) {
+return lpByTree[y] - lpByTree[x] || x.localeCompare(y);
 }),
-pc = pct100(
-keys.map(function (k) {
-return lp[k];
+percents = pct100(
+trees.map(function (k) {
+return lpByTree[k];
 })
 );
-var rows = keys.map(function (k, i) {
-return { tree: k, lp: lp[k], pct: pc[i], group: grp[k] };
+var rows = trees.map(function (k, i) {
+return { tree: k, lp: lpByTree[k], pct: percents[i], group: groupByTree[k] };
 });
 return { rows: rows, total: total };
 }
-function anTreeChart(picks, gcol) {
-var d = anTrees(picks);
-if (!d.rows.length) return "";
-var mx = Math.max.apply(
+function treeChartHtml(talents, groupColor) {
+var chart = lpPerTree(talents);
+if (!chart.rows.length) return "";
+var largest = Math.max.apply(
 null,
-d.rows.map(function (r) {
+chart.rows.map(function (r) {
 return r.lp;
 })
 );
-var gut =
+var valueGutter =
 Math.max.apply(
 null,
-d.rows.map(function (r) {
+chart.rows.map(function (r) {
 return (r.pct + "%").length;
 })
 ) + 1.5;
 return (
 '<div class="lcc-anbox"><div class="lcc-anhead"><span class="lcc-boxh">LP per Talent Tree</span></div><div class="lcc-hbars">' +
-d.rows
+chart.rows
 .map(function (r, i) {
 return (
 '<div class="lcc-hbar"><span class="lcc-hbl" title="' +
@@ -10334,11 +10893,11 @@ esc(r.tree) +
 '">' +
 esc(r.tree) +
 '</span><span class="lcc-hbt"><span class="lcc-hbf" style="width:calc((100% - ' +
-gut.toFixed(1) +
+valueGutter.toFixed(1) +
 "ch) * " +
-(r.lp / mx).toFixed(3) +
+(r.lp / largest).toFixed(3) +
 ");background:" +
-(gcol[r.group] || "#8c857a") +
+(groupColor[r.group] || ANALYSIS.groupColors.General) +
 '"></span><span class="lcc-hbv">' +
 r.pct +
 "%</span></span></div>"
@@ -10349,21 +10908,22 @@ r.pct +
 );
 }
 function analysisMd(imgs) {
-var picks = anPicks();
-if (!picks.length) return [];
+var talents = analysedTalents();
+if (!talents.length) return [];
 imgs = imgs || {};
 var r = analyse(),
-out = ["### Analysis", "", anSentence(r, false), ""];
+out = [NOTE_HEADINGS.analysis, "", analysisSentence(r, false), ""];
 var emb = function (k) {
 if (imgs[k]) out.push("!" + OB + imgs[k] + "|" + (k === "roles" ? 420 : 560) + CB, "");
 };
 emb("type");
 emb("groups");
 if (r.roles.total) emb("roles");
-if (anTrees(picks).rows.length) emb("trees");
+if (lpPerTree(talents).rows.length) emb("trees");
 return out;
 }
-/* Analysis charts as PNG pictures for the exported note. Part of App(root); shared state in app/01-main.js. */
+/* Analysis charts as PNG pictures for the exported note. Part of App(root); shared state in
+app/01-main.js. */
 var IMG = {
 bg: "#fcfaf6",
 line: "#e2ddd3",
@@ -10374,6 +10934,8 @@ accent: "#8b1e1e",
 warn: "#8a5a00",
 font: "Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"
 };
+/* The whole picture. @CX@ in the content (written by svgTitle, which does not know the width)
+becomes the x of the centre line. */
 function svgWrap(w, h, inner) {
 inner = inner.replace(/@CX@/g, String(w / 2));
 return (
@@ -10416,46 +10978,46 @@ esc(sub) +
 : "")
 );
 }
-function anSvgType(r) {
-var ty = r.types;
-if (!ty.total) return null;
+function powerTypeSvg(r) {
+var types = r.types;
+if (!types.total) return null;
 var w = 680,
 h = 150,
 x0 = 24,
-bw = w - 48,
+barWidth = w - 48,
 x = x0,
-segs = "",
-leg = "",
-lx = x0;
-AN.types.forEach(function (t) {
-var sw = (ty.percent[t.key] / 100) * bw;
-if (sw > 0) {
-segs +=
+segments = "",
+legend = "",
+legendX = x0;
+ANALYSIS.types.forEach(function (t) {
+var segmentWidth = (types.percent[t.key] / 100) * barWidth;
+if (segmentWidth > 0) {
+segments +=
 '<rect x="' +
 x.toFixed(1) +
 '" y="56" width="' +
-Math.max(sw - (x + sw < x0 + bw - 0.5 ? 2 : 0), 0.5).toFixed(1) +
+Math.max(segmentWidth - (x + segmentWidth < x0 + barWidth - 0.5 ? 2 : 0), 0.5).toFixed(1) +
 '" height="30" fill="' +
 t.color +
 '"/>';
-x += sw;
+x += segmentWidth;
 }
 });
-AN.types.forEach(function (t) {
-var lab = t.label + " " + Math.round(ty.percent[t.key]) + "%";
-leg +=
+ANALYSIS.types.forEach(function (t) {
+var legendText = t.label + " " + Math.round(types.percent[t.key]) + "%";
+legend +=
 '<rect x="' +
-lx +
+legendX +
 '" y="105" width="14" height="14" rx="3" fill="' +
 t.color +
 '"/><text x="' +
-(lx + 21) +
+(legendX + 21) +
 '" y="117" font-size="15" fill="' +
 IMG.ink +
 '">' +
-esc(lab) +
+esc(legendText) +
 "</text>";
-lx += 34 + lab.length * 8.2;
+legendX += 34 + legendText.length * 8.2;
 });
 return {
 w: w,
@@ -10467,94 +11029,59 @@ svgTitle("Source of Power") +
 '<clipPath id="c"><rect x="' +
 x0 +
 '" y="56" width="' +
-bw +
+barWidth +
 '" height="30" rx="6"/></clipPath><g clip-path="url(#c)"><rect x="' +
 x0 +
 '" y="56" width="' +
-bw +
+barWidth +
 '" height="30" fill="' +
 IMG.grid +
 '"/>' +
-segs +
+segments +
 "</g>" +
-leg
+legend
 )
 };
 }
-function anSvgGroups(picks) {
-var groups = groupCounts(picks),
-counts = groups.counts,
-total = groups.total,
-gcol = groups.colors,
-slices = groups.order;
-var w = 680,
-cx = 340,
-rr = 72,
-sw = 36,
-cy = 84 + rr + sw / 2 + 6;
-var arcs = donutArcs(groups, rr, 2)
-.map(function (a) {
-return (
-'<circle cx="' +
-cx +
-'" cy="' +
-cy +
-'" r="' +
-rr +
-'" fill="none" stroke="' +
-a.color +
-'" stroke-width="' +
-sw +
-'" stroke-dasharray="' +
-a.dasharray +
-'" stroke-dashoffset="' +
-a.dashoffset +
-'" transform="rotate(-90 ' +
-cx +
-" " +
-cy +
-')"/>'
-);
-})
-.join("");
-var items = slices.map(function (g) {
-var lab = g + " " + counts[g] + " \u00b7 " + groupPercent(groups, g) + "%";
-return { g: g, lab: lab, w: 26 + lab.length * 8.6 };
-});
+var LEGEND_GAP = 22 /* px between two entries on a legend line */,
+LEGEND_LINE = 30; /* px from one legend line to the next */
+/* Breaks legend entries ({ name, label, width }) into lines no wider than maxWidth. */
+function wrapLegend(entries, maxWidth) {
 var lines = [],
-cur = [],
-cw = 0,
-maxW = w - 64;
-items.forEach(function (it) {
-if (cur.length && cw + it.w + 22 > maxW) {
-lines.push(cur);
-cur = [];
-cw = 0;
+line = [],
+lineWidth = 0;
+entries.forEach(function (entry) {
+if (line.length && lineWidth + entry.width + LEGEND_GAP > maxWidth) {
+lines.push(line);
+line = [];
+lineWidth = 0;
 }
-cur.push(it);
-cw += it.w + (cur.length > 1 ? 22 : 0);
+line.push(entry);
+lineWidth += entry.width + (line.length > 1 ? LEGEND_GAP : 0);
 });
-if (cur.length) lines.push(cur);
-var ly0 = cy + rr + sw / 2 + 38,
-leg = "";
-lines.forEach(function (ln, li) {
-var tw =
-ln.reduce(function (a2, it) {
-return a2 + it.w;
+if (line.length) lines.push(line);
+return lines;
+}
+/* Draws the legend lines, each centred in an image imageWidth wide: a colour square, the name, and
+the rest of the label in a muted colour. top is the first line's text baseline. */
+function legendSvg(lines, colors, imageWidth, top) {
+var svg = "";
+lines.forEach(function (line, lineIndex) {
+var lineWidth =
+line.reduce(function (total, entry) {
+return total + entry.width;
 }, 0) +
-22 * (ln.length - 1),
-x = (w - tw) / 2,
-y = ly0 + li * 30;
-ln.forEach(function (it) {
-var nm = esc(it.g),
-rest = it.lab.slice(it.g.length);
-leg +=
+LEGEND_GAP * (line.length - 1),
+x = (imageWidth - lineWidth) / 2,
+y = top + lineIndex * LEGEND_LINE;
+line.forEach(function (entry) {
+svg +=
 '<rect x="' +
 x.toFixed(1) +
 '" y="' +
 (y - 13) +
 '" width="15" height="15" rx="3" fill="' +
-gcol[it.g] +
+colors[entry.name] +
 '"/><text x="' +
 (x + 23).toFixed(1) +
 '" y="' +
@@ -10562,166 +11089,135 @@ y +
 '" font-size="16" fill="' +
 IMG.ink +
 '">' +
-nm +
+esc(entry.name) +
 '<tspan fill="' +
 IMG.muted +
 '" font-weight="600">' +
-esc(rest) +
+esc(entry.label.slice(entry.name.length)) +
 "</tspan></text>";
-x += it.w + 22;
+x += entry.width + LEGEND_GAP;
 });
 });
-var h = ly0 + (lines.length - 1) * 30 + 30;
+return svg;
+}
+/* The Talent Groups picture: a donut with the number of talents in its centre and, underneath, a
+legend "Group count · percent" wrapped over as many lines as it needs. */
+function talentGroupsSvg(talents) {
+var groups = groupCounts(talents),
+width = 680,
+centreX = width / 2,
+radius = 72,
+ringWidth = 36,
+centreY = 84 + radius + ringWidth / 2 + 6,
+entries = groups.order.map(function (name) {
+var label = name + " " + groups.counts[name] + " \u00b7 " + groupPercent(groups, name) + "%";
+/* estimated width: 26 px for the colour square and its gap, about 8.6 px per character */
+return { name: name, label: label, width: 26 + label.length * 8.6 };
+}),
+lines = wrapLegend(entries, width - 64),
+legendTop = centreY + radius + ringWidth / 2 + 38,
+height = legendTop + (lines.length - 1) * LEGEND_LINE + 30;
 return {
-w: w,
-h: h,
+w: width,
+h: height,
 svg: svgWrap(
-w,
-h,
+width,
+height,
 svgTitle("Talent Groups", "by number of talents") +
-arcs +
+donutSvg(groups, { cx: centreX, cy: centreY, r: radius, width: ringWidth, gap: 2, rotateEach: true }) +
 '<text x="' +
-cx +
+centreX +
 '" y="' +
-(cy + 6) +
+(centreY + 6) +
 '" font-size="30" font-weight="700" text-anchor="middle" fill="' +
 IMG.ink +
 '">' +
-total +
+groups.total +
 '</text><text x="' +
-cx +
+centreX +
 '" y="' +
-(cy + 26) +
+(centreY + 26) +
 '" font-size="13" text-anchor="middle" fill="' +
 IMG.muted +
 '">' +
-(total === 1 ? "talent" : "talents") +
+(groups.total === 1 ? "talent" : "talents") +
 "</text>" +
-leg
+legendSvg(lines, groups.colors, width, legendTop)
 )
 };
 }
-function anSvgRoles(r) {
-var ro = r.roles;
-if (!ro.total) return null;
+function roleProfileSvg(r) {
+if (!r.roles.total) return null;
 var w = 560,
 h = 420,
-cx = 280,
-cy = 238,
-max = radarMax(ro.points),
-radar = radarGeometry(cx, cy, 128, max),
-LABEL = { top: IMG.ink, low: IMG.warn, "": IMG.muted };
-var g =
-[0.25, 0.5, 0.75, 1]
-.map(function (fraction) {
-return '<polygon points="' + radar.ring(fraction) + '" fill="none" stroke="' + IMG.grid + '"/>';
-})
-.join("") +
-AN.roles
-.map(function (k, i) {
-var end = radar.at(i, max);
-return (
-'<line x1="' +
-cx +
-'" y1="' +
-cy +
-'" x2="' +
-end[0].toFixed(1) +
-'" y2="' +
-end[1].toFixed(1) +
-'" stroke="' +
-IMG.grid +
-'"/>'
-);
-})
-.join("") +
-'<polygon points="' +
-radar.shape(ro.points) +
-'" fill="' +
+LABEL = { top: IMG.ink, low: IMG.warn, "": IMG.muted },
+g = radarSvg(r, {
+cx: 280,
+cy: 238,
+R: 128,
+labelAt: 1.17,
+labelDy: 6,
+style: {
+grid: ' fill="none" stroke="' + IMG.grid + '"',
+shape:
+' fill="' +
 IMG.accent +
 '" fill-opacity="0.18" stroke="' +
 IMG.accent +
-'" stroke-width="2.5" stroke-linejoin="round"/>' +
-AN.roles
-.map(function (k, i) {
-var p = radar.at(i, ro.points[k]);
+'" stroke-width="2.5" stroke-linejoin="round"',
+dot: ' r="4.5" fill="' + IMG.accent + '" stroke="' + IMG.bg + '" stroke-width="1.5"',
+label: function (emphasis) {
 return (
-'<circle cx="' +
-p[0].toFixed(1) +
-'" cy="' +
-p[1].toFixed(1) +
-'" r="4.5" fill="' +
-IMG.accent +
-'" stroke="' +
-IMG.bg +
-'" stroke-width="1.5"/>'
-);
-})
-.join("") +
-AN.roles
-.map(function (k, i) {
-var p = radar.at(i, max * 1.17),
-emphasis = roleEmphasis(r, k);
-return (
-'<text x="' +
-p[0].toFixed(1) +
-'" y="' +
-(p[1] + 6).toFixed(1) +
-'" text-anchor="' +
-radar.anchor(p) +
-'" font-size="17"' +
+' font-size="17"' +
 (emphasis === "top" ? ' font-weight="700"' : "") +
 ' fill="' +
 LABEL[emphasis] +
-'">' +
-cap1(AN.roleNouns[k]) +
-" " +
-ro.points[k] +
-"</text>"
+'"'
 );
-})
-.join("");
+}
+}
+});
 return { w: w, h: h, svg: svgWrap(w, h, svgTitle("Role Profile") + g) };
 }
-function anSvgTrees(picks) {
-var d = anTrees(picks);
-if (!d.rows.length) return null;
-var gcol = groupCounts(picks).colors,
-mx = Math.max.apply(
+function treeChartSvg(talents) {
+var chart = lpPerTree(talents);
+if (!chart.rows.length) return null;
+var groupColor = groupCounts(talents).colors,
+largest = Math.max.apply(
 null,
-d.rows.map(function (r) {
+chart.rows.map(function (r) {
 return r.lp;
 })
 );
 var w = 680,
 rowH = 36,
-h = 70 + d.rows.length * rowH,
-lx = 210,
-bwMax = 330;
-var rows = d.rows
+h = 70 + chart.rows.length * rowH,
+barX = 210,
+barWidthMax = 330;
+var rows = chart.rows
 .map(function (r, i) {
 var y = 62 + i * rowH,
-bw = Math.max((r.lp / mx) * bwMax, 3),
-lab = r.tree.length > 24 ? r.tree.slice(0, 23) + "…" : r.tree;
+barWidth = Math.max((r.lp / largest) * barWidthMax, 3),
+treeName = r.tree.length > 24 ? r.tree.slice(0, 23) + "…" : r.tree;
 return (
 '<text x="' +
-(lx - 12) +
+(barX - 12) +
 '" y="' +
 (y + 19) +
 '" font-size="15" text-anchor="end" fill="' +
 IMG.ink +
 '">' +
-esc(lab) +
+esc(treeName) +
 '</text><rect x="' +
-lx +
+barX +
 '" y="' +
 (y + 3) +
 '" width="' +
-bw.toFixed(1) +
+barWidth.toFixed(1) +
 '" height="24" rx="3" fill="' +
-(gcol[r.group] || "#8c857a") +
+(groupColor[r.group] || ANALYSIS.groupColors.General) +
 '"/><text x="' +
-(lx + bw + 10).toFixed(1) +
+(barX + barWidth + 10).toFixed(1) +
 '" y="' +
 (y + 20) +
 '" font-size="15" font-weight="700" fill="' +
@@ -10779,14 +11275,14 @@ res(null);
 });
 }
 function analysisImages(base) {
-var picks = anPicks();
-if (!picks.length) return Promise.resolve([]);
+var talents = analysedTalents();
+if (!talents.length) return Promise.resolve([]);
 var r = analyse(),
 specs = [
-["type", anSvgType(r)],
-["groups", anSvgGroups(picks)],
-["roles", anSvgRoles(r)],
-["trees", anSvgTrees(picks)]
+["type", powerTypeSvg(r)],
+["groups", talentGroupsSvg(talents)],
+["roles", roleProfileSvg(r)],
+["trees", treeChartSvg(talents)]
 ].filter(function (x) {
 return x[1];
 });
@@ -10800,562 +11296,336 @@ return png
 })
 );
 }
-/* Load Character: read a saved zip and restore the form (exactly or best effort). Part of App(root); shared state in app/01-main.js. */
-/* The Load Character box. stage: "idle", "busy" (reading), "confirm" (asks before replacing the
-form), or "error". kind says how the zip will be restored: "data" (exactly, from
-.creator-data.json) or "note" (rebuilt from the stats note of an older zip). */
-function setResume(stage, fields) {
-fields = fields || {};
-resume = {
-stage: stage,
-file: fields.file || "",
-files: fields.files || null,
-kind: fields.kind || "",
-preview: fields.preview || null,
-msg: fields.msg || ""
-};
+/* The Backstory step (portrait, text and list sections, NPC cards, Quick Facts) and pictures. Part of
+App(root); shared state in app/01-main.js. */
+/* Changes only when the section must be rebuilt (rows added or removed, pictures changed);
+typing alone keeps the current DOM so the cursor stays put. */
+function storySig() {
+var s = S.story;
+return [
+S.npcs.length,
+S.npcs
+.map(function (n) {
+return n && n.pic ? 1 : 0;
+})
+.join(""),
+storyFieldsOfType("list")
+.map(function (f) {
+return s[f.key].length;
+})
+.join(","),
+S.portrait ? 1 : 0
+].join("/");
 }
-setResume("idle");
-function resumeHtml() {
-var head = '<div class="lcc-resumehead">';
-if (resume.stage === "confirm") {
-var nm = resume.preview || {};
+function sectionHeadHtml(field) {
 return (
-head +
-'</div><div class="lcc-msg lcc-warn lcc-resumeconfirm" role="alert"><b>Load ' +
-esc(nm.name || "this character") +
-(nm.level ? " (level " + esc(nm.level) + ")" : "") +
-" from " +
-esc(resume.file) +
-"?</b> Everything in the form will be reset and replaced by the character from the zip." +
-(resume.kind === "note"
-? " This zip was made by an older version, so the character is rebuilt from its stats note; a few choices may need checking afterwards."
-: "") +
-'<div class="lcc-resumebtns"><button type="button" class="lcc-primary" data-act="resumego">Reset and load</button><button type="button" class="lcc-toggle" data-act="resumecancel">Cancel</button></div></div>'
-);
-}
-var btn =
-'<label class="lcc-dropzone lcc-resumedrop" id="lcc-resumedrop"><input type="file" accept=".zip,application/zip" data-resume="1">' +
-(resume.stage === "busy"
-? "<b>Reading…</b>"
-: "<b>Load Character</b><span>Drop a saved <code>character.zip</code> here, or click to choose one, to keep editing it.</span>") +
-"</label></div>";
-return (
-head +
-btn +
-(resume.msg
-? '<div class="lcc-msg ' +
-(resume.stage === "error" ? "lcc-bad" : "lcc-okmsg") +
-'">' +
-resume.msg +
-"</div>"
+"<h4>" +
+esc(field.title) +
+(field.subtitle ? ' <span class="lcc-muted lcc-h4sub">(' + esc(field.subtitle) + ")</span>" : "") +
+"</h4>" +
+(field.hint
+? '<p class="lcc-hint" data-namehint="' + esc(field.hint) + '">' + esc(nameHint(field.hint)) + "</p>"
 : "")
 );
 }
-function drawResume() {
-var el = document.getElementById("lcc-resume");
-if (el) el.innerHTML = resumeHtml();
-}
-function pickFile(files, re) {
-return files.filter(function (f) {
-return re.test(f.name.split("/").pop()) && f.text != null;
-})[0];
-}
-function startResume(file) {
-if (!file) return;
-setResume("busy", { file: file.name });
-drawResume();
-file
-.arrayBuffer()
-.then(readZip)
-.then(function (files) {
-var data = pickFile(files, /^\.creator-data\.json$/),
-stats = pickFile(files, /_stats\.md$/);
-if (data) {
-var saved = JSON.parse(data.text);
-if (!saved || !saved.state || saved.state.v !== 1) throw { code: "unreadable" };
-setResume("confirm", {
-file: file.name,
-files: files,
-kind: "data",
-preview: { name: saved.state.name, level: saved.state.level }
-});
-} else if (stats) {
-var fm = frontmatter(stats.text);
-setResume("confirm", {
-file: file.name,
-files: files,
-kind: "note",
-preview: { name: fm.name, level: fm.level }
-});
-} else throw { code: "nocharacter" };
-drawResume();
-var go = document.querySelector('#lcc-resume [data-act="resumego"]');
-if (go) go.focus();
-})
-.catch(function (err) {
-setResume("error", {
-file: file.name,
-msg:
-err && err.code === "nocharacter"
-? "That ZIP doesn’t contain a character from this form (no *_stats.md file)."
-: "Couldn’t read " + esc(file.name) + ". Choose a ZIP exported from this form."
-});
-drawResume();
-});
-}
-function frontmatter(t) {
-var o = {},
-m = /^---\r?\n([\s\S]*?)\r?\n---/.exec(t || "");
-if (!m) return o;
-m[1].split(/\r?\n/).forEach(function (l) {
-var q = /^([A-Za-z_]+):\s*(.*)$/.exec(l);
-if (q) o[q[1] ] = q[2].replace(/^"(.*)"$/, "$1").trim();
-});
-return o;
-}
-function tableRows(t, header) {
-var i = t.indexOf(header);
-if (i < 0) return [];
-var out = [],
-lines = t.slice(i).split(/\r?\n/).slice(2);
-for (var k = 0; k < lines.length; k++) {
-var l = lines[k].trim();
-if (!/^\|/.test(l)) break;
-out.push(
-l
-.replace(/^\||\|$/g, "")
-.split(/(?<!\\)\|/)
-.map(function (c) {
-return c.replace(/\\\|/g, "|").trim();
-})
+function storyAreaHtml(field, value) {
+return (
+'<div class="lcc-stsec">' +
+sectionHeadHtml(field) +
+'<textarea rows="' +
+field.rows +
+'" data-story="' +
+field.key +
+'" aria-label="' +
+esc(field.title) +
+'">' +
+esc(value || "") +
+"<\/textarea></div>"
 );
 }
-return out;
-}
-/* Rows of a Markdown table as objects, read by column name: columns = [ [header, key], ...].
-Columns missing from an older note are simply left empty. */
-function tableObjects(text, headerStart, columns) {
-var at = text.indexOf(headerStart);
-if (at < 0) return [];
-var header = text
-.slice(at)
-.split(/\r?\n/)[0]
-.replace(/^\||\|$/g, "")
-.split("|")
-.map(function (h) {
-return h.trim();
-});
-return tableRows(text, headerStart).map(function (cells) {
-var obj = {};
-columns.forEach(function (c) {
-var idx = header.indexOf(c[0]);
-obj[c[1] ] = idx >= 0 ? cells[idx] || "" : "";
-});
-return obj;
-});
-}
-var LINK_RE = new RegExp("\\x5B\\x5B([^\\x5D|#]+)(?:#[^\\x5D|]*)?(?:\\|[^\\x5D]*)?\\x5D\\x5D", "g");
-function linksIn(c) {
-var r = [],
-m;
-LINK_RE.lastIndex = 0;
-while ((m = LINK_RE.exec(c || ""))) r.push(m[1].trim());
-return r;
-}
-function entryFor(title) {
-return D.byTitle[String(title || "").toLowerCase()] || null;
-}
-function applyResume() {
-var files = resume.files,
-missed = [];
-resumePrev = S.name || S.talents.length || Object.keys(S.gear).length ? JSON.stringify(S) : null;
-var data = pickFile(files, /^\.creator-data\.json$/);
-if (data) {
-S = upgradeState(JSON.parse(data.text).state);
-S.ui = freshState().ui;
-} else {
-S = freshState();
-restoreFromNotes(files, missed);
-}
-clampPb();
-saveState(S);
-undoState = null;
-npcUndo = null;
-var nm = S.name || "the character",
-nn = npcRows().filter(function (n) {
-return n && String(n.name || "").trim();
-}).length,
-gi = Object.keys(S.gear).filter(function (q) {
-return S.gear[q] > 0;
-}).length;
-var what = [
-"level " + lvl(),
-plural(
-uniq(
-S.talents.map(function (x) {
-return x.title;
-})
-).length,
-"talent"
-),
-plural(gi, "item"),
-plural(nn, "NPC")
-]
-.concat(S.portrait ? ["portrait"] : [])
-.join(", ");
-setResume("idle");
-rebuildForm();
-toast(
-"Loaded <b>" +
-esc(nm) +
-"</b>: " +
-esc(what) +
-"." +
-(missed.length ? " Please check: " + missed.map(esc).join("; ") + "." : "") +
-(resumePrev ? ' <button type="button" class="lcc-linkbtn" data-act="resumeundo">Undo</button>' : ""),
-missed.length ? 20000 : 10000
+function storyListHtml(field) {
+var items = S.story[field.key],
+removable = items.length > 1;
+return (
+'<div class="lcc-stsec">' +
+sectionHeadHtml(field) +
+'<div class="lcc-stlist">' +
+items
+.map(function (value, i) {
+var label = cap1(field.noun) + " " + (i + 1),
+name = boxName(field, i);
+/* a named box has its name above it, next to its number, so every list's boxes line up */
+return (
+'<div class="lcc-stitem' +
+(name ? " named" : "") +
+'"><span class="lcc-stnum" aria-hidden="true">' +
+(i + 1) +
+"</span>" +
+(name ? '<span class="lcc-stname" aria-hidden="true">' + esc(name) + "</span>" : "") +
+'<textarea rows="2" data-storylist="' +
+field.key +
+'" data-index="' +
+i +
+'" aria-label="' +
+esc(label + (name ? " (" + name.toLowerCase() + ")" : "")) +
+'">' +
+esc(value || "") +
+"<\/textarea>" +
+'<button type="button" class="lcc-stdel" data-act="removeStoryItem" data-key="' +
+field.key +
+'" data-index="' +
+i +
+'" aria-label="' +
+(removable ? "Remove " : "Clear ") +
+esc(label.toLowerCase()) +
+'" title="' +
+(removable ? "Remove" : "Clear") +
+'">×</button></div>'
 );
-var top = document.getElementById("lcc-who");
-if (top && top.scrollIntoView) top.scrollIntoView({ block: "start" });
-}
-/* Rebuilds S from the notes of an older zip that has no .creator-data.json. Each part reads one
-section of the notes; missed collects what could not be restored, for the "Please check" toast. */
-function restoreFromNotes(files, missed) {
-var statsText = pickFile(files, /_stats\.md$/).text,
-storyText = (pickFile(files, /_story\.md$/) || {}).text || "",
-fm = frontmatter(statsText);
-restoreIdentity(fm, statsText, missed);
-restoreTalents(statsText, missed);
-C = compute(); /* the spell lists and pools picks are checked against come from the talents */
-restoreSpells(statsText, missed);
-C = compute(); /* attribute increases from talents are subtracted to find the bought points */
-restoreAttributes(fm, missed);
-restoreRanks(statsText);
-restoreGear(statsText, missed);
-restoreNpcs(storyText, files);
-restoreStory(storyText);
-}
-function restoreIdentity(fm, statsText, missed) {
-S.name = fm.name || "";
-S.player = fm.player || "";
-S.level = Math.max(1, Math.min(RULES.maxLevel, parseInt(fm.level, 10) || 1));
-var line = /\*\*Ancestry:\*\*\s*([^\n]*)/.exec(statsText),
-linked = (line ? linksIn(line[1]) : []).filter(function (t) {
-return entryFor(t) && /ancestry/i.test(t);
-});
-if (linked[0]) S.primary = entryFor(linked[0]).title;
-else if (fm.ancestry) {
-var main = entryFor(fm.ancestry.replace(/\x5B|\x5D/g, ""));
-if (main) S.primary = main.title;
-}
-if (linked[1]) S.extra = entryFor(linked[1]).title;
-if (!S.primary) missed.push("ancestry");
-}
-/* Talent rows: "Talent (choices) | copies | LP". Choices are attributes ("Strength +1"), option
-names, or linked skills for skill-practice talents. */
-function restoreTalents(statsText, missed) {
-tableRows(statsText, NOTE_TABLES.talents.find).forEach(function (r) {
-var links = linksIn(r[0]);
-if (!links.length) return;
-if (/additional ancestry/i.test(r[0])) {
-var extra = entryFor(links[0]);
-if (extra) S.extra = extra.title;
-return;
-}
-var t = T(links[0]);
-if (!t) {
-missed.push("talent " + links[0] + " (not in the rules any more)");
-return;
-}
-var copies = parseInt(r[1], 10) || 1,
-choiceText = (/\(([^)]*)\)/.exec(r[0].replace(LINK_RE, "")) || [])[1] || "",
-attrs = [],
-m,
-attrRe = new RegExp("(" + ATTRS.join("|") + ") \\+\\d", "g");
-while ((m = attrRe.exec(choiceText))) attrs.push(m[1]);
-var skills = t.skillPractice
-? links.slice(1).filter(function (q) {
-return D.skills.concat(D.experts).some(function (z) {
-return z.title === q;
-});
 })
-: [],
-parts = choiceText.split(/\s*;\s*/).map(function (q) {
-return q.trim();
-}),
-options = t.options.filter(function (o) {
-return parts.indexOf(shortOption(o)) >= 0;
-});
-for (var i = 0; i < copies; i++) {
-var choice = {};
-if (t.attrChoice && attrs[i]) choice.attr = attrs[i];
-if (options.length) choice.option = options[Math.min(i, options.length - 1)];
-if (skills.length) restorePracticeChoice(choice, t.skillPractice, skills, r[0]);
-S.talents.push({ id: S.nextId++, title: t.title, choice: choice });
+.join("") +
+'<button type="button" class="lcc-stadd" data-act="addStoryItem" data-key="' +
+field.key +
+'"><span aria-hidden="true">+</span> Add ' +
+esc(field.noun) +
+"</button></div></div>"
+);
 }
-if (choiceText && !attrs.length && !skills.length && !options.length && choiceText.replace(/[\s;,]/g, ""))
-missed.push("the choices for " + t.title);
-});
+function quickFactsHtml(field) {
+var facts = S.story.facts;
+return (
+'<div class="lcc-stsec">' +
+sectionHeadHtml(field) +
+'<div class="lcc-facts">' +
+QUICK_FACTS.map(function (fact) {
+return (
+'<label class="lcc-factrow"><span data-namehint="' +
+esc(fact.q) +
+'">' +
+esc(nameHint(fact.q)) +
+'</span><input type="text" data-fact="' +
+fact.key +
+'" value="' +
+esc(facts[fact.key] || "") +
+'"></label>'
+);
+}).join("") +
+"</div></div>"
+);
 }
-/* One skill at the "one" bonus, or several at the "many" bonus; the "+N" after the link tells which. */
-function restorePracticeChoice(choice, practice, skills, cell) {
-var bonus = (/\x5D\x5D\s*\+(\d+)/.exec(cell) || [])[1];
-if (skills.length === 1 && !(bonus && +bonus === practice.manyBy && +bonus !== practice.one)) {
-choice.mode = "one";
-choice.skill = skills[0];
-} else {
-choice.mode = "many";
-choice.skills = skills.slice(0, practice.many);
+function npcSectionHtml(field) {
+var rows = S.npcs;
+return (
+'<div class="lcc-stsec">' +
+sectionHeadHtml(field) +
+'<div class="lcc-npcs2" id="lcc-npcs" data-n="' +
+rows.length +
+'">' +
+rows.map(npcCardHtml).join("") +
+'</div><button type="button" class="lcc-stadd lcc-npcadd" data-act="addNpc"><span aria-hidden="true">+</span> Add NPC</button></div>'
+);
 }
+function npcTextFieldHtml(n, i, key, label) {
+return (
+'<label class="lcc-npcf"><span class="lcc-npcl">' +
+label +
+'</span><input type="text" data-npc="' +
+i +
+'" data-field="' +
+key +
+'" value="' +
+esc(n[key] || "") +
+'"></label>'
+);
 }
-/* Spells & Techniques: one "**List name**" block per destination. Items go back to the talent picks
-that fill that list; a Prepared column (or "All N prepared") restores the prepared spells. */
-function restoreSpells(statsText, missed) {
-var start = statsText.search(/### Spells & techniques/i),
-end = statsText.indexOf(NOTE_HEADINGS.equipment),
-text = start >= 0 ? statsText.slice(start, end > start ? end : undefined) : "",
-blockRe = /\*\*([^*\n]+)\*\*\s*\n/g,
-m,
-blocks = [];
-while ((m = blockRe.exec(text))) blocks.push({ dest: m[1].trim(), at: m.index });
-blocks.forEach(function (block, bi) {
-var chunk = text.slice(block.at, bi + 1 < blocks.length ? blocks[bi + 1].at : undefined),
-dest = block.dest.toLowerCase(),
-slugs = [],
-prepared = [];
-tableRows(chunk, NOTE_TABLES.spells.find).forEach(function (r) {
-var e = entryFor(linksIn(r[0])[0]);
-if (!e) return;
-slugs.push(e.slug);
-if (/yes/i.test(r[2] || "")) prepared.push(e.slug);
-});
-var left = fillPicksFrom(dest, slugs);
-C = compute();
-var isPreparedList = false,
-allPrepared = /All \d+ prepared/.test(chunk),
-hasPreparedColumn = /\| Prepared \|/.test(chunk);
-preparedSpecs().forEach(function (ps) {
-var inPool = function (q) {
-return preparedPool(ps).indexOf(q) >= 0;
+/* A select whose shown value falls back to a guess until the player picks one; unset says what
+the field asks ("Ally or enemy?"), or "Choose..." when the label says enough. */
+function npcSelectHtml(i, key, label, options, current, unset) {
+return (
+'<label class="lcc-npcf"><span class="lcc-npcl">' +
+label +
+'</span><select data-npc="' +
+i +
+'" data-field="' +
+key +
+'">' +
+optionHtml("", unset || "Choose\u2026", !current) +
+options
+.map(function (o) {
+return optionHtml(o, o, o === current);
+})
+.join("") +
+"</select></label>"
+);
+}
+function npcPictureHtml(n, i) {
+var who = esc(n.name || "this NPC");
+if (!n.pic)
+return (
+'<label class="lcc-npcpic"><input type="file" accept="image/*" data-npcpic="' +
+i +
+'"><span>Add picture</span><small>optional</small></label>'
+);
+return (
+'<div class="lcc-npcpic has"><label class="lcc-npcimg" title="Click to replace the picture"><img src="' +
+n.pic +
+'" alt="Picture of ' +
+who +
+' (click to replace)"><input type="file" accept="image/*" data-npcpic="' +
+i +
+'" aria-label="Replace picture of ' +
+who +
+'"></label><button type="button" class="lcc-npcx" data-act="removeNpcPicture" data-index="' +
+i +
+'" aria-label="Remove picture of ' +
+who +
+'" title="Remove picture"><span aria-hidden="true">×</span><span class="lcc-npcxl">Remove</span></button></div>'
+);
+}
+var NO_STANCE_NOTE =
+"No stance yet: pick Ally, Neutral or Enemy, or this NPC’s note will not mention {name}. Mixed or unsure? Pick Neutral.";
+function npcCardHtml(n, i) {
+n = n || {};
+var onlyBlank = isBlankNpc(n) && i === 0 && S.npcs.length === 1,
+removeLabel = "Remove NPC " + (i + 1) + (n.name ? " (" + esc(n.name) + ")" : ""),
+removeBtn = function (where) {
+return (
+'<button type="button" class="lcc-remove lcc-npcdel lcc-npcdel-' +
+where +
+'" data-act="removeNpc" data-index="' +
+i +
+'" aria-label="' +
+removeLabel +
+'">Remove NPC</button>'
+);
 };
-if (ps.from.toLowerCase() === dest || ps.dest.toLowerCase() === dest) isPreparedList = true;
-if (ps.dest.toLowerCase() === dest)
-S.prepared[ps.dest] = (hasPreparedColumn ? prepared : slugs).filter(inPool);
-else if (ps.from.toLowerCase() === dest && (allPrepared || prepared.length))
-S.prepared[ps.dest] = (allPrepared ? slugs : prepared).filter(inPool);
-});
-if (left.length && !(isPreparedList && left.length === slugs.length))
-missed.push(left.length + " of the " + block.dest + " picks");
-});
-}
-/* Hands the listed items to the talent picks that fill dest, as many as each pick allows.
-Returns the items no pick took. */
-function fillPicksFrom(dest, slugs) {
-var left = slugs.slice();
-S.talents.forEach(function (inst) {
-var t = T(inst.title);
-(t.picks || []).forEach(function (spec, si) {
-if (spec.dest.toLowerCase() !== dest) return;
-var pool = poolFor(spec, t),
-got = [];
-(spec.alts[0] || []).forEach(function (part) {
-left
-.filter(function (q) {
-return pool.indexOf(q) >= 0 && matchKind(q, part.kind) && got.indexOf(q) < 0;
-})
-.slice(0, part.n)
-.forEach(function (q) {
-got.push(q);
-});
-});
-if (!got.length) return;
-S.picks[pickKey(inst.id, si)] = { alt: 0, items: got };
-left = left.filter(function (q) {
-return got.indexOf(q) < 0;
-});
-});
-});
-return left;
-}
-/* The note has final attributes; point-buy values are what is left after ancestry and talents.
-If they match a standard array exactly, the character used that array. */
-function restoreAttributes(fm, missed) {
-ATTRS.forEach(function (x) {
-var v = parseInt(String(fm[ABBR[x].toLowerCase()] || "0").replace("−", "-"), 10) || 0;
-S.pb[x] = v - (C.adj[x] || 0) - (C.inc[x] || 0);
-});
-var bought = ATTRS.map(function (x) {
-return S.pb[x];
-})
-.sort()
-.join(",");
-Object.keys(RULES.arrays || {}).forEach(function (name) {
-var vals = RULES.arrays[name];
-if (S.method !== "pb" || vals.slice().sort().join(",") !== bought) return;
-S.method = "sa";
-S.saName = name;
-S.sa = {};
-var used = {};
-ATTRS.forEach(function (x) {
-var idx = vals
-.map(function (v, i) {
-return v === S.pb[x] && !used[i] ? i : -1;
-})
-.filter(function (i) {
-return i >= 0;
-})[0];
-used[idx] = 1;
-S.sa[x] = idx;
-});
-});
-var outOfRange = ATTRS.some(function (x) {
-return S.pb[x] < RULES.pbMin || S.pb[x] > RULES.pbMax;
-});
-if (outOfRange) missed.push("attributes (they don’t fit the current point buy)");
-}
-/* The note shows total ranks; the bought part is the total minus what talents give.
-(Very old notes had a separate "Increased" column and already showed the bought ranks.) */
-function restoreRanks(statsText) {
-var oldColumns = /\| Skill \| Rank \| Increased \|/.test(statsText),
-oldSaveColumns = /\| Saving throw \| Rank \| Increased \|/.test(statsText);
-function restore(table, list, store, fromTalents) {
-tableRows(statsText, table.find).forEach(function (r) {
-var title = linksIn(r[0])[0],
-e =
-title &&
-list.filter(function (q) {
-return q.title === title;
-})[0];
-var rank = (parseInt(r[1], 10) || 0) - fromTalents(title, e);
-if (e && rank > 0) store[e.title] = rank;
-});
-}
-restore(NOTE_TABLES.saves, D.saves || [], S.saves, function (title, e) {
-return oldSaveColumns ? 0 : C.ranks[e ? e.title : ""] || 0;
-});
-restore(NOTE_TABLES.skills, D.skills, S.skills, function (title) {
-return oldColumns ? 0 : C.skillBonus[title] || 0;
-});
-restore(NOTE_TABLES.expertise, D.experts, S.expertise, function (title) {
-return oldColumns ? 0 : C.skillBonus[title] || 0;
-});
-}
-/* Item rows; sub-rows (↳) are pack contents, except gems in the treasure pouch and "+N" extras
-bought on top of a pack. */
-function restoreGear(statsText, missed) {
-tableRows(statsText, NOTE_TABLES.items.find).forEach(function (r) {
-var title = linksIn(r[0])[0],
-e = title && entryFor(title),
-item = e && D.itemBySlug[e.slug];
-if (/↳/.test(r[0])) {
-var extra = /^\+(\d+)$/.exec(String(r[1] || "").trim());
-if (item && extra) {
-S.gear[item.slug] = (S.gear[item.slug] || 0) + +extra[1];
-return;
-}
-if (!(item && isGem(item))) return;
-}
-if (!item) {
-if (title) missed.push("item " + title);
-return;
-}
-S.gear[item.slug] = (S.gear[item.slug] || 0) + (parseInt(r[1], 10) || 1);
-if (/\(worn\)/.test(r[0])) S.armour = item.slug;
-if (/\(carried\)/.test(r[0])) S.shield = item.slug;
-});
-}
-/* NPC table rows, with the description and picture from each NPC's own note. */
-function restoreNpcs(storyText, files) {
-var npcs = tableObjects(storyText, NOTE_TABLES.npcs.find, NPC_COLUMNS)
-.map(function (n) {
-n.name = (linksIn(n.name || "")[0] || n.name || "").trim();
-return n;
-})
-.filter(function (n) {
-return n.name;
-});
-npcs.forEach(function (n) {
-var note = pickFile(files, new RegExp("^" + escapeRegExp(npcFileName(n.name)) + "\\.md$", "i"));
-if (!note) return;
-var desc = /##### Description\s*\n([\s\S]*?)\n#####/.exec(note.text);
-if (desc && desc[1].trim() && desc[1].trim() !== "x") n.desc = desc[1].trim();
-var img = /!\x5B\x5B([^|\x5D]+\.(?:jpe?g|png))/i.exec(note.text);
-if (!img) return;
-var imgFile = files.filter(function (f) {
-return f.bytes && f.name.split("/").pop() === img[1];
-})[0];
-if (imgFile) n.pic = bytesDataUrl(imgFile.bytes, /png$/i.test(img[1]) ? "image/png" : "image/jpeg");
-});
-if (npcs.length) S.npcs = npcs;
-}
-/* The text of a "### Title" section of the story note. */
-function storySection(storyText, title) {
-var m = new RegExp("\\n### " + escapeRegExp(title) + "[^\\n]*\\n([\\s\\S]*?)(?=\\n### |$)").exec(
-"\n" + storyText
+return (
+'<div class="lcc-npcc' +
+(onlyBlank ? " blank" : "") +
+(npcNeedsStance(n) ? " nostance" : "") +
+'"><div class="lcc-npcbody">' +
+npcPictureHtml(n, i) +
+'<div class="lcc-npcfields"><div class="lcc-npcrow1">' +
+npcTextFieldHtml(n, i, "name", "Name") +
+removeBtn("top") +
+"</div>" +
+npcTextFieldHtml(n, i, "rel", "Relation") +
+npcTextFieldHtml(n, i, "where", "Where are they now?") +
+'<div class="lcc-npcrow3">' +
+npcSelectHtml(
+i,
+"stance",
+"Stance",
+NPC_STANCES,
+npcStance(n),
+"Ally or enemy?"
+) +
+npcSelectHtml(i, "status", "Status", NPC_STATUSES, npcStatusOf(n)) +
+npcTextFieldHtml(n, i, "faction", "Faction or group") +
+/* shown by the card's "nostance" class, which typing updates without redrawing the card */
+'<p class="lcc-hint lcc-npcnote" data-namehint="' +
+esc(NO_STANCE_NOTE) +
+'">' +
+esc(nameHint(NO_STANCE_NOTE)) +
+"</p></div>" +
+'<label class="lcc-npcf lcc-npcdesc"><span class="lcc-npcl" data-namehint="Who they are, and what is between them and {name}">' +
+esc(nameHint("Who they are, and what is between them and {name}")) +
+'</span><textarea rows="3" data-npc="' +
+i +
+'" data-field="desc">' +
+esc(n.desc || "") +
+"<\/textarea></label>" +
+removeBtn("bottom") +
+"</div></div></div>"
 );
-return m ? m[1] : "";
 }
-/* NPC names were exported as links ([ [Name] ] or [ [file|Name] ]); the form shows plain names. */
-function unlinkNames(text) {
-return text
-.replace(/\x5B\x5B[^\x5D|]+\|([^\x5D]+)\x5D\x5D/g, "$1")
-.replace(/\x5B\x5B([^\x5D]+)\x5D\x5D/g, "$1");
-}
-/* Section text without the italic hint lines and tables. */
-function storyProse(text) {
-return text
-.split("\n")
-.filter(function (l) {
-return l.trim() && !/^\*[^*][\s\S]*\*$/.test(l.trim()) && !/^\|/.test(l.trim());
-})
-.join("\n")
-.trim();
-}
-function restoreStory(storyText) {
-var story = storyObj();
-storyFieldsOfType("text").forEach(function (f) {
-story[f.key] = unlinkNames(storyProse(storySection(storyText, f.title)));
+var STORY_RENDERERS = {
+text: function (f, s) {
+return storyAreaHtml(f, s[f.key]);
+},
+list: storyListHtml,
+npcs: npcSectionHtml,
+facts: quickFactsHtml
+};
+function renderStory(force) {
+var s = S.story,
+sig = storySig(),
+host = document.getElementById("lcc-storywrap");
+if (!force && host && host.getAttribute("data-sig") === sig) return;
+var html =
+'<div id="lcc-storywrap" data-sig="' +
+sig +
+'"><p class="lcc-hint lcc-storyintro">Everything here is optional. Short on time? Fill in Pitch, one NPC, one goal, one knife and For the GM; the rest can wait until you have played a session or two.</p><h4>Portrait</h4>' +
+portraitBoxHtml();
+STORY_FIELDS.forEach(function (f) {
+html += STORY_RENDERERS[f.type](f, s);
 });
-storyFieldsOfType("list").forEach(function (f) {
-var items = storySection(storyText, f.title)
-.split("\n")
-.filter(function (l) {
-return /^- \S/.test(l);
-})
-.map(function (l) {
-return unlinkNames(l.slice(2).trim());
-});
-if (items.length) story[f.key] = items;
-});
-restoreQuickFacts(storyText, story);
-var portrait = /!\x5B[^\x5D]*\x5D\((data:image\/[a-z]+;base64,[A-Za-z0-9+\/=]+)\)/.exec(storyText);
-if (portrait) S.portrait = portrait[1];
+setStepBody("story", html + "</div>");
 }
-/* Quick Facts rows are matched by question, in any of its wordings (current with the character's
-name, generic, or older). Answers to removed questions move into Story (greatest regret) and
-Personality (pet peeve). */
-function restoreQuickFacts(storyText, story) {
-var field = storyField("facts"),
-rows = [];
-[field.title].concat(field.oldTitles).forEach(function (title) {
-if (!rows.length) rows = tableRows(storySection(storyText, title), NOTE_TABLES.facts.find);
-});
-function answerTo(questions) {
-var row = rows.filter(function (r) {
-return questions.indexOf(r[0].trim()) >= 0;
-})[0];
-return row ? (row[1] || "").trim() : "";
+/* Reads an image file, scales it to fit maxW × maxH on white, and passes a JPEG data URL to done. */
+function resizeImage(file, maxW, maxH, quality, done) {
+if (!file || !/^image\//.test(file.type)) return;
+var reader = new FileReader();
+reader.onload = function () {
+var img = new Image();
+img.onload = function () {
+var scale = Math.min(1, maxW / img.width, maxH / img.height),
+canvas = document.createElement("canvas");
+canvas.width = Math.round(img.width * scale);
+canvas.height = Math.round(img.height * scale);
+var ctx = canvas.getContext("2d");
+ctx.fillStyle = "#fff";
+ctx.fillRect(0, 0, canvas.width, canvas.height);
+ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+done(canvas.toDataURL("image/jpeg", quality));
+};
+img.src = reader.result;
+};
+reader.readAsDataURL(file);
 }
-QUICK_FACTS.forEach(function (fact) {
-story.facts[fact.key] = answerTo([nameHint(fact.q), fact.q, fact.old].filter(Boolean));
-});
-var regret = answerTo([LEGACY_REGRET_QUESTION]),
-peeve = answerTo(LEGACY_PEEVE_QUESTIONS.map(nameHint).concat(LEGACY_PEEVE_QUESTIONS));
-if (regret) appendStory(story, "story", "Greatest regret: " + regret);
-if (peeve) appendStory(story, "personality", "Pet peeve: " + peeve);
+var TOO_BIG = "This picture is too big to keep in the browser. Try a smaller one.";
+function loadNpcPic(file, i) {
+resizeImage(file, 360, 480, 0.8, function (url) {
+var rows = S.npcs;
+rows[i] = rows[i] || {};
+rows[i].pic = url;
+if (!saveState(S)) {
+toast(TOO_BIG, TOAST_MS.normal);
+rows[i].pic = "";
 }
-/* Step 10: open problems list and save hints. Part of App(root); shared state in app/01-main.js. */
+renderStory(true);
+renderNav();
+});
+}
+function portraitBoxHtml() {
+return (
+'<div class="lcc-portrait" id="lcc-portrait">' +
+(S.portrait
+? '<img src="' +
+S.portrait +
+'" alt="Character portrait" width="140"><div class="lcc-portact"><span class="lcc-muted">Appears at the top of your story note.</span><span class="lcc-portbtns"><label class="lcc-filebtn">Replace<input type="file" accept="image/*" data-portrait="1"></label><button type="button" class="lcc-remove" data-act="removePortrait">Remove</button></span></div>'
+: '<label class="lcc-dropzone" id="lcc-drop"><input type="file" accept="image/*" data-portrait="1"><b>Drop an image here</b><span>or click to choose one. It is resized and placed at the top of your story note.</span></label>') +
+"</div>"
+);
+}
+function loadPortrait(file) {
+resizeImage(file, 560, 900, 0.82, function (url) {
+S.portrait = url;
+if (!saveState(S)) {
+toast(TOO_BIG, TOAST_MS.normal);
+S.portrait = "";
+}
+var box = document.getElementById("lcc-portrait");
+if (box) box.outerHTML = portraitBoxHtml();
+});
+}
+/* The Save Character step: open problems list and save hints. Part of App(root); shared state in
+app/01-main.js. */
+/* The fixed part of this step (see STEP_BODIES): the Still open list, the Save Character button and the
+cheat sheet. */
+function saveBodyHtml() {
+return '<div id="lcc-check"></div><button class="lcc-primary lcc-export-btn" data-act="export">Save Character</button><p class="lcc-hint">Downloads <code class="lcc-zipname">character.zip</code>, containing a folder for your Obsidian vault. It includes your character sheet, a story note to fill in, a separate note for each NPC, and a README.</p><p class="lcc-hint">Unzip the folder into your vault and keep <code class="lcc-zipname">character.zip</code>. To edit your character later, load the saved file using the option at the top of this page.</p><div class="lcc-cheat" id="lcc-cheat"></div>';
+}
 /* Everything still open, in step order: [{step, text, short, soft}]. text is the full sentence for
 the Still open list and the note; short is the word for the step navigation; soft items
 (allowed, only informational) do not block "Ready". */
@@ -11436,9 +11706,9 @@ problem(
 RULES.ancestryLp - C.ancLp + " ancestry LP needed"
 )
 );
-S.talents.forEach(function (x) {
-var t = T(x.title),
-c = x.choice || {},
+S.talents.forEach(function (taken) {
+var t = T(taken.title),
+c = taken.choice,
 skillsMissing =
 t.skillPractice &&
 (c.mode === "many" ? (c.skills || []).filter(Boolean).length < t.skillPractice.many : !c.skill);
@@ -11448,26 +11718,26 @@ if (skillsMissing) out.push(problem("tal", t.title + ": choose skills.", "Choice
 if (t.options.length && !c.option)
 out.push(problem("tal", t.title + ": choose an option.", "Choices needed"));
 });
-if (C.lp > total)
+if (C.lpSpent > total)
 out.push(
 problem(
 "tal",
-C.lp -
+C.lpSpent -
 total +
 " LP more spent than level " +
 lvl() +
 " gives (" +
 total +
 "). Remove talents or raise the level.",
-C.lp - total + " LP over"
+C.lpSpent - total + " LP over"
 )
 );
-if (C.lp < total && C.ancLp >= RULES.ancestryLp)
+if (C.lpSpent < total && C.ancLp >= RULES.ancestryLp)
 out.push(
 problem(
 "tal",
-total - C.lp + " LP unspent (allowed; kept for later).",
-total - C.lp + " LP unspent",
+total - C.lpSpent + " LP unspent (allowed; kept for later).",
+total - C.lpSpent + " LP unspent",
 true
 )
 );
@@ -11477,10 +11747,10 @@ return out;
 function abilityProblems() {
 var out = [],
 missingTotal = 0;
-S.talents.forEach(function (x) {
-var t = T(x.title);
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
 t.picks.forEach(function (spec, si) {
-var missing = pickNeeded(spec, S.picks[pickKey(x.id, si)]);
+var missing = pickNeeded(spec, S.picks[pickKey(taken.id, si)]);
 if (!missing) return;
 missingTotal += missing;
 out.push(problem("abil", t.title + ": " + missing + " more to choose for your " + spec.dest + "."));
@@ -11498,7 +11768,7 @@ return out;
 }
 function renderZipName() {
 var zn = zipBase() + ".zip";
-Array.prototype.forEach.call(document.querySelectorAll("#lcc-app .lcc-zipname"), function (c) {
+Array.prototype.forEach.call(root.querySelectorAll(".lcc-zipname"), function (c) {
 if (c.textContent !== zn) c.textContent = zn;
 });
 }
@@ -11508,9 +11778,7 @@ var p = (openProblems || problems()).filter(function (x) {
 return !x.soft;
 });
 function stepName(id) {
-var step = STEPS.filter(function (s) {
-return s.id === id;
-})[0];
+var step = stepById(id);
 return step ? step.num + " \u00b7 " + step.title : "Name";
 }
 document.getElementById("lcc-check").innerHTML = p.length
@@ -11532,19 +11800,19 @@ esc(x.text) +
 .join("") +
 '</ul><span class="lcc-muted">You can save anyway; open items are listed in the note.</span></div>'
 : '<div class="lcc-msg lcc-okmsg">All required steps are done. Ready to save.' +
-(C.lp < totalLp()
+(C.lpSpent < totalLp()
 ? " " +
-(totalLp() - C.lp) +
+(totalLp() - C.lpSpent) +
 "\u00a0LP unspent; you can spend " +
-(totalLp() - C.lp === 1 ? "it" : "them") +
+(totalLp() - C.lpSpent === 1 ? "it" : "them") +
 " later."
 : "") +
-emptyStoryHtml() +
+storyRemindersHtml() +
 "</div>";
 }
-/* Backstory sections are optional, but worth a reminder before saving. */
+/* Backstory sections with nothing in them yet. */
 function emptyStorySections() {
-var story = storyObj();
+var story = S.story;
 return STORY_FIELDS.filter(function (f) {
 if (f.type === "text") return !String(story[f.key] || "").trim();
 if (f.type === "list")
@@ -11554,29 +11822,689 @@ return String(x || "").trim();
 return f.type === "npcs" && !npcList().length;
 });
 }
-function emptyStoryHtml() {
-var empty = emptyStorySections();
-if (!empty.length) return "";
-return (
-'<span class="lcc-muted lcc-optline">Optional: ' +
-plural(empty.length, "backstory section") +
-" still empty (" +
-esc(
-empty
+/* Where a reminder's row jumps to: a section's first box (or box i of a list), or a field of an NPC. */
+function storyFieldSelector(f, i) {
+if (f.type === "list") return "textarea[data-storylist='" + f.key + "'][data-index='" + (i || 0) + "']";
+if (f.type === "npcs") return npcFieldSelector(S.npcs[0], "name");
+return "textarea[data-story='" + f.key + "']";
+}
+function npcFieldSelector(n, field) {
+return "[data-npc='" + S.npcs.indexOf(n) + "'][data-field='" + field + "']";
+}
+/* Optional things worth a look before saving, the most useful to the GM first, as
+[{ text, focus }] (focus = the control to jump to): the short-list sections that are empty, NPCs
+without a stance, a text without the line its hint asks for ("Unresolved:"), an empty named box
+("Long run") in a list that has answers, NPC descriptions written as "I", then the other empty
+sections. A backstory with nothing in it gets one reminder only. */
+function storyReminders() {
+var reminders = [],
+empty = emptyStorySections(),
+emptyKeys = empty.map(function (f) {
+return f.key;
+}),
+sections = STORY_FIELDS.filter(function (f) {
+return f.type !== "facts";
+});
+function remind(text, focus) {
+reminders.push({ text: text, focus: focus });
+}
+if (empty.length === sections.length) {
+remind(
+"The backstory is still empty. Short on time? Start with the Pitch.",
+storyFieldSelector(sections[0])
+);
+return reminders;
+}
+STORY_SHORT_LIST.forEach(function (key) {
+var field = storyField(key);
+if (emptyKeys.indexOf(key) >= 0) remind(field.title + " is empty.", storyFieldSelector(field));
+});
+npcList().forEach(function (n) {
+if (npcNeedsStance(n)) remind(n.name.trim() + " has no stance yet.", npcFieldSelector(n, "stance"));
+});
+STORY_FIELDS.forEach(function (f) {
+var text = f.lead ? String(S.story[f.key] || "").trim() : "";
+if (text && !hasLead(text, f.lead))
+remind(f.title + " has no \u201c" + f.lead + "\u201d line yet.", storyFieldSelector(f));
+if (f.type !== "list" || emptyKeys.indexOf(f.key) >= 0) return;
+(f.namedBoxes || []).forEach(function (box, i) {
+if (!String(S.story[f.key][i] || "").trim())
+remind(f.title + " has no \u201c" + box.name + "\u201d " + f.noun + " yet.", storyFieldSelector(f, i));
+});
+});
+npcList().forEach(function (n) {
+if (FIRST_PERSON_RE.test(n.desc || ""))
+remind(
+"The description of " + n.name.trim() + " still says \u201cI\u201d, \u201cme\u201d or \u201cmy\u201d.",
+npcFieldSelector(n, "desc")
+);
+});
+var others = empty.filter(function (f) {
+return STORY_SHORT_LIST.indexOf(f.key) < 0;
+});
+if (others.length)
+remind(
+"Also empty: " +
+others
 .map(function (f) {
 return f.title;
 })
-.join(", ")
-) +
-'). <button type="button" class="lcc-linkbtn" data-act="goto" data-to="story">Go to Backstory</button></span>'
+.join(", ") +
+".",
+storyFieldSelector(others[0])
 );
+return reminders;
+}
+function storyRemindersHtml() {
+var reminders = storyReminders();
+if (!reminders.length) return "";
+return (
+'<div class="lcc-optional"><span class="lcc-muted">Optional, most useful to your GM first:</span>' +
+'<ul class="lcc-todo">' +
+reminders
+.map(function (reminder) {
+return (
+'<li><button type="button" class="lcc-todorow" data-act="goto" data-to="story" data-focus="' +
+esc(reminder.focus) +
+'"><span>' +
+esc(reminder.text) +
+'</span><span class="lcc-chev" aria-hidden="true"></span></button></li>'
+);
+})
+.join("") +
+"</ul></div>"
+);
+}
+/* Load Character: read a saved zip and restore the form (exactly or best effort). Part of App(root);
+shared state in app/01-main.js. */
+/* The Load Character box. stage: "idle", "busy" (reading), "confirm" (asks before replacing the
+form), or "error". kind says how the zip will be restored: "data" (exactly, from
+.creator-data.json) or "note" (rebuilt from the stats note of an older zip). */
+function setLoadBox(stage, fields) {
+fields = fields || {};
+loadBox = {
+stage: stage,
+file: fields.file || "",
+files: fields.files || null,
+kind: fields.kind || "",
+preview: fields.preview || null,
+msg: fields.msg || ""
+};
+}
+function loadBoxHtml() {
+var head = '<div class="lcc-loadhead">';
+if (loadBox.stage === "confirm") {
+var nm = loadBox.preview || {};
+return (
+head +
+'</div><div class="lcc-msg lcc-warn lcc-loadconfirm" role="alert"><b>Load ' +
+esc(nm.name || "this character") +
+(nm.level ? " (level " + esc(nm.level) + ")" : "") +
+" from " +
+esc(loadBox.file) +
+"?</b> Everything in the form will be reset and replaced by the character from the zip." +
+(loadBox.kind === "note"
+? " This zip was made by an older version, so the character is rebuilt from its stats note; a few choices may need checking afterwards."
+: "") +
+'<div class="lcc-loadbtns"><button type="button" class="lcc-primary" data-act="loadZip">Reset and load</button><button type="button" class="lcc-toggle" data-act="cancelLoad">Cancel</button></div></div>'
+);
+}
+var btn =
+'<label class="lcc-dropzone lcc-loaddrop" id="lcc-loaddrop"><input type="file" accept=".zip,application/zip" data-loadzip="1">' +
+(loadBox.stage === "busy"
+? "<b>Reading…</b>"
+: "<b>Load Character</b><span>Drop a saved <code>character.zip</code> here, or click to choose one, to keep editing it.</span>") +
+"</label></div>";
+return (
+head +
+btn +
+(loadBox.msg
+? '<div class="lcc-msg ' +
+(loadBox.stage === "error" ? "lcc-bad" : "lcc-okmsg") +
+'">' +
+loadBox.msg +
+"</div>"
+: "")
+);
+}
+function drawLoadBox() {
+var el = document.getElementById("lcc-load");
+if (el) el.innerHTML = loadBoxHtml();
+}
+function pickFile(files, re) {
+return files.filter(function (f) {
+return re.test(f.name.split("/").pop()) && f.text != null;
+})[0];
+}
+function startLoad(file) {
+if (!file) return;
+setLoadBox("busy", { file: file.name });
+drawLoadBox();
+file
+.arrayBuffer()
+.then(readZip)
+.then(function (files) {
+var data = pickFile(files, noteFilePattern("savedState")),
+stats = pickFile(files, noteFilePattern("stats"));
+if (data) {
+var saved = JSON.parse(data.text);
+if (!saved || !saved.state || saved.state.v !== 1) throw { code: "unreadable" };
+setLoadBox("confirm", {
+file: file.name,
+files: files,
+kind: "data",
+preview: { name: saved.state.name, level: saved.state.level }
+});
+} else if (stats) {
+var fm = frontmatter(stats.text);
+setLoadBox("confirm", {
+file: file.name,
+files: files,
+kind: "note",
+preview: { name: fm.name, level: fm.level }
+});
+} else throw { code: "nocharacter" };
+drawLoadBox();
+var go = document.querySelector('#lcc-load [data-act="loadZip"]');
+if (go) go.focus();
+})
+.catch(function (err) {
+setLoadBox("error", {
+file: file.name,
+msg:
+err && err.code === "nocharacter"
+? "That ZIP doesn’t contain a character from this form (no *" + NOTE_FILES.stats + " file)."
+: "Couldn’t read " + esc(file.name) + ". Choose a ZIP exported from this form."
+});
+drawLoadBox();
+});
+}
+function frontmatter(t) {
+var o = {},
+m = /^---\r?\n([\s\S]*?)\r?\n---/.exec(t || "");
+if (!m) return o;
+m[1].split(/\r?\n/).forEach(function (l) {
+var q = /^([A-Za-z_]+):\s*(.*)$/.exec(l);
+if (q) o[q[1] ] = q[2].replace(/^"(.*)"$/, "$1").trim();
+});
+return o;
+}
+function tableRows(t, header) {
+var i = t.indexOf(header);
+if (i < 0) return [];
+var out = [],
+lines = t.slice(i).split(/\r?\n/).slice(2);
+for (var k = 0; k < lines.length; k++) {
+var l = lines[k].trim();
+if (!/^\|/.test(l)) break;
+out.push(
+l
+.replace(/^\||\|$/g, "")
+/* An escaped bar (backslash, bar) belongs to its cell; it is not a column break. */
+.replace(/\\\|/g, "\u0001")
+.split("|")
+.map(function (c) {
+return c.replace(/\u0001/g, "|").trim();
+})
+);
+}
+return out;
+}
+/* Rows of a Markdown table as objects, read by column name: columns = [ [header, key], ...].
+Columns missing from an older note are simply left empty. */
+function tableObjects(text, headerStart, columns) {
+var at = text.indexOf(headerStart);
+if (at < 0) return [];
+var header = text
+.slice(at)
+.split(/\r?\n/)[0]
+.replace(/^\||\|$/g, "")
+.split("|")
+.map(function (h) {
+return h.trim();
+});
+return tableRows(text, headerStart).map(function (cells) {
+var obj = {};
+columns.forEach(function (column) {
+var idx = header.indexOf(column.title);
+obj[column.field] = idx >= 0 ? cells[idx] || "" : "";
+});
+return obj;
+});
+}
+var LINK_RE = new RegExp("\\x5B\\x5B([^\\x5D|#]+)(?:#[^\\x5D|]*)?(?:\\|[^\\x5D]*)?\\x5D\\x5D", "g");
+function linksIn(c) {
+var r = [],
+m;
+LINK_RE.lastIndex = 0;
+while ((m = LINK_RE.exec(c || ""))) r.push(m[1].trim());
+return r;
+}
+function entryFor(title) {
+return D.byTitle[String(title || "").toLowerCase()] || null;
+}
+function applyLoad() {
+var files = loadBox.files,
+missed = [];
+stateBeforeLoad = S.name || S.talents.length || Object.keys(S.gear).length ? JSON.stringify(S) : null;
+var data = pickFile(files, noteFilePattern("savedState"));
+if (data) {
+S = upgradeState(JSON.parse(data.text).state);
+S.ui = freshUi();
+} else {
+S = freshState();
+restoreFromNotes(files, missed);
+}
+clampPb();
+saveState(S);
+undoState = null;
+npcUndo = null;
+var nm = S.name || "the character",
+nn = npcList().length,
+gi = Object.keys(S.gear).filter(function (q) {
+return S.gear[q] > 0;
+}).length;
+var what = [
+"level " + lvl(),
+plural(
+uniq(
+S.talents.map(function (taken) {
+return taken.title;
+})
+).length,
+"talent"
+),
+plural(gi, "item"),
+plural(nn, "NPC")
+]
+.concat(S.portrait ? ["portrait"] : [])
+.join(", ");
+setLoadBox("idle");
+rebuildForm();
+toast(
+"Loaded <b>" +
+esc(nm) +
+"</b>: " +
+esc(what) +
+"." +
+(missed.length ? " Please check: " + missed.map(esc).join("; ") + "." : "") +
+(stateBeforeLoad ? ' <button type="button" class="lcc-linkbtn" data-act="undoLoad">Undo</button>' : ""),
+missed.length ? TOAST_MS.long : TOAST_MS.normal
+);
+var top = document.getElementById("lcc-who");
+if (top && top.scrollIntoView) top.scrollIntoView({ block: "start" });
+}
+/* Rebuilds S from the notes of an older zip that has no .creator-data.json. Each part reads one
+section of the notes; missed collects what could not be restored, for the "Please check" toast. */
+function restoreFromNotes(files, missed) {
+var statsText = pickFile(files, noteFilePattern("stats")).text,
+storyText = (pickFile(files, noteFilePattern("story")) || {}).text || "",
+fm = frontmatter(statsText);
+restoreIdentity(fm, statsText, missed);
+restoreTalents(statsText, missed);
+C = compute(); /* the spell lists and pools picks are checked against come from the talents */
+restoreSpells(statsText, missed);
+C = compute(); /* attribute increases from talents are subtracted to find the bought points */
+restoreAttributes(fm, missed);
+restoreRanks(statsText);
+restoreGear(statsText, missed);
+restoreNpcs(storyText, files);
+restoreStory(storyText);
+}
+function restoreIdentity(fm, statsText, missed) {
+S.name = fm.name || "";
+S.player = fm.player || "";
+S.level = clampLevel(fm.level);
+var line = new RegExp(escapeRegExp(NOTE_MARKS.ancestry) + "\\s*([^\\n]*)").exec(statsText),
+linked = (line ? linksIn(line[1]) : []).filter(function (t) {
+return entryFor(t) && /ancestry/i.test(t);
+});
+if (linked[0]) S.primary = entryFor(linked[0]).title;
+else if (fm.ancestry) {
+var main = entryFor(fm.ancestry.replace(/\x5B|\x5D/g, ""));
+if (main) S.primary = main.title;
+}
+if (linked[1]) S.extra = entryFor(linked[1]).title;
+if (!S.primary) missed.push("ancestry");
+}
+/* The choices written after a talent's name in its row: attributes ("Strength +1"), option names,
+and linked skills for Skill Practice. text is everything that stood in the parentheses. */
+function talentChoicesInCell(t, cell, links) {
+var text = (/\(([^)]*)\)/.exec(cell.replace(LINK_RE, "")) || [])[1] || "",
+attrs = [],
+match,
+attrRe = new RegExp("(" + ATTRS.join("|") + ") \\+\\d", "g");
+while ((match = attrRe.exec(text))) attrs.push(match[1]);
+var names = text.split(/\s*;\s*/).map(function (part) {
+return part.trim();
+});
+return {
+text: text,
+attrs: attrs,
+skills: t.skillPractice
+? links.slice(1).filter(function (title) {
+return D.skills.concat(D.experts).some(function (skill) {
+return skill.title === title;
+});
+})
+: [],
+options: t.options.filter(function (option) {
+return names.indexOf(shortOption(option)) >= 0;
+})
+};
+}
+/* Talent rows: "Talent (choices) | copies | LP". The additional ancestry has a row of its own. */
+function restoreTalents(statsText, missed) {
+tableRows(statsText, NOTE_TABLES.talents.find).forEach(function (cells) {
+var nameCell = cells[0],
+links = linksIn(nameCell);
+if (!links.length) return;
+if (nameCell.toLowerCase().indexOf(NOTE_MARKS.extraAncestry) >= 0) {
+var extra = entryFor(links[0]);
+if (extra) S.extra = extra.title;
+return;
+}
+var t = T(links[0]);
+if (!t) {
+missed.push("talent " + links[0] + " (not in the rules any more)");
+return;
+}
+var copies = parseInt(cells[1], 10) || 1,
+chosen = talentChoicesInCell(t, nameCell, links);
+for (var i = 0; i < copies; i++) {
+var choice = {};
+if (t.attrChoice && chosen.attrs[i]) choice.attr = chosen.attrs[i];
+if (chosen.options.length) choice.option = chosen.options[Math.min(i, chosen.options.length - 1)];
+if (chosen.skills.length) restorePracticeChoice(choice, t.skillPractice, chosen.skills, nameCell);
+S.talents.push({ id: S.nextId++, title: t.title, choice: choice });
+}
+var understood = chosen.attrs.length || chosen.skills.length || chosen.options.length;
+if (!understood && chosen.text.replace(/[\s;,]/g, "")) missed.push("the choices for " + t.title);
+});
+}
+/* One skill at the "one" bonus, or several at the "many" bonus; the "+N" after the link tells which. */
+function restorePracticeChoice(choice, practice, skills, cell) {
+var bonus = (/\x5D\x5D\s*\+(\d+)/.exec(cell) || [])[1];
+if (skills.length === 1 && !(bonus && +bonus === practice.manyBy && +bonus !== practice.one)) {
+choice.mode = "one";
+choice.skill = skills[0];
+} else {
+choice.mode = "many";
+choice.skills = skills.slice(0, practice.many);
+}
+}
+/* Spells & Techniques: one "**List name**" block per destination. Items go back to the talent picks
+that fill that list; a Prepared column (or "All N prepared") restores the prepared spells. */
+function restoreSpells(statsText, missed) {
+var start = statsText.toLowerCase().indexOf(NOTE_HEADINGS.spells.toLowerCase()),
+end = statsText.indexOf(NOTE_HEADINGS.equipment),
+text = start >= 0 ? statsText.slice(start, end > start ? end : undefined) : "",
+blockRe = /\*\*([^*\n]+)\*\*\s*\n/g,
+m,
+blocks = [];
+while ((m = blockRe.exec(text))) blocks.push({ dest: m[1].trim(), at: m.index });
+blocks.forEach(function (block, bi) {
+var chunk = text.slice(block.at, bi + 1 < blocks.length ? blocks[bi + 1].at : undefined),
+dest = block.dest.toLowerCase(),
+slugs = [],
+prepared = [];
+tableRows(chunk, NOTE_TABLES.spells.find).forEach(function (r) {
+var e = entryFor(linksIn(r[0])[0]);
+if (!e) return;
+slugs.push(e.slug);
+if (new RegExp(NOTE_MARKS.preparedYes, "i").test(r[2] || "")) prepared.push(e.slug);
+});
+var left = fillPicksFrom(dest, slugs);
+C = compute();
+var isPreparedList = false,
+allPrepared = ALL_PREPARED_RE.test(chunk),
+hasPreparedColumn = chunk.indexOf("| " + NOTE_MARKS.preparedColumn + " |") >= 0;
+preparedSpecs().forEach(function (ps) {
+var inPool = function (q) {
+return preparedPool(ps).indexOf(q) >= 0;
+};
+if (ps.from.toLowerCase() === dest || ps.dest.toLowerCase() === dest) isPreparedList = true;
+if (ps.dest.toLowerCase() === dest)
+S.prepared[ps.dest] = (hasPreparedColumn ? prepared : slugs).filter(inPool);
+else if (ps.from.toLowerCase() === dest && (allPrepared || prepared.length))
+S.prepared[ps.dest] = (allPrepared ? slugs : prepared).filter(inPool);
+});
+if (left.length && !(isPreparedList && left.length === slugs.length))
+missed.push(left.length + " of the " + block.dest + " picks");
+});
+}
+/* Hands the listed items to the talent picks that fill dest, as many as each pick allows.
+Returns the items no pick took. */
+function fillPicksFrom(dest, slugs) {
+var left = slugs.slice();
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+t.picks.forEach(function (spec, si) {
+if (spec.dest.toLowerCase() !== dest) return;
+var pool = poolFor(spec, t),
+got = [];
+(spec.alts[0] || []).forEach(function (part) {
+left
+.filter(function (q) {
+return pool.indexOf(q) >= 0 && matchKind(q, part.kind) && got.indexOf(q) < 0;
+})
+.slice(0, part.n)
+.forEach(function (q) {
+got.push(q);
+});
+});
+if (!got.length) return;
+S.picks[pickKey(taken.id, si)] = { alt: 0, items: got };
+left = left.filter(function (q) {
+return got.indexOf(q) < 0;
+});
+});
+});
+return left;
+}
+/* The note has final attributes; point-buy values are what is left after ancestry and talents.
+If they match a standard array exactly, the character used that array. */
+function restoreAttributes(fm, missed) {
+ATTRS.forEach(function (x) {
+var v = parseInt(String(fm[ABBR[x].toLowerCase()] || "0").replace("−", "-"), 10) || 0;
+S.pb[x] = v - (C.adj[x] || 0) - (C.inc[x] || 0);
+});
+var bought = ATTRS.map(function (x) {
+return S.pb[x];
+})
+.sort()
+.join(",");
+Object.keys(RULES.arrays || {}).forEach(function (name) {
+var vals = RULES.arrays[name];
+if (S.method !== "pb" || vals.slice().sort().join(",") !== bought) return;
+S.method = "sa";
+S.saName = name;
+S.sa = {};
+var used = {};
+ATTRS.forEach(function (x) {
+var idx = vals
+.map(function (v, i) {
+return v === S.pb[x] && !used[i] ? i : -1;
+})
+.filter(function (i) {
+return i >= 0;
+})[0];
+used[idx] = 1;
+S.sa[x] = idx;
+});
+});
+var outOfRange = ATTRS.some(function (x) {
+return S.pb[x] < RULES.pbMin || S.pb[x] > RULES.pbMax;
+});
+if (outOfRange) missed.push("attributes (they don’t fit the current point buy)");
+}
+/* The note shows total ranks; the bought part is the total minus what talents give.
+(Very old notes had a separate "Increased" column and already showed the bought ranks.) */
+function restoreRanks(statsText) {
+var oldColumns = /\| Skill \| Rank \| Increased \|/.test(statsText),
+oldSaveColumns = /\| Saving throw \| Rank \| Increased \|/.test(statsText);
+function restore(table, list, store, fromTalents) {
+tableRows(statsText, table.find).forEach(function (r) {
+var title = linksIn(r[0])[0],
+e =
+title &&
+list.filter(function (q) {
+return q.title === title;
+})[0];
+var rank = (parseInt(r[1], 10) || 0) - fromTalents(title, e);
+if (e && rank > 0) store[e.title] = rank;
+});
+}
+restore(NOTE_TABLES.saves, D.saves || [], S.saves, function (title, e) {
+return oldSaveColumns ? 0 : C.ranks[e ? e.title : ""] || 0;
+});
+restore(NOTE_TABLES.skills, D.skills, S.skills, function (title) {
+return oldColumns ? 0 : C.skillBonus[title] || 0;
+});
+restore(NOTE_TABLES.expertise, D.experts, S.expertise, function (title) {
+return oldColumns ? 0 : C.skillBonus[title] || 0;
+});
+}
+/* Item rows; sub-rows (↳) are pack contents, except gems in the treasure pouch and "+N" extras
+bought on top of a pack. */
+function restoreGear(statsText, missed) {
+tableRows(statsText, NOTE_TABLES.items.find).forEach(function (r) {
+var title = linksIn(r[0])[0],
+e = title && entryFor(title),
+item = e && D.itemBySlug[e.slug];
+if (/↳/.test(r[0])) {
+var extra = /^\+(\d+)/.exec(String(r[1] || "").trim());
+if (item && extra) {
+S.gear[item.slug] = (S.gear[item.slug] || 0) + +extra[1];
+return;
+}
+if (!(item && isGem(item))) return;
+}
+if (!item) {
+if (title) missed.push("item " + title);
+return;
+}
+S.gear[item.slug] = (S.gear[item.slug] || 0) + (parseInt(r[1], 10) || 1);
+if (r[0].indexOf(NOTE_MARKS.worn) >= 0) S.armour = item.slug;
+if (r[0].indexOf(NOTE_MARKS.carried) >= 0) S.shield = item.slug;
+});
+}
+/* NPC table rows, with the description and picture from each NPC's own note. */
+function restoreNpcs(storyText, files) {
+var npcs = tableObjects(storyText, NOTE_TABLES.npcs.find, NPC_COLUMNS)
+.map(function (n) {
+n.name = (linksIn(n.name || "")[0] || n.name || "").trim();
+if (n.stance === NOTE_MARKS.stanceNotSet) n.stance = "";
+return n;
+})
+.filter(function (n) {
+return n.name;
+});
+npcs.forEach(function (n) {
+var note = pickFile(files, new RegExp("^" + escapeRegExp(npcFileName(n.name)) + "\\.md$", "i"));
+if (!note) return;
+var desc = new RegExp(escapeRegExp(NOTE_MARKS.npcDescription) + "\\s*\\n([\\s\\S]*?)\\n#####").exec(
+note.text
+);
+if (desc && desc[1].trim() && desc[1].trim() !== NOTE_MARKS.emptyText) n.desc = desc[1].trim();
+var img = /!\x5B\x5B([^|\x5D]+\.(?:jpe?g|png))/i.exec(note.text);
+if (!img) return;
+var imgFile = files.filter(function (f) {
+return f.bytes && f.name.split("/").pop() === img[1];
+})[0];
+if (imgFile) n.pic = bytesDataUrl(imgFile.bytes, /png$/i.test(img[1]) ? "image/png" : "image/jpeg");
+});
+if (npcs.length) S.npcs = npcs;
+}
+/* The text of a "### Title" section of the story note. */
+function storySection(storyText, title) {
+var heading = "\\n" + escapeRegExp(NOTE_SECTION),
+m = new RegExp(heading + escapeRegExp(title) + "[^\\n]*\\n([\\s\\S]*?)(?=" + heading + "|$)").exec(
+"\n" + storyText
+);
+return m ? m[1] : "";
+}
+/* NPC names were exported as links ([ [Name] ] or [ [file|Name] ]); the form shows plain names. */
+function unlinkNames(text) {
+return text
+.replace(/\x5B\x5B[^\x5D|]+\|([^\x5D]+)\x5D\x5D/g, "$1")
+.replace(/\x5B\x5B([^\x5D]+)\x5D\x5D/g, "$1");
+}
+/* Section text without the italic hint lines and tables. */
+function storyProse(text) {
+return text
+.split("\n")
+.filter(function (l) {
+return l.trim() && !isItalicLine(l) && !/^\|/.test(l.trim());
+})
+.join("\n")
+.trim();
+}
+function restoreStory(storyText) {
+var story = S.story;
+storyFieldsOfType("text").forEach(function (f) {
+var prose = withoutMissingLead(storyProse(storySection(storyText, f.title)), f);
+story[f.key] = plainLead(unlinkNames(prose), f.lead);
+});
+storyFieldsOfType("list").forEach(function (f) {
+var items = [];
+storySection(storyText, f.title)
+.split("\n")
+.filter(function (line) {
+return /^- \S/.test(line);
+})
+.forEach(function (line) {
+/* "**Now:** text" goes back into the box with that name; other bullets fill the next box.
+A named box holding only its hint in italics was empty. */
+var text = unlinkNames(line.slice(2).trim()),
+named = /^\*\*([^*]+):\*\*\s*/.exec(text),
+names = (f.namedBoxes || []).map(function (box) {
+return box.name;
+}),
+box = named ? names.indexOf(named[1]) : -1;
+if (box < 0) {
+items.push(text);
+return;
+}
+var answer = text.slice(named[0].length);
+while (items.length < box) items.push("");
+items.splice(box, 0, isItalicLine(answer) ? "" : answer);
+});
+if (items.length) story[f.key] = items;
+});
+restoreQuickFacts(storyText, story);
+var portrait = PORTRAIT_EMBED_RE.exec(storyText);
+if (portrait) S.portrait = portrait[1];
+}
+/* Quick Facts rows are matched by question, in any of its wordings (current with the character's
+name, generic, or older). Answers to removed questions move into Story (greatest regret) and
+Personality (pet peeve). */
+function restoreQuickFacts(storyText, story) {
+var factsField = storyField("facts"),
+rows = [];
+[factsField.title].concat(factsField.oldTitles).forEach(function (title) {
+if (!rows.length) rows = tableRows(storySection(storyText, title), NOTE_TABLES.facts.find);
+});
+function answerTo(questions) {
+var row = rows.filter(function (r) {
+return questions.indexOf(r[0].trim()) >= 0;
+})[0];
+return row ? (row[1] || "").trim() : "";
+}
+QUICK_FACTS.forEach(function (fact) {
+story.facts[fact.key] = answerTo([nameHint(fact.q), fact.q, fact.old].filter(Boolean));
+});
+Object.keys(REMOVED_FACTS).forEach(function (key) {
+var questions = REMOVED_FACTS[key].questions;
+moveRemovedFact(story, key, answerTo(questions.map(nameHint).concat(questions)));
+});
 }
 /* The exported stats note: YAML frontmatter, then one section per form area. Part of App(root);
 shared state in app/01-main.js. Table headers come from NOTE_TABLES (core/08-note-format.js),
-which loading a zip (app/11-load-zip.js) reads back. */
+which loading a zip (app/15-load-zip.js) reads back. */
 function buildMarkdown(mdImgs) {
 var st = stats(),
-name = S.name.trim() || "Unnamed Character";
+name = S.name.trim() || UNNAMED;
 return []
 .concat(
 noteFrontmatter(st, name),
@@ -11589,9 +12517,6 @@ noteEquipment()
 .join("\n");
 }
 /* --- small Markdown helpers --- */
-function yamlQuote(s) {
-return '"' + String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"') + '"';
-}
 /* "Spellcraft Save DC" -> "spellcraft_save_dc" */
 function yamlKey(title) {
 return title.toLowerCase().replace(/[^a-z0-9]+/g, "_");
@@ -11599,38 +12524,97 @@ return title.toLowerCase().replace(/[^a-z0-9]+/g, "_");
 function mdCell(x) {
 return String(x == null ? "" : x).replace(/\|/g, "\\|");
 }
-function mdRow(cells) {
-return "| " + cells.join(" | ") + " |";
-}
+/* A weight for the note: a number of kg, or a text that kgTxt() already wrote. */
 function mdKg(kg) {
-return kgTxt(kg).replace("\u00a0", " ");
+return (typeof kg === "string" ? kg : kgTxt(kg)).replace(/\u00a0/g, " ");
 }
 function gp(n) {
 return round2(n) + " gp";
 }
-function byTitle(p, q) {
-return p.title.localeCompare(q.title);
+/* A weapon's damage and properties as note text (weaponInfo() is in the stats step's file). */
+function wDamageMd(w, inTable) {
+if (!w.dice) return "";
+var sep = inTable ? "\\|" : "|";
+return (
+w.dice +
+(w.types.length
+? " " +
+w.types
+.map(function (tp, i) {
+var ttl = tp + " Damage",
+last = i === w.types.length - 1;
+return D.byTitle[ttl.toLowerCase()] ? OB + ttl + (last ? "" : sep + tp) + CB : last ? ttl : tp;
+})
+.join(" or ")
+: "")
+);
 }
-function ownedExpertise() {
-return D.experts.filter(function (x) {
-return S.expertise[x.title] || C.skillBonus[x.title];
+function wPropsMd(w) {
+return w.props
+.map(function (p) {
+return mdLink(p.name) + (p.extra ? " (" + p.extra + ")" : "");
+})
+.join(", ");
+}
+/* --- frontmatter: numbers and lists for dice rollers and Dataview --- */
+function noteFrontmatter(st, name) {
+var out = ["---"].concat(
+frontmatterIdentity(name),
+frontmatterNumbers(st),
+yamlMap("skills", D.skills.slice().sort(compareTitles), function (sk) {
+return [yamlKey(sk.title), skillBonusTotal(sk)];
+}),
+yamlMap("expertise", ownedExpertise(), function (x) {
+return [yamlKey(x.title), rankTotal("expertise", x.title)];
+}),
+frontmatterLists(st),
+["current_hp: " + st.hp, "current_mana: " + st.mana],
+st.resourceMax.Stamina != null ? ["current_stamina: " + st.resourceMax.Stamina] : [],
+["created: " + new Date().toISOString().slice(0, 10), "tags:", "  - character", "  - legends", "---", ""]
+);
+/* read by tools: plain hyphen-minus, not the typographic minus */
+return out.map(function (line) {
+return line.replace(/−/g, "-");
 });
 }
-/* --- frontmatter: numbers for dice rollers and Dataview --- */
-function noteFrontmatter(st, name) {
-var A = C.attr,
-out = ["---", "name: " + yamlQuote(name)];
+/* "key:" then "  - value" lines; nothing when the list is empty. */
+function yamlList(key, values) {
+return values.length
+? [key + ":"].concat(
+values.map(function (v) {
+return "  - " + yamlQuote(v);
+})
+)
+: [];
+}
+/* "key:" then "  name: value" lines from pairOf(item) = [name, value]; nothing when empty. */
+function yamlMap(key, items, pairOf) {
+if (!items.length) return [];
+return [key + ":"].concat(
+items.map(function (item) {
+var pair = pairOf(item);
+return "  " + pair[0] + ": " + pair[1];
+})
+);
+}
+function frontmatterIdentity(name) {
+var out = ["name: " + yamlQuote(name)];
 if (S.player) out.push("player: " + yamlQuote(S.player));
 out.push("level: " + lvl(), "ancestry: " + yamlQuote(noteLink(S.primary || "")));
 if (S.extra) out.push("additional_ancestry: " + yamlQuote(noteLink(S.extra)));
-ATTRS.forEach(function (x) {
-out.push(ABBR[x].toLowerCase() + ": " + A[x]);
-});
-st.saves.forEach(function (x) {
-out.push("save_" + ABBR[x.attr].toLowerCase() + ": " + x.value);
-});
+return out;
+}
+function frontmatterNumbers(st) {
+var A = C.attr,
+out = ATTRS.map(function (x) {
+return ABBR[x].toLowerCase() + ": " + A[x];
+}).concat(
+st.saves.map(function (x) {
+return "save_" + ABBR[x.attr].toLowerCase() + ": " + x.value;
+})
+);
 out.push(
-"save_death: " + A.Constitution,
+"save_death: " + st.deathSave,
 "size: " + C.size,
 "speed: " + C.speed,
 "carrying_capacity: " + carryCap(),
@@ -11640,87 +12624,60 @@ out.push(
 "ec: " + st.ec,
 "mana: " + st.mana
 );
-if (st.stamina != null) out.push("stamina: " + st.stamina);
-out.push("lp_spent: " + C.lp, "lp_unspent: " + (totalLp() - C.lp), "gold: " + goldLeft());
+if (st.resourceMax.Stamina != null) out.push("stamina: " + st.resourceMax.Stamina);
+out.push("lp_spent: " + C.lpSpent, "lp_unspent: " + (totalLp() - C.lpSpent), "gold: " + goldLeft());
 st.list.forEach(function (x) {
 if (x.kind === "formula" || x.title === "Protective")
-out.push(yamlKey(x.title) + ": " + String(x.value).replace("+", "").replace("−", "-"));
+out.push(yamlKey(x.title) + ": " + String(x.value).replace("+", ""));
 });
-out.push("skills:");
-D.skills
-.slice()
-.sort(byTitle)
-.forEach(function (sk) {
-out.push(
-"  " + yamlKey(sk.title) + ": " + ((sk.attr ? A[sk.attr] : 0) + rankTotal("skills", sk.title))
-);
-});
-var expertise = ownedExpertise();
-if (expertise.length) {
-out.push("expertise:");
-expertise.forEach(function (x) {
-out.push("  " + yamlKey(x.title) + ": " + rankTotal("expertise", x.title));
-});
+return out;
 }
-var weapons = st.list.filter(function (x) {
-return x.kind === "weapon";
-});
-if (weapons.length) {
-out.push("attacks:");
-weapons.forEach(function (x) {
-out.push("  - " + yamlQuote(x.title + " " + x.value + (x.after ? ", " + x.after : "")));
-});
-}
-var talents = ownedTalentTitles();
-if (talents.length) {
-out.push("talents:");
-talents.forEach(function (x) {
-out.push("  - " + yamlQuote(noteLink(x)));
-});
-}
-var repeated = talents.filter(function (x) {
-return copiesOf(x) > 1;
-});
-if (repeated.length) {
-out.push("talent_counts:");
-repeated.forEach(function (x) {
-out.push("  " + yamlKey(x) + ": " + copiesOf(x));
-});
-}
-var items = ownedItemSlugs();
-if (items.length) {
-out.push("equipment:");
-items.forEach(function (q) {
-out.push("  - " + yamlQuote(slugLink(q) + (S.gear[q] > 1 ? " ×" + S.gear[q] : "")));
-});
-}
-var picks = [];
+/* Attacks, talents (with copy counts), equipment and picked spells or techniques. Equipment lists
+what the Equipment table has as main rows: a pack is one entry, without its contents or the
+extras bought into it. */
+function frontmatterLists(st) {
+var talents = ownedTalentTitles(),
+gear = gearGroups(),
+picks = [];
 Object.keys(S.picks).forEach(function (k) {
 picks = picks.concat(S.picks[k].items || []);
 });
-picks = uniq(picks).filter(function (x) {
-return D.bySlug[x];
-});
-if (picks.length) {
-out.push("spells_and_techniques:");
-picks.forEach(function (x) {
-out.push("  - " + yamlQuote(slugLink(x)));
-});
+return [].concat(
+yamlList(
+"attacks",
+st.list
+.filter(function (x) {
+return x.kind === "weapon";
+})
+.map(function (x) {
+return x.title + " " + x.value + (x.after ? ", " + x.after : "");
+})
+),
+yamlList("talents", talents.map(noteLink)),
+yamlMap(
+"talent_counts",
+talents.filter(function (x) {
+return copiesOf(x) > 1;
+}),
+function (x) {
+return [yamlKey(x), copiesOf(x)];
 }
-out.push("current_hp: " + st.hp, "current_mana: " + st.mana);
-if (st.stamina != null) out.push("current_stamina: " + st.stamina);
-out.push(
-"created: " + new Date().toISOString().slice(0, 10),
-"tags:",
-"  - character",
-"  - legends",
-"---",
-""
+),
+yamlList(
+"equipment",
+gear.items.concat(gear.gems).map(function (slug) {
+return slugLink(slug) + (S.gear[slug] > 1 ? " ×" + S.gear[slug] : "");
+})
+),
+yamlList(
+"spells_and_techniques",
+uniq(picks)
+.filter(function (x) {
+return D.bySlug[x];
+})
+.map(slugLink)
+)
 );
-/* Frontmatter is read by tools (dice rollers, Dataview): plain hyphen-minus, not the typographic minus. */
-return out.map(function (line) {
-return line.replace(/\u2212/g, "-");
-});
 }
 /* --- title, analysis and the unfinished-character warning --- */
 function noteTitle(name, mdImgs) {
@@ -11747,7 +12704,8 @@ lifespan = lifespanTxt();
 var out = [
 NOTE_HEADINGS.statistics,
 "",
-"**Ancestry:** " +
+NOTE_MARKS.ancestry +
+" " +
 (S.primary ? noteLink(S.primary) : "—") +
 (S.extra ? " + " + noteLink(S.extra) : "") +
 " (" +
@@ -11792,18 +12750,18 @@ var A = C.attr,
 out = [NOTE_TABLES.skills.head, NOTE_TABLES.skills.rule];
 D.skills
 .slice()
-.sort(byTitle)
+.sort(compareTitles)
 .forEach(function (sk) {
 var rank = rankTotal("skills", sk.title);
-out.push(mdRow([noteLink(sk.title), rank, sgn((sk.attr ? A[sk.attr] : 0) + rank)]));
+out.push(mdRow([noteLink(sk.title), rank, sgn(skillBonusTotal(sk))]));
 });
 out.push("", NOTE_TABLES.expertise.head, NOTE_TABLES.expertise.rule);
-var expertise = ownedExpertise().sort(byTitle);
+var expertise = ownedExpertise().sort(compareTitles);
 expertise.forEach(function (x) {
 var rank = rankTotal("expertise", x.title);
 out.push(mdRow([noteLink(x.title), rank, sgn(rank)]));
 });
-if (!expertise.length) out.push("| — | | |");
+if (!expertise.length) out.push(mdRow(["—", "", ""]));
 return out;
 }
 /* One cell of the special-skill table: the value, or "Spell Attack 5, Attack 4" when a merged
@@ -11818,22 +12776,18 @@ return OB + c.title + "\\|" + traditionOf(c.title) + CB + " " + c.val;
 return cells.length ? String(cells[0].val) : "";
 }
 function noteSpecialSkills(st) {
-var rows = specRows(st),
-cols = SPEC_COLS.filter(function (c) {
-return rows.some(function (r) {
-return r[c[0] ].length;
-});
-});
+var rows = specialRows(st),
+cols = specialColumnsUsed(rows);
 if (!rows.length) return [];
 var out = [
 "",
-"| Special Skill | Rank |" +
+NOTE_TABLES.specials.head +
 cols
-.map(function (c) {
-return " " + c[1] + " |";
+.map(function (column) {
+return " " + column.title + " |";
 })
 .join(""),
-"| --- | :-: |" +
+NOTE_TABLES.specials.rule +
 cols
 .map(function () {
 return " :-: |";
@@ -11842,16 +12796,13 @@ return " :-: |";
 ];
 rows.forEach(function (r) {
 out.push(
-"| " +
-noteLink(r.name) +
-" | " +
-(r.n != null ? r.n : "") +
-" |" +
-cols
-.map(function (c) {
-return " " + specialCellMd(r[c[0] ]) + " |";
+mdRow(
+[noteLink(r.name), r.rank != null ? r.rank : ""].concat(
+cols.map(function (column) {
+return specialCellMd(r[column.key]);
 })
-.join("")
+)
+)
 );
 });
 return out;
@@ -11859,9 +12810,9 @@ return out;
 function noteSaves(st) {
 var out = ["", NOTE_TABLES.saves.head, NOTE_TABLES.saves.rule];
 st.saves.forEach(function (x) {
-out.push(mdRow([noteLink(x.title), (S.saves[x.title] || 0) + (C.ranks[x.title] || 0), sgn(x.value)]));
+out.push(mdRow([noteLink(x.title), x.rank, sgn(x.value)]));
 });
-out.push(mdRow([noteLink("Death Saving Throw"), "—", sgn(C.attr.Constitution) + " (Con)"]), "");
+out.push(mdRow([noteLink("Death Saving Throw"), "—", sgn(st.deathSave) + " (Con)"]), "");
 return out;
 }
 function noteStatTable(st) {
@@ -11903,7 +12854,7 @@ var w = x.weapon || { dice: "", types: [], props: [], act: "" };
 out.push(
 mdRow([
 noteLink(x.title),
-w.act ? (D.byTitle[w.act.toLowerCase()] ? OB + w.act + CB : w.act) : "—",
+w.act ? mdLink(w.act) : NOT_STATED,
 x.value,
 w.dice ? wDamageMd(w, true) : "—",
 w.props.length ? wPropsMd(w) : "—"
@@ -11915,12 +12866,10 @@ return out;
 /* --- talents, in the order they were added --- */
 function noteTalents() {
 var out = ["", NOTE_HEADINGS.talents, "", NOTE_TABLES.talents.head, NOTE_TABLES.talents.rule];
-if (S.extra) out.push(mdRow([noteLink(S.extra) + " (additional ancestry)", 1, RULES.extraAncestryLp]));
+if (S.extra) out.push(mdRow([noteLink(S.extra) + " " + NOTE_MARKS.extraAncestry, 1, RULES.extraAncestryLp]));
 ownedTalentTitles().forEach(function (title) {
 var t = T(title),
-copies = S.talents.filter(function (x) {
-return x.title === title;
-}),
+copies = talentCopies(title),
 choices = talentChoices(t, copies, noteLink, slugLink);
 out.push(
 mdRow([
@@ -11930,8 +12879,8 @@ t.cost * copies.length
 ])
 );
 });
-if (C.lp < totalLp()) out.push("| Unspent | | " + (totalLp() - C.lp) + " |");
-out.push("| **Total** | | **" + totalLp() + "** |", "");
+if (C.lpSpent < totalLp()) out.push(mdRow(["Unspent", "", totalLp() - C.lpSpent]));
+out.push(mdRow(["**Total**", "", "**" + totalLp() + "**"]), "");
 return out;
 }
 /* --- spells and techniques: one block per destination list --- */
@@ -11963,12 +12912,11 @@ var out = [];
 grouped(slugs).forEach(function (g) {
 g.items.forEach(function (x) {
 out.push(
-"| " +
-slugLink(x) +
-" | " +
-spellLevelMd(x) +
-" |" +
-(prepared ? " " + (prepared.indexOf(x) >= 0 ? "Yes" : "") + " |" : "")
+mdRow(
+[slugLink(x), spellLevelMd(x)].concat(
+prepared ? [prepared.indexOf(x) >= 0 ? NOTE_MARKS.preparedYes : ""] : []
+)
+)
 );
 });
 });
@@ -11977,9 +12925,7 @@ return out;
 function preparedSummary(ps, prepared, count) {
 var slots = cantripSlotsText(ps, prepared);
 return (
-"All " +
-count +
-" prepared" +
+allPreparedText(count) +
 (slots ? ": " + slots : " (" + preparedUsed(ps, prepared) + " of " + preparedMax(ps) + " slots)") +
 "."
 );
@@ -12008,7 +12954,7 @@ out.push(preparedSummary(ps, prepared, slugs.length), "");
 prepared = null;
 }
 out.push(
-NOTE_TABLES.spells.head + (prepared ? " Prepared |" : ""),
+NOTE_TABLES.spells.head + (prepared ? " " + NOTE_MARKS.preparedColumn + " |" : ""),
 NOTE_TABLES.spells.rule + (prepared ? " :-: |" : "")
 );
 out = out.concat(spellRows(slugs, prepared), [""]);
@@ -12039,35 +12985,28 @@ preparedUsed(ps, prepared) +
 preparedMax(ps) +
 " slots).",
 "",
-NOTE_TABLES.spells.head + " Prepared |",
+NOTE_TABLES.spells.head + " " + NOTE_MARKS.preparedColumn + " |",
 NOTE_TABLES.spells.rule + " :-: |"
 ].concat(spellRows(whole, prepared), [""]);
 return ["**" + ps.dest + "**", "", NOTE_TABLES.spells.head, NOTE_TABLES.spells.rule].concat(
 spellRows(prepared, null),
-prepared.length ? [] : ["| — | |"],
+prepared.length ? [] : [mdRow(["—", ""])],
 [""]
 );
 }
 /* --- equipment: items, pack contents (extras as "+N"), treasure pouch, total weight --- */
 function noteEquipment() {
-var owned = ownedItemSlugs(),
-gems = owned.filter(function (q) {
-return isGem(D.itemBySlug[q]);
-}),
-coins = coinSplit(),
-extras = packExtras(),
+var gear = gearGroups(),
+gems = gear.gems,
+coins = gear.coins,
 out = [NOTE_HEADINGS.equipment, "", NOTE_TABLES.items.head, NOTE_TABLES.items.rule];
-owned
-.filter(function (q) {
-return gems.indexOf(q) < 0 && !extras[q];
-})
-.forEach(function (q) {
-out = out.concat(itemRowsMd(q, extras));
+gear.items.forEach(function (q) {
+out = out.concat(itemRowsMd(q, gear.extras));
 });
 if (coins.length || gems.length) {
-out.push("| Treasure Pouch | | | |");
-coins.forEach(function (x) {
-out.push("| " + NOTE_SUBROW + noteLink(x.title) + " | " + x.n + " | | " + mdKg(x.kg * x.n) + " |");
+out.push(mdRow([NOTE_MARKS.treasurePouch, "", "", ""]));
+coins.forEach(function (coin) {
+out.push(mdRow([NOTE_SUBROW + noteLink(coin.title), coin.n, "", mdKg(coin.kg * coin.n)]));
 });
 gems.forEach(function (q) {
 var it = D.itemBySlug[q],
@@ -12083,407 +13022,70 @@ kg != null ? mdKg(kg * n) : ""
 );
 });
 }
-out.push("| **Total weight** | | | **" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg |", "");
+out.push(mdRow(["**Total weight**", "", "", "**" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg"]), "");
 return out;
 }
-/* An item row and its contents. A pack's price and weight include the extras bought into it. */
+/* An item row and its contents. A pack's price and weight include the extras bought into it, and
+its cost says how it adds up: "3 gp (1 gp pack + 2 gp extras)". */
 function itemRowsMd(slug, extras) {
 var it = D.itemBySlug[slug],
 n = S.gear[slug],
 kg = itemKg(it),
 cost = it.price != null ? it.price * n : null,
-isPack = it.cat === "Packs";
-if (isPack)
-Object.keys(extras).forEach(function (x) {
-var extra = D.itemBySlug[x];
-if (kg != null) kg += ((itemKg(extra) || 0) * extras[x]) / n;
-if (cost != null) cost += (extra.price || 0) * extras[x];
-});
+isPack = it.shopCategory === CAT.PACKS,
+split = { cost: "", kg: "" };
+if (isPack) {
+var added = packExtrasTotals(extras);
+split = packSplit(it, added);
+if (kg != null) kg += added.kg / n;
+if (cost != null) cost += added.cost;
+}
 var out = [
 mdRow([
-slugLink(slug) + (S.armour === slug ? " (worn)" : "") + (S.shield === slug ? " (carried)" : ""),
+slugLink(slug) +
+(S.armour === slug ? " " + NOTE_MARKS.worn : "") +
+(S.shield === slug ? " " + NOTE_MARKS.carried : ""),
 n,
-cost != null ? gp(cost) : "",
-kg != null ? mdKg(kg * n) : ""
+cost != null ? withSplit(gp(cost), split.cost) : "",
+kg != null ? withSplit(mdKg(kg * n), mdKg(split.kg)) : ""
 ])
 ];
 if (isPack)
 packEntries(it).forEach(function (e) {
 var entry = D.byTitle[e.name.toLowerCase()];
 out.push(
-"| " +
-NOTE_SUBROW +
-(entry ? noteLink(entry.title) + e.label.slice(e.name.length) : e.label) +
-" | " +
-(extras[e.slug] ? "+" + extras[e.slug] : "") +
-" | | |"
+mdRow([
+NOTE_SUBROW + (entry ? noteLink(entry.title) + e.label.slice(e.name.length) : e.label),
+extras[e.slug] ? "+" + extras[e.slug] + NOTE_MARKS.extraSuffix : "",
+"",
+""
+])
 );
-});
-else
-(it.contents || []).forEach(function (c) {
-var nm = withoutParens(c),
-entry = D.byTitle[nm.toLowerCase()];
-out.push("| " + NOTE_SUBROW + (entry ? noteLink(entry.title) + c.slice(nm.length) : c) + " | | | |");
 });
 return out;
 }
-function npcRows() {
-return S.npcs;
-}
-function npcList() {
-return npcRows().filter(function (n) {
-return n && String(n.name || "").trim();
-});
-}
-/* Fills {name} placeholders; once the character has a name it also replaces "your character". */
-function nameHint(text) {
-var name = S.name.trim();
-if (name) text = text.replace(/\byour character\b/g, name).replace(/\bYour character\b/g, name);
-return text
-.replace(/\{Name\}/g, name || "your character")
-.replace(/\{name\}/g, name || "your character")
-.replace(/^your character/, "Your character");
-}
-/* The Backstory answers (always complete: see freshStory and upgradeStory in core/05-state.js). */
-function storyObj() {
-return S.story;
-}
-/* Changes only when the section must be rebuilt (rows added or removed, pictures changed);
-typing alone keeps the current DOM so the cursor stays put. */
-function storySig() {
-var s = storyObj();
-return [
-npcRows().length,
-npcRows()
-.map(function (n) {
-return n && n.pic ? 1 : 0;
-})
-.join(""),
-storyFieldsOfType("list")
-.map(function (f) {
-return s[f.key].length;
-})
-.join(","),
-S.portrait ? 1 : 0
-].join("/");
-}
-function sectionHead(field) {
-return (
-"<h4>" +
-esc(field.title) +
-(field.subtitle ? ' <span class="lcc-muted lcc-h4sub">(' + esc(field.subtitle) + ")</span>" : "") +
-"</h4>" +
-(field.hint
-? '<p class="lcc-hint" data-namehint="' + esc(field.hint) + '">' + esc(nameHint(field.hint)) + "</p>"
-: "")
-);
-}
-function storyArea(field, value) {
-return (
-'<div class="lcc-stsec">' +
-sectionHead(field) +
-'<textarea rows="' +
-field.rows +
-'" data-story="' +
-field.key +
-'" aria-label="' +
-esc(field.title) +
-'">' +
-esc(value || "") +
-"<\/textarea></div>"
-);
-}
-function storyList(field) {
-var items = storyObj()[field.key],
-removable = items.length > 1;
-return (
-'<div class="lcc-stsec">' +
-sectionHead(field) +
-'<div class="lcc-stlist">' +
-items
-.map(function (value, i) {
-var label = cap1(field.noun) + " " + (i + 1);
-return (
-'<div class="lcc-stitem"><span class="lcc-stnum" aria-hidden="true">' +
-(i + 1) +
-'</span><textarea rows="2" data-storylist="' +
-field.key +
-'" data-i="' +
-i +
-'" aria-label="' +
-esc(label) +
-'">' +
-esc(value || "") +
-"<\/textarea>" +
-'<button type="button" class="lcc-stdel" data-act="storydel" data-k="' +
-field.key +
-'" data-i="' +
-i +
-'" aria-label="' +
-(removable ? "Remove " : "Clear ") +
-esc(label.toLowerCase()) +
-'" title="' +
-(removable ? "Remove" : "Clear") +
-'">×</button></div>'
-);
-})
-.join("") +
-'<div class="lcc-stitem lcc-stadditem"><span class="lcc-stnum" aria-hidden="true">+</span>' +
-'<button type="button" class="lcc-stadd" data-act="storyadd" data-k="' +
-field.key +
-'">Add ' +
-esc(field.noun) +
-"</button></div></div></div>"
-);
-}
-function quickFacts(field) {
-var facts = storyObj().facts;
-return (
-'<div class="lcc-stsec">' +
-sectionHead(field) +
-'<div class="lcc-trivia">' +
-QUICK_FACTS.map(function (fact) {
-return (
-'<label class="lcc-trow"><span data-namehint="' +
-esc(fact.q) +
-'">' +
-esc(nameHint(fact.q)) +
-'</span><input type="text" data-fact="' +
-fact.key +
-'" value="' +
-esc(facts[fact.key] || "") +
-'"></label>'
-);
-}).join("") +
-"</div></div>"
-);
-}
-function npcSection(field) {
-var rows = npcRows();
-return (
-'<div class="lcc-stsec">' +
-sectionHead(field) +
-'<div class="lcc-npcs2" id="lcc-npcs" data-n="' +
-rows.length +
-'">' +
-rows.map(npcCard).join("") +
-'</div><button type="button" class="lcc-stadd lcc-npcadd" data-act="npcadd">Add an NPC</button></div>'
-);
-}
-function npcTextField(n, i, key, label) {
-return (
-'<label class="lcc-npcf"><span class="lcc-npcl">' +
-label +
-'</span><input type="text" data-npc="' +
-i +
-'" data-f="' +
-key +
-'" value="' +
-esc(n[key] || "") +
-'"></label>'
-);
-}
-/* A select whose shown value falls back to a guess until the player picks one. */
-function npcSelect(i, key, label, options, current) {
-return (
-'<label class="lcc-npcf"><span class="lcc-npcl">' +
-label +
-'</span><select data-npc="' +
-i +
-'" data-f="' +
-key +
-'">' +
-optionHtml("", "Choose\u2026", !current) +
-options
-.map(function (o) {
-return optionHtml(o, o, o === current);
-})
-.join("") +
-"</select></label>"
-);
-}
-function npcPicture(n, i) {
-var who = esc(n.name || "this NPC");
-if (!n.pic)
-return (
-'<label class="lcc-npcpic"><input type="file" accept="image/*" data-npcpic="' +
-i +
-'"><span>Add picture</span><small>optional</small></label>'
-);
-return (
-'<div class="lcc-npcpic has"><label class="lcc-npcimg" title="Click to replace the picture"><img src="' +
-n.pic +
-'" alt="Picture of ' +
-who +
-' (click to replace)"><input type="file" accept="image/*" data-npcpic="' +
-i +
-'" aria-label="Replace picture of ' +
-who +
-'"></label><button type="button" class="lcc-npcx" data-act="npcpicdel" data-i="' +
-i +
-'" aria-label="Remove picture of ' +
-who +
-'" title="Remove picture">×</button></div>'
-);
-}
-function npcCard(n, i) {
-n = n || {};
-var onlyBlank = isBlankNpc(n) && i === 0 && npcRows().length === 1,
-removeLabel = "Remove NPC " + (i + 1) + (n.name ? " (" + esc(n.name) + ")" : ""),
-removeBtn = function (where) {
-return (
-'<button type="button" class="lcc-remove lcc-npcdel lcc-npcdel-' +
-where +
-'" data-act="npcdel" data-i="' +
-i +
-'" aria-label="' +
-removeLabel +
-'">Remove NPC</button>'
-);
-};
-return (
-'<div class="lcc-npcc' +
-(onlyBlank ? " blank" : "") +
-'"><div class="lcc-npcbody">' +
-npcPicture(n, i) +
-'<div class="lcc-npcfields"><div class="lcc-npcrow1">' +
-npcTextField(n, i, "name", "Name") +
-removeBtn("top") +
-"</div>" +
-npcTextField(n, i, "rel", "Relation") +
-npcTextField(n, i, "where", "Where are they now?") +
-'<div class="lcc-npcrow3">' +
-npcSelect(
-i,
-"stance",
-'<span data-namehint="Stance toward {name}">' + esc(nameHint("Stance toward {name}")) + "</span>",
-NPC_STANCES,
-npcStance(n)
-) +
-npcSelect(i, "status", "Status", NPC_STATUSES, npcStatusOf(n)) +
-npcTextField(n, i, "faction", "Faction or group") +
-"</div>" +
-'<label class="lcc-npcf lcc-npcdesc"><span class="lcc-npcl" data-namehint="Who they are, and what is between them and {name}">' +
-esc(nameHint("Who they are, and what is between them and {name}")) +
-'</span><textarea rows="3" data-npc="' +
-i +
-'" data-f="desc">' +
-esc(n.desc || "") +
-"<\/textarea></label>" +
-removeBtn("bottom") +
-"</div></div></div>"
-);
-}
-var STORY_RENDERERS = {
-text: function (f, s) {
-return storyArea(f, s[f.key]);
-},
-list: storyList,
-npcs: npcSection,
-facts: quickFacts
-};
-function renderStory(force) {
-var s = storyObj(),
-sig = storySig(),
-host = document.getElementById("lcc-storywrap");
-if (!force && host && host.getAttribute("data-sig") === sig) return;
-var html = '<div id="lcc-storywrap" data-sig="' + sig + '"><h4>Portrait</h4>' + portraitBox();
-STORY_FIELDS.forEach(function (f) {
-html += STORY_RENDERERS[f.type](f, s);
-});
-setStepBody("story", html + "</div>");
-}
-/* Reads an image file, scales it to fit maxW × maxH on white, and passes a JPEG data URL to done. */
-function resizeImage(file, maxW, maxH, quality, done) {
-if (!file || !/^image\//.test(file.type)) return;
-var reader = new FileReader();
-reader.onload = function () {
-var img = new Image();
-img.onload = function () {
-var scale = Math.min(1, maxW / img.width, maxH / img.height),
-canvas = document.createElement("canvas");
-canvas.width = Math.round(img.width * scale);
-canvas.height = Math.round(img.height * scale);
-var ctx = canvas.getContext("2d");
-ctx.fillStyle = "#fff";
-ctx.fillRect(0, 0, canvas.width, canvas.height);
-ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-done(canvas.toDataURL("image/jpeg", quality));
-};
-img.src = reader.result;
-};
-reader.readAsDataURL(file);
-}
-var TOO_BIG = "This picture is too big to keep in the browser. Try a smaller one.";
-function loadNpcPic(file, i) {
-resizeImage(file, 360, 480, 0.8, function (url) {
-var rows = npcRows();
-rows[i] = rows[i] || {};
-rows[i].pic = url;
-if (!saveState(S)) {
-toast(TOO_BIG, 8000);
-rows[i].pic = "";
-}
-renderStory(true);
-renderNav();
-});
-}
-function portraitBox() {
-return (
-'<div class="lcc-portrait" id="lcc-portrait">' +
-(S.portrait
-? '<img src="' +
-S.portrait +
-'" alt="Character portrait" width="140"><div class="lcc-portact"><span class="lcc-muted">Appears at the top of your story note.</span><span class="lcc-portbtns"><label class="lcc-filebtn">Replace<input type="file" accept="image/*" data-portrait="1"></label><button type="button" class="lcc-remove" data-act="portraitdel">Remove</button></span></div>'
-: '<label class="lcc-dropzone" id="lcc-drop"><input type="file" accept="image/*" data-portrait="1"><b>Drop an image here</b><span>or click to choose one. It is resized and placed at the top of your story note.</span></label>') +
-"</div>"
-);
-}
-function loadPortrait(file) {
-resizeImage(file, 560, 900, 0.82, function (url) {
-S.portrait = url;
-if (!saveState(S)) {
-toast(TOO_BIG, 8000);
-S.portrait = "";
-}
-var box = document.getElementById("lcc-portrait");
-if (box) box.outerHTML = portraitBox();
-});
-}
-/* Export: file names, story/NPC/README notes, the zip writer, the GM copy. Part of App(root); shared state in app/01-main.js. */
-function namePart(x) {
-return String(x || "")
-.toLowerCase()
-.replace(/[\\\/:*?"<>|#^\x5B\x5D.,']/g, "")
-.trim()
-.replace(/\s+/g, "_");
-}
-/* Base for note and folder names inside the zip: name_player (no level, so links survive levelling up). */
-function fileBase() {
-return [namePart(S.name) || "character", namePart(S.player)].filter(Boolean).join("_");
-}
-/* Base for downloaded files (zip, cheat sheet): name_level_player. */
-function zipBase() {
-return [namePart(S.name) || "character", String(lvl()), namePart(S.player)].filter(Boolean).join("_");
-}
-/* File names (without .md) for npcList(), in order: unique, so two NPCs with the same name get
-"Name" and "Name 2", and never the same as the stats note, story note or README. */
+/* Export: file names, the story, NPC and README notes, building the zip (its writer is core/09-zip.js),
+the GM copy. Part of App(root); shared state in app/01-main.js. */
+/* File names (without .md) for npcList(), in order. A name used twice gets the character's name
+added ("Mother (Iron Magus)"), so the notes stay apart, also when several players' folders share
+one vault; never the same as the stats note, story note or README. */
 function npcFileNames() {
-var base = fileBase(),
+var owner = npcFileName(S.name) || UNNAMED,
 used = {};
-used[(base + "_stats").toLowerCase()] = used[(base + "_story").toLowerCase()] = used.readme = 1;
+used[noteName("stats").toLowerCase()] = used[noteName("story").toLowerCase()] = used.readme = 1;
 return npcList().map(function (n) {
 var name = npcFileName(n.name) || "NPC",
 unique = name,
 i = 2;
-while (used[unique.toLowerCase()]) unique = name + " " + i++;
+if (used[unique.toLowerCase()]) unique = name + " (" + owner + ")";
+while (used[unique.toLowerCase()]) unique = name + " (" + owner + " " + i++ + ")";
 used[unique.toLowerCase()] = 1;
 return unique;
 });
 }
 /* One Obsidian note per NPC, in the format of the designer's campaign vault. */
 function buildNpc(n, pic) {
-var me = OB + fileBase() + "_stats|" + (S.name.trim() || "Unnamed Character") + CB,
+var me = OB + noteName("stats") + "|" + (S.name.trim() || UNNAMED) + CB,
 stance = npcStance(n),
 under = function (s) {
 return "- " + (stance === s ? me : "");
@@ -12495,8 +13097,8 @@ return (pic ? ["!" + OB + pic + "|240" + CB, ""] : [])
 "**Status**" + C2 + " " + npcStatusOf(n),
 "**Faction**" + C2 + " " + (n.faction || "").trim(),
 "**Location**" + C2 + " " + where,
-"##### Description",
-(n.desc || "").trim() || "x",
+NOTE_MARKS.npcDescription,
+(n.desc || "").trim() || NOTE_MARKS.emptyText,
 "##### Allies",
 under("Ally"),
 "##### Neutral",
@@ -12509,6 +13111,7 @@ BT3 + "dataview",
 "",
 '    file.link AS "Mentioned in Episodes"',
 "",
+/* "\x23" is "#": written this way so Obsidian does not read a tag into the Character Creator note */
 "FROM \x23dos AND \x23episode",
 "",
 "WHERE contains(file.outlinks, this.file.link)",
@@ -12528,36 +13131,37 @@ return String(x || "")
 .replace(/\|/g, "/")
 .trim();
 }
-/* Returns a function that turns each NPC's full name in a text into a link to their note, so the
-NPC notes show (as backlinks) every story, goal, knife and secret that mentions them. */
+/* Words that are not names, so they are never linked on their own ("Old" Brannoc, Vex "the" Grey). */
+var NPC_NAME_SKIP =
+/^(old|young|the|of|and|sir|lady|lord|dame|master|mistress|father|mother|brother|sister|captain|uncle|aunt)$/i;
+/* Returns a function that links the first mention of each NPC in a text to their note, so the
+NPC notes show (as backlinks) every story, goal, knife and secret that mentions them. A mention
+is the full name, or a capitalised word of it that no other NPC shares ("Vex", "Brannoc"). */
 function npcLinker() {
 var files = npcFileNames(),
-names = npcList()
-.map(function (n, i) {
+npcs = npcList().map(function (n, i) {
 return { name: String(n.name || "").trim(), file: files[i] };
-})
-.filter(function (x) {
-return x.name.length >= 3;
-})
-.sort(function (a, b) {
-return b.name.length - a.name.length;
+}),
+wordCount = {};
+npcs.forEach(function (x) {
+uniq(x.name.split(/\s+/)).forEach(function (w) {
+wordCount[w] = (wordCount[w] || 0) + 1;
+});
+});
+npcs.forEach(function (x) {
+var words = x.name.split(/\s+/).filter(function (w) {
+return w.length >= 3 && /^[A-Z]/.test(w) && !NPC_NAME_SKIP.test(w) && wordCount[w] === 1;
+});
+x.pattern = new RegExp(
+"(^|[^\\w\\x5B|])(" + [x.name].concat(words).map(escapeRegExp).join("|") + ")(?![\\w\\x5D|])"
+);
 });
 return function (text) {
-names.forEach(function (x) {
-var target = x.file === x.name ? OB + x.name + CB : OB + x.file + "|" + x.name + CB;
-text = text
-.split(OB)
-.map(function (part, i) {
-/* text after an opening bracket pair is already inside a link: leave it */
-var cut = i ? part.indexOf(CB) + 2 : 0,
-head = part.slice(0, cut),
-tail = part.slice(cut);
-return (
-head +
-tail.replace(new RegExp("(^|[^\\w])" + escapeRegExp(x.name) + "(?![\\w])", "g"), "$1" + target)
-);
-})
-.join(OB);
+npcs.forEach(function (x) {
+if (x.name.length < 3) return;
+text = text.replace(x.pattern, function (all, before, said) {
+return before + OB + (said === x.file ? said : x.file + "|" + said) + CB;
+});
 });
 return text;
 };
@@ -12565,58 +13169,63 @@ return text;
 /* The story note: every Backstory section in form order; empty ones keep their hint in italics. */
 function buildStory() {
 var name = S.name.trim() || "Character Name",
-st = storyObj();
+story = S.story;
 var hint = function (t) {
 return "*" + nameHint(t) + "*";
 };
 var link = npcLinker();
 var sections = {
 text: function (f) {
-var v = String(st[f.key] || "").trim();
-return [v ? link(v) : hint(f.hint)];
+var text = String(story[f.key] || "").trim();
+if (!text) return [hint(f.hint)];
+if (f.lead && !hasLead(text, f.lead)) return [link(text), "", missingLeadLine(f, nameHint(f.leadHint))];
+return [boldLead(link(text), f.lead)];
 },
 list: function (f) {
-var items = st[f.key]
-.map(function (x) {
-return String(x || "")
+var bullets = [],
+filled = 0;
+story[f.key].forEach(function (value, i) {
+var text = String(value || "")
 .trim()
-.replace(/\r?\n+/g, " ");
-})
-.filter(Boolean);
-return items.length
-? items.map(function (x) {
-return "- " + link(x);
-})
-: [hint(f.hint), "- "];
+.replace(/\r?\n+/g, " "),
+box = (f.namedBoxes || [])[i],
+name = box ? "**" + box.name + ":** " : "";
+if (text) {
+bullets.push("- " + name + link(text));
+filled++;
+} else if (box) bullets.push("- " + name + hint(box.hint));
+});
+return filled ? bullets : [hint(f.hint), "- "];
 },
 npcs: function (f) {
 var list = npcList(),
 files = npcFileNames(),
 out = list.length ? [] : [hint(f.hint), ""];
 out.push(
-"| " +
-NPC_COLUMNS.map(function (c) {
-return c[0];
-}).join(" | ") +
-" |",
-"|" +
+mdRow(
+NPC_COLUMNS.map(function (column) {
+return column.title;
+})
+),
+mdRow(
 NPC_COLUMNS.map(function () {
-return " --- |";
-}).join("")
+return "---";
+})
+)
 );
 list.forEach(function (n, i) {
 var row = {
 name: OB + files[i] + CB,
-stance: npcStance(n),
+stance: npcStance(n) || NOTE_MARKS.stanceNotSet,
 status: npcStatusOf(n),
 where: cellText(npcLocation(n))
 };
 out.push(
-"| " +
-NPC_COLUMNS.map(function (c) {
-return row[c[1] ] != null ? row[c[1] ] : cellText(n[c[1] ]);
-}).join(" | ") +
-" |"
+mdRow(
+NPC_COLUMNS.map(function (column) {
+return row[column.field] != null ? row[column.field] : cellText(n[column.field]);
+})
+)
 );
 });
 return out;
@@ -12624,7 +13233,7 @@ return out;
 facts: function () {
 return [NOTE_TABLES.facts.head, NOTE_TABLES.facts.rule].concat(
 QUICK_FACTS.map(function (fact) {
-return "| " + nameHint(fact.q) + " | " + cellText(st.facts[fact.key]) + " |";
+return mdRow([nameHint(fact.q), cellText(story.facts[fact.key])]);
 })
 );
 }
@@ -12632,8 +13241,8 @@ return "| " + nameHint(fact.q) + " | " + cellText(st.facts[fact.key]) + " |";
 var out = [
 "---",
 "created: " + new Date().toISOString().slice(0, 10),
-'character: "' + OB + fileBase() + "_stats|" + name.replace(/"/g, "") + CB + '"',
-"player: " + (S.player.trim() ? '"' + S.player.trim().replace(/"/g, "") + '"' : ""),
+"character: " + yamlQuote(OB + noteName("stats") + "|" + name + CB),
+"player: " + (S.player.trim() ? yamlQuote(S.player.trim()) : ""),
 "tags:",
 "  - character",
 "  - background",
@@ -12642,12 +13251,12 @@ var out = [
 "# " + name,
 "",
 S.portrait
-? "![279](" + S.portrait + ")"
+? portraitEmbed(S.portrait)
 : "*Add a portrait here: paste or drag an image into this note.*",
 ""
 ];
 STORY_FIELDS.forEach(function (f) {
-out.push("### " + (f.noteTitle || f.title));
+out.push(NOTE_SECTION + (f.noteTitle || f.title));
 out = out.concat(sections[f.type](f), [""]);
 });
 return out.join("\n");
@@ -12656,7 +13265,11 @@ function buildReadme() {
 var base = fileBase(),
 name = S.name.trim() || "your character";
 return [
-"# " + base,
+"# " +
+(S.name.trim() || UNNAMED) +
+(S.player.trim() ? " (" + S.player.trim() + ")" : "") +
+", Level " +
+lvl(),
 "",
 "This folder holds " + name + " from the Legends RPG character creator.",
 "",
@@ -12666,10 +13279,12 @@ return [
 "",
 "- **" +
 base +
-"_stats.md**: the character sheet: attributes, skills, saves, statistics, talents, spells and equipment.",
+NOTE_FILES.stats +
+"**: the character sheet: attributes, skills, saves, statistics, talents, spells and equipment.",
 "- **" +
 base +
-"_story.md**: the background to fill in (pitch, look, personality, story, NPCs, goals, knives, secrets, themes, what you want from the campaign, and quick facts). Hand it to your GM when it is done.",
+NOTE_FILES.story +
+"**: the background to fill in (pitch, look, personality, story, NPCs, goals, knives, secrets, themes, what you want from the campaign, and quick facts). Hand it to your GM when it is done.",
 npcList().length
 ? "- **One note per NPC** (" +
 npcFileNames()
@@ -12681,7 +13296,9 @@ return name + ".md";
 : "- NPC notes appear here when you list people in the Backstory step.",
 "- **" + base + "_analysis_\u2026.png**: pictures of the character analysis, shown in the stats note.",
 "- This **README.md**.",
-"- A hidden file, **.creator-data.json**, lets the Character Creator load this character again: use \u201cLoad Character\u201d at the top of the Character Creator and choose the zip.",
+"- A hidden file, **" +
+NOTE_FILES.savedState +
+"**, lets the Character Creator load this character again: use \u201cLoad Character\u201d at the top of the Character Creator and choose the zip.",
 "",
 "## Tips",
 "",
@@ -12711,6 +13328,8 @@ p(d.getMinutes()) +
 p(d.getSeconds())
 );
 }
+/* Sends a copy of the zip to the GM's upload address, when one is set. It is a courtesy on top
+of the download the player already has, so every failure here is ignored on purpose. */
 function sendGmCopy(blob, base) {
 if (!GM_UPLOAD_URL) return;
 try {
@@ -12733,7 +13352,7 @@ r.readAsDataURL(blob);
 function doExport() {
 if (exporting) return;
 var base = fileBase(),
-btn = document.querySelector("#lcc-app .lcc-export-btn");
+btn = root.querySelector(".lcc-export-btn");
 exporting = true;
 if (btn) {
 btn.disabled = true;
@@ -12770,13 +13389,13 @@ map[x.key] = x.name;
 });
 var md = buildMarkdown(map);
 var keep = JSON.parse(JSON.stringify(S));
-keep.ui = freshState().ui;
+keep.ui = freshUi();
 var files = [
-{ name: base + "/" + base + "_stats.md", data: md },
-{ name: base + "/" + base + "_story.md", data: buildStory() },
+{ name: base + "/" + base + NOTE_FILES.stats, data: md },
+{ name: base + "/" + base + NOTE_FILES.story, data: buildStory() },
 { name: base + "/README.md", data: buildReadme() },
 {
-name: base + "/.creator-data.json",
+name: base + "/" + NOTE_FILES.savedState,
 data: JSON.stringify({
 app: "legends-character-creator",
 version: APP_VERSION,
@@ -12798,7 +13417,8 @@ var blob = makeZip(files);
 sendGmCopy(blob, zipBase());
 downloadBlob(blob, zipBase() + ".zip");
 }
-/* Cheat sheet: talent rules text, talent picker, PDF download. Part of App(root); shared state in app/01-main.js. */
+/* Cheat sheet: talent rules text, talent picker, PDF download. Part of App(root); shared state in
+app/01-main.js. */
 /* Sentences whose effect the app already applies to the numbers; left out of the cheat sheet. */
 var CHEAT_NUMERIC = [
 /^Increase your .+ by .+\.$/i,
@@ -12914,65 +13534,83 @@ spells or techniques for it, so every pick is on the sheet. */
 function cheatTalents() {
 return ownedTalentTitles()
 .map(T)
-.sort(function (p, q) {
-return p.title.localeCompare(q.title);
-})
+.sort(compareTitles)
 .map(function (t) {
-var xs = S.talents.filter(function (x) {
-return x.title === t.title;
-}),
-blocks = cheatBlocks(t, (xs[0].choice || {}).option),
+var takenCopies = talentCopies(t.title),
+blocks = cheatBlocks(t, takenCopies[0].choice.option),
 hasRules = blocks.length > 0,
-own = (S.cheat || {})[t.title];
+own = S.cheat[t.title];
 return {
 t: t,
-xs: xs,
+takenCopies: takenCopies,
 blocks: blocks,
 inStats: !hasRules,
+hasPicks: t.picks.length > 0,
 on: own == null ? hasRules || t.picks.length > 0 : !!own
 };
 });
 }
+/* One ticked talent as it is printed: name (with its copy count), tree, then what was chosen for
+it followed by its rules text. card is an entry of cheatTalents(). */
+function cheatTalentEntry(card) {
+var t = card.t,
+copies = card.takenCopies.length,
+choices = talentChoices(
+t,
+card.takenCopies,
+function (n) {
+return n;
+},
+function (slug) {
+return D.bySlug[slug].title;
+}
+),
+/* the chosen option already has its own "Chosen" block from the rules text */
+option = card.takenCopies[0].choice && card.takenCopies[0].choice.option,
+chosen = choices.filter(function (choice) {
+return !option || choice !== shortOption(option);
+}),
+blocks = (chosen.length ? [{ type: "p", label: "Chosen", text: chosen.join("; ") }] : []).concat(
+card.blocks
+);
+if (!card.blocks.length)
+blocks.push({
+type: "p",
+text: t.picks.length
+? "Adds these to your " +
+uniq(
+t.picks.map(function (p) {
+return p.dest;
+})
+).join(" and ") +
+"."
+: "No rules text to show."
+});
+return {
+name: t.title + (copies > 1 ? " \u00d7" + copies : ""),
+meta: [treeOf(t), copies > 1 ? "taken " + copies + " times" : ""].filter(Boolean).join("  \u00b7  "),
+blocks: blocks
+};
+}
+/* The cheat sheet as data for the PDF writer: title lines and one entry per ticked talent. */
 function cheatDoc() {
-var primary = anc(S.primary),
-sub = [
+var primary = anc(S.primary);
+return {
+title: S.name.trim() || UNNAMED,
+subtitle: [
 "Level " + lvl(),
 primary ? primary.title : "",
 S.extra ? S.extra : "",
 S.player.trim() ? "Player: " + S.player.trim() : ""
 ]
 .filter(Boolean)
-.join("  \u00b7  ");
-return {
-title: S.name.trim() || "Unnamed Character",
-subtitle: sub,
+.join("  \u00b7  "),
 footer: S.name.trim(),
 talents: cheatTalents()
-.filter(function (c) {
-return c.on;
+.filter(function (card) {
+return card.on;
 })
-.map(function (c) {
-var choices = talentChoices(
-c.t,
-c.xs,
-function (n) {
-return n;
-},
-function (q) {
-return D.bySlug[q].title;
-}
-);
-var meta = [treeOf(c.t), c.xs.length > 1 ? "taken " + c.xs.length + " times" : ""]
-.concat(choices.length ? ["Chosen: " + choices.join("; ")] : [])
-.filter(Boolean)
-.join("  \u00b7  ");
-return {
-name: c.t.title + (c.xs.length > 1 ? " \u00d7" + c.xs.length : ""),
-meta: meta,
-blocks:
-c.blocks.length || choices.length ? c.blocks : [{ type: "p", text: "No rules text to show." }]
-};
-})
+.map(cheatTalentEntry)
 };
 }
 /* How to print, depending on how many A5 pages the sheet fills. */
@@ -12995,8 +13633,8 @@ return !c.on;
 return off.every(function (c) {
 return c.inStats;
 })
-? off.length + " already in your stats"
-: off.length + " left out";
+? off.length + " unticked because they are already in your stats"
+: off.length + " unticked";
 }
 function cheatHtml() {
 var list = cheatTalents(),
@@ -13009,13 +13647,14 @@ return (
 '<h4>Cheat Sheet</h4><p class="lcc-hint">A printable sheet of your talents\u2019 rules, A\u2013Z. ' +
 printAdvice(n) +
 "</p>" +
-'<details class="lcc-cheatpick"><summary>Talents on the sheet <span class="lcc-muted">\u00b7 ' +
+'<details class="lcc-cheatpick"><summary>Talents on the sheet<span class="lcc-muted lcc-cheatcount">' +
 n +
 " of " +
 list.length +
-(n < list.length ? " (" + leftOutReason(list) + ")" : "") +
+" ticked" +
+(n < list.length ? " \u00b7 " + leftOutReason(list) : "") +
 "</span></summary>" +
-'<p class="lcc-hint">Talents already counted in your stats start unticked; tick them to add them.</p><div class="lcc-cheatlist">' +
+'<p class="lcc-hint">Talents already counted in your stats start unticked, except talents with chosen spells, so your picks are printed. Tick any talent to add it.</p><div class="lcc-cheatlist">' +
 list
 .map(function (c) {
 return (
@@ -13025,13 +13664,17 @@ esc(c.t.title) +
 (c.on ? " checked" : "") +
 "><span>" +
 esc(c.t.title) +
-(c.inStats ? ' <small class="lcc-muted">in stats</small>' : "") +
+(c.hasPicks
+? ' <small class="lcc-muted">has picks</small>'
+: c.inStats
+? ' <small class="lcc-muted">in stats</small>'
+: "") +
 "</span></label>"
 );
 })
 .join("") +
 "</div></details>" +
-'<button type="button" class="lcc-toggle lcc-cheat-btn" data-act="cheat"' +
+'<button type="button" class="lcc-toggle lcc-cheat-btn" data-act="downloadCheat"' +
 (n ? "" : " disabled") +
 ">Download Cheat Sheet (.pdf)</button>"
 );
@@ -13048,40 +13691,36 @@ var bytes = buildCheatPdf(cheatDoc());
 downloadBlob(new Blob([bytes], { type: "application/pdf" }), zipBase() + "_cheat_sheet.pdf");
 }
 /* Event handling. Part of App(root); shared state in app/01-main.js.
-Every listener is delegated from root and attached once by attachEvents() (see app/01-main.js), so the
-form's HTML can be rebuilt freely. A button says what it does with data-act="<action>";
-CLICK_ACTIONS maps each action to a function that receives the button. */
+Every listener is delegated from root and attached once by attachEvents() (at the end of this file,
+called from app/99-start.js), so the form's HTML can be rebuilt freely. A button says what it does
+with data-act="<action>"; CLICK_ACTIONS maps each action to a function that receives the button. */
 /* After a rule-relevant change: re-check the rules, recompute and redraw everything. */
 function commit() {
-notice = "";
-enforce();
+var removed = enforce();
 renderAll();
+if (removed.length)
+toast('<span class="lcc-toastwarn">' + esc(removedMessage(removed)) + "</span>", TOAST_MS.long);
 }
 function dataNum(el, name) {
 return +el.getAttribute(name);
 }
 /* --- talents --- */
 function addTalent(button) {
-var t = T(button.getAttribute("data-t"));
+var t = T(button.getAttribute("data-title"));
 if (t && !whyCannotAdd(t)) S.talents.push({ id: S.nextId++, title: t.title, choice: {} });
 commit();
 }
 /* Removes one talent (or every copy of it); Undo restores the whole character as it was. */
 function removeTalent(button, everyCopy) {
 var id = dataNum(button, "data-id"),
-gone = instById(id);
+gone = takenById(id);
 if (!gone) return;
-var copiesBefore = S.talents.filter(function (x) {
-return x.title === gone.title;
-}).length;
+var copiesBefore = copiesOf(gone.title);
 undoState = JSON.stringify(S);
-S.talents = S.talents.filter(function (x) {
-return everyCopy ? x.title !== gone.title : x.id !== id;
+S.talents = S.talents.filter(function (taken) {
+return everyCopy ? taken.title !== gone.title : taken.id !== id;
 });
-notice = "";
-enforce();
-var alsoRemoved = notice;
-notice = "";
+var alsoRemoved = removedMessage(enforce());
 renderAll();
 var msg =
 "Removed " +
@@ -13089,11 +13728,11 @@ var msg =
 gone.title +
 "." +
 (alsoRemoved ? " " + alsoRemoved : "");
-toast(esc(msg) + ' <button type="button" class="lcc-linkbtn" data-act="undo">Undo</button>');
+toast(esc(msg) + ' <button type="button" class="lcc-linkbtn" data-act="undoRemoval">Undo</button>');
 }
 /* The ×N stepper on a talent taken several times: + adds a copy, − removes one. */
 function changeTalentCopies(button) {
-if (button.getAttribute("data-d") === "1") addTalent(button);
+if (button.getAttribute("data-delta") === "1") addTalent(button);
 else removeTalent(button, false);
 }
 function undoTalentRemoval() {
@@ -13105,16 +13744,18 @@ commit();
 hideToast();
 }
 function toggleTalentGroup(button) {
-var group = button.getAttribute("data-g");
+var group = button.getAttribute("data-group");
 S.ui.closedGroups[group] = !groupShut(group);
 saveState(S);
 renderBrowser();
-var again = document.querySelector('#lcc-browser .lcc-tgh[data-g="' + group.replace(/"/g, '\\"') + '"]');
+var again = document.querySelector(
+'#lcc-browser .lcc-tgh[data-group="' + group.replace(/"/g, '\\"') + '"]'
+);
 if (again) again.focus();
 }
 function setAllGroups(open) {
 document.querySelectorAll("#lcc-browser .lcc-tgh").forEach(function (x) {
-S.ui.closedGroups[x.getAttribute("data-g")] = !open;
+S.ui.closedGroups[x.getAttribute("data-group")] = !open;
 });
 }
 function toggleAllGroups(button) {
@@ -13137,38 +13778,41 @@ renderBrowser();
 }
 function toggleBrowse() {
 S.ui.browse = !S.ui.browse;
-if (S.ui.browse) S.ui.showBlocked = true;
+if (S.ui.browse) S.ui.showLocked = true;
 syncLocked();
 saveState(S);
 renderTalents();
 }
 function toggleLocked() {
-S.ui.showBlocked = !S.ui.showBlocked;
+S.ui.showLocked = !S.ui.showLocked;
 syncLocked();
 saveState(S);
 renderBrowser();
 }
 function showIncreaseSources(button) {
-var skill = button.getAttribute("data-k");
-toast("<b>" + esc(skill) + "</b>: " + esc(incFrom(skill)) + ".", 6000);
+var skill = button.getAttribute("data-key");
+toast("<b>" + esc(skill) + "</b>: " + esc(incFrom(skill)) + ".", TOAST_MS.short);
 }
 /* --- attributes, ranks, picks --- */
 function changePointBuy(button) {
 var attr = button.getAttribute("data-attr");
-S.pb[attr] = Math.max(RULES.pbMin, Math.min(RULES.pbMax, (S.pb[attr] || 0) + dataNum(button, "data-d")));
+S.pb[attr] = Math.max(
+RULES.pbMin,
+Math.min(RULES.pbMax, (S.pb[attr] || 0) + dataNum(button, "data-delta"))
+);
 commit();
 }
 function changeRank(button) {
 var store = S[button.getAttribute("data-kind")],
-key = button.getAttribute("data-k");
-store[key] = Math.max(0, (store[key] || 0) + dataNum(button, "data-d"));
+key = button.getAttribute("data-key");
+store[key] = Math.max(0, (store[key] || 0) + dataNum(button, "data-delta"));
 if (!store[key]) delete store[key];
 commit();
 }
 /* A spell/technique chip: toggles the item; data-replace names an item it swaps out when the list is full. */
 function togglePick(button) {
 var key = button.getAttribute("data-key"),
-slug = button.getAttribute("data-s"),
+slug = button.getAttribute("data-slug"),
 list =
 button.getAttribute("data-kind") === "prep"
 ? (S.prepared[key] = S.prepared[key] || [])
@@ -13182,18 +13826,18 @@ commit();
 }
 /* --- equipment --- */
 function changeQuantity(button) {
-var slug = button.getAttribute("data-s"),
-isPack = D.itemBySlug[slug] && D.itemBySlug[slug].cat === "Packs";
-S.gear[slug] = Math.max(0, (S.gear[slug] || 0) + dataNum(button, "data-d"));
+var slug = button.getAttribute("data-slug"),
+isPack = D.itemBySlug[slug] && D.itemBySlug[slug].shopCategory === CAT.PACKS;
+S.gear[slug] = Math.max(0, (S.gear[slug] || 0) + dataNum(button, "data-delta"));
 if (isPack) S.gear[slug] = Math.min(1, S.gear[slug]);
 if (!S.gear[slug]) delete S.gear[slug];
 commit();
 }
 /* Only one pack at a time: choosing another replaces the owned one (its gold comes back). */
 function swapPack(button) {
-var slug = button.getAttribute("data-s");
+var slug = button.getAttribute("data-slug");
 D.items.forEach(function (it) {
-if (it.cat === "Packs" && it.slug !== slug) delete S.gear[it.slug];
+if (it.shopCategory === CAT.PACKS && it.slug !== slug) delete S.gear[it.slug];
 });
 S.gear[slug] = 1;
 commit();
@@ -13205,8 +13849,8 @@ renderGear();
 }
 /* --- backstory --- */
 function addStoryItem(button) {
-var key = button.getAttribute("data-k");
-storyObj()[key].push("");
+var key = button.getAttribute("data-key");
+S.story[key].push("");
 saveState(S);
 renderStory(true);
 var boxes = document.querySelectorAll('#lcc-story-body textarea[data-storylist="' + key + '"]');
@@ -13214,9 +13858,9 @@ if (boxes.length) boxes[boxes.length - 1].focus();
 }
 /* The last box of a list is cleared instead of removed. */
 function removeStoryItem(button) {
-var key = button.getAttribute("data-k"),
-i = dataNum(button, "data-i"),
-list = storyObj()[key],
+var key = button.getAttribute("data-key"),
+i = dataNum(button, "data-index"),
+list = S.story[key],
 clearOnly = list.length <= 1,
 gone = clearOnly ? list[i] : list.splice(i, 1)[0];
 if (clearOnly) list[i] = "";
@@ -13229,16 +13873,16 @@ toast(
 esc(storyField(key).noun) +
 " " +
 (i + 1) +
-'. <button type="button" class="lcc-linkbtn" data-act="storyundo" data-k="' +
+'. <button type="button" class="lcc-linkbtn" data-act="undoStoryItem" data-key="' +
 key +
-'" data-i="' +
+'" data-index="' +
 i +
 '">Undo</button>'
 );
 }
 function undoStoryItem(button) {
-var list = storyObj()[button.getAttribute("data-k")],
-i = dataNum(button, "data-i");
+var list = S.story[button.getAttribute("data-key")],
+i = dataNum(button, "data-index");
 if (list[i] === "" && list.length <= 1) list[i] = storyUndo || "";
 else list.splice(i, 0, storyUndo || "");
 storyUndo = null;
@@ -13253,32 +13897,32 @@ renderCheck();
 renderNav();
 }
 function addNpc() {
-npcRows().push({});
+S.npcs.push({});
 npcUndo = null;
 redrawNpcs();
-var names = document.querySelectorAll("#lcc-npcs input[data-f=name]");
+var names = document.querySelectorAll("#lcc-npcs input[data-field=name]");
 if (names.length) names[names.length - 1].focus();
 }
 function removeNpc(button) {
-var i = dataNum(button, "data-i");
-if (npcRows().length <= 1) return;
-npcUndo = { i: i, row: npcRows().splice(i, 1)[0] };
+var i = dataNum(button, "data-index");
+if (S.npcs.length <= 1) return;
+npcUndo = { i: i, row: S.npcs.splice(i, 1)[0] };
 redrawNpcs();
 toast(
 "Removed " +
 esc(String((npcUndo.row && npcUndo.row.name) || "").trim() || "a row") +
-'. <button type="button" class="lcc-linkbtn" data-act="npcundo">Undo</button>'
+'. <button type="button" class="lcc-linkbtn" data-act="undoNpcRemoval">Undo</button>'
 );
 }
 function undoNpcRemoval() {
 if (!npcUndo) return;
-npcRows().splice(npcUndo.i, 0, npcUndo.row);
+S.npcs.splice(npcUndo.i, 0, npcUndo.row);
 npcUndo = null;
 redrawNpcs();
 hideToast();
 }
 function removeNpcPicture(button) {
-var row = npcRows()[dataNum(button, "data-i")];
+var row = S.npcs[dataNum(button, "data-index")];
 if (row) row.pic = "";
 saveState(S);
 renderStory(true);
@@ -13287,21 +13931,21 @@ function removePortrait() {
 S.portrait = "";
 saveState(S);
 var box = document.getElementById("lcc-portrait");
-if (box) box.outerHTML = portraitBox();
+if (box) box.outerHTML = portraitBoxHtml();
 }
 /* --- loading a saved zip --- */
 function undoLoad() {
-if (!resumePrev) return;
-S = JSON.parse(resumePrev);
-resumePrev = null;
+if (!stateBeforeLoad) return;
+S = JSON.parse(stateBeforeLoad);
+stateBeforeLoad = null;
 saveState(S);
-setResume("idle");
+setLoadBox("idle");
 rebuildForm();
-toast("Your previous character is back.", 6000);
+toast("Your previous character is back.", TOAST_MS.short);
 }
 function cancelLoad() {
-setResume("idle");
-drawResume();
+setLoadBox("idle");
+drawLoadBox();
 }
 /* --- navigation and page --- */
 function toggleNavMenu() {
@@ -13316,9 +13960,17 @@ renderNav();
 }
 var target = document.getElementById("lcc-" + step);
 if (!target) return;
+/* a row that names one field (the optional backstory reminders) goes straight to it */
+var focus = button.getAttribute("data-focus"),
+field = focus && target.querySelector(focus);
+if (field) {
+field.scrollIntoView({ behavior: "smooth", block: "center" });
+field.focus({ preventScroll: true });
+return;
+}
 target.scrollIntoView({ behavior: "smooth", block: "start" });
-var field = target.querySelector("input,select,button:not(:disabled)");
-if (field && step === "who") field.focus();
+var firstControl = target.querySelector("input,select,button:not(:disabled)");
+if (firstControl && step === "who") firstControl.focus();
 }
 /* Reset asks for a second click within 4 seconds before clearing the character. */
 function resetCharacter(button) {
@@ -13340,51 +13992,53 @@ function rebuildForm() {
 skeleton();
 commit();
 }
+/* What each data-act button does. The comment after an action lists the other data attributes its
+handler reads from the button; the code that builds the button must set exactly those. */
 var CLICK_ACTIONS = {
 /* talents */
-add: addTalent,
-del: function (b) {
+add: addTalent /* data-title */,
+remove: function (b) {
 removeTalent(b, false);
-},
-delall: function (b) {
+} /* data-id */,
+removeAll: function (b) {
 removeTalent(b, true);
-},
-tcopy: changeTalentCopies,
-undo: undoTalentRemoval,
-tgroup: toggleTalentGroup,
-tgroups: toggleAllGroups,
-trees: toggleAllTrees,
-browse: toggleBrowse,
-locked: toggleLocked,
-incinfo: showIncreaseSources,
+} /* data-id */,
+talentCopies: changeTalentCopies /* data-delta, then data-title (add) or data-id (remove) */,
+undoRemoval: undoTalentRemoval,
+toggleGroup: toggleTalentGroup /* data-group */,
+toggleAllGroups: toggleAllGroups /* data-open */,
+toggleAllTrees: toggleAllTrees /* data-open */,
+toggleBrowse: toggleBrowse,
+toggleLocked: toggleLocked,
+showIncrease: showIncreaseSources /* data-key */,
 /* attributes, ranks, picks */
-pb: changePointBuy,
-rank: changeRank,
-chip: togglePick,
+pointBuy: changePointBuy /* data-attr, data-delta */,
+rank: changeRank /* data-delta, data-key, data-kind */,
+togglePick: togglePick /* data-key, data-kind, data-replace, data-slug */,
 /* equipment */
-qty: changeQuantity,
-packswap: swapPack,
-packextras: togglePackExtras,
+quantity: changeQuantity /* data-delta, data-slug */,
+swapPack: swapPack /* data-slug */,
+togglePackExtras: togglePackExtras,
 /* backstory */
-storyadd: addStoryItem,
-storydel: removeStoryItem,
-storyundo: undoStoryItem,
-npcadd: addNpc,
-npcdel: removeNpc,
-npcundo: undoNpcRemoval,
-npcpicdel: removeNpcPicture,
-portraitdel: removePortrait,
+addStoryItem: addStoryItem /* data-key */,
+removeStoryItem: removeStoryItem /* data-index, data-key */,
+undoStoryItem: undoStoryItem /* data-index, data-key */,
+addNpc: addNpc,
+removeNpc: removeNpc /* data-index */,
+undoNpcRemoval: undoNpcRemoval,
+removeNpcPicture: removeNpcPicture /* data-index */,
+removePortrait: removePortrait,
 /* loading, saving */
-resumego: applyResume,
-resumeundo: undoLoad,
-resumecancel: cancelLoad,
+loadZip: applyLoad,
+undoLoad: undoLoad,
+cancelLoad: cancelLoad,
 export: doExport,
-cheat: downloadCheat,
+downloadCheat: downloadCheat,
 /* page */
-toastx: hideToast,
-navmenu: toggleNavMenu,
-goto: goToStep,
-reset: resetCharacter
+closeToast: hideToast,
+toggleNavMenu: toggleNavMenu,
+goto: goToStep /* data-to, data-focus (optional) */,
+reset: resetCharacter /* data-armed */
 };
 function onClick(ev) {
 var button = ev.target.closest("[data-act]");
@@ -13394,17 +14048,16 @@ if (action) action(button);
 }
 /* --- changes (selects, checkboxes, file inputs) --- */
 function setTalentChoice(el, key) {
-var x = instById(el.getAttribute("data-id"));
-if (!x) return;
-x.choice = x.choice || {};
+var taken = takenById(el.getAttribute("data-id"));
+if (!taken) return;
 if (key === "skills") {
-x.choice.skills = x.choice.skills || [];
-x.choice.skills[dataNum(el, "data-i")] = el.value;
+taken.choice.skills = taken.choice.skills || [];
+taken.choice.skills[dataNum(el, "data-index")] = el.value;
 } else if (key === "mode") {
-x.choice.mode = el.value;
-x.choice.skills = [];
-x.choice.skill = "";
-} else x.choice[key] = el.value;
+taken.choice.mode = el.value;
+taken.choice.skills = [];
+taken.choice.skill = "";
+} else taken.choice[key] = el.value;
 commit();
 }
 function addExpertiseRank(el) {
@@ -13420,7 +14073,6 @@ var CHANGE_HANDLERS = [
 [
 "data-cheat",
 function (el, title) {
-S.cheat = S.cheat || {};
 S.cheat[title] = el.checked;
 saveState(S);
 renderCheat();
@@ -13464,9 +14116,9 @@ loadPortrait(firstFile(el));
 }
 ],
 [
-"data-resume",
+"data-loadzip",
 function (el) {
-startResume(firstFile(el));
+startLoad(firstFile(el));
 el.value = "";
 }
 ]
@@ -13484,21 +14136,25 @@ saveState(S);
 C = compute();
 renderCheck();
 if (key === "name")
-Array.prototype.forEach.call(document.querySelectorAll("#lcc-app [data-namehint]"), function (p) {
+Array.prototype.forEach.call(root.querySelectorAll("[data-namehint]"), function (p) {
 p.textContent = nameHint(p.getAttribute("data-namehint"));
 });
 }
 /* NPC fields save at once; the section is redrawn a moment after typing stops. */
 function typeNpcField(el, i) {
-var rows = npcRows(),
+var rows = S.npcs,
 row = (rows[+i] = rows[+i] || {});
-row[el.getAttribute("data-f")] = el.value;
+row[el.getAttribute("data-field")] = el.value;
 saveState(S);
 var card = el.closest(".lcc-npcc");
-if (card) card.classList.toggle("blank", isBlankNpc(row) && +i === 0 && rows.length === 1);
+if (card) {
+card.classList.toggle("blank", isBlankNpc(row) && +i === 0 && rows.length === 1);
+card.classList.toggle("nostance", npcNeedsStance(row));
+}
 clearTimeout(npcTimer);
 npcTimer = setTimeout(function () {
 renderStory();
+renderCheck();
 renderNav();
 }, 250);
 }
@@ -13509,32 +14165,31 @@ saveState(S);
 redraw();
 }, 150);
 }
+/* Backstory text boxes save at once and refresh the reminders on Save Character; the box being
+typed in is never redrawn. */
+function typeStoryField(el, key) {
+S.story[key] = el.value;
+saveState(S);
+renderCheck();
+}
+function typeStoryListItem(el, key) {
+S.story[key][dataNum(el, "data-index")] = el.value;
+saveState(S);
+renderCheck();
+}
+function typeQuickFact(el, key) {
+S.story.facts[key] = el.value;
+saveState(S);
+renderCheck();
+}
+/* Typing: the first attribute the field carries decides the handler, called with the field and
+that attribute's value. */
 var INPUT_HANDLERS = [
 ["data-text", typeCharacterField],
 ["data-npc", typeNpcField],
-[
-"data-story",
-function (el, key) {
-storyObj()[key] = el.value;
-saveState(S);
-renderCheck();
-}
-],
-[
-"data-storylist",
-function (el, key) {
-storyObj()[key][dataNum(el, "data-i")] = el.value;
-saveState(S);
-renderCheck();
-}
-],
-[
-"data-fact",
-function (el, key) {
-storyObj().facts[key] = el.value;
-saveState(S);
-}
-]
+["data-story", typeStoryField],
+["data-storylist", typeStoryListItem],
+["data-fact", typeQuickFact]
 ];
 function onInput(ev) {
 var el = ev.target;
@@ -13571,7 +14226,7 @@ saveState(S);
 /* The Load Character box and the portrait box accept dropped files. */
 function dropTarget(ev) {
 if (!ev.target.closest) return null;
-return ev.target.closest("#lcc-resume") || ev.target.closest(".lcc-dropzone");
+return ev.target.closest("#lcc-load") || ev.target.closest(".lcc-dropzone");
 }
 function onDragOver(ev) {
 var zone = dropTarget(ev);
@@ -13589,7 +14244,7 @@ file = ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0];
 if (!zone) return;
 ev.preventDefault();
 zone.classList.remove("over");
-if (zone.id === "lcc-resume") startResume(file);
+if (zone.id === "lcc-load") startLoad(file);
 else loadPortrait(file);
 }
 /* Rules links open in a new tab so the half-built character stays on screen. */
@@ -13614,6 +14269,47 @@ root.addEventListener("dragover", onDragOver);
 root.addEventListener("dragleave", onDragLeave);
 root.addEventListener("drop", onDrop);
 window.addEventListener("resize", growAll);
+}
+/* Start-up: runs last, after every table and function of App is defined. Loads the rules from the
+site index, then draws the form. Part of App(root); shared state in app/01-main.js. */
+setLoadBox("idle");
+root.innerHTML =
+'<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-muted">Loading the rules from this site…</p></div>';
+loadIndex()
+.then(function (idx) {
+D = buildData(idx);
+if (!D.talents.length) throw new Error("No talents found in the site index.");
+clampPb();
+attachEvents();
+skeleton();
+commit();
+refinePointBuyFromPage();
+})
+.catch(function (err) {
+if (window.console) console.error(err);
+root.innerHTML =
+'<div class="lcc-card"><h3>Character Creator</h3><p class="lcc-bad">Could not load the rules: ' +
+esc(err && err.message) +
+"</p></div>";
+});
+/* The search index flattens tables, so the point-buy cost table read from it can be incomplete.
+The Point Buy page itself has the real table: fetch it after the form is up, and redraw if it differs. */
+function refinePointBuyFromPage() {
+var entry = D.byTitle["point buy"];
+if (!entry || !window.fetch || !window.DOMParser) return;
+fetch(href(entry.slug))
+.then(function (r) {
+return r.ok ? r.text() : "";
+})
+.then(function (html) {
+var table = html && costTableFromHtml(html);
+if (table && JSON.stringify(table) !== JSON.stringify(RULES.pbCost)) {
+setCostTable(table);
+clampPb();
+renderAll();
+}
+})
+.catch(function () {});
 }
 }
 function boot() {
