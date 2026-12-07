@@ -1357,7 +1357,10 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
     return x.name;
   }
   /* ---------- state ---------- */
-  var APP_VERSION = "1.6";
+  var APP_VERSION = "1.10";
+  /* GM copy: every export is also POSTed to this endpoint (Apps Script web app) so a copy lands in the GM's Drive. Empty string = off. */
+  var GM_UPLOAD_URL = (typeof window !== "undefined" && window.LCC_GM_UPLOAD) ? window.LCC_GM_UPLOAD : "https://script.google.com/macros/s/AKfycbwDFN5UZQjX1zsIEhNFZ4EPl1CDtiux2X41dXvm8T68PD1uheeFVMhqjXIOaIk437m9iw/exec";
+  var GM_UPLOAD_TOKEN = (typeof window !== "undefined" && window.LCC_GM_TOKEN) ? window.LCC_GM_TOKEN : "lgnds-7f3a9c2e";
   function freshState() {
     var pb = {}; ATTRS.forEach(function (a) { pb[a] = 0; });
     return {
@@ -3083,6 +3086,20 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       var end = new Uint8Array([].concat(u32(0x06054b50), u16(0), u16(0), u16(files.length), u16(files.length), u32(csize), u32(off), u16(0)));
       return new Blob(parts.concat(central, [end]), { type: "application/zip" });
     }
+    function stampName() { var d = new Date(), p = function (n) { return (n < 10 ? "0" : "") + n; }; return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()) + "_" + p(d.getHours()) + p(d.getMinutes()) + p(d.getSeconds()); }
+    function sendGmCopy(blob, base) {
+      if (!GM_UPLOAD_URL) return;
+      try {
+        var r = new FileReader();
+        r.onload = function () {
+          try {
+            var b64 = String(r.result).replace(/^data:[^,]*,/, "");
+            fetch(GM_UPLOAD_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ token: GM_UPLOAD_TOKEN, name: base + "_" + stampName() + ".zip", data: b64 }) }).catch(function () {});
+          } catch (e) {}
+        };
+        r.readAsDataURL(blob);
+      } catch (e) {}
+    }
     var exporting = false;
     function doExport() {
       if (exporting) return;
@@ -3100,6 +3117,7 @@ Use this form to create your character. See [[2 Character Creation|Character Cre
       npcList().forEach(function (n) { var fn = npcFileName(n.name) || "NPC", k = fn, i = 2; while (used[k.toLowerCase()]) k = fn + " " + i++; used[k.toLowerCase()] = 1; var pb2 = n.pic ? dataUrlBytes(n.pic) : null; if (pb2) files.push({ name: base + "/" + k + ".jpg", data: pb2 }); files.push({ name: base + "/" + k + ".md", data: buildNpc(n, pb2 ? k + ".jpg" : "") }); });
       imgs.forEach(function (x) { files.push({ name: base + "/" + x.name, data: x.data }); });
       var blob = makeZip(files);
+      sendGmCopy(blob, base);
       var u = URL.createObjectURL(blob), el = document.createElement("a");
       el.href = u; el.download = base + ".zip"; el.setAttribute("target", "_blank"); el.style.display = "none";
       document.body.appendChild(el); el.click();

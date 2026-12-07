@@ -22,88 +22,49 @@
 
 ---
 
-Item
-├── Equipment
-│   ├── Weapon
-│   │   ├── Melee Weapon
-│   │   ├── Ranged Weapon
-│   │   ├── Thrown Weapon
-│   │   └── Improvised Weapon
-│   ├── Armour
-│   │   ├── Light Armour
-│   │   ├── Medium Armour
-│   │   ├── Heavy Armour
-│   │   └── Shield
-│   ├── Clothing
-│   │   ├── Everyday Clothing
-│   │   ├── Protective Clothing
-│   │   ├── Ceremonial Clothing
-│   │   └── Disguise or Costume
-│   └── Worn Accessory
-│
-├── Gear
-│   ├── Tool
-│   │   ├── Crafting Tool
-│   │   ├── Exploration Tool
-│   │   ├── Medical Tool
-│   │   ├── Musical Instrument
-│   │   ├── Professional Tool
-│   │   └── Thieving or Infiltration Tool
-│   ├── Container
-│   │   ├── Carried Container
-│   │   ├── Worn Container
-│   │   ├── Liquid Container
-│   │   └── Storage Container
-│   ├── Light Source
-│   ├── Camping Gear
-│   ├── Climbing Gear
-│   ├── Restraint
-│   ├── Communication Gear
-│   ├── Navigation Gear
-│   └── Adventuring Kit
-│
-├── Consumable
-│   ├── Alchemical Item
-│   │   ├── Potion
-│   │   ├── Poison
-│   │   │   ├── Contact Poison
-│   │   │   ├── Ingested Poison
-│   │   │   ├── Inhaled Poison
-│   │   │   └── Injury Poison
-│   │   ├── Antidote
-│   │   ├── Acid
-│   │   ├── Incendiary
-│   │   └── Alchemical Substance
-│   ├── Food
-│   ├── Drink
-│   ├── Medicine
-│   ├── Ammunition
-│   ├── Fuel
-│   └── Spell Consumable
-│
-├── Trade Good
-│   ├── Currency
-│   │   ├── Coin
-│   │   ├── Trade Bar
-│   │   └── Token
-│   ├── Gemstone
-│   ├── Art Object
-│   ├── Raw Material
-│   └── Commodity
-│
-├── Document
-│   ├── Book
-│   ├── Map
-│   ├── Letter
-│   ├── Permit or Credential
-│   └── Scroll
-│
-├── Treasure
-│   ├── Gemstone
-│   ├── Art Object
-│   └── Curiosity
-│
-└── Quest Item
+[[Camping Gear]]
+[[Container]]
+[[Tool]]
+[[Ring]]
+[[Necklace]]
+[[Bracelet]]
+[[Earring]]
+[[Equipment]]
+[[Adventuring Item]]
+[[Clothing]]
+[[Weapon]]
+[[Melee Weapon]]
+[[Ranged Weapon]]
+[[Armour]]
+[[Light Armour]]
+[[Medium Armour]]
+[[Heavy Armour]]
+[[Shield]]
+[[Musical Instrument]]
+[[Alchemical Item]]
+[[Poison]]
+[[Contact Poison]]
+[[Ingested Poison]]
+[[Inhaled Poison]]
+[[Wound Poison]]
+[[Acid]]
+[[Reagent]]
+[[Antidote]]
+[[Alcohol]]
+[[Spell Component]]
+[[Raw Material]]
+[[Trade Bar]]
+[[Token]]
+[[Tome]]
+[[Map]]
+[[Letter]]
+[[Scroll]]
+
+- [[Treasure]]
+- [[Gemstone]]
+- [[Art Object]]
+- [[Coin]]
+- [[Currency]]
 
 **Description**:: General gear needed for exploration, survival, and travel.
 
@@ -162,6 +123,7 @@ Item
 | [[Metal Spoon.md\|Metal Spoon]]                                      | -     | -   |
 | [[Mining Tools.md\|Mining Tools]]                                    | -     | -   |
 | [[Mirror.md\|Mirror]]                                                | -     | -   |
+| [[Object.md\|Object]]                                                | -     | -   |
 | [[Parchment Sheet.md\|Parchment Sheet]]                              | -     | -   |
 | [[Pickaxe.md\|Pickaxe]]                                              | -     | -   |
 | [[Pitons.md\|Pitons]]                                                | -     | -   |
@@ -243,6 +205,7 @@ Item
 | [[Metal Spoon.md\|Metal Spoon]]                                      |
 | [[Mining Tools.md\|Mining Tools]]                                    |
 | [[Mirror.md\|Mirror]]                                                |
+| [[Object.md\|Object]]                                                |
 | [[Parchment Sheet.md\|Parchment Sheet]]                              |
 | [[Pickaxe.md\|Pickaxe]]                                              |
 | [[Pitons.md\|Pitons]]                                                |

@@ -13,7 +13,6 @@
 | [[Gaming.md\|Gaming]]                 |
 | [[Herbalism.md\|Herbalism]]           |
 | [[Hunting.md\|Hunting]]               |
-| [[Jewellery.md\|Jewellery]]           |
 | [[Land Vehicles.md\|Land Vehicles]]   |
 | [[Leatherworking.md\|Leatherworking]] |
 | [[Linguistic.md\|Linguistic]]         |

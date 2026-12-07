@@ -1,3 +1,5 @@
+_[[Alchemical Item]]_
+
 Poison have four different types. [[Contact Poison]], [[Ingested Poison]], [[Inhaled Poison]] and [[Wound Poison]]. They are applied differently. Here full list of poison currently written.
 
 | Poison                                                       | Type | Duration        |

@@ -1,1 +1,8 @@
-#expert_skill
+_[[Treasure]]_
+
+List of
+
+- [[Bracelet]]
+- [[Earring]]
+- [[Necklace]]
+- [[Ring]]

@@ -1,4 +1,4 @@
-[[Weapon]], [[Equipment]]
+_[[Equipment]]_
 
 [[Buckler]]
 [[Kite Shield]]

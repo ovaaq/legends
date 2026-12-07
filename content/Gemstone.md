@@ -1,3 +1,5 @@
+_[[Treasure]]_
+
 Each gemstone has associated [[Strand of Magic]].
 
 |    Strand of Magic    |    Gemstone    |        Dust         |                     Colour                      |

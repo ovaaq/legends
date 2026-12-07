@@ -1,3 +1,5 @@
+_[[Equipment]]_
+
 **Description**:: Everyday attire and specialized garments used for travel, social interaction, performance.
 
 |Clothing Type|Price|
