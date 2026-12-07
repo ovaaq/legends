@@ -839,7 +839,7 @@ padding-bottom: 0.6rem;
 }
 #lcc-app .lcc-loaddrop {
 position: relative;
-margin-top: 0;
+margin: 0;
 min-height: 0;
 padding: 0.7rem 1rem;
 }
@@ -1289,7 +1289,7 @@ margin-top: 0.4rem;
 #lcc-app .lcc-mylist {
 display: grid;
 margin: 0.4rem 0 0.8rem 0;
-gap: 0.4rem;
+gap: 0;
 }
 #lcc-app .lcc-caret {
 display: inline-block;
@@ -1306,7 +1306,7 @@ background: var(--light);
 border: 0;
 border-bottom: 1px solid var(--lcc-line);
 border-radius: 0;
-padding: 0.45rem 0;
+padding: 0.2rem 0;
 }
 #lcc-app #lcc-add > h4 {
 margin-top: 1.3rem;
@@ -1360,7 +1360,6 @@ color: var(--lcc-ok);
 }
 #lcc-app .lcc-copies {
 flex: none;
-margin-top: -0.4rem;
 }
 #lcc-app .lcc-copies .lcc-stepper b {
 min-width: 2.4rem;
@@ -1556,22 +1555,25 @@ font-weight: 700;
 }
 #lcc-app .lcc-mtmeta,
 #lcc-app .lcc-mtpick {
-font-style: italic;
 color: var(--lcc-muted);
 font-size: 0.9rem;
+}
+/* The pick status stays in one piece: it moves to the next line whole. */
+#lcc-app .lcc-mtpick {
+white-space: nowrap;
 }
 #lcc-app .lcc-mtpick.todo {
 color: var(--lcc-warn);
 }
-#lcc-app .lcc-mtpick .lcc-linkbtn {
-font-style: italic;
-}
 #lcc-app .lcc-lpcell.lcc-neutral b {
 color: var(--darkgray);
 }
+/* Remove and Remove all have one width, so they form a column at the right edge and the
+steppers a second column left of it. */
 #lcc-app .lcc-mytalent .lcc-remove {
+width: 6.6rem;
 min-width: 0;
-padding: 0.2rem 0.8rem;
+padding: 0.2rem 0.4rem;
 min-height: 2.2rem;
 font-weight: 500;
 }
@@ -1620,11 +1622,6 @@ padding: 0;
 }
 #lcc-app .lcc-tgh {
 margin-top: 0.8rem;
-}
-#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-mtactions {
-flex-basis: 100%;
-justify-content: space-between;
-margin-left: 0;
 }
 #lcc-app button.lcc-remove {
 min-height: 2.75rem;
@@ -1689,8 +1686,29 @@ grid-template-columns: 1fr;
 flex-wrap: nowrap;
 align-items: flex-start;
 }
+/* Remove sits at the top right of every row. A copy stepper does not fit beside it, so it goes
+on a line of its own under the name. */
+#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-mthead {
+flex-wrap: wrap;
+}
+#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-mtactions {
+display: contents;
+}
 #lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-mtname {
-flex-basis: auto;
+flex: 1 1 0;
+order: 1;
+}
+#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-remove {
+order: 2;
+flex: none;
+}
+#lcc-app .lcc-mytalent:has(.lcc-copies) .lcc-copies {
+order: 3;
+flex: 1 1 100%;
+margin: 0.1rem 0 0.25rem 0;
+}
+#lcc-app .lcc-mtpick {
+white-space: normal;
 }
 #lcc-app .lcc-mtactions {
 margin-left: auto;
@@ -1900,17 +1918,20 @@ text-align: right;
 #lcc-app .lcc-packbtn {
 grid-area: b;
 }
-#lcc-app .lcc-packitems {
-margin: 0.25rem 0 0.1rem 0;
-padding-left: 1.1rem;
-font-size: 0.84rem;
-color: var(--lcc-muted);
-columns: 2;
-column-gap: 1.2rem;
+/* --- Treasure Pouch: coins and gemstones are rows under its heading row --- */
+#lcc-app .lcc-geartbl tr.lcc-pouch > td {
+border-bottom: 0;
+padding-bottom: 0.15rem;
 }
-#lcc-app .lcc-packitems li {
-margin: 0;
-break-inside: avoid;
+#lcc-app .lcc-geartbl tr.lcc-inpouch > td:first-child {
+padding-left: 0.9rem;
+}
+#lcc-app .lcc-pin {
+color: var(--lcc-muted);
+margin-right: 0.2rem;
+}
+#lcc-app .lcc-coinqty {
+font-weight: 700;
 }
 /* --- Your Gear table --- */
 #lcc-app .lcc-geartbl td.lcc-wt small,
@@ -2018,42 +2039,8 @@ text-transform: none;
 letter-spacing: 0;
 font-weight: 500;
 }
-#lcc-app .lcc-packbtn.on:hover {
-background: color-mix(in srgb, var(--lcc-ok) 8%, transparent);
-}
 #lcc-app .lcc-pack.on .lcc-packname {
 color: var(--lcc-ok, #2f6b3a);
-}
-/* --- Pack extras --- */
-/* Extras sit in a nested list under the pack, set off by a rule on the left. */
-#lcc-app ul.lcc-pxlist {
-list-style: none;
-padding: 0 0 0 0.8rem;
-margin: 0;
-border-left: 2px solid var(--lcc-line);
-display: grid;
-grid-template-columns: repeat(2, minmax(0, 1fr));
-column-gap: 1.2rem;
-row-gap: 0.1rem;
-}
-#lcc-app .lcc-pxitem {
-display: flex;
-align-items: center;
-justify-content: space-between;
-gap: 0.4rem;
-font-size: 0.88rem;
-min-height: 2rem;
-border-bottom: 1px dotted var(--lcc-line);
-}
-#lcc-app .lcc-pxitem.has .lcc-pxname {
-font-weight: 600;
-}
-#lcc-app .lcc-pxn {
-font-weight: 700;
-color: var(--lcc-ok);
-font-size: 0.82rem;
-min-width: 1.6rem;
-text-align: right;
 }
 #lcc-app .lcc-packbox,
 #lcc-app .lcc-shopbox,
@@ -2092,60 +2079,17 @@ display: flex;
 flex-direction: column;
 margin: 0;
 }
-#lcc-app tr.lcc-packrow > td {
-border-bottom: 0;
+/* What a pack lists but the shop does not sell. */
+#lcc-app .lcc-packnote {
+display: block;
+margin-top: 0.15rem;
 }
-/* The pack's contents and actions sit on a full-width row under it, then the extras list. */
-#lcc-app tr.lcc-pxrow > td,
-#lcc-app tr.lcc-packsub > td {
-padding-top: 0;
-}
-#lcc-app tr.lcc-packsub:has(+ tr.lcc-pxrow) > td {
-border-bottom: 0;
-}
-#lcc-app .lcc-pxsummary {
-margin: 0.3rem 0 0.2rem 0;
-font-size: 0.85rem;
-line-height: 1.45;
-color: var(--darkgray);
-}
-#lcc-app .lcc-pxsummary b {
-font-weight: 600;
-}
-#lcc-app .lcc-pxactions {
-display: flex;
-flex-wrap: wrap;
-gap: 0.3rem 1.1rem;
-margin-top: 0.1rem;
-}
-#lcc-app .lcc-pxactions .lcc-linkbtn {
-min-height: 2.2rem;
-font-size: 0.88rem;
-}
-#lcc-app .lcc-pxactions .lcc-packremove {
-margin-left: auto;
-}
-#lcc-app .lcc-packqty {
-align-items: center;
-gap: 0.6rem;
-display: inline-block;
-min-width: 2.75rem;
-text-align: center;
-font-weight: 700;
-}
-#lcc-app .lcc-pxname small {
-font-size: 0.75rem;
-white-space: nowrap;
+/* Why this pack cannot be bought right now. */
+#lcc-app .lcc-packshort {
+color: var(--lcc-warn);
 }
 #lcc-app button.lcc-packbtn {
 width: 7.4rem;
-}
-#lcc-app button.lcc-packbtn.on {
-background: transparent;
-border-color: var(--lcc-ok);
-color: var(--lcc-ok);
-font-weight: 700;
-box-shadow: none;
 }
 /* Small screens and other media. */
 @media (max-width: 600px) {
@@ -2163,9 +2107,6 @@ min-width: 0;
 font-size: 0.88rem;
 color: var(--lcc-muted);
 }
-#lcc-app .lcc-packitems {
-columns: 1;
-}
 #lcc-app .lcc-geartbl .lcc-gw {
 display: none;
 }
@@ -2179,8 +2120,7 @@ margin-top: 0.1rem;
 font-size: 0.88rem;
 color: var(--darkgray);
 }
-/* The Qty column is exactly as wide as a stepper, so the steppers end at the card's edge like the
-extras' steppers under the pack. */
+/* The Qty column is exactly as wide as a stepper, so the steppers end at the card's edge. */
 #lcc-app .lcc-geartbl th.n,
 #lcc-app .lcc-geartbl td.n {
 width: 7.9rem;
@@ -2190,9 +2130,6 @@ padding-right: 0;
 /* Only the Treasure Pouch so far: nothing has a quantity yet. */
 #lcc-app .lcc-geartbl.noqty th {
 display: none;
-}
-#lcc-app .lcc-packsub .lcc-gmeta {
-margin-top: 0;
 }
 #lcc-app .lcc-geartot.over .lcc-gmeta b {
 color: var(--lcc-bad);
@@ -2207,9 +2144,6 @@ width: 3.8rem;
 #lcc-app .lcc-shoptbl td {
 padding: 0.3rem 0.25rem;
 }
-#lcc-app .lcc-pxitem {
-min-height: 2.75rem;
-}
 #lcc-app .lcc-packbox,
 #lcc-app .lcc-shopbox,
 #lcc-app #lcc-cart {
@@ -2219,18 +2153,6 @@ padding: 0.65rem 0.7rem 0.75rem 0.7rem;
 width: 6.6rem;
 padding-left: 0.3rem;
 padding-right: 0.3rem;
-}
-#lcc-app .lcc-pxactions .lcc-linkbtn {
-min-height: 2.75rem;
-}
-/* More specific than the 760px rule, which would otherwise win. */
-#lcc-app tr.lcc-pxrow ul.lcc-pxlist {
-grid-template-columns: 1fr;
-}
-}
-@media (max-width: 760px) {
-#lcc-app ul.lcc-pxlist {
-grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 }
 #lcc-app td.lcc-addcell {
@@ -3014,10 +2936,9 @@ max-width: 14rem;
 }
 }
 /* Step 9: backstory, quick facts and NPCs. */
-/* One Quick Facts question with its answer field. */
 /* A Quick Facts question above its answer; the answer sits at the bottom, so the two boxes of a
 row line up when one question wraps. */
-#lcc-app .lcc-factrow {
+#lcc-app .lcc-qfact {
 display: flex;
 flex-direction: column;
 justify-content: flex-end;
@@ -3027,7 +2948,7 @@ font-size: 0.88rem;
 font-weight: 600;
 color: var(--darkgray);
 }
-#lcc-app .lcc-factrow input {
+#lcc-app .lcc-qfact input {
 width: 100%;
 margin: 0;
 font-weight: 400;
@@ -3053,35 +2974,19 @@ display: none;
 }
 /* --- Portrait --- */
 #lcc-app .lcc-portrait {
-display: flex;
-gap: 1rem;
-align-items: center;
 margin: 0.3rem 0 1rem 0;
 }
-#lcc-app .lcc-portrait img {
-width: 140px;
+#lcc-app .lcc-portpic {
+position: relative;
+width: 13rem;
+max-width: 70%;
+margin: 0.9rem auto 0;
+}
+#lcc-app .lcc-portpic img {
+width: 100%;
 height: auto;
 border-radius: 8px;
 border: 1px solid var(--lcc-line);
-display: block;
-}
-#lcc-app .lcc-portact {
-display: flex;
-flex-direction: column;
-align-items: flex-start;
-gap: 0.5rem;
-}
-#lcc-app .lcc-portbtns {
-display: flex;
-gap: 0.5rem;
-flex-wrap: wrap;
-align-items: stretch;
-}
-#lcc-app .lcc-portbtns > * {
-height: 2.75rem;
-min-height: 2.75rem;
-box-sizing: border-box;
-margin: 0;
 }
 /* --- Text and list sections --- */
 #lcc-app .lcc-stsec {
@@ -3113,7 +3018,92 @@ min-height: 2.75rem;
 outline: 2px solid color-mix(in srgb, var(--secondary) 55%, transparent);
 outline-offset: 1px;
 }
-#lcc-app .lcc-facts {
+/* --- Formatting toolbar and preview of a text section --- */
+#lcc-app .lcc-fmtbar {
+display: flex;
+flex-wrap: wrap;
+gap: 0.3rem;
+margin: 0 0 0.3rem 0;
+}
+#lcc-app button.lcc-fmtbtn {
+min-width: 2.2rem;
+min-height: 2rem;
+margin: 0;
+padding: 0.1rem 0.6rem;
+border: 1px solid var(--lcc-line);
+border-radius: 6px;
+background: transparent;
+color: var(--darkgray);
+font: inherit;
+font-size: 0.82rem;
+font-weight: 600;
+line-height: 1;
+cursor: pointer;
+box-shadow: none;
+}
+#lcc-app button.lcc-fmtbtn:hover {
+border-color: var(--darkgray);
+}
+#lcc-app button.lcc-fmt-bold {
+font-weight: 800;
+}
+#lcc-app button.lcc-fmt-italic {
+font-family: Georgia, "Times New Roman", serif;
+font-style: italic;
+font-size: 0.95rem;
+}
+#lcc-app button.lcc-fmtpreview {
+margin-left: auto;
+}
+#lcc-app button.lcc-fmtpreview[aria-pressed="true"] {
+background: var(--secondary);
+border-color: var(--secondary);
+color: var(--light);
+}
+#lcc-app .lcc-mdpreview {
+display: none;
+margin-top: 0.35rem;
+padding: 0.55rem 0.8rem;
+border-left: 3px solid var(--lcc-line);
+border-radius: 0 6px 6px 0;
+background: color-mix(in srgb, var(--darkgray) 4%, transparent);
+font-size: 0.95rem;
+line-height: 1.45;
+overflow-wrap: anywhere;
+}
+#lcc-app .lcc-mdpreview.on {
+display: block;
+}
+#lcc-app .lcc-mdpreview p,
+#lcc-app .lcc-mdpreview ul,
+#lcc-app .lcc-mdpreview ol {
+margin: 0 0 0.5rem 0;
+}
+#lcc-app .lcc-mdpreview ul,
+#lcc-app .lcc-mdpreview ol {
+padding-left: 1.3rem;
+}
+#lcc-app .lcc-mdpreview > :last-child {
+margin-bottom: 0;
+}
+#lcc-app .lcc-mdh {
+margin: 0.6rem 0 0.25rem 0;
+font-weight: 700;
+line-height: 1.25;
+}
+#lcc-app .lcc-mdpreview > .lcc-mdh:first-child {
+margin-top: 0;
+}
+#lcc-app .lcc-mdh1 {
+font-size: 1.35rem;
+}
+#lcc-app .lcc-mdh2 {
+font-size: 1.2rem;
+}
+#lcc-app .lcc-mdh3 {
+font-size: 1.08rem;
+}
+#lcc-app .lcc-qfacts {
 display: grid;
 grid-template-columns: 1fr 1fr;
 gap: 0.5rem 1rem;
@@ -3128,23 +3118,6 @@ display: grid;
 grid-template-columns: 1.6rem minmax(0, 1fr) 2.4rem;
 gap: 0.4rem;
 align-items: start;
-}
-/* A box with a name (Goals: Now, Long run): the name sits above the box, in the box's own column,
-and the number stays beside the box, so the boxes of every list start at the same place. */
-#lcc-app .lcc-stitem.named {
-row-gap: 0.15rem;
-}
-#lcc-app .lcc-stitem.named > .lcc-stname {
-grid-column: 2 / -1;
-grid-row: 1;
-font-size: 0.78rem;
-font-weight: 600;
-color: var(--lcc-muted);
-}
-#lcc-app .lcc-stitem.named > .lcc-stnum,
-#lcc-app .lcc-stitem.named > textarea,
-#lcc-app .lcc-stitem.named > .lcc-stdel {
-grid-row: 2;
 }
 #lcc-app .lcc-stnum {
 font-weight: 700;
@@ -3180,7 +3153,7 @@ padding: 0.2rem 0.8rem;
 #lcc-app .lcc-npcbody {
 display: grid;
 grid-template-columns: 7.5rem minmax(0, 1fr);
-gap: 0.8rem;
+gap: 1.1rem;
 align-items: start;
 }
 #lcc-app .lcc-npcfields .lcc-npcdesc {
@@ -3229,9 +3202,6 @@ opacity: 0;
 width: 1px;
 height: 1px;
 }
-#lcc-app .lcc-npcpic small {
-font-size: 0.75rem;
-}
 #lcc-app .lcc-npcpic.has img {
 width: 7.5rem;
 height: 9rem;
@@ -3273,9 +3243,6 @@ border-radius: 999px;
 border: 2px dashed var(--lcc-border);
 color: var(--darkgray);
 }
-#lcc-app .lcc-npcpic:not(.has) small {
-color: var(--lcc-muted);
-}
 #lcc-app .lcc-npcrow1 {
 grid-column: 1/-1;
 display: flex;
@@ -3295,30 +3262,27 @@ display: grid;
 gap: 0.45rem 0.6rem;
 grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 }
-#lcc-app .lcc-npcimg {
+#lcc-app .lcc-picimg {
 display: block;
 cursor: pointer;
 margin: 0;
 position: relative;
 }
-#lcc-app .lcc-npcimg img {
+#lcc-app .lcc-picimg img {
 display: block;
 }
-#lcc-app .lcc-npcimg:hover img,
-#lcc-app .lcc-npcimg:focus-within img {
+#lcc-app .lcc-picimg:hover img,
+#lcc-app .lcc-picimg:focus-within img {
 outline: 2px solid var(--secondary);
 outline-offset: 1px;
 }
-#lcc-app .lcc-npcimg input {
+#lcc-app .lcc-picimg input {
 position: absolute;
 opacity: 0;
 width: 1px;
 height: 1px;
 }
-#lcc-app .lcc-npcxl {
-display: none;
-}
-#lcc-app button.lcc-npcx:hover {
+#lcc-app button.lcc-picx:hover {
 background: var(--light);
 border-color: var(--darkgray);
 }
@@ -3337,27 +3301,33 @@ height: 9rem;
 padding: 0;
 overflow: visible;
 }
-#lcc-app button.lcc-npcx {
+/* The remove button sits on the picture's corner, half outside it, so it is clearly a button
+of its own and does not cover the face; the invisible ring makes it easy to tap. */
+#lcc-app button.lcc-picx {
 position: absolute;
+top: -0.55rem;
+right: -0.55rem;
+width: 1.7rem;
+height: 1.7rem;
 min-width: 0;
 min-height: 0;
 padding: 0;
-border-radius: 999px;
-border: 1px solid var(--lcc-border);
-color: var(--darkgray);
-line-height: 1;
-cursor: pointer;
 display: flex;
 align-items: center;
 justify-content: center;
-top: 0.3rem;
-right: 0.3rem;
+border: 1px solid var(--lcc-border);
+border-radius: 999px;
 background: var(--light);
-width: 1.6rem;
-height: 1.6rem;
-font-size: 1rem;
-box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
-background: var(--light);
+color: var(--darkgray);
+font-size: 1.1rem;
+line-height: 1;
+cursor: pointer;
+box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+#lcc-app button.lcc-picx::after {
+content: "";
+position: absolute;
+inset: -0.4rem;
 }
 #lcc-app button.lcc-stadd {
 margin: 0;
@@ -3365,9 +3335,10 @@ display: flex;
 align-items: center;
 justify-content: center;
 gap: 0.4rem;
-width: 100%;
+width: fit-content;
+min-width: 9.5rem;
 min-height: 2.6rem;
-padding: 0.4rem 0.75rem;
+padding: 0.4rem 1.1rem;
 border: 1.5px dashed color-mix(in srgb, var(--darkgray) 28%, transparent);
 border-radius: 8px;
 background: transparent;
@@ -3384,8 +3355,10 @@ border-color: var(--secondary);
 color: var(--secondary);
 background: color-mix(in srgb, var(--secondary) 4%, transparent);
 }
+#lcc-app .lcc-stlist > button.lcc-stadd {
+margin-left: 2rem;
+}
 #lcc-app button.lcc-npcadd {
-min-height: 3rem;
 margin-top: 0.2rem;
 }
 #lcc-app .lcc-npcrow3 select {
@@ -3418,10 +3391,6 @@ display: block;
 }
 /* Small screens and other media. */
 @media (max-width: 600px) {
-#lcc-app .lcc-portrait {
-flex-direction: column;
-align-items: flex-start;
-}
 #lcc-app .lcc-npcl {
 display: block;
 font-size: 0.76rem;
@@ -3429,8 +3398,12 @@ font-weight: 600;
 color: var(--lcc-muted);
 margin-bottom: 0.1rem;
 }
-#lcc-app .lcc-facts {
+#lcc-app .lcc-qfacts {
 grid-template-columns: 1fr;
+}
+#lcc-app button.lcc-fmtbtn {
+min-height: 2.4rem;
+min-width: 2.6rem;
 }
 #lcc-app .lcc-npcpic,
 #lcc-app .lcc-npcpic.has img {
@@ -3442,6 +3415,9 @@ grid-column: 1/-1;
 }
 #lcc-app .lcc-stitem {
 grid-template-columns: 1.2rem minmax(0, 1fr) 2.4rem;
+}
+#lcc-app .lcc-stlist > button.lcc-stadd {
+margin-left: 1.6rem;
 }
 #lcc-app .lcc-npcpic {
 width: 100%;
@@ -3479,36 +3455,11 @@ justify-content: center;
 padding: 0;
 text-align: center;
 }
-/* On the small picture a corner button would cover the face and sit inside the tap-to-replace
-area, so removing is a text button under the picture. */
-#lcc-app button.lcc-npcx {
-position: static;
-width: 100%;
-height: 2rem;
-gap: 0.25rem;
-border: 0;
-border-radius: 0;
-background: none;
-box-shadow: none;
-font-size: 0.8rem;
-color: var(--lcc-muted);
-text-decoration: underline;
-text-underline-offset: 2px;
-}
-#lcc-app .lcc-npcxl {
-display: inline;
-}
 #lcc-app .lcc-npcpic:not(.has),
 #lcc-app .lcc-npcpic.has,
 #lcc-app .lcc-npcpic.has img {
 width: 4.4rem;
 height: 5.3rem;
-}
-#lcc-app .lcc-npcpic.has {
-height: auto;
-}
-#lcc-app .lcc-npcbody:has(.lcc-npcpic.has) .lcc-npcrow1 {
-min-height: 7.3rem;
 }
 #lcc-app .lcc-npcpic:not(.has) {
 padding: 0.4rem;
@@ -3578,8 +3529,9 @@ flex: 1 1 auto;
 }
 }
 /* Step 10: checks, cheat sheet and export. */
+/* The same space above the button (after the checks) and below it (before the explanation). */
 #lcc-app .lcc-export-btn {
-margin-top: 0.25rem;
+margin: 0.25rem 0 0.9rem 0;
 }
 /* Optional backstory reminders inside the green "Ready" box: rows like the Still open list. */
 #lcc-app .lcc-optional {
@@ -3861,9 +3813,20 @@ WEAPONS: "Weapons",
 PACKS: "Packs",
 KITS: "Kits & Tools",
 POTIONS: "Potions",
+GEMS: "Gemstones",
 ALCHEMY: "Alchemical Items",
 GEAR: "Adventuring Gear"
 };
+/* Gemstones in the shop: every stone on the Gemstone page is sold as dust (karat 0) and in five
+sizes. A stone's own page may give other weights and prices in its table. */
+var GEM_SIZES = [
+{ karat: 0, grams: 1, price: 1 },
+{ karat: 1, grams: 2, price: 10 },
+{ karat: 2, grams: 4, price: 25 },
+{ karat: 3, grams: 6, price: 50 },
+{ karat: 4, grams: 8, price: 100 },
+{ karat: 5, grams: 10, price: 200 }
+];
 var ITEM_CATEGORIES = [
 ["shield", CAT.SHIELDS],
 ["armour", CAT.ARMOUR],
@@ -4083,12 +4046,32 @@ link = document.createElement("a");
 link.href = url;
 link.download = fileName;
 link.style.display = "none";
+/* The site's page router follows every click on a link to the same site, and a blob address
+counts as one: the file then arrives under a random name. Both lines keep the router out. */
+link.setAttribute("data-router-ignore", "");
+link.addEventListener("click", function (event) {
+event.stopPropagation();
+});
 document.body.appendChild(link);
 link.click();
 setTimeout(function () {
 URL.revokeObjectURL(url);
 link.remove();
 }, 1000);
+}
+/* Shows a file in a new browser tab; when the browser blocks the tab, downloads it instead. The
+address stays valid for ten minutes, long enough to load, print or save it. */
+function openBlob(blob, fileName) {
+var url = URL.createObjectURL(blob),
+tab = window.open(url, "_blank");
+if (!tab) {
+URL.revokeObjectURL(url);
+downloadBlob(blob, fileName);
+return;
+}
+setTimeout(function () {
+URL.revokeObjectURL(url);
+}, 600000);
 }
 /* Money and weights are shown to two decimals. */
 function round2(n) {
@@ -4237,6 +4220,7 @@ D.experts.sort(compareTitles);
 D.saves.sort(function (p, q) {
 return ATTRS.indexOf(p.attr) - ATTRS.indexOf(q.attr);
 });
+addGemstones(D);
 D.items.sort(compareTitles);
 D.talents.forEach(function (t) {
 t.ranks.forEach(function (gain) {
@@ -4800,6 +4784,59 @@ return x.replace(/^\s*[-*]\s*/, "").trim();
 it.armourType = e.has("light") ? "Light" : e.has("medium") ? "Medium" : e.has("heavy") ? "Heavy" : null;
 return it;
 }
+/* --- gemstones as shop items ---
+The Gemstone page lists every stone next to its dust ("Ruby   Ruby Dust"). */
+function gemstoneNames(D) {
+var page = D.byTitle.gemstone,
+/* the published table has no spaces between its cells: "…MagicEmeraldEmerald Dust…" */
+row = /([A-Z][A-Za-z]+)\s*\1 Dust(?![a-z])/g,
+names = [],
+m;
+while (page && (m = row.exec(page.text()))) names.push(m[1]);
+return uniq(names);
+}
+/* One stone in one size as a shop item. Its weight and price come from the table on the stone's
+own page when that has a row for it ("2 Karat Ruby4 g25 gp", with or without spaces between the
+cells), else from GEM_SIZES. The
+dust uses its own rules page as slug when there is one; a sized stone has no page. */
+function gemItem(D, gem, size) {
+var title = size.karat ? size.karat + " Karat " + gem : gem + " Dust",
+page = D.byTitle[title.toLowerCase()],
+own = D.byTitle[gem.toLowerCase()],
+row =
+own &&
+new RegExp(escapeRegExp(title) + "\\s*([\\d.]+)\\s*g\\s*([\\d.]+)\\s*gp", "i").exec(
+own.text().replace(/\s+/g, " ")
+);
+return {
+slug: page ? page.slug : title.toLowerCase().replace(/\s+/g, "-"),
+title: title,
+gem: gem,
+karat: size.karat,
+price: row ? +row[2] : size.price,
+weight: (row ? +row[1] : size.grams) + " g",
+shopCategory: CAT.GEMS,
+tags: ["gemstone"],
+armour: null,
+armourType: null,
+props: "",
+damage: "",
+category: "",
+attackAct: "",
+dtype: "",
+rare: false
+};
+}
+function addGemstones(D) {
+gemstoneNames(D).forEach(function (gem) {
+GEM_SIZES.forEach(function (size) {
+var it = gemItem(D, gem, size);
+if (D.itemBySlug[it.slug]) return;
+D.items.push(it);
+D.itemBySlug[it.slug] = it;
+});
+});
+}
 function propN(props, name) {
 var m = new RegExp(name + "\\s*\\((\\d+)").exec(props || "");
 return m ? +m[1] : new RegExp("\\b" + name + "\\b").test(props || "") ? 0 : null;
@@ -4959,6 +4996,7 @@ picks             pick key (talent copy id and pick number, see pickKey) ->
 { alt, items }: which alternative was chosen, and the slugs picked
 prepared          name of a prepared list -> slugs of the spells prepared in it
 gear              item slug -> quantity owned
+packs             slug of a premade pack -> true once it was bought (its items are in gear)
 armour, shield    slug of the worn armour and the carried shield ("" when none)
 cheat             talent title -> true or false, when the player ticked or unticked it for the
 cheat sheet by hand
@@ -4991,6 +5029,7 @@ nextId: 1,
 picks: {},
 prepared: {},
 gear: {},
+packs: {},
 armour: "",
 shield: "",
 cheat: {},
@@ -5007,7 +5046,7 @@ shopQ: "",
 showLocked: false,
 browse: false,
 navOpen: false,
-packExtrasOpen: false,
+preview: {},
 closedGroups: {},
 openTrees: {},
 shopOpen: {}
@@ -5070,15 +5109,20 @@ if (Array.isArray(story.trivia)) {
 story.trivia.forEach(function (answer, i) {
 var key = LEGACY_TRIVIA_KEYS[i];
 if (!String(answer || "").trim() || !key) return;
-if (REMOVED_FACTS[key]) moveRemovedFact(story, key, answer);
+if (REMOVED_FACTS[key]) moveRemovedAnswer(story, REMOVED_FACTS[key], answer);
 else if (!story.facts[key]) story.facts[key] = answer;
 });
 delete story.trivia;
 }
 if (story.facts.peeve != null) {
-moveRemovedFact(story, "peeve", story.facts.peeve);
+moveRemovedAnswer(story, REMOVED_FACTS.peeve, story.facts.peeve);
 delete story.facts.peeve;
 }
+REMOVED_SECTIONS.forEach(function (removed) {
+if (story[removed.key] == null) return;
+moveRemovedAnswer(story, removed, story[removed.key]);
+delete story[removed.key];
+});
 }
 /* The character saved in this browser (brought up to date), or a new empty one. */
 function loadState() {
@@ -5331,10 +5375,10 @@ text(M.left + indent + seg.x, y, seg.text, seg.font, size, color || PDF.colors.i
 });
 });
 }
-/* A block of a card's text: { type: "list", items }, { type: "table", rows } or a paragraph
+/* A block of a card's text: { type: "list", items } or a paragraph
 { label, text }. BLOCK holds its measures; blockHeight() and block() must both use them, as a
 card's height is measured before it is drawn. */
-var BLOCK = { size: 9, tableSize: 8.5, lead: 12, listIndent: 12, bullet: 3, afterList: 3, after: 4 };
+var BLOCK = { size: 9, lead: 12, listIndent: 12, bullet: 3, afterList: 3, after: 4 };
 function blockRuns(b) {
 return (b.label ? [{ text: b.label + ".", font: "F2" }] : []).concat([{ text: b.text, font: "F1" }]);
 }
@@ -5346,7 +5390,6 @@ var lines = wrap([{ text: it, font: "F1" }], BLOCK.size, width - BLOCK.listInden
 return h + lines.length * BLOCK.lead;
 }, 0) + BLOCK.afterList
 );
-if (b.type === "table") return b.rows.length * BLOCK.lead + BLOCK.after;
 return wrap(blockRuns(b), BLOCK.size, width).length * BLOCK.lead + BLOCK.after;
 }
 function block(b) {
@@ -5358,24 +5401,6 @@ paragraph([{ text: it, font: "F1" }], BLOCK.size, BLOCK.lead, BLOCK.listIndent);
 text(M.left + BLOCK.bullet, y0 - BLOCK.lead, "•", "F1", BLOCK.size, PDF.colors.red);
 });
 y -= BLOCK.afterList;
-return;
-}
-if (b.type === "table") {
-var cols = Math.max.apply(
-null,
-b.rows.map(function (r) {
-return r.length;
-})
-),
-cw = width / cols;
-b.rows.forEach(function (r, ri) {
-need(BLOCK.lead);
-y -= BLOCK.lead;
-r.forEach(function (cell, ci) {
-text(M.left + ci * cw, y, cell, ri === 0 ? "F2" : "F1", BLOCK.tableSize, PDF.colors.ink);
-});
-});
-y -= BLOCK.after;
 return;
 }
 paragraph(blockRuns(b), BLOCK.size, BLOCK.lead, 0);
@@ -5395,10 +5420,12 @@ y -= 14;
 text(M.left, y, "TALENTS", "F2", 7.5, PDF.colors.muted);
 y -= 4;
 };
+/* Space above a talent's name and between its last line and the rule under it. */
+var TALENT_GAP = { above: 14, below: 7 };
 this.talent = function (tal) {
-var headH = 18 + (tal.meta ? 11 : 0) + (tal.blocks.length ? Math.min(blockHeight(tal.blocks[0]), 40) : 0);
+var headH = TALENT_GAP.above + 10 + (tal.meta ? 11 : 0) + (tal.blocks.length ? Math.min(blockHeight(tal.blocks[0]), 40) : 0);
 if (y - headH < bottom()) newPage();
-y -= 8;
+y -= TALENT_GAP.above;
 var head = wrap([{ text: tal.name, font: "F2" }], 12.5, width);
 head.forEach(function (ln) {
 y -= 15;
@@ -5409,7 +5436,7 @@ text(M.left + seg.x, y, seg.text, "F2", 12.5, PDF.colors.red);
 if (tal.meta) paragraph([{ text: tal.meta, font: "F1" }], 8.5, 11, 0, PDF.colors.meta);
 y -= 3;
 tal.blocks.forEach(block);
-y -= 2;
+y -= TALENT_GAP.below;
 rule(y, PDF.colors.rule, 0.5);
 };
 /* Number of A5 pages the content fills (before blank padding). */
@@ -5476,7 +5503,7 @@ return balanced.used() === 2 ? balanced : lay;
 function cheatPageCount(doc) {
 return layoutCheat(doc).used();
 }
-/* Builds the booklet PDF. doc = {title, subtitle, footer, talents: [{name, meta, blocks}]}. Returns
+/* Builds the booklet PDF. doc = {title, subtitle, footer, fileName, talents: [{name, meta, blocks}]}. Returns
 Uint8Array. */
 function buildCheatPdf(doc) {
 var pages = layoutCheat(doc).pages(doc.footer),
@@ -5534,7 +5561,7 @@ return id + " 0 R";
 kids.length +
 " >>";
 var info = add(
-"<< /Title " + pdfString(doc.title + " - Cheat Sheet") + " /Producer (Legends Character Creator) >>"
+"<< /Title " + pdfString(doc.fileName || doc.title + " - Cheat Sheet") + " /Producer (Legends Character Creator) >>"
 );
 var out = "%PDF-1.4\n",
 offsets = [];
@@ -5568,23 +5595,16 @@ return bytes;
 /* ---------- backstory fields ----------
 One list drives the Backstory step, the exported story note and loading that note back.
 In hints, {name} becomes the character's name (or "your character" while it is empty).
-type: "text" (one text box), "list" (one box per item, "Add <noun>"), "npcs", "facts".
-subtitle: shown in brackets after the title on the page.
-lead (text): a line starting with this word is the one the hint asks for; the note writes the
-word in bold. When the line is missing, Save Character reminds the player and the note writes
-the word with leadHint in italics, so the gap shows.
-namedBoxes (list): names for the first boxes instead of numbers; the note writes them in bold.
-An empty named box next to a filled one is written with its hint in italics, like a missing lead. */
-/* The sections the step's opening line asks for first ("Short on time? Fill in ..."), the most
-useful to the GM first. Save Character reminds the player of each one that is still empty. */
-var STORY_SHORT_LIST = ["forGm", "pitch", "npcs", "goals", "knives"];
+type: "text" (one text box with the formatting toolbar), "list" (one box per item, "Add <noun>"),
+"npcs", "facts".
+subtitle: shown in brackets after the title on the page. */
 var STORY_FIELDS = [
 {
 key: "pitch",
 type: "text",
 title: "Pitch",
 rows: 3,
-hint: "Sum up {name} in one or two sentences: what they are and what they want. Think of it as how you would introduce them to the table. Habits and flaws go under Personality."
+hint: "Sum up {name} in one or two sentences: what is the essence of this character."
 },
 {
 key: "look",
@@ -5598,23 +5618,21 @@ key: "personality",
 type: "text",
 title: "Personality",
 rows: 3,
-hint: "How does {name} behave in play? Give two or three habits or mannerisms, one strength, and one flaw that will get them into trouble."
+hint: "What is {name}’s personality like? Describe two or three of their habits or mannerisms."
 },
 {
 key: "story",
 type: "text",
 title: "Story",
 rows: 10,
-lead: "Unresolved:",
-leadHint: "One loose end for the campaign to pick up: an open question or something left unfinished.",
-hint: "Tell {name}’s story so far in a few short paragraphs: two or three moments that shaped them, then why they became an adventurer. Last, on its own line starting with \u201cUnresolved:\u201d, name one loose end the campaign can pick up: a question {name} cannot answer yet or something left unfinished, not a goal you list below."
+hint: "Tell {name}’s story so far in a few short paragraphs: two or three moments that shaped them, then why they became an adventurer."
 },
 {
 key: "npcs",
 type: "npcs",
 title: "NPCs in Your Story",
 noteTitle: "NPCs",
-hint: "List the people who matter to {name}: family, a friend or mentor, and someone who opposes them. Three to five is plenty. Write each description in the third person, using {name}\u2019s name instead of \u201cI\u201d or \u201cme\u201d, so it still makes sense when the GM reads that NPC\u2019s note on its own."
+hint: "List the people who matter to {name}, such as family, friends, mentors, and allies. Include a few who oppose them. Three to five people are enough."
 },
 {
 key: "goals",
@@ -5622,21 +5640,14 @@ type: "list",
 title: "Goals & Motivations",
 noun: "goal",
 startWith: 2,
-namedBoxes: [
-{ name: "Now", hint: "Something {name} wants right now, why it matters and what stands in the way." },
-{
-name: "Long run",
-hint: "Something {name} wants in the long run, why it matters and what stands in the way."
-}
-],
-hint: "What drives {name}? One goal per box: start with something they want right now, then something they want in the long run. For each, say why it matters to them and what stands in the way. The best goals name a person, place or thing in the world."
+hint: "What drives {name}? One goal per box: start with something they want right now, then something they want in the long run. For each, say why it matters to them and what stands in the way."
 },
 {
 key: "knives",
 type: "list",
 title: "Knives",
 noun: "knife",
-hint: "Knives are hooks you hand to the GM on purpose. One per box: a person, place, thing, promise or debt that {name} cares about or cannot walk away from, and why it matters, for example \u201ca sister’s inn that still owes money to the wrong people\u201d. It can be one of the NPCs above. A goal is what {name} chases; a knife is what {name} could lose. Pick things the GM could actually threaten, twist or put in danger in play. Two or three is plenty."
+hint: "Knives are hooks you hand to the GM on purpose. One per box: a person, place, thing, promise or debt that {name} cares about or cannot walk away from, and why it matters, for example “a sister’s inn that still owes money to the wrong people”. It can be one of the NPCs above. A goal is what {name} chases; a knife is what {name} could lose. Pick things the GM could actually threaten, twist or put in danger in play."
 },
 {
 key: "secrets",
@@ -5645,35 +5656,34 @@ title: "Secrets",
 subtitle: "GM only",
 noteTitle: "Secrets (GM only)",
 noun: "secret",
-hint: "These are for your GM only. They are saved in your story note, so share that note with your GM, not with the other players. One secret per box: the secret, who else knows it, and what would happen if it came out. It can also be something true about {name} that {name} does not know yet."
+hint: "These are for your GM only. They are saved in your story note, so share that note with your GM, not with the other players. One secret per box: the secret, who else knows it, and what would happen if it came out."
 },
 {
 key: "themes",
 type: "text",
 title: "Themes",
 rows: 3,
-hint: "As a player, what ideas would you like {name}’s story to explore? Pick one or two, for example redemption, loyalty versus ambition, the price of power, or finding a home."
+hint: "As a player, what themes would you like {name}’s story to explore? Pick a few, such as redemption, loyalty versus ambition, the price of power, or finding a home."
 },
-{
-key: "forGm",
-type: "text",
-title: "For the GM",
-rows: 3,
-hint: "What do you want from this campaign as a player? Name the kinds of scenes you enjoy most (fights, puzzles, intrigue, exploration, character drama), one scene or moment you hope {name} gets to have, how much you want {name}’s backstory to come up in play, and anything you would rather not see at the table."
-},
-{ key: "facts", type: "facts", title: "Quick Facts", subtitle: "optional", oldTitles: ["Trivia"] }
+{ key: "facts", type: "facts", title: "Quick Facts", oldTitles: ["Trivia"] }
 ];
-/* Quick Facts questions. "old" is the wording used before version 1.11, so older saves still load. */
-/* The questions that give the GM a hook come first. */
+/* Sections that were removed (1.14: For the GM). An older save's or note's answer moves into the
+text section "to", after the label. */
+var REMOVED_SECTIONS = [{ key: "forGm", title: "For the GM", to: "themes", label: "For the GM" }];
+/* Quick Facts questions. "old" lists earlier wordings, so older saves and notes still load. */
 var QUICK_FACTS = [
-{ key: "group", q: "Which group, guild, order or clan does {name} belong to, or owe something to?" },
+{
+key: "group",
+q: "Which group does {name} belong to?",
+old: ["Which group, guild, order or clan does {name} belong to, or owe something to?"]
+},
 { key: "never", q: "What would {name} never do, whatever the cost?" },
-{ key: "fear", q: "What is {name}’s greatest fear?", old: "What is your greatest fear?" },
-{ key: "profession", q: "What is {name}’s profession?", old: "What is your profession?" },
-{ key: "faith", q: "What is {name}’s faith or belief?", old: "What is your faith or belief?" },
-{ key: "born", q: "Where was {name} born?", old: "Where were you born?" },
-{ key: "grewUp", q: "Where did {name} grow up?", old: "Where did you grow up?" },
-{ key: "age", q: "How old is {name}?", old: "How old are you?" }
+{ key: "fear", q: "What is {name}’s greatest fear?", old: ["What is your greatest fear?"] },
+{ key: "profession", q: "What is {name}’s profession?", old: ["What is your profession?"] },
+{ key: "faith", q: "What is {name}’s faith or belief?", old: ["What is your faith or belief?"] },
+{ key: "born", q: "Where was {name} born?", old: ["Where were you born?"] },
+{ key: "grewUp", q: "Where did {name} grow up?", old: ["Where did you grow up?"] },
+{ key: "age", q: "How old is {name}?", old: ["How old are you?"] }
 ];
 /* Before 1.11 the facts were an array in this order. */
 var LEGACY_TRIVIA_KEYS = ["born", "grewUp", "age", "profession", "faith", "fear", "regret", "peeve"];
@@ -5687,11 +5697,11 @@ label: "Pet peeve",
 questions: ["What is {name}’s biggest pet peeve?", "What is your biggest pet peeve?"]
 }
 };
-/* Adds the answer as a paragraph to the text section that took the question's place. */
-function moveRemovedFact(story, key, answer) {
-var removed = REMOVED_FACTS[key];
+/* Adds an answer whose question or section was removed as a paragraph to the text section "to". */
+function moveRemovedAnswer(story, removed, answer) {
 if (!String(answer || "").trim()) return;
-story[removed.to] = (story[removed.to] ? story[removed.to] + "\n\n" : "") + removed.label + ": " + answer;
+story[removed.to] =
+(story[removed.to] ? story[removed.to] + "\n\n" : "") + removed.label + ": " + String(answer).trim();
 }
 var NPC_STANCES = ["Ally", "Neutral", "Enemy"];
 var NPC_STATUSES = ["Alive", "Dead", "Unknown"];
@@ -5728,25 +5738,26 @@ return NPC_STATUSES.indexOf(n.status) >= 0 ? n.status : guessNpcStatus(n.where);
 function npcNeedsStance(n) {
 return !!String(n.name || "").trim() && !npcStance(n);
 }
-/* A description written as the character ("Taught me the forge") reads wrongly in the NPC's own note. */
-var FIRST_PERSON_RE = /\b(?:I|[Mm]e|[Mm]y|[Mm]yself)\b/;
-/* A text field's lead line ("Unresolved: ..."): bold in the note, plain again when loaded. A text
-without one gets the lead with its hint in italics in the note, which loading leaves out again. */
-function hasLead(text, lead) {
-return new RegExp("^\\s*" + escapeRegExp(lead), "im").test(text);
+/* A whole line in italics. */
+function isItalicLine(text) {
+return /^\*[^*][\s\S]*\*$/.test(text.trim());
 }
-function boldLead(text, lead) {
-return lead ? text.replace(new RegExp("^" + escapeRegExp(lead), "im"), "**" + lead + "**") : text;
+/* The story note writes a section's hint in italics while the section is empty. The name in the
+hint may have changed since, and older versions worded hints differently, so any section that
+holds nothing but one italic line counts as empty. */
+function isHintOnly(sectionText) {
+var lines = sectionText.split("\n").filter(function (line) {
+return line.trim() && line.trim() !== "-";
+});
+return lines.length === 1 && isItalicLine(lines[0]);
 }
-function plainLead(text, lead) {
-return lead ? text.split("**" + lead + "**").join(lead) : text;
-}
-function missingLeadLine(field, hint) {
-return "**" + field.lead + "** *" + hint + "*";
-}
-function withoutMissingLead(text, field) {
-if (!field.lead) return text;
-var bold = "**" + field.lead + "**";
+/* Version 1.13 wrote these into the story note: a bold "Unresolved:" line with a hint in italics
+under a Story without one, and bold names in front of the first two goals. Loading takes them
+out again. */
+var OLD_NOTE_LEAD = "Unresolved:",
+OLD_NOTE_BOX_NAMES = ["Now", "Long run"];
+function withoutOldLead(text) {
+var bold = "**" + OLD_NOTE_LEAD + "**";
 return text
 .split("\n")
 .filter(function (line) {
@@ -5754,16 +5765,16 @@ line = line.trim();
 return !(line.indexOf(bold) === 0 && isItalicLine(line.slice(bold.length)));
 })
 .join("\n")
+.split(bold)
+.join(OLD_NOTE_LEAD)
 .trim();
 }
-/* A whole line in italics: a hint the note shows in place of an answer. */
-function isItalicLine(text) {
-return /^\*[^*][\s\S]*\*$/.test(text.trim());
-}
-/* The name of list box i ("Now"), or "" for a numbered box. */
-function boxName(field, i) {
-var box = (field.namedBoxes || [])[i];
-return box ? box.name : "";
+/* A goal bullet without the bold box name; "" when the box held only its hint in italics. */
+function withoutOldBoxName(text) {
+var named = /^\*\*([^*]+):\*\*\s*/.exec(text);
+if (!named || OLD_NOTE_BOX_NAMES.indexOf(named[1]) < 0) return text;
+var answer = text.slice(named[0].length);
+return isItalicLine(answer) ? "" : answer;
 }
 function storyField(key) {
 return STORY_FIELDS.filter(function (f) {
@@ -5854,7 +5865,6 @@ carried: "(carried)" /* after the shield that is carried */,
 preparedColumn: "Prepared" /* extra column of a spell table; a prepared spell has preparedYes in it */,
 preparedYes: "Yes",
 treasurePouch: "Treasure Pouch" /* the Equipment row above the coins and gems */,
-extraSuffix: " extra" /* after "+1" in the Qty cell of a pack item bought on top of the pack */,
 stanceNotSet: "not set" /* Stance cell of an NPC whose stance was not chosen */,
 npcDescription: "##### Description" /* heading in an NPC note */,
 emptyText: "x" /* what the NPC template shows for an empty description */
@@ -6011,6 +6021,115 @@ le16(0)
 );
 return new Blob(parts.concat(central, [end]), { type: "application/zip" });
 }
+/* ---------- Markdown for the Backstory text boxes ----------
+The writer may format the longer texts with Markdown; the story note shows it formatted in
+Obsidian. This file holds the two things the form needs for that: the edits the toolbar buttons
+make to a text, and a preview of the common parts (titles, lists, bold, italic, paragraphs).
+Anything else is shown in the preview as typed. */
+/* Bold and italic inside one line, as HTML. */
+function mdInline(text) {
+return esc(text)
+.replace(/\*\*([^*\s](?:[^*]*[^*\s])?)\*\*/g, "<strong>$1</strong>")
+.replace(/(^|[^*])\*([^*\s](?:[^*]*[^*\s])?)\*(?!\*)/g, "$1<em>$2</em>")
+.replace(/(^|[^\w])_([^_\s](?:[^_]*[^_\s])?)_(?!\w)/g, "$1<em>$2</em>");
+}
+/* A text as HTML. Titles become styled lines (class lcc-mdh1 to lcc-mdh6), not real headings, so
+the page outline and the site's heading links stay as they are. */
+function mdToHtml(text) {
+var html = [],
+paragraph = [],
+list = "";
+function closeParagraph() {
+if (paragraph.length) html.push("<p>" + paragraph.join("<br>") + "</p>");
+paragraph = [];
+}
+function closeList() {
+if (list) html.push("</" + list + ">");
+list = "";
+}
+String(text || "")
+.split(/\r?\n/)
+.forEach(function (line) {
+var title = /^(#{1,6})\s+(.*)$/.exec(line),
+bullet = /^\s*[-*+]\s+(.*)$/.exec(line),
+numbered = /^\s*\d+[.)]\s+(.*)$/.exec(line),
+kind = bullet ? "ul" : numbered ? "ol" : "";
+if (!line.trim() || title || kind) closeParagraph();
+if (!kind) closeList();
+if (title)
+html.push('<div class="lcc-mdh lcc-mdh' + title[1].length + '">' + mdInline(title[2]) + "</div>");
+else if (kind) {
+if (list !== kind) {
+closeList();
+html.push("<" + kind + ">");
+list = kind;
+}
+html.push("<li>" + mdInline((bullet || numbered)[1]) + "</li>");
+} else if (line.trim()) paragraph.push(mdInline(line.trim()));
+});
+closeParagraph();
+closeList();
+return html.join("");
+}
+/* The toolbar edits. Each takes the text and the selection and returns { text, start, end }: the
+new text and what to select in it. */
+/* Puts a mark ("**") around the selection, or takes it away when it is already there. With
+nothing selected it writes a placeholder word and selects it, ready to be typed over. */
+function mdWrap(text, start, end, mark, placeholder) {
+var selected = text.slice(start, end),
+n = mark.length;
+if (selected.length >= 2 * n && selected.slice(0, n) === mark && selected.slice(-n) === mark) {
+selected = selected.slice(n, -n);
+return { text: text.slice(0, start) + selected + text.slice(end), start: start, end: start + selected.length };
+}
+if (text.slice(start - n, start) === mark && text.slice(end, end + n) === mark)
+return { text: text.slice(0, start - n) + selected + text.slice(end + n), start: start - n, end: end - n };
+selected = selected || placeholder;
+return {
+text: text.slice(0, start) + mark + selected + mark + text.slice(end),
+start: start + n,
+end: start + n + selected.length
+};
+}
+/* Starts every selected line with a prefix ("- " for a list, title marks for a title), or takes
+it away when every line already has it. Another list or title mark on the line is replaced. */
+function mdPrefixLines(text, start, end, prefix) {
+var from = text.lastIndexOf("\n", start - 1) + 1,
+to = text.indexOf("\n", end);
+if (to < 0) to = text.length;
+var lines = text.slice(from, to).split("\n"),
+marked = lines.filter(function (line) {
+return line.trim();
+}),
+allHaveIt =
+marked.length > 0 &&
+marked.every(function (line) {
+return line.indexOf(prefix) === 0;
+});
+var changed = lines
+.map(function (line) {
+if (!line.trim() && lines.length > 1) return line;
+if (allHaveIt) return line.slice(prefix.length);
+return prefix + line.replace(/^\s*(?:#{1,6}\s+|[-*+]\s+)/, "");
+})
+.join("\n");
+return { text: text.slice(0, from) + changed + text.slice(to), start: from, end: from + changed.length };
+}
+var MD_FORMATS = {
+bold: function (text, start, end) {
+return mdWrap(text, start, end, "**", "bold text");
+},
+italic: function (text, start, end) {
+return mdWrap(text, start, end, "*", "italic text");
+},
+list: function (text, start, end) {
+return mdPrefixLines(text, start, end, "- ");
+},
+/* one level below the story note's own section titles */
+title: function (text, start, end) {
+return mdPrefixLines(text, start, end, "\x23\x23\x23\x23 ");
+}
+};
 /* ---------- the app ---------- */
 function App(root) {
 /* App(root): the character creator mounted on the #lcc-app element.
@@ -6546,6 +6665,7 @@ drops talents whose requirements are no longer met, then picks, prepared spells,
 worn gear that no longer apply, and fills in the empty records the form edits.
 Returns the titles of talents it removed. */
 function enforce() {
+cleanPacks();
 var removed = removeInvalidTalents();
 C = compute();
 cleanPicks();
@@ -6879,81 +6999,119 @@ return D.bySlug[p].title.localeCompare(D.bySlug[q].title);
 return x;
 });
 }
-/* Gear data: weights, the owned pack and its extras, leftover coins and gems, carrying capacity.
+/* Gear data: weights, item names, premade packs, leftover coins and gems, carrying capacity.
 Used by the Starting Equipment step, the stats, loading and the note. Part of App(root); shared
 state in app/01-main.js. */
 function itemKg(it) {
-var m = /([\d.]+)\s*(kg|stacks?)\b/i.exec(String((it && it.weight) || ""));
+var m = /([\d.]+)\s*(kg|g|grams?|stacks?)\b/i.exec(String((it && it.weight) || ""));
 if (!m) return null;
-return /kg/i.test(m[2]) ? +m[1] : +m[1] * RULES.stackKg;
+if (/^kg$/i.test(m[2])) return +m[1];
+return /^g/i.test(m[2]) ? +m[1] / 1000 : +m[1] * RULES.stackKg;
 }
-/* Pack contents as [{label, name, slug}]; slug is the shop item when one exists. */
+/* The weight of n of an item as text: in grams when the rules give it in grams (gemstones). */
+function weightTxt(it, n) {
+var kg = itemKg(it) * n;
+return /[\d.]\s*g(rams?)?\b/i.test(it.weight) ? Math.round(kg * 1000) + " g" : kgTxt(kg);
+}
+/* An item's name with links to its rules pages, for the page and for the note. A sized gemstone
+has no page of its own, so its size and its stone link to theirs ("3 Karat Ruby"). */
+function itemNameHtml(it) {
+return it.karat
+? it.karat + " " + linkHtml("Karat") + " " + linkHtml(it.gem)
+: linkHtml(it.slug, it.title);
+}
+function itemNameMd(it) {
+if (it.karat) return it.karat + " " + mdLink("Karat") + " " + mdLink(it.gem);
+return D.bySlug[it.slug] ? slugLink(it.slug) : it.title;
+}
+/* Shop order: by title; gemstones by stone, each stone's dust before its sizes. */
+function compareShopItems(p, q) {
+if (p.gem && q.gem) return p.gem.localeCompare(q.gem) || p.karat - q.karat;
+return compareTitles(p, q);
+}
+/* --- premade packs ---
+A pack is a shortcut: buying it adds everything it lists to the gear at the normal prices, and
+from then on those are ordinary items. S.packs remembers which packs were bought, so each can
+be bought once and removed again. */
+/* A pack's contents as [{label, name, slug, count}]: slug is the shop item ("" when the shop does
+not sell it), count how many the pack holds ("Torch (10)" is 10). */
 function packEntries(it) {
 return ((it && it.contents) || []).map(function (c) {
 var nm = withoutParens(c),
+count = /\((\d+)\)\s*$/.exec(c),
 shop = D.items.filter(function (x) {
 return x.shopCategory !== CAT.PACKS && x.title.toLowerCase() === nm.toLowerCase();
 })[0];
-return { label: c, name: nm, slug: shop ? shop.slug : "" };
+return { label: c, name: nm, slug: shop ? shop.slug : "", count: count ? +count[1] : 1 };
 });
 }
-/* The pack the character owns, if any (only one at a time). */
-function ownedPack() {
-return (
-D.items.filter(function (x) {
-return x.shopCategory === CAT.PACKS && (S.gear[x.slug] || 0) > 0;
-})[0] || null
+/* What buying the pack adds to the gear, as { slug: count }. */
+function packGear(pack) {
+var gear = {};
+packEntries(pack).forEach(function (entry) {
+if (entry.slug) gear[entry.slug] = (gear[entry.slug] || 0) + entry.count;
+});
+return gear;
+}
+/* What the pack costs: its items at their normal prices. */
+function packPrice(pack) {
+var gear = packGear(pack);
+return round2(
+sum(
+Object.keys(gear).map(function (slug) {
+return (D.itemBySlug[slug].price || 0) * gear[slug];
+})
+)
 );
 }
-/* Shop items bought on top of the owned pack's contents: shown inside the pack row. */
-function packExtras() {
-var pk = ownedPack(),
-out = {};
-if (pk)
-packEntries(pk).forEach(function (e) {
-if (e.slug && (S.gear[e.slug] || 0) > 0) out[e.slug] = S.gear[e.slug];
+/* Contents the shop does not sell; buying the pack cannot add them. */
+function packNotSold(pack) {
+return packEntries(pack)
+.filter(function (entry) {
+return !entry.slug;
+})
+.map(function (entry) {
+return entry.label;
 });
-return out;
 }
-/* What the extras add to the pack's row: their cost in gp and weight in kg. */
-function packExtrasTotals(extras) {
-var totals = { cost: 0, kg: 0 };
-Object.keys(extras).forEach(function (slug) {
-var item = D.itemBySlug[slug];
-totals.cost += (item.price || 0) * extras[slug];
-totals.kg += (itemKg(item) || 0) * extras[slug];
+/* Adds the pack's items to the gear (sign 1) or takes them away again (sign -1), never below zero:
+the player may have removed some by hand since. */
+function addPackGear(pack, sign) {
+var gear = packGear(pack);
+Object.keys(gear).forEach(function (slug) {
+var n = Math.max(0, (S.gear[slug] || 0) + sign * gear[slug]);
+if (n) S.gear[slug] = n;
+else delete S.gear[slug];
 });
-return totals;
 }
-/* The pack row's cost and weight split into the pack and the extras bought on top of it:
-{ cost: "1 gp pack + 2 gp extras", kg: "4.5 kg pack + 0.5 kg extras" }, each "" when the extras
-add nothing to it. The page and the note both show it, so the row can be checked. */
-function packSplit(pack, added) {
-var packKg = itemKg(pack);
-return {
-cost: added.cost ? (pack.price || 0) + " gp pack + " + round2(added.cost) + " gp extras" : "",
-kg: added.kg && packKg != null ? kgTxt(packKg) + " pack + " + kgTxt(added.kg) + " extras" : ""
-};
+/* Before version 1.14 a pack was one gear entry with a price of its own. Such an entry becomes
+the items it holds, like a pack bought now. */
+function cleanPacks() {
+Object.keys(S.gear).forEach(function (slug) {
+var it = D.itemBySlug[slug];
+if (!it || it.shopCategory !== CAT.PACKS) return;
+delete S.gear[slug];
+addPackGear(it, 1);
+S.packs[slug] = true;
+});
+Object.keys(S.packs).forEach(function (slug) {
+if (!D.itemBySlug[slug]) delete S.packs[slug];
+});
 }
-/* "5 kg (4.5 kg pack + 0.5 kg extras)", or just the total when there is no split. */
-function withSplit(total, split) {
-return total + (split ? " (" + split + ")" : "");
-}
-/* Your Gear in the order it is listed, on the page and in the note: items (the pack among them),
-then the treasure pouch with the leftover coins and any gemstones. Pack extras are part of the
-pack's row, so they are not in items. */
+/* Your Gear in the order it is listed, on the page and in the note: items, then the treasure
+pouch with the leftover coins and any gemstones. */
 function gearGroups() {
 var owned = ownedItemSlugs(),
-extras = packExtras(),
 gems = owned.filter(function (slug) {
 return isGem(D.itemBySlug[slug]);
 });
 return {
 items: owned.filter(function (slug) {
-return gems.indexOf(slug) < 0 && !extras[slug];
+return gems.indexOf(slug) < 0;
 }),
-extras: extras,
-gems: gems,
+gems: gems.sort(function (p, q) {
+return compareShopItems(D.itemBySlug[p], D.itemBySlug[q]);
+}),
 coins: coinSplit()
 };
 }
@@ -6991,7 +7149,7 @@ return x.kg * x.n;
 );
 }
 function kgTxt(v) {
-return (v >= 1 || v === 0 ? Math.round(v * 10) / 10 : round2(v)) + "\u00a0kg";
+return (v >= 1 || v === 0 ? Math.round(v * 10) / 10 : round2(v)) + " kg";
 }
 function carryCap() {
 var c = RULES.carry;
@@ -7009,7 +7167,7 @@ return (
 kgTxt(kg) +
 ", more than your Carrying Capacity of " +
 capacity +
-"\u00a0kg (" +
+" kg (" +
 carry.base +
 " + " +
 carry.per +
@@ -7232,6 +7390,12 @@ return x.text;
 };
 if (id === "gear") {
 var spent = round2(C.goldSpent);
+if (capacityWarning())
+return {
+tone: "todo",
+word: "Over capacity",
+tip: "Gear weighs " + kgTxt(gearKg().kg) + " of " + carryCap() + " kg"
+};
 return spent > 0
 ? { tone: "ok", word: "Done", tip: spent + " gp spent" }
 : { tone: resting, word: "Optional", tip: "Optional", quiet: true };
@@ -7899,11 +8063,14 @@ lists +
 stepRef("abil") +
 "</button>.</span>";
 }
-/* One taken talent: name · LP · tree, pick status, copy stepper, Remove, and its choices. */
+/* One taken talent: name · LP · tree, pick status, copy stepper, Remove, and its choices. A talent
+that may be taken more than once has the stepper from its first copy on. */
 function talentCardHtml(card) {
 var t = card.t,
 n = card.ids.length,
 lastId = card.ids[n - 1],
+repeatable = n > 1 || maxOf(t) > 1,
+whyNot = repeatable ? whyCannotAdd(t) : "",
 meta =
 (n > 1
 ? '<span class="lcc-nw">' +
@@ -7923,14 +8090,17 @@ meta +
 talentPickStatusHtml(card) +
 "</span>" +
 '<span class="lcc-mtactions">' +
-(n > 1
+(repeatable
 ? '<span class="lcc-copies">' +
 stepperHtml({
 act: "talentCopies",
 data: { id: lastId, title: t.title },
 shown: "×" + n,
 canDown: true,
-canUp: !whyCannotAdd(t)
+canUp: !whyNot,
+whyUp: whyNot,
+labelDown: "Remove one " + t.title,
+labelUp: "Take " + t.title + " again"
 }) +
 "</span>"
 : "") +
@@ -8683,70 +8853,71 @@ document.getElementById("lcc-packs").innerHTML = packsHtml(left);
 document.getElementById("lcc-cart").innerHTML = yourGearHtml(left);
 renderShop(left);
 }
-/* --- Premade Packs: one pack at a time; choosing another swaps it (its gold comes back) --- */
+/* --- Premade Packs: each can be bought once; its items then are ordinary gear --- */
 function packsHtml(left) {
 var packs = D.items.filter(function (it) {
 return it.shopCategory === CAT.PACKS;
 });
 if (!packs.length) return "";
-var owned = packs.filter(function (it) {
-return (S.gear[it.slug] || 0) > 0;
-}),
-refund = sum(
-owned.map(function (it) {
-return (it.price || 0) * (S.gear[it.slug] || 0);
-})
-);
 return (
-'<div class="lcc-packbox"><h4 class="lcc-packsum">Premade Packs</h4><p class="lcc-hint">A pack bundles essential adventuring gear into a single purchase. You can buy additional items from the shop below.</p><div class="lcc-packs">' +
+'<div class="lcc-packbox"><h4 class="lcc-packsum">Premade Packs</h4><p class="lcc-hint">Buying a pack adds everything it lists to Your Gear at the normal prices. After that they are ordinary items: buy more or remove some as you like.</p><div class="lcc-packs">' +
 packs
-.map(function (it) {
-return packChoiceHtml(it, owned.length > 0, left + refund);
+.map(function (pack) {
+return packChoiceHtml(pack, left);
 })
 .join("") +
 "</div></div>"
 );
 }
-function packChoiceHtml(it, anyOwned, budgetIfSwapped) {
-var have = (S.gear[it.slug] || 0) > 0,
-swap = !have && anyOwned,
-cant = !have && it.price != null && it.price > (swap ? budgetIfSwapped : goldLeft());
+function packChoiceHtml(pack, left) {
+var have = !!S.packs[pack.slug],
+price = packPrice(pack),
+cant = !have && price > left,
+notSold = packNotSold(pack);
 return (
 '<div class="lcc-pack' +
 (have ? " on" : "") +
 '"><span class="lcc-packname">' +
-linkHtml(it.slug) +
+linkHtml(pack.slug) +
 "</span>" +
-(it.contents && it.contents.length
-? '<span class="lcc-packlist">' + it.contents.map(packItemHtml).join(", ") + "</span>"
+'<span class="lcc-packlist">' +
+pack.contents.map(packItemHtml).join(", ") +
+(notSold.length
+? '<small class="lcc-muted lcc-packnote">Not in the shop, so not added: ' +
+notSold.map(esc).join(", ") +
+".</small>"
 : "") +
-'<span class="lcc-packprice">' +
-(it.price == null ? "no price" : it.price + "\u00a0gp") +
+(cant
+? '<small class="lcc-packnote lcc-packshort">Costs ' +
+price +
+"\u00a0gp, you have " +
+round2(left) +
+"\u00a0gp left.</small>"
+: "") +
 "</span>" +
-'<button type="button" class="lcc-toggle lcc-packbtn' +
-(have ? " on" : "") +
-'" aria-pressed="' +
-(have ? "true" : "false") +
+'<span class="lcc-packprice">' +
+price +
+"\u00a0gp</span>" +
+'<button type="button" class="lcc-packbtn ' +
+(have ? "lcc-remove" : "lcc-toggle") +
 '"' +
-dataAttrs({ act: swap ? "swapPack" : "quantity", slug: it.slug, delta: have ? "-1" : "1" }) +
-(cant ? " disabled" : "") +
-' title="' +
-(have ? "Click to remove this pack" : swap ? "Replaces your current pack" : "") +
-'" aria-label="' +
-(have ? esc(it.title) + " selected; remove it" : (swap ? "Swap to " : "Select ") + esc(it.title)) +
+dataAttrs({ act: have ? "removePack" : "buyPack", slug: pack.slug }) +
+(cant ? ' disabled title="Not enough gold left"' : "") +
+' aria-label="' +
+(have ? "Remove " : "Buy ") +
+esc(pack.title) +
 '">' +
-(have ? "✓ Selected" : swap ? "Swap" : "Select") +
+(have ? "Remove Pack" : "Buy Pack") +
 "</button></div>"
 );
 }
-/* --- Your Gear: owned items, the pack with its extras, the treasure pouch, total weight --- */
+/* --- Your Gear: owned items, the treasure pouch, total weight --- */
 function yourGearHtml(left) {
 var owned = ownedItemSlugs(),
 gear = gearGroups(),
 coins = gear.coins;
 if (!owned.length && !coins.length) return '<p class="lcc-muted">Nothing bought yet.</p>';
-var extras = gear.extras,
-gems = gear.gems,
+var gems = gear.gems,
 weight = gearKg(),
 cap = carryCap(),
 over = weight.kg > cap;
@@ -8757,12 +8928,10 @@ var h =
 '"><tr><th>Item</th><th class="n">Qty</th><th class="r lcc-gw">Weight</th><th class="r lcc-gw">Cost</th></tr>' +
 gear.items
 .map(function (q) {
-return D.itemBySlug[q].shopCategory === CAT.PACKS
-? packRowHtml(q, extras, left)
-: gearRowHtml(q, false, left);
+return gearRowHtml(q, false, left);
 })
 .join("") +
-pouchRowHtml(coins) +
+pouchRowHtml(coins, gems) +
 gems
 .map(function (q) {
 return gearRowHtml(q, true, left);
@@ -8787,127 +8956,44 @@ weight.unknown.map(esc).join(", ") +
 ". They are not counted.</p>";
 return h + wornGearHtml(owned);
 }
-/* Leftover gold as coins, plus any gemstones as sub-rows. */
-function pouchRowHtml(coins) {
-var kg = coinsKg();
+/* The Treasure Pouch: a heading row with its weight, then one row per kind of coin left over.
+Gemstones follow as rows of their own (gearRowHtml), with the same mark. */
+var POUCH_MARK = '<span class="lcc-pin" aria-hidden="true">\u2022</span> ';
+function pouchRowHtml(coins, gems) {
+var kg =
+coinsKg() +
+sum(
+gems.map(function (slug) {
+return (itemKg(D.itemBySlug[slug]) || 0) * S.gear[slug];
+})
+);
 return (
 '<tr class="lcc-pouch"><td><b>Treasure Pouch</b><span class="lcc-gmeta">' +
 kgTxt(kg) +
-'</span><ul class="lcc-packitems">' +
-coins
-.map(function (x) {
-return "<li>" + linkHtml(x.title) + " ×" + x.n + "</li>";
-})
-.join("") +
-(coins.length ? "" : "<li>No coins left</li>") +
-'</ul></td><td class="n"></td><td class="r lcc-wt lcc-gw">' +
+'</span></td><td class="n"></td><td class="r lcc-wt lcc-gw">' +
 kgTxt(kg) +
+'</td><td class="r lcc-gw"></td></tr>' +
+coins.map(coinRowHtml).join("") +
+(coins.length || gems.length
+? ""
+: '<tr class="lcc-inpouch"><td colspan="4"><span class="lcc-muted">Empty: no coins left.</span></td></tr>')
+);
+}
+function coinRowHtml(coin) {
+var grams = Math.round(coinKg(coin.title) * 1000);
+return (
+'<tr class="lcc-inpouch"><td>' +
+POUCH_MARK +
+linkHtml(coin.title) +
+'<span class="lcc-gmeta">' +
+kgTxt(coinKg(coin.title) * coin.n) +
+'</span></td><td class="n"><b class="lcc-coinqty">' +
+coin.n +
+'</b></td><td class="r lcc-wt lcc-gw">' +
+kgTxt(coinKg(coin.title) * coin.n) +
 "<small>" +
-Math.round(coinKg("Gold Coin") * 1000) +
-'\u00a0g per coin</small></td><td class="r lcc-gw"><span class="lcc-muted">—</span></td></tr>'
-);
-}
-/* The owned pack in Your Gear: a main row whose weight and cost include the extras bought on top
-of the pack, a row with its contents and actions, and the extras list while that is open. */
-function packRowHtml(slug, extras, left) {
-var pack = D.itemBySlug[slug],
-added = packExtrasTotals(extras),
-kg = kgTxt((itemKg(pack) || 0) + added.kg),
-cost = round2((pack.price || 0) + added.cost) + " gp",
-split = packSplit(pack, added);
-return (
-'<tr class="lcc-packrow"><td>' +
-linkHtml(slug) +
-'</td><td class="n"><span class="lcc-packqty">1</span></td><td class="r lcc-wt lcc-gw">' +
-kg +
-(split.kg ? "<small>" + split.kg + "</small>" : "") +
-'</td><td class="r lcc-gw">' +
-cost +
-(split.cost ? "<small>" + split.cost + "</small>" : "") +
-"</td></tr>" +
-packContentsRowHtml(pack, extras, withSplit(kg, split.kg) + " · " + withSplit(cost, split.cost)) +
-(S.ui.packExtrasOpen ? packExtrasRowHtml(pack, extras, left) : "")
-);
-}
-/* A pack item that has extras, in bold: "Rations (9 + 1)" when the pack states how many it holds,
-otherwise "Backpack + 1 more". */
-function packEntryWithExtrasHtml(entry, extra) {
-var count = /\((\d+)\)\s*$/.exec(entry.label),
-more = '<span class="lcc-pxn">+ ' + extra + (count ? "" : " more") + "</span>";
-return (
-"<b>" +
-(count
-? packItemHtml(entry.label.slice(0, count.index).trim()) + " (" + count[1] + " " + more + ")"
-: packItemHtml(entry.label) + " " + more) +
-"</b>"
-);
-}
-/* Under the pack: its weight and cost (phones only; wider screens have columns for them), its
-contents on one line, the toggle for buying extras, and Remove pack. A full-width row, so they
-are not squeezed into the name column on phones. */
-function packContentsRowHtml(pack, extras, weightAndCost) {
-var open = !!S.ui.packExtrasOpen,
-contents = packEntries(pack)
-.map(function (entry) {
-var extra = extras[entry.slug] || 0;
-return extra ? packEntryWithExtrasHtml(entry, extra) : packItemHtml(entry.label);
-})
-.join(", ");
-return (
-'<tr class="lcc-packsub"><td colspan="4"><span class="lcc-gmeta">' +
-weightAndCost +
-'</span><p class="lcc-pxsummary">' +
-contents +
-"</p>" +
-'<span class="lcc-pxactions"><button type="button" class="lcc-linkbtn" data-act="togglePackExtras" aria-expanded="' +
-(open ? "true" : "false") +
-'">' +
-(open ? "Hide extra items" : "Buy extra items") +
-'</button><button type="button" class="lcc-remove lcc-packremove"' +
-dataAttrs({ act: "quantity", slug: pack.slug, delta: "-1" }) +
-' aria-label="Remove ' +
-esc(pack.title) +
-'">Remove pack</button></span></td></tr>'
-);
-}
-/* The pack's items with a stepper each, for buying extra copies on top of the pack. */
-function packExtrasRowHtml(pack, extras, left) {
-return (
-'<tr class="lcc-pxrow"><td colspan="4"><ul class="lcc-packitems lcc-pxlist" aria-label="Extra ' +
-esc(pack.title) +
-' items">' +
-packEntries(pack)
-.map(function (entry) {
-return packExtraHtml(entry, extras[entry.slug] || 0, left);
-})
-.join("") +
-"</ul></td></tr>"
-);
-}
-/* One pack item with its price and the stepper for extra copies (0 = only what the pack holds). */
-function packExtraHtml(entry, extra, left) {
-var item = entry.slug && D.itemBySlug[entry.slug];
-if (!item) return "";
-var priced = item.price != null;
-return (
-'<li class="lcc-pxitem' +
-(extra ? " has" : "") +
-'"><span class="lcc-pxname">' +
-packItemHtml(entry.name) +
-(priced ? ' <small class="lcc-muted">' + item.price + " gp each</small>" : "") +
-"</span>" +
-stepperHtml({
-act: "quantity",
-data: { slug: entry.slug },
-shown: extra,
-canDown: extra > 0,
-canUp: priced && item.price <= left,
-labelDown: "One fewer extra " + item.title,
-labelUp: "Buy an extra " + item.title + (priced ? " (" + item.price + " gp)" : ""),
-whyDown: "no extras bought",
-whyUp: priced ? "not enough gold" : "no price"
-}) +
-"</li>"
+grams +
+'\u00a0g each</small></td><td class="r lcc-gw"><span class="lcc-muted">\u2014</span></td></tr>'
 );
 }
 /* An ordinary item (or a gemstone in the pouch): name, quantity stepper, weight, cost. */
@@ -8919,10 +9005,10 @@ return (
 "<tr" +
 (inPouch ? ' class="lcc-inpouch"' : "") +
 "><td>" +
-(inPouch ? '<span class="lcc-pin" aria-hidden="true">↳</span> ' : "") +
-linkHtml(slug) +
+(inPouch ? POUCH_MARK : "") +
+itemNameHtml(it) +
 '<span class="lcc-gmeta">' +
-(kg == null ? "no weight" : kgTxt(kg * n)) +
+(kg == null ? "no weight" : weightTxt(it, n)) +
 " · " +
 (it.price == null ? "no price" : round2(it.price * n) + "\u00a0gp") +
 "</span>" +
@@ -8932,16 +9018,22 @@ act: "quantity",
 data: { slug: slug },
 shown: n,
 canDown: true,
-canUp: !(it.price && it.price > left)
+canUp: !(it.price && it.price > left),
+whyUp: "Costs " + it.price + " gp, you have " + round2(left) + " gp left",
+labelDown: "Remove one " + it.title,
+labelUp: "Buy one more " + it.title
 }) +
 '</td><td class="r lcc-wt lcc-gw">' +
 (kg == null
 ? '<span class="lcc-muted">—</span>'
-: kgTxt(kg * n) +
-(n > 1 ? "<small>" + kgTxt(kg) + " each</small>" : "") +
+: "<span" +
 (/stack/i.test(it.weight)
-? '<small title="1 Stack counts as ' + RULES.stackKg + ' kg">' + esc(it.weight) + "</small>"
-: "")) +
+? ' title="The rules give ' + esc(it.weight) + "; 1 Stack counts as " + RULES.stackKg + ' kg"'
+: "") +
+">" +
+weightTxt(it, n) +
+"</span>" +
+(n > 1 ? "<small>" + weightTxt(it, 1) + " each</small>" : "")) +
 '</td><td class="r lcc-gw">' +
 (it.price == null
 ? '<span class="lcc-warn">no price</span>'
@@ -9034,7 +9126,7 @@ esc(cat) +
 cats[cat].length +
 ')</span></summary><table class="lcc-shoptbl">' +
 cats[cat]
-.sort(compareTitles)
+.sort(compareShopItems)
 .map(function (it) {
 return shopRowHtml(it, left);
 })
@@ -9060,11 +9152,11 @@ dataAttrs({ act: "quantity", slug: it.slug, delta: "1" }) +
 ? ' disabled title="Not enough gold left"'
 : "") +
 '>+</button></td><td class="lcc-shopname">' +
-linkHtml(it.slug) +
+itemNameHtml(it) +
 (it.rare ? ' <span class="lcc-muted">rare</span>' : "") +
 (info ? ' <span class="lcc-muted lcc-shopinfo">' + esc(info) + "</span>" : "") +
 '</td><td class="r lcc-shopwt">' +
-(kg != null ? kgTxt(kg) : '<span class="lcc-muted">\u2014</span>') +
+(kg != null ? weightTxt(it, 1) : '<span class="lcc-muted">\u2014</span>') +
 '</td><td class="r lcc-shopcost">' +
 (it.price == null
 ? '<span class="lcc-muted" title="Price not in the rules yet">no price yet</span>'
@@ -10480,26 +10572,34 @@ for (var i = 0; i < steps.length; i++) if (steps[i] >= v) return steps[i];
 return Math.ceil(v / 50) * 50;
 }
 /* --- chart data and geometry shared by the page and the exported pictures (app/12-analysis-images.js) --- */
-/* Talents per talent group, largest first, with each group's colour. */
-function groupCounts(talents) {
-var counts = {},
+/* A share of the LP as a whole percent. Talent Groups and LP per Talent Tree both use it, so the
+same LP reads the same in both; a chart's percents may therefore add up to 99 or 101. */
+function lpShare(lp, total) {
+return total ? Math.round((lp / total) * 100) : 0;
+}
+/* LP spent per talent group (cost × copies), largest first, with each group's colour and its share
+in percent. Groups that cost no LP have a colour but no slice. */
+function groupShares(talents) {
+var lp = {},
 total = 0;
 talents.forEach(function (p) {
-var g = talentGroupName(p.t);
-counts[g] = (counts[g] || 0) + p.copies;
-total += p.copies;
+var g = talentGroupName(p.t),
+spent = p.t.cost * p.copies;
+lp[g] = (lp[g] || 0) + spent;
+total += spent;
 });
-return {
-counts: counts,
-total: total,
-colors: colorsForGroups(Object.keys(counts)),
-order: Object.keys(counts).sort(function (x, y) {
-return counts[y] - counts[x] || x.localeCompare(y);
+var order = Object.keys(lp)
+.filter(function (g) {
+return lp[g] > 0;
 })
-};
-}
-function groupPercent(groups, g) {
-return Math.round((groups.counts[g] / groups.total) * 100);
+.sort(function (x, y) {
+return lp[y] - lp[x] || x.localeCompare(y);
+}),
+percent = {};
+order.forEach(function (g) {
+percent[g] = lpShare(lp[g], total);
+});
+return { lp: lp, total: total, colors: colorsForGroups(Object.keys(lp)), order: order, percent: percent };
 }
 /* Donut slices drawn as dashed circles of radius r: each slice is a dash of its share of the
 circumference, offset by the slices before it, with a small gap between slices. */
@@ -10507,7 +10607,7 @@ function donutArcs(groups, r, gap) {
 var circ = 2 * Math.PI * r,
 offset = 0;
 return groups.order.map(function (g) {
-var len = (groups.counts[g] / groups.total) * circ,
+var len = (groups.lp[g] / groups.total) * circ,
 arc = {
 group: g,
 color: groups.colors[g],
@@ -10603,10 +10703,8 @@ a.dashoffset +
 ? "><title>" +
 esc(a.group) +
 ": " +
-groups.counts[a.group] +
-" (" +
-groupPercent(groups, a.group) +
-"%)</title></circle>"
+groups.percent[a.group] +
+"%</title></circle>"
 : "/>")
 );
 })
@@ -10690,7 +10788,7 @@ stepRef("tal") +
 return;
 }
 var r = analyse(),
-groups = groupCounts(talents);
+groups = groupShares(talents);
 setStepBody(
 "ana",
 '<div class="lcc-ana"><div class="lcc-anbox lcc-ansent"><p class="lcc-antext">' +
@@ -10761,7 +10859,7 @@ var size = 150,
 c = size / 2,
 arcs = donutSvg(groups, { cx: c, cy: c, r: 62, width: 26, gap: 1.5, titles: true });
 return (
-'<div class="lcc-anbox"><span class="lcc-boxh">Talent Groups<small class="lcc-muted lcc-boxsub">by number of talents</small></span><div class="lcc-donutwrap"><svg viewBox="0 0 ' +
+'<div class="lcc-anbox"><span class="lcc-boxh">Talent Groups</span><div class="lcc-donutwrap"><svg viewBox="0 0 ' +
 size +
 " " +
 size +
@@ -10782,7 +10880,7 @@ c +
 '" y="' +
 (c + 21) +
 '" text-anchor="middle" class="lcc-donutl">' +
-(groups.total === 1 ? "talent" : "talents") +
+"LP" +
 '</text></svg><div class="lcc-anlegend lcc-anlegcol">' +
 groups.order
 .map(function (g) {
@@ -10792,9 +10890,7 @@ groups.colors[g] +
 '"></i>' +
 esc(g) +
 " <b>" +
-groups.counts[g] +
-" · " +
-groupPercent(groups, g) +
+groups.percent[g] +
 "%</b></span>"
 );
 })
@@ -10856,14 +10952,9 @@ if (!groupByTree[tree]) groupByTree[tree] = talentGroupName(p.t);
 });
 var trees = Object.keys(lpByTree).sort(function (x, y) {
 return lpByTree[y] - lpByTree[x] || x.localeCompare(y);
-}),
-percents = pct100(
-trees.map(function (k) {
-return lpByTree[k];
-})
-);
-var rows = trees.map(function (k, i) {
-return { tree: k, lp: lpByTree[k], pct: percents[i], group: groupByTree[k] };
+});
+var rows = trees.map(function (k) {
+return { tree: k, lp: lpByTree[k], pct: lpShare(lpByTree[k], total), group: groupByTree[k] };
 });
 return { rows: rows, total: total };
 }
@@ -11100,17 +11191,17 @@ x += entry.width + LEGEND_GAP;
 });
 return svg;
 }
-/* The Talent Groups picture: a donut with the number of talents in its centre and, underneath, a
-legend "Group count · percent" wrapped over as many lines as it needs. */
+/* The Talent Groups picture: a donut of the LP spent per group with the LP total in its centre and,
+underneath, a legend "Group percent" wrapped over as many lines as it needs. */
 function talentGroupsSvg(talents) {
-var groups = groupCounts(talents),
+var groups = groupShares(talents),
 width = 680,
 centreX = width / 2,
 radius = 72,
 ringWidth = 36,
 centreY = 84 + radius + ringWidth / 2 + 6,
 entries = groups.order.map(function (name) {
-var label = name + " " + groups.counts[name] + " \u00b7 " + groupPercent(groups, name) + "%";
+var label = name + " " + groups.percent[name] + "%";
 /* estimated width: 26 px for the colour square and its gap, about 8.6 px per character */
 return { name: name, label: label, width: 26 + label.length * 8.6 };
 }),
@@ -11123,7 +11214,7 @@ h: height,
 svg: svgWrap(
 width,
 height,
-svgTitle("Talent Groups", "by number of talents") +
+svgTitle("Talent Groups") +
 donutSvg(groups, { cx: centreX, cy: centreY, r: radius, width: ringWidth, gap: 2, rotateEach: true }) +
 '<text x="' +
 centreX +
@@ -11140,8 +11231,7 @@ centreX +
 '" font-size="13" text-anchor="middle" fill="' +
 IMG.muted +
 '">' +
-(groups.total === 1 ? "talent" : "talents") +
-"</text>" +
+"LP</text>" +
 legendSvg(lines, groups.colors, width, legendTop)
 )
 };
@@ -11182,7 +11272,7 @@ return { w: w, h: h, svg: svgWrap(w, h, svgTitle("Role Profile") + g) };
 function treeChartSvg(talents) {
 var chart = lpPerTree(talents);
 if (!chart.rows.length) return null;
-var groupColor = groupCounts(talents).colors,
+var groupColor = groupShares(talents).colors,
 largest = Math.max.apply(
 null,
 chart.rows.map(function (r) {
@@ -11328,10 +11418,48 @@ esc(field.title) +
 : "")
 );
 }
+/* The formatting buttons above a text box. Each writes Markdown into the box (core/10-markdown.js),
+which the story note shows formatted in Obsidian; Preview shows the same under the box. */
+var FORMAT_BUTTONS = [
+{ format: "bold", label: "B", title: "Bold" },
+{ format: "italic", label: "I", title: "Italic" },
+{ format: "list", label: "• List", title: "Bulleted list" },
+{ format: "title", label: "Title", title: "Title" }
+];
+function formatBarHtml(key, previewOn) {
+return (
+'<div class="lcc-fmtbar" role="toolbar" aria-label="Formatting">' +
+FORMAT_BUTTONS.map(function (b) {
+return (
+'<button type="button" class="lcc-fmtbtn lcc-fmt-' +
+b.format +
+'"' +
+dataAttrs({ act: "formatText", key: key, format: b.format }) +
+' title="' +
+b.title +
+'" aria-label="' +
+b.title +
+'">' +
+b.label +
+"</button>"
+);
+}).join("") +
+'<button type="button" class="lcc-fmtbtn lcc-fmtpreview"' +
+dataAttrs({ act: "togglePreview", key: key }) +
+' aria-pressed="' +
+(previewOn ? "true" : "false") +
+'">Preview</button></div>'
+);
+}
+function previewHtml(text) {
+return String(text || "").trim() ? mdToHtml(text) : '<p class="lcc-muted">Nothing to preview yet.</p>';
+}
 function storyAreaHtml(field, value) {
+var previewOn = !!S.ui.preview[field.key];
 return (
 '<div class="lcc-stsec">' +
 sectionHeadHtml(field) +
+formatBarHtml(field.key, previewOn) +
 '<textarea rows="' +
 field.rows +
 '" data-story="' +
@@ -11340,7 +11468,13 @@ field.key +
 esc(field.title) +
 '">' +
 esc(value || "") +
-"<\/textarea></div>"
+'<\/textarea><div class="lcc-mdpreview' +
+(previewOn ? " on" : "") +
+'" data-preview="' +
+field.key +
+'">' +
+(previewOn ? previewHtml(value) : "") +
+"</div></div>"
 );
 }
 function storyListHtml(field) {
@@ -11352,22 +11486,16 @@ sectionHeadHtml(field) +
 '<div class="lcc-stlist">' +
 items
 .map(function (value, i) {
-var label = cap1(field.noun) + " " + (i + 1),
-name = boxName(field, i);
-/* a named box has its name above it, next to its number, so every list's boxes line up */
+var label = cap1(field.noun) + " " + (i + 1);
 return (
-'<div class="lcc-stitem' +
-(name ? " named" : "") +
-'"><span class="lcc-stnum" aria-hidden="true">' +
+'<div class="lcc-stitem"><span class="lcc-stnum" aria-hidden="true">' +
 (i + 1) +
-"</span>" +
-(name ? '<span class="lcc-stname" aria-hidden="true">' + esc(name) + "</span>" : "") +
-'<textarea rows="2" data-storylist="' +
+'</span><textarea rows="2" data-storylist="' +
 field.key +
 '" data-index="' +
 i +
 '" aria-label="' +
-esc(label + (name ? " (" + name.toLowerCase() + ")" : "")) +
+esc(label) +
 '">' +
 esc(value || "") +
 "<\/textarea>" +
@@ -11396,10 +11524,10 @@ var facts = S.story.facts;
 return (
 '<div class="lcc-stsec">' +
 sectionHeadHtml(field) +
-'<div class="lcc-facts">' +
+'<div class="lcc-qfacts">' +
 QUICK_FACTS.map(function (fact) {
 return (
-'<label class="lcc-factrow"><span data-namehint="' +
+'<label class="lcc-qfact"><span data-namehint="' +
 esc(fact.q) +
 '">' +
 esc(nameHint(fact.q)) +
@@ -11458,28 +11586,41 @@ return optionHtml(o, o, o === current);
 "</select></label>"
 );
 }
+/* A picture that is replaced by clicking it and removed with the round button on its corner.
+The portrait and the NPC pictures share it; input and remove are data attributes as HTML. */
+function pictureHtml(src, who, input, remove) {
+return (
+'<label class="lcc-picimg" title="Click to replace the picture"><img src="' +
+src +
+'" alt="Picture of ' +
+who +
+' (click to replace)"><input type="file" accept="image/*"' +
+input +
+' aria-label="Replace picture of ' +
+who +
+'"></label><button type="button" class="lcc-picx"' +
+remove +
+' aria-label="Remove picture of ' +
+who +
+'" title="Remove picture">×</button>'
+);
+}
 function npcPictureHtml(n, i) {
-var who = esc(n.name || "this NPC");
 if (!n.pic)
 return (
 '<label class="lcc-npcpic"><input type="file" accept="image/*" data-npcpic="' +
 i +
-'"><span>Add picture</span><small>optional</small></label>'
+'"><span>Add picture</span></label>'
 );
 return (
-'<div class="lcc-npcpic has"><label class="lcc-npcimg" title="Click to replace the picture"><img src="' +
-n.pic +
-'" alt="Picture of ' +
-who +
-' (click to replace)"><input type="file" accept="image/*" data-npcpic="' +
-i +
-'" aria-label="Replace picture of ' +
-who +
-'"></label><button type="button" class="lcc-npcx" data-act="removeNpcPicture" data-index="' +
-i +
-'" aria-label="Remove picture of ' +
-who +
-'" title="Remove picture"><span aria-hidden="true">×</span><span class="lcc-npcxl">Remove</span></button></div>'
+'<div class="lcc-npcpic has">' +
+pictureHtml(
+n.pic,
+esc(n.name || "this NPC"),
+' data-npcpic="' + i + '"',
+dataAttrs({ act: "removeNpcPicture", index: i })
+) +
+"</div>"
 );
 }
 var NO_STANCE_NOTE =
@@ -11555,7 +11696,7 @@ if (!force && host && host.getAttribute("data-sig") === sig) return;
 var html =
 '<div id="lcc-storywrap" data-sig="' +
 sig +
-'"><p class="lcc-hint lcc-storyintro">Everything here is optional. Short on time? Fill in Pitch, one NPC, one goal, one knife and For the GM; the rest can wait until you have played a session or two.</p><h4>Portrait</h4>' +
+'"><h4>Portrait</h4>' +
 portraitBoxHtml();
 STORY_FIELDS.forEach(function (f) {
 html += STORY_RENDERERS[f.type](f, s);
@@ -11601,10 +11742,15 @@ function portraitBoxHtml() {
 return (
 '<div class="lcc-portrait" id="lcc-portrait">' +
 (S.portrait
-? '<img src="' +
-S.portrait +
-'" alt="Character portrait" width="140"><div class="lcc-portact"><span class="lcc-muted">Appears at the top of your story note.</span><span class="lcc-portbtns"><label class="lcc-filebtn">Replace<input type="file" accept="image/*" data-portrait="1"></label><button type="button" class="lcc-remove" data-act="removePortrait">Remove</button></span></div>'
-: '<label class="lcc-dropzone" id="lcc-drop"><input type="file" accept="image/*" data-portrait="1"><b>Drop an image here</b><span>or click to choose one. It is resized and placed at the top of your story note.</span></label>') +
+? '<div class="lcc-portpic">' +
+pictureHtml(
+S.portrait,
+esc(S.name.trim() || "your character"),
+' data-portrait="1"',
+dataAttrs({ act: "removePortrait" })
+) +
+"</div>"
+: '<label class="lcc-dropzone" id="lcc-drop"><input type="file" accept="image/*" data-portrait="1"><b>Drop an image here</b><span>or click to choose one.</span></label>') +
 "</div>"
 );
 }
@@ -11807,6 +11953,7 @@ esc(x.text) +
 (totalLp() - C.lpSpent === 1 ? "it" : "them") +
 " later."
 : "") +
+gearReminderHtml() +
 storyRemindersHtml() +
 "</div>";
 }
@@ -11831,17 +11978,12 @@ return "textarea[data-story='" + f.key + "']";
 function npcFieldSelector(n, field) {
 return "[data-npc='" + S.npcs.indexOf(n) + "'][data-field='" + field + "']";
 }
-/* Optional things worth a look before saving, the most useful to the GM first, as
-[{ text, focus }] (focus = the control to jump to): the short-list sections that are empty, NPCs
-without a stance, a text without the line its hint asks for ("Unresolved:"), an empty named box
-("Long run") in a list that has answers, NPC descriptions written as "I", then the other empty
-sections. A backstory with nothing in it gets one reminder only. */
+/* Optional things worth a look before saving, as [{ text, focus }] (focus = the control to jump
+to): NPCs without a stance, then the sections that are still empty. A backstory with nothing in
+it gets one reminder only. */
 function storyReminders() {
 var reminders = [],
 empty = emptyStorySections(),
-emptyKeys = empty.map(function (f) {
-return f.key;
-}),
 sections = STORY_FIELDS.filter(function (f) {
 return f.type !== "facts";
 });
@@ -11849,64 +11991,43 @@ function remind(text, focus) {
 reminders.push({ text: text, focus: focus });
 }
 if (empty.length === sections.length) {
-remind(
-"The backstory is still empty. Short on time? Start with the Pitch.",
-storyFieldSelector(sections[0])
-);
+remind("The backstory is still empty.", storyFieldSelector(sections[0]));
 return reminders;
 }
-STORY_SHORT_LIST.forEach(function (key) {
-var field = storyField(key);
-if (emptyKeys.indexOf(key) >= 0) remind(field.title + " is empty.", storyFieldSelector(field));
-});
 npcList().forEach(function (n) {
 if (npcNeedsStance(n)) remind(n.name.trim() + " has no stance yet.", npcFieldSelector(n, "stance"));
 });
-STORY_FIELDS.forEach(function (f) {
-var text = f.lead ? String(S.story[f.key] || "").trim() : "";
-if (text && !hasLead(text, f.lead))
-remind(f.title + " has no \u201c" + f.lead + "\u201d line yet.", storyFieldSelector(f));
-if (f.type !== "list" || emptyKeys.indexOf(f.key) >= 0) return;
-(f.namedBoxes || []).forEach(function (box, i) {
-if (!String(S.story[f.key][i] || "").trim())
-remind(f.title + " has no \u201c" + box.name + "\u201d " + f.noun + " yet.", storyFieldSelector(f, i));
+empty.forEach(function (f) {
+remind(f.title + " is empty.", storyFieldSelector(f));
 });
-});
-npcList().forEach(function (n) {
-if (FIRST_PERSON_RE.test(n.desc || ""))
-remind(
-"The description of " + n.name.trim() + " still says \u201cI\u201d, \u201cme\u201d or \u201cmy\u201d.",
-npcFieldSelector(n, "desc")
-);
-});
-var others = empty.filter(function (f) {
-return STORY_SHORT_LIST.indexOf(f.key) < 0;
-});
-if (others.length)
-remind(
-"Also empty: " +
-others
-.map(function (f) {
-return f.title;
-})
-.join(", ") +
-".",
-storyFieldSelector(others[0])
-);
 return reminders;
 }
 function storyRemindersHtml() {
-var reminders = storyReminders();
+return remindersHtml("Optional, in your backstory:", "story", storyReminders());
+}
+/* Gear that weighs more than the character can carry is allowed, so it is a reminder too. */
+function gearReminderHtml() {
+return capacityWarning()
+? remindersHtml("Worth a look, in your gear:", "gear", [
+{ text: "Your gear weighs " + kgTxt(gearKg().kg) + ", more than you can carry (" + carryCap() + " kg)." }
+])
+: "";
+}
+/* A titled list of rows that jump to a step, and to reminder.focus inside it when given. */
+function remindersHtml(title, step, reminders) {
 if (!reminders.length) return "";
 return (
-'<div class="lcc-optional"><span class="lcc-muted">Optional, most useful to your GM first:</span>' +
-'<ul class="lcc-todo">' +
+'<div class="lcc-optional"><span class="lcc-muted">' +
+title +
+'</span><ul class="lcc-todo">' +
 reminders
 .map(function (reminder) {
 return (
-'<li><button type="button" class="lcc-todorow" data-act="goto" data-to="story" data-focus="' +
-esc(reminder.focus) +
-'"><span>' +
+'<li><button type="button" class="lcc-todorow" data-act="goto" data-to="' +
+step +
+'"' +
+(reminder.focus ? ' data-focus="' + esc(reminder.focus) + '"' : "") +
+"><span>" +
 esc(reminder.text) +
 '</span><span class="lcc-chev" aria-hidden="true"></span></button></li>'
 );
@@ -12365,13 +12486,28 @@ restore(NOTE_TABLES.expertise, D.experts, S.expertise, function (title) {
 return oldColumns ? 0 : C.skillBonus[title] || 0;
 });
 }
-/* Item rows; sub-rows (↳) are pack contents, except gems in the treasure pouch and "+N" extras
-bought on top of a pack. */
+/* The item a row of the Equipment table names: by the row's text ("3 Karat Ruby" has no page of
+its own to link to), else by its first link. */
+function itemForCell(cell) {
+var text = unlinkNames(cell)
+.replace(/↳/g, "")
+.replace(NOTE_MARKS.worn, "")
+.replace(NOTE_MARKS.carried, "")
+.trim()
+.toLowerCase(),
+byText = D.items.filter(function (it) {
+return it.title.toLowerCase() === text;
+})[0],
+e = entryFor(linksIn(cell)[0]);
+return byText || (e && D.itemBySlug[e.slug]) || null;
+}
+/* Item rows. Sub-rows (↳) are gems in the treasure pouch; in notes from before 1.14 they are
+also a pack's contents, which are skipped (enforce() turns the pack's own row into its items),
+except the "+N" extras that were bought on top of the pack. */
 function restoreGear(statsText, missed) {
 tableRows(statsText, NOTE_TABLES.items.find).forEach(function (r) {
 var title = linksIn(r[0])[0],
-e = title && entryFor(title),
-item = e && D.itemBySlug[e.slug];
+item = itemForCell(r[0]);
 if (/↳/.test(r[0])) {
 var extra = /^\+(\d+)/.exec(String(r[1] || "").trim());
 if (item && extra) {
@@ -12416,10 +12552,20 @@ if (imgFile) n.pic = bytesDataUrl(imgFile.bytes, /png$/i.test(img[1]) ? "image/p
 });
 if (npcs.length) S.npcs = npcs;
 }
-/* The text of a "### Title" section of the story note. */
+/* Every title a section of the story note may have, also the older and the removed ones. */
+function storySectionTitles() {
+var titles = [];
+STORY_FIELDS.concat(REMOVED_SECTIONS).forEach(function (f) {
+titles = titles.concat([f.title], f.noteTitle || [], f.oldTitles || []);
+});
+return titles;
+}
+/* The text of a "### Title" section of the story note. It ends at the next section the note
+itself wrote, so a title the writer typed inside a text stays part of that text. */
 function storySection(storyText, title) {
 var heading = "\\n" + escapeRegExp(NOTE_SECTION),
-m = new RegExp(heading + escapeRegExp(title) + "[^\\n]*\\n([\\s\\S]*?)(?=" + heading + "|$)").exec(
+next = heading + "(?:" + storySectionTitles().map(escapeRegExp).join("|") + ")",
+m = new RegExp(heading + escapeRegExp(title) + "[^\\n]*\\n([\\s\\S]*?)(?=" + next + "|$)").exec(
 "\n" + storyText
 );
 return m ? m[1] : "";
@@ -12430,45 +12576,26 @@ return text
 .replace(/\x5B\x5B[^\x5D|]+\|([^\x5D]+)\x5D\x5D/g, "$1")
 .replace(/\x5B\x5B([^\x5D]+)\x5D\x5D/g, "$1");
 }
-/* Section text without the italic hint lines and tables. */
-function storyProse(text) {
-return text
-.split("\n")
-.filter(function (l) {
-return l.trim() && !isItalicLine(l) && !/^\|/.test(l.trim());
-})
-.join("\n")
-.trim();
+/* A text section as the writer typed it; "" when it holds only the hint. */
+function storyProse(sectionText) {
+return isHintOnly(sectionText) ? "" : unlinkNames(withoutOldLead(sectionText.trim()));
 }
 function restoreStory(storyText) {
 var story = S.story;
 storyFieldsOfType("text").forEach(function (f) {
-var prose = withoutMissingLead(storyProse(storySection(storyText, f.title)), f);
-story[f.key] = plainLead(unlinkNames(prose), f.lead);
+story[f.key] = storyProse(storySection(storyText, f.title));
+});
+REMOVED_SECTIONS.forEach(function (removed) {
+moveRemovedAnswer(story, removed, storyProse(storySection(storyText, removed.title)));
 });
 storyFieldsOfType("list").forEach(function (f) {
-var items = [];
-storySection(storyText, f.title)
+var items = storySection(storyText, f.title)
 .split("\n")
 .filter(function (line) {
 return /^- \S/.test(line);
 })
-.forEach(function (line) {
-/* "**Now:** text" goes back into the box with that name; other bullets fill the next box.
-A named box holding only its hint in italics was empty. */
-var text = unlinkNames(line.slice(2).trim()),
-named = /^\*\*([^*]+):\*\*\s*/.exec(text),
-names = (f.namedBoxes || []).map(function (box) {
-return box.name;
-}),
-box = named ? names.indexOf(named[1]) : -1;
-if (box < 0) {
-items.push(text);
-return;
-}
-var answer = text.slice(named[0].length);
-while (items.length < box) items.push("");
-items.splice(box, 0, isItalicLine(answer) ? "" : answer);
+.map(function (line) {
+return withoutOldBoxName(unlinkNames(line.slice(2).trim()));
 });
 if (items.length) story[f.key] = items;
 });
@@ -12492,11 +12619,12 @@ return questions.indexOf(r[0].trim()) >= 0;
 return row ? (row[1] || "").trim() : "";
 }
 QUICK_FACTS.forEach(function (fact) {
-story.facts[fact.key] = answerTo([nameHint(fact.q), fact.q, fact.old].filter(Boolean));
+var wordings = [fact.q].concat(fact.old || []);
+story.facts[fact.key] = answerTo(wordings.map(nameHint).concat(wordings));
 });
 Object.keys(REMOVED_FACTS).forEach(function (key) {
 var questions = REMOVED_FACTS[key].questions;
-moveRemovedFact(story, key, answerTo(questions.map(nameHint).concat(questions)));
+moveRemovedAnswer(story, REMOVED_FACTS[key], answerTo(questions.map(nameHint).concat(questions)));
 });
 }
 /* The exported stats note: YAML frontmatter, then one section per form area. Part of App(root);
@@ -12633,8 +12761,7 @@ out.push(yamlKey(x.title) + ": " + String(x.value).replace("+", ""));
 return out;
 }
 /* Attacks, talents (with copy counts), equipment and picked spells or techniques. Equipment lists
-what the Equipment table has as main rows: a pack is one entry, without its contents or the
-extras bought into it. */
+the items and gemstones of the Equipment table (coins are left out). */
 function frontmatterLists(st) {
 var talents = ownedTalentTitles(),
 gear = gearGroups(),
@@ -12666,7 +12793,7 @@ return [yamlKey(x), copiesOf(x)];
 yamlList(
 "equipment",
 gear.items.concat(gear.gems).map(function (slug) {
-return slugLink(slug) + (S.gear[slug] > 1 ? " ×" + S.gear[slug] : "");
+return itemNameMd(D.itemBySlug[slug]) + (S.gear[slug] > 1 ? " ×" + S.gear[slug] : "");
 })
 ),
 yamlList(
@@ -12994,14 +13121,14 @@ prepared.length ? [] : [mdRow(["—", ""])],
 [""]
 );
 }
-/* --- equipment: items, pack contents (extras as "+N"), treasure pouch, total weight --- */
+/* --- equipment: items, treasure pouch, total weight --- */
 function noteEquipment() {
 var gear = gearGroups(),
 gems = gear.gems,
 coins = gear.coins,
 out = [NOTE_HEADINGS.equipment, "", NOTE_TABLES.items.head, NOTE_TABLES.items.rule];
 gear.items.forEach(function (q) {
-out = out.concat(itemRowsMd(q, gear.extras));
+out.push(itemRowMd(q));
 });
 if (coins.length || gems.length) {
 out.push(mdRow([NOTE_MARKS.treasurePouch, "", "", ""]));
@@ -13014,10 +13141,10 @@ n = S.gear[q],
 kg = itemKg(it);
 out.push(
 mdRow([
-NOTE_SUBROW + slugLink(q),
+NOTE_SUBROW + itemNameMd(it),
 n,
 it.price != null ? gp(it.price * n) : "",
-kg != null ? mdKg(kg * n) : ""
+kg != null ? mdKg(weightTxt(it, n)) : ""
 ])
 );
 });
@@ -13025,44 +13152,19 @@ kg != null ? mdKg(kg * n) : ""
 out.push(mdRow(["**Total weight**", "", "", "**" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg"]), "");
 return out;
 }
-/* An item row and its contents. A pack's price and weight include the extras bought into it, and
-its cost says how it adds up: "3 gp (1 gp pack + 2 gp extras)". */
-function itemRowsMd(slug, extras) {
+/* An item's row: name (with its worn or carried mark), quantity, cost, weight. */
+function itemRowMd(slug) {
 var it = D.itemBySlug[slug],
 n = S.gear[slug],
-kg = itemKg(it),
-cost = it.price != null ? it.price * n : null,
-isPack = it.shopCategory === CAT.PACKS,
-split = { cost: "", kg: "" };
-if (isPack) {
-var added = packExtrasTotals(extras);
-split = packSplit(it, added);
-if (kg != null) kg += added.kg / n;
-if (cost != null) cost += added.cost;
-}
-var out = [
-mdRow([
-slugLink(slug) +
+kg = itemKg(it);
+return mdRow([
+itemNameMd(it) +
 (S.armour === slug ? " " + NOTE_MARKS.worn : "") +
 (S.shield === slug ? " " + NOTE_MARKS.carried : ""),
 n,
-cost != null ? withSplit(gp(cost), split.cost) : "",
-kg != null ? withSplit(mdKg(kg * n), mdKg(split.kg)) : ""
-])
-];
-if (isPack)
-packEntries(it).forEach(function (e) {
-var entry = D.byTitle[e.name.toLowerCase()];
-out.push(
-mdRow([
-NOTE_SUBROW + (entry ? noteLink(entry.title) + e.label.slice(e.name.length) : e.label),
-extras[e.slug] ? "+" + extras[e.slug] + NOTE_MARKS.extraSuffix : "",
-"",
-""
-])
-);
-});
-return out;
+it.price != null ? gp(it.price * n) : "",
+kg != null ? mdKg(weightTxt(it, n)) : ""
+]);
 }
 /* Export: file names, the story, NPC and README notes, building the zip (its writer is core/09-zip.js),
 the GM copy. Part of App(root); shared state in app/01-main.js. */
@@ -13177,25 +13279,20 @@ var link = npcLinker();
 var sections = {
 text: function (f) {
 var text = String(story[f.key] || "").trim();
-if (!text) return [hint(f.hint)];
-if (f.lead && !hasLead(text, f.lead)) return [link(text), "", missingLeadLine(f, nameHint(f.leadHint))];
-return [boldLead(link(text), f.lead)];
+return text ? [link(text)] : [hint(f.hint)];
 },
 list: function (f) {
-var bullets = [],
-filled = 0;
-story[f.key].forEach(function (value, i) {
-var text = String(value || "")
+var bullets = story[f.key]
+.map(function (value) {
+return String(value || "")
 .trim()
-.replace(/\r?\n+/g, " "),
-box = (f.namedBoxes || [])[i],
-name = box ? "**" + box.name + ":** " : "";
-if (text) {
-bullets.push("- " + name + link(text));
-filled++;
-} else if (box) bullets.push("- " + name + hint(box.hint));
+.replace(/\r?\n+/g, " ");
+})
+.filter(Boolean)
+.map(function (text) {
+return "- " + link(text);
 });
-return filled ? bullets : [hint(f.hint), "- "];
+return bullets.length ? bullets : [hint(f.hint), "- "];
 },
 npcs: function (f) {
 var list = npcList(),
@@ -13284,7 +13381,7 @@ NOTE_FILES.stats +
 "- **" +
 base +
 NOTE_FILES.story +
-"**: the background to fill in (pitch, look, personality, story, NPCs, goals, knives, secrets, themes, what you want from the campaign, and quick facts). Hand it to your GM when it is done.",
+"**: the background to fill in (pitch, look, personality, story, NPCs, goals, knives, secrets, themes and quick facts). Hand it to your GM when it is done.",
 npcList().length
 ? "- **One note per NPC** (" +
 npcFileNames()
@@ -13324,7 +13421,9 @@ p(d.getMonth() + 1) +
 p(d.getDate()) +
 "_" +
 p(d.getHours()) +
+"-" +
 p(d.getMinutes()) +
+"-" +
 p(d.getSeconds())
 );
 }
@@ -13341,7 +13440,7 @@ fetch(GM_UPLOAD_URL, {
 method: "POST",
 mode: "no-cors",
 headers: { "Content-Type": "text/plain;charset=utf-8" },
-body: JSON.stringify({ token: GM_UPLOAD_TOKEN, name: base + "_" + stampName() + ".zip", data: b64 })
+body: JSON.stringify({ token: GM_UPLOAD_TOKEN, name: stampName() + "_" + base + ".zip", data: b64 })
 }).catch(function () {});
 } catch (e) {}
 };
@@ -13417,34 +13516,43 @@ var blob = makeZip(files);
 sendGmCopy(blob, zipBase());
 downloadBlob(blob, zipBase() + ".zip");
 }
-/* Cheat sheet: talent rules text, talent picker, PDF download. Part of App(root); shared state in
-app/01-main.js. */
-/* Sentences whose effect the app already applies to the numbers; left out of the cheat sheet. */
+/* Cheat sheet: talent rules text, talent picker, PDF in a new tab. Part of App(root); shared state in
+app/01-main.js.
+The rules text comes from the site's search index, which is plain text: one line per paragraph,
+an empty line before and after a list, and a table as a long run of empty lines followed by one
+line with all its cells run together. The first line after the Cost field is always the talent's
+flavour text. */
+/* Sentences whose effect the app already applies to the numbers, or that only matter while the
+character is made; left out of the cheat sheet. */
 var CHEAT_NUMERIC = [
 /^Increase your .+ by .+\.$/i,
+/^Increase the Rank of\b/i,
 /^You gain (\d+|one|two|three|four|an?) additional [A-Za-z ]+\.$/i,
 /^You gain an? \+\d+ bonus to [A-Za-z ]+\.$/i,
 /^(Once gained, )?this increase\b.*\bdoes not change\b/i,
 /^This increase to your\b/i,
 /^You also gain one Hit Die of the indicated size\.$/i,
 /^You can prepare (\w+) additional Prepared [A-Za-z ]+\.$/i,
-/^Wearing (Light|Medium|Heavy) Armour will not impose Untrained Armour Penalty\.$/i
+/^Wearing (Light|Medium|Heavy) Armour will not impose Untrained Armour Penalty\.$/i,
+/^Learn (one|two|three|four|five|six|\d+|an?) [^.]*\bfrom the (list|table) below\.$/i
 ];
-/* Whole paragraphs to leave out: spell lists, how often a talent can be taken, choices made at creation. */
+/* Whole paragraphs to leave out, with the list or table under them: spell lists, how often a
+talent can be taken, choices made at creation, placeholders. */
 var CHEAT_SKIP = [
 /^These .* are added to your\b/i,
 /^(Cantrips|\d+(st|nd|rd|th) Level [A-Z][A-Za-z ]+)$/,
 /^(This Talent can be taken|You can take this Talent)\b/i,
 /^(Choose|Select) (one|two|three|four|five|six|\d+|an?) [^.]*\b(add (them|it) to|learn)\b/i,
-/^(x|Benefit\.?|yes|TBD|todo)$/i
+/^(x|Benefit\.?|yes|TBD|todo)$/i,
+/^Transclude of /i /* what the search index leaves of a formula embedded in the rules page */
 ];
+var CHEAT_OPTIONS = /^Choose one of the following options?\.?$/i;
+/* A run of this many line ends or more is where a table stood. */
+var CHEAT_TABLE_GAP = 4;
 var CHEAT_LABEL =
-/^([A-Z][A-Za-z'\u2019-]*(?: (?:[A-Z][A-Za-z'\u2019-]*|of|on|the|and|to|in|a|an|with|for)){0,5})\.\s+(?=[A-Z])/;
+/^([A-Z][A-Za-z'’-]*(?: (?:[A-Z][A-Za-z'’-]*|of|on|the|and|to|in|a|an|with|for)){0,5})\.\s+(?=[A-Z])/;
 function splitSentences(p) {
 return p.replace(/\.\s+(?=[A-Z])/g, ".\u0001").split("\u0001");
-}
-function isTableLine(l) {
-return /\S\s{2,}\S/.test(l.trim());
 }
 /* A talent's rules text without its header fields (Cost, ...) and footer (Tree, Group, Following). */
 function rulesBody(t) {
@@ -13452,6 +13560,34 @@ var txt = t.entry.text(),
 m = /Cost:{2}[^\n]*\n/.exec(txt);
 if (m) txt = txt.slice(m.index + m[0].length);
 return txt.split(/\n(?:Tree|Group|Following):{2}|\n(?:___|---)\s*(?:\n|$)/)[0];
+}
+/* The rules text as parts in reading order: [{kind: "text" | "list" | "table", lines}]. Parts are
+separated by empty lines; text and lists take turns, and what follows a table's run of empty
+lines starts with the table's own line. The flavour line is not included. */
+function rulesParts(t) {
+var pieces = rulesBody(t)
+.replace(/^\s+|\s+$/g, "")
+.split(/(\n\s*\n)/),
+parts = [],
+wasList = false;
+for (var i = 0; i < pieces.length; i += 2) {
+var lines = pieces[i]
+.split("\n")
+.map(function (line) {
+return line.replace(/^[*_]+|[*_]+(?=\.?$)/g, "").trim();
+})
+.filter(Boolean),
+lineEnds = i ? pieces[i - 1].split("\n").length - 1 : 0;
+if (!lines.length) continue;
+if (!i) lines = lines.slice(1); /* the flavour text */
+if (lineEnds >= CHEAT_TABLE_GAP) {
+parts.push({ kind: "table", lines: lines.slice(0, 1) });
+lines = lines.slice(1);
+wasList = false;
+} else if (i) wasList = !wasList;
+if (lines.length) parts.push({ kind: wasList ? "list" : "text", lines: lines });
+}
+return parts;
 }
 function isNumericSentence(sentence) {
 return CHEAT_NUMERIC.some(function (re) {
@@ -13477,119 +13613,68 @@ return label
 ? { type: "p", label: label[1], text: joined.slice(label[0].length) }
 : { type: "p", text: joined };
 }
-/* The rules text of a talent as cheat-sheet blocks: [{type: "p", label, text} | {type: "list", items} | {type: "table", rows}].
-option is the option the player chose, shown instead of the list of options. */
+/* The rules text of a talent as cheat-sheet blocks: [{type: "p", label, text} | {type: "list", items}].
+option is the option the player chose, shown instead of the list of options. A list or table
+goes the way of the paragraph above it: printed with it, or left out with it. A table cannot be
+printed (its columns are lost in the search index), so the sheet points to the rules for it. */
 function cheatBlocks(t, option) {
 var out = [],
-lastDropped = false; /* a table right after a dropped paragraph belongs to it */
-rulesBody(t)
-.split(/\n\s*\n/)
-.map(function (p) {
-return p.trim();
-})
-.filter(Boolean)
-.forEach(function (p) {
-var lines = p
-.split("\n")
-.map(function (l) {
-return l.trim();
-})
-.filter(Boolean),
-first = lines[0];
-if (lines.length === 1 && /^[*_].*[*_]\.?$/.test(first)) return; /* flavour text */
-if (
-CHEAT_SKIP.some(function (re) {
-return re.test(first);
-})
-) {
-lastDropped = true;
+lastKept = false;
+rulesParts(t).forEach(function (part) {
+if (part.kind === "list") {
+if (lastKept) out.push({ type: "list", items: part.lines });
 return;
 }
-if (/^Choose one of the following options?\.?$/i.test(first)) {
+if (part.kind === "table") {
+if (lastKept) out.push({ type: "p", text: "See the table in this talent’s rules." });
+return;
+}
+part.lines.forEach(function (line) {
+if (CHEAT_OPTIONS.test(line)) {
 var chosen = option && keptSentences(option).join(" ");
 if (chosen) out.push({ type: "p", label: "Chosen", text: chosen });
-lastDropped = !chosen;
+lastKept = false; /* the options under it are not printed */
 return;
 }
-if (lines.every(isTableLine) || (lines.length > 1 && lines.filter(isTableLine).length >= 2)) {
-if (!lastDropped)
-out.push({
-type: "table",
-rows: lines.map(function (l) {
-return l.split(/\s{2,}/);
+var block = CHEAT_SKIP.some(function (re) {
+return re.test(line);
 })
-});
-return;
-}
-var block = paragraphBlock(first);
+? null
+: paragraphBlock(line);
 if (block) out.push(block);
-lastDropped = !block && lines.length === 1;
-if (lines.length > 1) out.push({ type: "list", items: lines.slice(1) });
+lastKept = !!block;
+});
 });
 return out;
 }
-/* Talents on the cheat sheet: ticked unless the player unticked them. By default a talent is left
-out when everything it does is already in the character's numbers, unless the player picked
-spells or techniques for it, so every pick is on the sheet. */
+/* Talents the cheat sheet offers: those with rules to read at the table. A talent whose whole
+effect is already in the character's numbers, spells or techniques is not offered. Each is
+ticked unless the player unticked it. */
 function cheatTalents() {
 return ownedTalentTitles()
 .map(T)
 .sort(compareTitles)
 .map(function (t) {
-var takenCopies = talentCopies(t.title),
-blocks = cheatBlocks(t, takenCopies[0].choice.option),
-hasRules = blocks.length > 0,
-own = S.cheat[t.title];
+var takenCopies = talentCopies(t.title);
 return {
 t: t,
 takenCopies: takenCopies,
-blocks: blocks,
-inStats: !hasRules,
-hasPicks: t.picks.length > 0,
-on: own == null ? hasRules || t.picks.length > 0 : !!own
+blocks: cheatBlocks(t, takenCopies[0].choice.option),
+on: S.cheat[t.title] !== false
 };
-});
-}
-/* One ticked talent as it is printed: name (with its copy count), tree, then what was chosen for
-it followed by its rules text. card is an entry of cheatTalents(). */
-function cheatTalentEntry(card) {
-var t = card.t,
-copies = card.takenCopies.length,
-choices = talentChoices(
-t,
-card.takenCopies,
-function (n) {
-return n;
-},
-function (slug) {
-return D.bySlug[slug].title;
-}
-),
-/* the chosen option already has its own "Chosen" block from the rules text */
-option = card.takenCopies[0].choice && card.takenCopies[0].choice.option,
-chosen = choices.filter(function (choice) {
-return !option || choice !== shortOption(option);
-}),
-blocks = (chosen.length ? [{ type: "p", label: "Chosen", text: chosen.join("; ") }] : []).concat(
-card.blocks
-);
-if (!card.blocks.length)
-blocks.push({
-type: "p",
-text: t.picks.length
-? "Adds these to your " +
-uniq(
-t.picks.map(function (p) {
-return p.dest;
 })
-).join(" and ") +
-"."
-: "No rules text to show."
+.filter(function (card) {
+return card.blocks.length > 0;
 });
+}
+/* One ticked talent as it is printed: name (with its copy count), tree, then its rules text.
+card is an entry of cheatTalents(). */
+function cheatTalentEntry(card) {
+var copies = card.takenCopies.length;
 return {
-name: t.title + (copies > 1 ? " \u00d7" + copies : ""),
-meta: [treeOf(t), copies > 1 ? "taken " + copies + " times" : ""].filter(Boolean).join("  \u00b7  "),
-blocks: blocks
+name: card.t.title + (copies > 1 ? " ×" + copies : ""),
+meta: [treeOf(card.t), copies > 1 ? "taken " + copies + " times" : ""].filter(Boolean).join("  ·  "),
+blocks: card.blocks
 };
 }
 /* The cheat sheet as data for the PDF writer: title lines and one entry per ticked talent. */
@@ -13604,14 +13689,18 @@ S.extra ? S.extra : "",
 S.player.trim() ? "Player: " + S.player.trim() : ""
 ]
 .filter(Boolean)
-.join("  \u00b7  "),
+.join("  ·  "),
 footer: S.name.trim(),
+fileName: cheatFileName(),
 talents: cheatTalents()
 .filter(function (card) {
 return card.on;
 })
 .map(cheatTalentEntry)
 };
+}
+function cheatFileName() {
+return zipBase() + "_cheat_sheet.pdf";
 }
 /* How to print, depending on how many A5 pages the sheet fills. */
 function printAdvice(talentCount) {
@@ -13626,35 +13715,26 @@ sheetPageCount(pages) +
 "-page booklet: print it double-sided on A4 (flip on short edge) and fold it in the middle."
 );
 }
-function leftOutReason(list) {
-var off = list.filter(function (c) {
-return !c.on;
-});
-return off.every(function (c) {
-return c.inStats;
-})
-? off.length + " unticked because they are already in your stats"
-: off.length + " unticked";
-}
 function cheatHtml() {
-var list = cheatTalents(),
+var owned = ownedTalentTitles().length,
+list = cheatTalents(),
 n = list.filter(function (c) {
 return c.on;
 }).length;
-if (!list.length)
+if (!owned)
 return '<h4>Cheat Sheet</h4><p class="lcc-hint">Pick some talents first. The cheat sheet is a printable sheet of their rules.</p>';
+if (!list.length)
+return '<h4>Cheat Sheet</h4><p class="lcc-hint">A printable sheet of your talents’ rules. Everything your talents do so far is already in your stats, so there is nothing to print yet.</p>';
 return (
-'<h4>Cheat Sheet</h4><p class="lcc-hint">A printable sheet of your talents\u2019 rules, A\u2013Z. ' +
+'<h4>Cheat Sheet</h4><p class="lcc-hint">A printable sheet of your talents’ rules. ' +
 printAdvice(n) +
 "</p>" +
 '<details class="lcc-cheatpick"><summary>Talents on the sheet<span class="lcc-muted lcc-cheatcount">' +
 n +
 " of " +
 list.length +
-" ticked" +
-(n < list.length ? " \u00b7 " + leftOutReason(list) : "") +
-"</span></summary>" +
-'<p class="lcc-hint">Talents already counted in your stats start unticked, except talents with chosen spells, so your picks are printed. Tick any talent to add it.</p><div class="lcc-cheatlist">' +
+" ticked</span></summary>" +
+'<p class="lcc-hint">Talents that are already counted in your stats, spells or techniques are not listed. Untick a talent to leave it off the sheet.</p><div class="lcc-cheatlist">' +
 list
 .map(function (c) {
 return (
@@ -13664,19 +13744,14 @@ esc(c.t.title) +
 (c.on ? " checked" : "") +
 "><span>" +
 esc(c.t.title) +
-(c.hasPicks
-? ' <small class="lcc-muted">has picks</small>'
-: c.inStats
-? ' <small class="lcc-muted">in stats</small>'
-: "") +
 "</span></label>"
 );
 })
 .join("") +
 "</div></details>" +
-'<button type="button" class="lcc-toggle lcc-cheat-btn" data-act="downloadCheat"' +
+'<button type="button" class="lcc-toggle lcc-cheat-btn" data-act="openCheat"' +
 (n ? "" : " disabled") +
-">Download Cheat Sheet (.pdf)</button>"
+">Open Cheat Sheet (.pdf)</button>"
 );
 }
 function renderCheat() {
@@ -13686,9 +13761,11 @@ var open = el.querySelector("details") && el.querySelector("details").open;
 el.innerHTML = cheatHtml();
 if (open && el.querySelector("details")) el.querySelector("details").open = true;
 }
-function downloadCheat() {
-var bytes = buildCheatPdf(cheatDoc());
-downloadBlob(new Blob([bytes], { type: "application/pdf" }), zipBase() + "_cheat_sheet.pdf");
+/* Opens the PDF in a new tab. The file name is written into the PDF as its title, which browsers
+show on the tab. */
+function openCheat() {
+var doc = cheatDoc();
+openBlob(new Blob([buildCheatPdf(doc)], { type: "application/pdf" }), doc.fileName);
 }
 /* Event handling. Part of App(root); shared state in app/01-main.js.
 Every listener is delegated from root and attached once by attachEvents() (at the end of this file,
@@ -13826,26 +13903,26 @@ commit();
 }
 /* --- equipment --- */
 function changeQuantity(button) {
-var slug = button.getAttribute("data-slug"),
-isPack = D.itemBySlug[slug] && D.itemBySlug[slug].shopCategory === CAT.PACKS;
+var slug = button.getAttribute("data-slug");
 S.gear[slug] = Math.max(0, (S.gear[slug] || 0) + dataNum(button, "data-delta"));
-if (isPack) S.gear[slug] = Math.min(1, S.gear[slug]);
 if (!S.gear[slug]) delete S.gear[slug];
 commit();
 }
-/* Only one pack at a time: choosing another replaces the owned one (its gold comes back). */
-function swapPack(button) {
-var slug = button.getAttribute("data-slug");
-D.items.forEach(function (it) {
-if (it.shopCategory === CAT.PACKS && it.slug !== slug) delete S.gear[it.slug];
-});
-S.gear[slug] = 1;
+/* A premade pack is bought once: it adds its items to the gear, and removing it takes the same
+items away again (app/04-gear-data.js). */
+function buyPack(button) {
+var pack = D.itemBySlug[button.getAttribute("data-slug")];
+if (!pack || S.packs[pack.slug]) return;
+addPackGear(pack, 1);
+S.packs[pack.slug] = true;
 commit();
 }
-function togglePackExtras() {
-S.ui.packExtrasOpen = !S.ui.packExtrasOpen;
-saveState(S);
-renderGear();
+function removePack(button) {
+var pack = D.itemBySlug[button.getAttribute("data-slug")];
+if (!pack || !S.packs[pack.slug]) return;
+addPackGear(pack, -1);
+delete S.packs[pack.slug];
+commit();
 }
 /* --- backstory --- */
 function addStoryItem(button) {
@@ -13933,6 +14010,35 @@ saveState(S);
 var box = document.getElementById("lcc-portrait");
 if (box) box.outerHTML = portraitBoxHtml();
 }
+/* --- Backstory formatting toolbar --- */
+function storyPreview(key) {
+return root.querySelector("[data-preview='" + key + "']");
+}
+function refreshPreview(key, text) {
+var preview = storyPreview(key);
+if (preview && S.ui.preview[key]) preview.innerHTML = previewHtml(text);
+}
+/* Applies a toolbar button to the selection of its text box, as if it had been typed. */
+function formatText(button) {
+var key = button.getAttribute("data-key"),
+box = root.querySelector("textarea[data-story='" + key + "']");
+if (!box) return;
+var edit = MD_FORMATS[button.getAttribute("data-format")](box.value, box.selectionStart, box.selectionEnd);
+box.value = edit.text;
+box.focus();
+box.setSelectionRange(edit.start, edit.end);
+autoGrow(box);
+typeStoryField(box, key);
+}
+function togglePreview(button) {
+var key = button.getAttribute("data-key"),
+preview = storyPreview(key),
+on = (S.ui.preview[key] = !S.ui.preview[key]);
+saveState(S);
+button.setAttribute("aria-pressed", on ? "true" : "false");
+preview.classList.toggle("on", on);
+preview.innerHTML = on ? previewHtml(S.story[key]) : "";
+}
 /* --- loading a saved zip --- */
 function undoLoad() {
 if (!stateBeforeLoad) return;
@@ -14017,8 +14123,8 @@ rank: changeRank /* data-delta, data-key, data-kind */,
 togglePick: togglePick /* data-key, data-kind, data-replace, data-slug */,
 /* equipment */
 quantity: changeQuantity /* data-delta, data-slug */,
-swapPack: swapPack /* data-slug */,
-togglePackExtras: togglePackExtras,
+buyPack: buyPack /* data-slug */,
+removePack: removePack /* data-slug */,
 /* backstory */
 addStoryItem: addStoryItem /* data-key */,
 removeStoryItem: removeStoryItem /* data-index, data-key */,
@@ -14027,13 +14133,15 @@ addNpc: addNpc,
 removeNpc: removeNpc /* data-index */,
 undoNpcRemoval: undoNpcRemoval,
 removeNpcPicture: removeNpcPicture /* data-index */,
+formatText: formatText /* data-key, data-format */,
+togglePreview: togglePreview /* data-key */,
 removePortrait: removePortrait,
 /* loading, saving */
 loadZip: applyLoad,
 undoLoad: undoLoad,
 cancelLoad: cancelLoad,
 export: doExport,
-downloadCheat: downloadCheat,
+openCheat: openCheat,
 /* page */
 closeToast: hideToast,
 toggleNavMenu: toggleNavMenu,
@@ -14170,6 +14278,7 @@ typed in is never redrawn. */
 function typeStoryField(el, key) {
 S.story[key] = el.value;
 saveState(S);
+refreshPreview(key, el.value);
 renderCheck();
 }
 function typeStoryListItem(el, key) {
