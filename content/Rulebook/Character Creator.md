@@ -1208,12 +1208,15 @@ font-size: 0.76rem;
 color: var(--lcc-muted);
 line-height: 1.2;
 }
+/* As high as a Remove button, so a row without one (the additional ancestry) has the same height
+and its text sits in the middle like the others. */
 #lcc-app .lcc-mthead {
 display: flex;
 justify-content: space-between;
 align-items: center;
 gap: 0.5rem;
 flex-wrap: nowrap;
+min-height: 2.2rem;
 }
 #lcc-app .lcc-tgroup {
 border-top: 1px solid var(--lcc-line);
@@ -1688,6 +1691,7 @@ padding: 0.5rem 0;
 #lcc-app .lcc-mthead {
 flex-wrap: nowrap;
 align-items: center;
+min-height: 2.75rem;
 }
 /* Remove sits at the top right of every row. A copy stepper does not fit beside it, so it goes
 on a line of its own under the name. */
@@ -1920,17 +1924,60 @@ text-align: right;
 #lcc-app .lcc-packbtn {
 grid-area: b;
 }
-/* --- Treasure Pouch: coins and gemstones are rows under its heading row --- */
-#lcc-app .lcc-geartbl tr.lcc-pouch > td {
+/* --- Treasure Pouch: a section of its own under the items, in the same table so that its
+columns line up with theirs. Its heading looks like the "Your Gear" heading. --- */
+#lcc-app .lcc-geartbl tr.lcc-pouch > th {
 border-bottom: 0;
-padding-bottom: 0.15rem;
+padding: 1.2rem 0 0.1rem 0;
+font-size: 1.02rem;
+font-weight: 700;
+color: var(--dark);
+text-transform: none;
+letter-spacing: 0;
 }
-#lcc-app .lcc-geartbl tr.lcc-inpouch > td:first-child {
+#lcc-app .lcc-geartbl tr.lcc-gearnone > td {
+border-bottom: 0;
+padding-left: 0;
+}
+/* What the coins, the gemstones and the whole pouch come to. */
+#lcc-app .lcc-geartbl tr.lcc-pouchsum > td {
+color: var(--lcc-muted);
+font-size: 0.9rem;
+border-bottom: 0;
+padding-top: 0.25rem;
+padding-bottom: 0.1rem;
+}
+#lcc-app .lcc-geartbl tr.lcc-pouchsum:not(.lcc-pouchtot) > td:first-child {
 padding-left: 0.9rem;
 }
-#lcc-app .lcc-pin {
+#lcc-app .lcc-geartbl tr.lcc-inpouch + tr.lcc-pouchsum > td {
+padding-top: 0.45rem;
+}
+#lcc-app .lcc-geartbl tr.lcc-pouchtot > td {
+color: var(--darkgray);
+font-size: 1rem;
+font-weight: 700;
+padding-bottom: 0.9rem;
+}
+#lcc-app .lcc-totof {
+font-size: 0.8rem;
+margin-left: 0.3rem;
+}
+/* the value of a pouch row at the end of its name's line: phones only (see below) */
+#lcc-app .lcc-sumgp {
+display: none;
+}
+/* an item that costs more than the gold left: its price, the reason, is grey and its name is
+faded like the name of a locked talent */
+#lcc-app .lcc-shoptbl tr.lcc-dear .lcc-shopcost {
 color: var(--lcc-muted);
-margin-right: 0.2rem;
+}
+#lcc-app .lcc-shoptbl tr.lcc-dear .lcc-shopname {
+opacity: 0.7;
+}
+/* why some + buttons of the shop are faded */
+#lcc-app p.lcc-shopshort {
+margin: 0.5rem 0 0.1rem 0;
 }
 #lcc-app .lcc-coinqty {
 font-weight: 700;
@@ -1981,10 +2028,22 @@ margin-top: 1.1rem;
 width: 100%;
 border-collapse: collapse;
 }
+/* A shop row is as compact as a talent row in Add Talents: the same small + and the same air.
+Phones keep a finger-sized + (see the small-screen rules). */
 #lcc-app .lcc-shoptbl td {
-padding: 0.3rem 0.4rem;
+padding: 0.2rem 0.4rem;
 vertical-align: middle;
 border-bottom: 1px solid var(--lcc-line);
+}
+#lcc-app .lcc-shoptbl td.lcc-addcell {
+width: 1.8rem;
+padding-left: 0;
+padding-right: 0.2rem;
+}
+#lcc-app .lcc-shoptbl .lcc-add {
+width: 1.8rem;
+height: 1.8rem;
+font-size: 1rem;
 }
 #lcc-app .lcc-shoptbl .lcc-shopwt {
 width: 5.5rem;
@@ -2121,6 +2180,7 @@ display: none;
 #lcc-app .lcc-gmeta {
 display: block;
 font-size: 0.8rem;
+line-height: 1.35;
 color: var(--lcc-muted);
 margin-top: 0.1rem;
 }
@@ -2135,22 +2195,43 @@ width: 7.9rem;
 padding-left: 0;
 padding-right: 0;
 }
-/* Only the Treasure Pouch so far: nothing has a quantity yet. */
-#lcc-app .lcc-geartbl.noqty th {
-display: none;
+/* In the pouch the values form a column of their own at the end of the name column, under
+the word "Value": every coin, every gemstone and the sums. */
+#lcc-app .lcc-geartbl .lcc-sumgp {
+display: block;
+float: right;
+margin-left: 0.6rem;
+font-variant-numeric: tabular-nums;
+}
+#lcc-app .lcc-geartbl tr.lcc-pouchsum .lcc-gmeta {
+font-weight: 400;
 }
 #lcc-app .lcc-geartot.over .lcc-gmeta b {
 color: var(--lcc-bad);
 }
-#lcc-app .lcc-shoptbl .lcc-shopwt {
-width: 4.4rem;
-font-size: 0.82rem;
+/* weight and AC stand on the small line under the name */
+#lcc-app .lcc-shoptbl .lcc-shopwt,
+#lcc-app .lcc-shoptbl .lcc-shopinfo {
+display: none;
 }
+/* the price is as wide as its text, so the name has the rest of the row */
 #lcc-app .lcc-shoptbl .lcc-shopcost {
-width: 3.8rem;
+width: 1%;
+}
+#lcc-app .lcc-shoptbl .lcc-gmeta {
+margin-top: 0;
 }
 #lcc-app .lcc-shoptbl td {
-padding: 0.3rem 0.25rem;
+padding: 0.35rem 0.25rem;
+}
+#lcc-app .lcc-shoptbl td.lcc-addcell {
+width: 2.5rem;
+padding-right: 0.25rem;
+}
+#lcc-app .lcc-shoptbl .lcc-add {
+width: 2.5rem;
+height: 2.5rem;
+font-size: 1.1rem;
 }
 #lcc-app .lcc-packbox,
 #lcc-app .lcc-shopbox,
@@ -2162,13 +2243,6 @@ width: 7rem;
 padding-left: 0.3rem;
 padding-right: 0.3rem;
 }
-}
-#lcc-app td.lcc-addcell {
-width: 2.8rem;
-}
-#lcc-app .lcc-shoptbl td.lcc-addcell {
-width: 2.75rem;
-padding-left: 0;
 }
 /* Step 7: calculated stats, special skills and weapon attacks. */
 #lcc-app .lcc-stats {
@@ -3421,11 +3495,12 @@ font-size: 0.92rem;
 text-align: left;
 cursor: pointer;
 }
+/* Adding removes nothing, so the button darkens instead of turning red. */
 #lcc-app button.lcc-stadd:hover,
 #lcc-app button.lcc-stadd:focus-visible {
-border-color: var(--secondary);
-color: var(--secondary);
-background: color-mix(in srgb, var(--secondary) 4%, transparent);
+border-color: var(--dark);
+color: var(--dark);
+background: color-mix(in srgb, var(--darkgray) 6%, transparent);
 }
 #lcc-app .lcc-stlist > button.lcc-stadd {
 margin-left: 2rem;
@@ -3634,21 +3709,42 @@ background: var(--light);
 margin: 0 0 0.2rem 0;
 font-size: 1.02rem;
 }
-#lcc-app .lcc-cheatpick {
-margin: 0.4rem 0 0.7rem 0;
-}
-/* The summary is plain inline text so a long count wraps naturally on phones. */
+/* "Talents" is one of the four parts and looks like the three tick rows around it; where they
+have a tick box it has a triangle, because it opens the list of talents to tick. */
 #lcc-app .lcc-cheatpick > summary {
 cursor: pointer;
-font-weight: 600;
-display: block;
-padding: 0.6rem 0;
 list-style: none;
+}
+#lcc-app .lcc-cheatcaret {
+width: 1.1rem;
+flex: none;
+display: flex;
+justify-content: center;
+}
+#lcc-app .lcc-cheatpick > .lcc-hint,
+#lcc-app .lcc-cheatpick > .lcc-cheatlist {
+margin-left: 1.6rem;
+}
+#lcc-app .lcc-cheatpick > .lcc-hint {
+margin-top: 0;
+}
+#lcc-app .lcc-cheatpick[open] {
+margin-bottom: 0.5rem;
 }
 #lcc-app .lcc-cheatlist {
 display: grid;
 grid-template-columns: repeat(2, minmax(0, 1fr));
 gap: 0.15rem 1.2rem;
+}
+/* The parts of the booklet that are not talents (cover, rules sections): one row each, so the
+note behind each name has room. */
+#lcc-app .lcc-cheatlist.lcc-cheatparts {
+grid-template-columns: 1fr;
+margin: 0.2rem 0 0.1rem 0;
+}
+#lcc-app .lcc-cheatparts .lcc-muted {
+font-size: 0.85rem;
+margin-left: 0.25rem;
 }
 #lcc-app .lcc-cheatlist input {
 width: 1.1rem;
@@ -3660,24 +3756,37 @@ accent-color: var(--secondary);
 #lcc-app .lcc-cheat-btn {
 min-height: 2.75rem;
 }
+#lcc-app .lcc-cheatbtns {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem 0.6rem;
+margin-top: 0.7rem;
+}
+#lcc-app p.lcc-cheatadvice {
+margin: 0.55rem 0 0 0;
+}
+/* a line that stands where the list of talents would be */
+#lcc-app p.lcc-cheatnote {
+margin: 0.4rem 0 0.4rem 1.6rem;
+}
 #lcc-app .lcc-cheatpick > summary::-webkit-details-marker {
 display: none;
 }
-#lcc-app .lcc-cheatpick > summary::before {
+#lcc-app .lcc-cheatcaret::before {
 content: "";
-display: inline-block;
+display: block;
 width: 0;
 height: 0;
-border-left: 5px solid currentColor;
-border-top: 4px solid transparent;
-border-bottom: 4px solid transparent;
-margin-right: 0.35rem;
+border-left: 6px solid currentColor;
+border-top: 5px solid transparent;
+border-bottom: 5px solid transparent;
 transition: transform 0.15s;
 }
-#lcc-app .lcc-cheatpick[open] > summary::before {
+#lcc-app .lcc-cheatpick[open] .lcc-cheatcaret::before {
 transform: rotate(90deg);
 }
-#lcc-app .lcc-cheatlist label.lcc-cheatitem {
+#lcc-app .lcc-cheatlist label.lcc-cheatitem,
+#lcc-app .lcc-cheatlist summary.lcc-cheatitem {
 display: flex;
 gap: 0.5rem;
 min-height: 2.2rem;
@@ -3749,11 +3858,22 @@ width: 100%;
 #lcc-app .lcc-cheatlist {
 grid-template-columns: 1fr;
 }
-#lcc-app .lcc-cheatlist label.lcc-cheatitem {
+#lcc-app .lcc-cheatlist label.lcc-cheatitem,
+#lcc-app .lcc-cheatlist summary.lcc-cheatitem {
 min-height: 2.75rem;
 }
 #lcc-app .lcc-cheat-btn {
 width: 100%;
+}
+/* on a phone the file to read comes first: the button and its sentence */
+#lcc-app .lcc-cheat-btn[data-mode="screen"],
+#lcc-app .lcc-advscreen {
+order: -1;
+}
+#lcc-app p.lcc-cheatadvice {
+display: flex;
+flex-direction: column;
+gap: 0.3rem;
 }
 #lcc-app .lcc-todorow {
 flex-wrap: wrap;
@@ -3766,12 +3886,6 @@ flex-basis: 100%;
 #lcc-app .lcc-todorow span:not(.lcc-chev) {
 flex: 1 1 0;
 }
-}
-#lcc-app .lcc-cheatcount {
-display: block;
-margin-left: 0.85rem;
-font-weight: normal;
-font-size: 0.85rem;
 }
 /* Toast messages. */
 #lcc-app .lcc-toast.show {
@@ -5050,7 +5164,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.15";
+var APP_VERSION = "1.16";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -5218,13 +5332,393 @@ return true;
 return false;
 }
 }
+/* ---------- capitals font for the cheat sheet PDF ----------
+Written by tools/make_caps_font.py; do not edit by hand.
+Subset of Cinzel Bold. Copyright (c) 2012 Natanael Gama (www.ndiscovered.com), with Reserved Font Name Cinzel. Licensed under the SIL Open Font License, Version 1.1, http://scripts.sil.org/OFL
+The subset has a name of its own because the licence reserves the name of the original
+for the unmodified font. The licence text is in src/fonts/OFL.txt.
+data is the font program (CFF), deflated and base64-coded without its padding;
+widths and glyphs are for WinAnsi codes 32..255. */
+var CAPS_FONT = {
+name: "LegendsCapitals-Bold",
+bbox: [-34, -279, 1357, 944],
+ascent: 800,
+descent: -200,
+capHeight: 700,
+stemV: 150,
+widths: [
+250, 269, 362, 574, 557, 740, 807, 200, 423, 423, 388, 481, 230, 380, 222, 426, 653, 392, 616, 563,
+619, 554, 629, 544, 603, 629, 218, 393, 493, 481, 481, 461, 989, 716, 674, 780, 828, 631, 595, 836,
+861, 386, 384, 757, 616, 953, 865, 878, 655, 882, 747, 578, 666, 821, 727, 971, 729, 702, 661, 417,
+426, 417, 552, 500, 536, 644, 604, 682, 748, 563, 534, 730, 750, 352, 340, 673, 548, 863, 779, 777,
+585, 766, 657, 514, 599, 704, 636, 869, 650, 635, 606, 379, 257, 379, 493, 250, 708, 250, 247, 544,
+448, 673, 492, 493, 600, 1107, 578, 313, 1071, 250, 661, 250, 250, 247, 241, 454, 435, 367, 500, 800,
+600, 486, 514, 313, 953, 250, 606, 702, 250, 269, 587, 603, 541, 702, 257, 526, 600, 848, 381, 506,
+600, 380, 245, 600, 244, 481, 401, 348, 536, 250, 532, 218, 600, 260, 404, 506, 747, 832, 789, 487,
+716, 716, 716, 716, 716, 716, 971, 780, 631, 631, 631, 631, 386, 386, 386, 386, 828, 865, 878, 878,
+878, 878, 878, 411, 874, 821, 821, 821, 821, 702, 646, 1029, 644, 644, 644, 644, 644, 644, 864, 682,
+563, 563, 563, 563, 340, 340, 340, 340, 748, 779, 777, 777, 777, 777, 777, 481, 777, 704, 704, 704,
+704, 635, 571, 635
+],
+glyphs: (
+"space exclam quotedbl numbersign dollar percent ampersand quotesingle parenleft parenright asterisk plus " +
+"comma hyphen period slash zero one two three four five six seven " +
+"eight nine colon semicolon less equal greater question at A B C " +
+"D E F G H I J K L M N O " +
+"P Q R S T U V W X Y Z bracketleft " +
+"backslash bracketright asciicircum underscore grave a b c d e f g " +
+"h i j k l m n o p q r s " +
+"t u v w x y z braceleft bar braceright asciitilde .notdef " +
+"Euro .notdef quotesinglbase florin quotedblbase ellipsis dagger daggerdbl circumflex perthousand Scaron guilsinglleft " +
+"OE .notdef Zcaron .notdef .notdef quoteleft quoteright quotedblleft quotedblright bullet endash emdash " +
+"tilde trademark scaron guilsinglright oe .notdef zcaron Ydieresis space exclamdown cent sterling " +
+"currency yen brokenbar section dieresis copyright ordfeminine guillemotleft logicalnot softhyphen registered macron " +
+"degree plusminus twosuperior threesuperior acute .notdef paragraph periodcentered cedilla onesuperior ordmasculine guillemotright " +
+"onequarter onehalf threequarters questiondown Agrave Aacute Acircumflex Atilde Adieresis Aring AE Ccedilla " +
+"Egrave Eacute Ecircumflex Edieresis Igrave Iacute Icircumflex Idieresis Eth Ntilde Ograve Oacute " +
+"Ocircumflex Otilde Odieresis multiply Oslash Ugrave Uacute Ucircumflex Udieresis Yacute Thorn germandbls " +
+"agrave aacute acircumflex atilde adieresis aring ae ccedilla egrave eacute ecircumflex edieresis " +
+"igrave iacute icircumflex idieresis eth ntilde ograve oacute ocircumflex otilde odieresis divide " +
+"oslash ugrave uacute ucircumflex udieresis yacute thorn ydieresis"
+).split(" "),
+data:
+"eNrsnXucz9X2//f7M1eDj4YZZsyYGfdrqIlEU1JqkpJJR86ZLpJJR2HCOTIp1KTcJiGRSCSlJl3URIRxiUwoTDQuY9xN7nNhzGf/" +
+"1nN9hkqd71f9ju83384/n8fn8/683/u999rr8lprr722Y3xdxnGc0I49H+7Z56H+N3bv98iA7o/2v7xd30cf4o9GxZeZ4hpOcY0K" +
+"pjjKVRztUxzi+0jJ3Ei/20/f5Ff0faVxNYwp/KDyqSHBxs9xyldal3e8f9+kAb2e6NerZ5/2Ax/ve9fAB/v3HBDTNynmxkf6DO75" +
+"aAwtN425sW+/Jx5/5OFeA2Ia9GgYc2XzK66MuaP7gO59ussdt3R/rHtMg3/+859N+zz0SP8eff/R8/GeDzXt0fexhk1i/vnIgF4x" +
+"CT3793z8Hz0firm5b58B8txjPcsabxrT8ZEePfv0l78G9nmo5+MxA3r1jLnr1o4xnfr17OO9u+yGJjF/6fl4/0f69om5oukVrWN6" +
+"DRjQr3WzZv17PP5IvwH9m/Z/5NGmfR9/uFmnmzueRxjt/nnXjHFMLWPm+pmRxtR2zAfG1DVmijH1jPnQx9T3MZ/4mMa+ZoExzY1Z" +
+"6GPGGPOFMWONucKY14y50mWWGNPCMUt9zNU+ZoVj2hizyph2xnzpZ1405kbHfG1Me2PeMuZmY9b5mFt8zLc+5jZfk23MncZ852PG" +
+"G5NjzARjOhvzhjEJLrPNmInG3O2Y7T6mq4/Z5Zi/GbPbmOBy5lVjphkz05iXjZllzNvGjDImzZjyxsQZM8CYCGMqGvOEMS5jHjDG" +
+"15hKxjxuTIwxKcb4GNPLmEhjLjOmrTGJxtxnzLXGXGdMOce8YExfY9zGGWHM340ZZExvx/zDmEeM+acxNxgTaMxAaGZ6GtPdmIeN" +
+"8TPO88Y8aMxDxtxvzHRjohwjnDXJmDnG+Bsz2JgKxkw1JsCYmsbca8zrxrxjTD/HzDBGZuBNY5KMmWzM9cYMMSbVmKeMecaYJ40Z" +
+"aszTxmwRPje+TgXXYJ/Ffk/45wVuC5pTYXTFYvfey64MdgWfrvLX0Jiqn4etqz4uIq9Gjaip0bfFPFTzrlqf1f66zr11C+q9Xv+T" +
+"BssajWt8U5MHLk9ourDZt1fcduXyq7a0LHd1j1b9Wz91bd3rAq9v2LbJDa+023rT+PYlNx+KD731sw7bOva4o2Un9521OjdKeOWu" +
+"nLsndXXuWfrX0YlD7n33vgn3Zz8wrfuYB79+aGDP4w/vfeSFv8/v/f1jDR5b0Ser79xkIfbjLw+oP2DzwBP/ODDojSf+MrhfygNP" +
+"rhqy7elOQ1cO3/jMkdTbn+v+fOcX9o9aOHZv2rYXd710+/ixE29++b1Jaa98NqXuq82nzph2//Smr1/z+qEZz77Re+a0Wb3fvGL2" +
+"9bO/nJPz9pG5s95r8/7AeVU+8Pmw3Ud3fVxufoP5d39y+6c+nw7KGPpZ1c/eXTBnoc/CBz//YnHk4gVflPti25KgJaFLOy17ftn8" +
+"ZXmZD2buzDyx3H956+V9lm9a0WrFYyumrXx21YgvX1odunrqmoprLvvqyrWpWcfWt9yQ/e1dGzdsGr/5kc2TN2/Krp59c3bm1mu2" +
+"Tdz2/fZrd87aNWbXjF0rdk/fM35f+30l+48cujp/+uH1RyocGXAk52j1o+uOxR67/XjlMxHuzdZ5MC3RutYH54daW1ia7G9t6bh8" +
+"a3flZVv7Xfd4a9/ulGht8fYMa4+uibM2bFmaLS24JT1M/m4fbe1B+W23DZePIz3kkbxJQRHDh1mzuXeqNeX2F1pb1CJTGt3bNET+" +
+"rJdkTVV5wDTwi7bmst6p8hnboNCalHH5ftYcnFPob80VrXOtfbZPiJ+12adzranUThrPo6kDbY22FKGtSn+rBVnnuqkNJ8rvmdny" +
+"ll0j0qUzK6TV4OB8ecuhVOlgYsNo67lJGjXvJCWFWpM0KMGagtFZ1nTfICMN6h/rBx3uliuu041T5Y4bhAKmUnaQNZ2kQVNHOmDa" +
+"DDXW1JVr9sRHsdbUXiJdya+UaE2EvMnmDEm2pjIE2AgptgQJpRb1kSF/zn3bWyVYuzI4P9CaEJf8/fXepD87tbv1j7U+49sauaN8" +
+"vSTpx+TYWGuTFiVbe6pT4jPWPpwkvb8hJMXaZBmc/QK6yT/jpeOTu8jVTadz/+Q0NAekS67C7RlyR83ms6ypvjep7EN/8mH3hE/x" +
+"XrPb1yWWfXDN+3HumvcWvVkek94c6Der6r+/Wfsif2+Jjf2vpy6n4f919n9c3uXjOjor1KscTOvO+V6FYdoxeJSIqVeQqYrlCa+i" +
+"sbsPh3iVj/1e7lGFZLcyHpSU/b5rkFdx2aNpiYHSXb5urBn/Z6f03xMbWtdnAelyx+VHhX19a2eL9p6WYU1kqehsgVjW1GcUdoE0" +
+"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"
+};
 /* ---------- cheat sheet PDF ----------
-A tiny PDF writer for the talent cheat sheet. It uses the PDF standard fonts (Helvetica and Helvetica-Bold),
-which need no embedding, so the sheet works without any outside library.
+A tiny PDF writer for the cheat sheet booklet, so the sheet works without any outside library.
+The text is set in the PDF standard fonts Helvetica (F1) and Helvetica-Bold (F2), which need
+no embedding. Names (the character, talents, actions, conditions) and the cover are set in
+the capitals font F3, which is embedded (CAPS_FONT in core/05b-capitals-font.js).
 Pages are laid out as A5 and then imposed two per A4 landscape side in booklet order:
 print double-sided (flip on short edge), fold in the middle. */
 var PDF = {
-fonts: { F1: "Helvetica", F2: "Helvetica-Bold" },
+fonts: { F1: "Helvetica", F2: "Helvetica-Bold" } /* the standard fonts; F3 is CAPS_FONT */,
 /* Glyph widths (1/1000 em) for WinAnsi codes 32..255. */
 widths: {
 F1: [
@@ -5266,6 +5760,9 @@ rule: "0.82 0.78 0.74",
 paper: "0.988 0.98 0.961"
 }
 };
+PDF.widths.F3 = CAPS_FONT.widths;
+/* Height of a capital letter of the capitals font, as a part of the font size. */
+var CAPS_HEIGHT = CAPS_FONT.capHeight / 1000;
 /* Unicode code points outside Latin-1 that WinAnsi still has (0x80-0x9F). */
 var WINANSI_EXTRA = {
 8364: 128,
@@ -5354,22 +5851,38 @@ return String.fromCharCode(c);
 function pdfNum(n) {
 return round2(n).toString();
 }
-/* Lays out a document of talents onto A5 pages; each page is a list of content-stream operators.
-firstPageLift raises the bottom of the first page by that many points, to end it earlier. */
+/* The largest size up to size at which str is no wider than maxW, but not under min. */
+function pdfFitSize(str, font, size, maxW, min) {
+var w = pdfWidth(str, font, size);
+return w <= maxW ? size : Math.max(min, Math.floor(((size * maxW) / w) * 10) / 10);
+}
+/* The paper tint that every page of the booklet starts with. */
+function pdfPaper() {
+return PDF.colors.paper + " rg 0 0 " + pdfNum(PDF.page.w) + " " + pdfNum(PDF.page.h) + " re f";
+}
+/* Lays out a document of talents and rules sections onto A5 pages; each page is a list of
+content-stream operators. firstPageLift raises the bottom of the first page by that many
+points, to end it earlier. */
 function CheatLayout(firstPageLift) {
 var P = PDF.page,
 M = PDF.margin,
 pages = [],
+labels = [] /* per page: the section it belongs to, for the footer ("" for the talents) */,
+section = "",
 ops = null,
 y = 0,
 talentAbove = false /* a talent has been drawn on the current page */,
 width = P.w - M.left - M.right;
+/* The lowest line of a page: the bottom margin, raised on page one to balance a sheet of two
+pages, and raised on the pages of a rules section to spread its entries evenly. */
+var sectionLift = 0;
 function bottom() {
-return M.bottom + (pages.length === 1 ? firstPageLift || 0 : 0);
+return M.bottom + (pages.length === 1 ? firstPageLift || 0 : 0) + sectionLift;
 }
 function newPage() {
 ops = [];
 pages.push(ops);
+labels.push(section);
 y = P.h - M.top;
 talentAbove = false;
 }
@@ -5452,73 +5965,181 @@ text(M.left + indent + seg.x, y, seg.text, seg.font, size, color || PDF.colors.i
 });
 });
 }
-/* A block of a card's text: { type: "list", items } or a paragraph
-{ label, text }. BLOCK holds its measures; blockHeight() and block() must both use them, as a
-card's height is measured before it is drawn. */
-var BLOCK = { size: 9, lead: 12, listIndent: 12, bullet: 3, afterList: 7, after: 7 };
+/* A block of an entry's text: { type: "list", items } or a paragraph { label, text, sep }; the
+label is bold and ends with sep ("." unless given). A block is measured and drawn with one
+of two sets of measures: BODY for a talent's text, SMALL for the rules sections, which hold
+many short entries. blockHeight() and block() must get the same set, as an entry's height is
+measured before it is drawn. */
+var BODY = { size: 9, lead: 12, listIndent: 12, bullet: 3, afterList: 7, after: 7 },
+SMALL = { size: 8.5, lead: 10.5, listIndent: 10, bullet: 2.5, afterList: 2.5, after: 2.5 };
 function blockRuns(b) {
-return (b.label ? [{ text: b.label + ".", font: "F2" }] : []).concat([{ text: b.text, font: "F1" }]);
+return (b.label ? [{ text: b.label + (b.sep || "."), font: "F2" }] : []).concat([
+{ text: b.text, font: "F1" }
+]);
 }
-function blockHeight(b) {
+function blockHeight(b, m) {
 if (b.type === "list")
 return (
 b.items.reduce(function (h, it) {
-var lines = wrap([{ text: it, font: "F1" }], BLOCK.size, width - BLOCK.listIndent);
-return h + lines.length * BLOCK.lead;
-}, 0) + BLOCK.afterList
+var lines = wrap([{ text: it, font: "F1" }], m.size, width - m.listIndent);
+return h + lines.length * m.lead;
+}, 0) + m.afterList
 );
-return wrap(blockRuns(b), BLOCK.size, width).length * BLOCK.lead + BLOCK.after;
+return wrap(blockRuns(b), m.size, width).length * m.lead + m.after;
 }
-function block(b) {
+function block(b, m) {
 if (b.type === "list") {
 b.items.forEach(function (it) {
-need(BLOCK.lead);
+need(m.lead);
 var y0 = y;
-paragraph([{ text: it, font: "F1" }], BLOCK.size, BLOCK.lead, BLOCK.listIndent);
-text(M.left + BLOCK.bullet, y0 - BLOCK.lead, "•", "F1", BLOCK.size, PDF.colors.red);
+paragraph([{ text: it, font: "F1" }], m.size, m.lead, m.listIndent);
+text(M.left + m.bullet, y0 - m.lead, "•", "F1", m.size, PDF.colors.red);
 });
-y -= BLOCK.afterList;
+y -= m.afterList;
 return;
 }
-paragraph(blockRuns(b), BLOCK.size, BLOCK.lead, 0);
-y -= BLOCK.after;
+paragraph(blockRuns(b), m.size, m.lead, 0);
+y -= m.after;
 }
-this.header = function (title, subtitle) {
+/* The page's first line of text sits this far under the top margin: the character's name, a
+section's title, and the first name on a page that starts with a talent or an entry. */
+var FIRST_LINE = 18;
+/* The first page's heading: the character's name and details over a red rule, then the label
+of the talents when there are any. */
+var headerOnly = false; /* nothing but the heading has been drawn yet */
+this.header = function (title, subtitle, hasTalents) {
 newPage();
-y -= 18;
-text(M.left, y, title, "F2", 19, PDF.colors.red);
+/* a long name is set smaller; a very long one also runs over more than one line */
+var size = pdfFitSize(title, "F3", 19, width, 13);
+wrap([{ text: title, font: "F3" }], size, width).forEach(function (ln, i) {
+y -= i ? size + 3 : FIRST_LINE;
+text(M.left, y, ln[0].text, "F3", size, PDF.colors.red);
+});
 if (subtitle) {
 y -= 14;
 text(M.left, y, subtitle, "F1", 8.5, PDF.colors.ink);
 }
 y -= 8;
 rule(y, PDF.colors.red, 1);
-y -= 14;
-text(M.left, y, "TALENTS", "F2", 7.5, PDF.colors.muted);
-y -= 4;
+headerOnly = !hasTalents;
+if (!hasTalents) return;
+/* in the capitals font and the red of the titles of the rules sections, but smaller: it is
+a label under the character's name, not a page title */
+y -= 22;
+text(M.left, y, "Talents", "F3", 13, PDF.colors.red);
+y -= 1;
 };
-/* Space above a talent's name, between its heading and its text, and between its last line and
-the rule under it (on top of the space after the last paragraph). */
-var TALENT_GAP = { above: 17, head: 8, below: 8 };
+/* A talent sits in the middle between the rule above it and the rule below it: edge is both the
+space from the rule above to the top of the name's capitals and the space from the baseline
+of the last line to the rule below. head is the space between the heading and the text. */
+var TALENT = { size: 11.5, lead: 14.5, edge: 16, head: 8, meta: 11 };
 this.talent = function (tal) {
-var headH = TALENT_GAP.above + 15 + (tal.meta ? 11 : 0) + TALENT_GAP.head + (tal.blocks.length ? Math.min(blockHeight(tal.blocks[0]), 40) : 0);
+var name = wrap([{ text: tal.name, font: "F3" }], TALENT.size, width),
+capitals = TALENT.size * CAPS_HEIGHT,
+headH =
+TALENT.edge +
+capitals +
+(name.length - 1) * TALENT.lead +
+(tal.meta ? TALENT.meta : 0) +
+TALENT.head +
+(tal.blocks.length ? Math.min(blockHeight(tal.blocks[0], BODY), 40) : 0);
 if (y - headH < bottom()) newPage();
 /* a rule only between two talents, so none ends a page */
 if (talentAbove) rule(y, PDF.colors.rule, 0.5);
 /* the first talent of a later page starts level with the character's name on page one */
-y -= talentAbove || pages.length === 1 ? TALENT_GAP.above : 3;
-var head = wrap([{ text: tal.name, font: "F2" }], 12.5, width);
-head.forEach(function (ln) {
-y -= 15;
-ln.forEach(function (seg) {
-text(M.left + seg.x, y, seg.text, "F2", 12.5, PDF.colors.red);
+y -= talentAbove || pages.length === 1 ? TALENT.edge + capitals : FIRST_LINE;
+name.forEach(function (ln, i) {
+if (i) y -= TALENT.lead;
+text(M.left, y, ln[0].text, "F3", TALENT.size, PDF.colors.red);
 });
+if (tal.meta) paragraph([{ text: tal.meta, font: "F1" }], 8.5, TALENT.meta, 0, PDF.colors.meta);
+y -= TALENT.head;
+tal.blocks.forEach(function (b) {
+block(b, BODY);
 });
-if (tal.meta) paragraph([{ text: tal.meta, font: "F1" }], 8.5, 11, 0, PDF.colors.meta);
-y -= TALENT_GAP.head;
-tal.blocks.forEach(block);
-y -= TALENT_GAP.below;
+/* the last block has already added the space that follows a block */
+y -= TALENT.edge - (tal.blocks.length ? BODY.after : 0);
 talentAbove = true;
+};
+/* A rules section (Encounter Actions, Conditions): it starts a page with its title, then one
+short entry after the other: the name in capitals with its details beside it, and the text
+under them. sec = {title, entries: [{name, meta, blocks}]}. */
+var ENTRY = { size: 9.5, lead: 12, above: 5.5, metaSize: 7.5, metaGap: 7, head: 1.5 },
+/* A section whose last page would hold only a few lines (lastPage: that share of a page or
+less) is set again. Usually its pages are made equally full, so no page looks forgotten.
+When a page less means a sheet of paper less (see layoutCheat), the entries get less space
+above them instead, step by step down to tightest, until those lines fit on the page before. */
+SQUEEZE = { lastPage: 0.2, step: 0.5, tightest: 3, balanceStep: 6 },
+squeeze = 0;
+function entry(e) {
+var first = e.blocks.length ? Math.min(blockHeight(e.blocks[0], SMALL), 2 * SMALL.lead + SMALL.after) : 0,
+above = ENTRY.above - squeeze;
+/* a name is never the last thing on a page */
+need(above + ENTRY.lead + ENTRY.head + first);
+y -= y === P.h - M.top ? FIRST_LINE : above + ENTRY.lead;
+text(M.left, y, e.name, "F3", ENTRY.size, PDF.colors.red);
+if (e.meta) {
+var x = pdfWidth(e.name, "F3", ENTRY.size) + ENTRY.metaGap;
+if (x + pdfWidth(e.meta, "F1", ENTRY.metaSize) > width) {
+x = 0;
+y -= SMALL.lead;
+}
+text(M.left + x, y, e.meta, "F1", ENTRY.metaSize, PDF.colors.muted);
+}
+y -= ENTRY.head;
+e.blocks.forEach(function (b) {
+block(b, SMALL);
+});
+}
+this.section = function (sec, savePaper) {
+section = sec.title;
+/* a section starts a page, except the first one of a sheet without talents, which follows
+the heading */
+if (headerOnly) {
+labels[labels.length - 1] = section;
+y -= 12;
+} else newPage();
+headerOnly = false;
+y -= FIRST_LINE;
+text(M.left, y, sec.title, "F3", 16, PDF.colors.red);
+y -= 8;
+rule(y, PDF.colors.red, 1);
+y -= 2;
+/* where the entries start, to set them again when the last page comes out nearly empty */
+var start = { pages: pages.length, ops: ops.length, y: y },
+room = P.h - M.top - M.bottom,
+/* sets the entries with that much less space above each and that much less room at the
+foot of each page; true when the last page is nearly empty */
+setEntries = function (less, lift) {
+squeeze = less;
+sectionLift = lift;
+pages.length = labels.length = start.pages;
+ops = pages[start.pages - 1];
+ops.length = start.ops;
+y = start.y;
+sec.entries.forEach(entry);
+return pages.length > start.pages && (P.h - M.top - y) / room <= SQUEEZE.lastPage;
+},
+less = 0,
+nearlyEmpty = setEntries(0, 0);
+while (savePaper && nearlyEmpty && ENTRY.above - less - SQUEEZE.step >= SQUEEZE.tightest) {
+less += SQUEEZE.step;
+nearlyEmpty = setEntries(less, 0);
+}
+if (nearlyEmpty) {
+/* the same number of pages, equally full: what is free on the last page is shared out
+among all of them, then taken back step by step if that needs one page more */
+if (less) setEntries(0, 0);
+var count = pages.length,
+lift = Math.floor((y - M.bottom) / (count - start.pages + 1));
+setEntries(0, lift);
+while (pages.length > count && lift > 0) {
+lift = Math.max(0, lift - SQUEEZE.balanceStep);
+setEntries(0, lift);
+}
+}
+squeeze = 0;
+sectionLift = 0;
 };
 /* Number of A5 pages the content fills (before blank padding). */
 this.used = function () {
@@ -5528,23 +6149,19 @@ return pages.length;
 this.spaceLeft = function () {
 return y - M.bottom;
 };
-/* Finishes the pages: paper tint, page numbers, blank pages up to a whole sheet (see sheetSides). */
+/* Finishes the pages: paper tint and a footer with the character's name, the page's section
+and, when there is more than one page, the page number. */
 this.pages = function (footer) {
-var used = pages.length;
-while (pages.length < sheetPageCount(pages.length)) pages.push([]);
 return pages.map(function (p, i) {
-var bg = PDF.colors.paper + " rg 0 0 " + pdfNum(P.w) + " " + pdfNum(P.h) + " re f";
-/* page numbers only when there is more than one page */
-var label = [footer, used > 1 ? String(i + 1) : ""].filter(Boolean).join("  ·  ");
-var foot = p.length
-? PDF.colors.muted +
+var label = [footer, labels[i], pages.length > 1 ? String(i + 1) : ""].filter(Boolean).join("  ·  ");
+var foot =
+PDF.colors.muted +
 " rg BT /F1 7.5 Tf " +
 pdfNum((P.w - pdfWidth(label, "F1", 7.5)) / 2) +
 " 22 Td " +
 pdfString(label) +
-" Tj ET"
-: "";
-return [bg].concat(p, foot ? [foot] : []).join("\n");
+" Tj ET";
+return [pdfPaper()].concat(p, [foot]).join("\n");
 });
 };
 }
@@ -5564,33 +6181,124 @@ sides.push([2 * k + 1, n - 2 - 2 * k]);
 }
 return sides;
 }
-/* Lays the header and every talent out on A5 pages. Two pages are printed side by side on one
-sheet, so when the second would be mostly empty the first ends earlier and both are about
-equally full. */
+/* Lays the header, every talent and every rules section out on A5 pages. Two pages are printed
+side by side on one sheet, so when the second would be mostly empty the first ends earlier and
+both are about equally full. */
 function layoutCheat(doc) {
-function layout(firstPageLift) {
+function layout(firstPageLift, savePaper) {
 var lay = new CheatLayout(firstPageLift);
-lay.header(doc.title, doc.subtitle);
+lay.header(doc.title, doc.subtitle, doc.talents.length > 0);
 doc.talents.forEach(function (t) {
 lay.talent(t);
 });
+(doc.sections || []).forEach(function (sec) {
+lay.section(sec, savePaper);
+});
 return lay;
 }
-var lay = layout(0);
+var lay = layout(0, false),
+sheets = function (l) {
+return sheetPageCount(l.used() + (doc.cover ? 2 : 0));
+};
+if ((doc.sections || []).length) {
+/* the entries of a section move closer only when that saves a sheet of paper */
+var tight = layout(0, true);
+return sheets(tight) < sheets(lay) ? tight : lay;
+}
 if (lay.used() !== 2) return lay;
-var balanced = layout(lay.spaceLeft() / 2);
+var balanced = layout(lay.spaceLeft() / 2, false);
 return balanced.used() === 2 ? balanced : lay;
 }
-function cheatPageCount(doc) {
-return layoutCheat(doc).used();
+/* How many pages the file to read on a screen has: the laid-out pages and the front cover. */
+function cheatScreenPageCount(doc) {
+return layoutCheat(doc).used() + (doc.cover ? 1 : 0);
 }
-/* Builds the booklet PDF. doc = {title, subtitle, footer, fileName, talents: [{name, meta, blocks}]}. Returns
-Uint8Array. */
-function buildCheatPdf(doc) {
+/* How many A5 pages the sheet has before blank pages are added: the laid-out pages, and the
+front and back cover when it has one. */
+function cheatPageCount(doc) {
+return layoutCheat(doc).used() + (doc.cover ? 2 : 0);
+}
+/* A page for the player's own notes: a title and ruled lines. A booklet's page count is a multiple
+of four, and the pages left over are these instead of blank paper. */
+function notesPage() {
+var P = PDF.page,
+M = PDF.margin,
+top = P.h - M.top - 18,
+ops = [
+pdfPaper(),
+PDF.colors.red + " rg BT /F3 16 Tf " + pdfNum(M.left) + " " + pdfNum(top) + " Td (Notes) Tj ET",
+PDF.colors.red + " RG 1 w " + pdfNum(M.left) + " " + pdfNum(top - 8) + " m " + pdfNum(P.w - M.right) + " " + pdfNum(top - 8) + " l S",
+PDF.colors.rule + " RG 0.5 w"
+];
+for (var y = top - 8 - 26; y > M.bottom + 10; y -= 22)
+ops.push(pdfNum(M.left) + " " + pdfNum(y) + " m " + pdfNum(P.w - M.right) + " " + pdfNum(y) + " l S");
+return ops.join("\n");
+}
+/* Every A5 page of the sheet in reading order, as content streams: the front cover, the laid-out
+pages and, for printing (forPrint), pages up to a whole sheet (see sheetPageCount: Notes pages
+in a booklet, a blank half on a single side) and the back cover. The file to read on a screen
+has neither: a back cover has nothing to read. */
+function cheatPages(doc, forPrint) {
 var pages = layoutCheat(doc).pages(doc.footer),
-sheet = PDF.sheet,
+total = forPrint ? sheetPageCount(pages.length + (doc.cover ? 2 : 0)) : 0;
+if (doc.cover) pages.unshift(coverPage(doc.cover, false));
+while (pages.length < total - (doc.cover ? 1 : 0)) pages.push(total > 2 ? notesPage() : pdfPaper());
+if (doc.cover && forPrint) pages.push(coverPage(doc.cover, true));
+return pages;
+}
+/* The capitals font as PDF objects (the font program, its descriptor, the font); returns the
+font's object number. The program is stored deflated, which is how the PDF holds it too. */
+function addCapsFont(add) {
+var packed = CAPS_FONT.data,
+program = atob(packed + "===".slice(0, (4 - (packed.length & 3)) & 3)),
+name = "/LEGEND+" + CAPS_FONT.name,
+file = add(
+"<< /Length " + program.length + " /Filter /FlateDecode /Subtype /Type1C >>\nstream\n" + program + "\nendstream"
+),
+descriptor = add(
+"<< /Type /FontDescriptor /FontName " +
+name +
+" /Flags 34 /FontBBox [" +
+CAPS_FONT.bbox.join(" ") +
+"] /ItalicAngle 0 /Ascent " +
+CAPS_FONT.ascent +
+" /Descent " +
+CAPS_FONT.descent +
+" /CapHeight " +
+CAPS_FONT.capHeight +
+" /StemV " +
+CAPS_FONT.stemV +
+" /FontFile3 " +
+file +
+" 0 R >>"
+);
+return add(
+"<< /Type /Font /Subtype /Type1 /BaseFont " +
+name +
+" /FirstChar 32 /LastChar 255 /Widths [" +
+CAPS_FONT.widths.join(" ") +
+"] /Encoding << /Type /Encoding /Differences [32 /" +
+CAPS_FONT.glyphs.join(" /") +
+"] >> /FontDescriptor " +
+descriptor +
+" 0 R >>"
+);
+}
+/* Builds the cheat sheet PDF. doc = {title, subtitle, footer, fileName, talents: [{name, meta, blocks}],
+sections: [{title, entries: [{name, meta, blocks}]}], cover: {title, name} or null}.
+forPrint: A4 sides with two A5 pages each in booklet order, to print and fold; otherwise one
+A5 page per PDF page in reading order, to read on a screen. Returns Uint8Array. */
+function buildCheatPdf(doc, forPrint) {
+var pages = cheatPages(doc, forPrint),
 page = PDF.page,
-dx = (sheet.w - 2 * page.w) / 2;
+sheet = forPrint ? PDF.sheet : page,
+dx = (sheet.w - 2 * page.w) / 2,
+/* the A5 pages on each PDF page, left to right */
+sides = forPrint
+? sheetSides(pages.length)
+: pages.map(function (p, i) {
+return [i];
+});
 var objects = [],
 fontIds = {};
 function add(body) {
@@ -5604,16 +6312,17 @@ fontIds[k] = add(
 "<< /Type /Font /Subtype /Type1 /BaseFont /" + PDF.fonts[k] + " /Encoding /WinAnsiEncoding >>"
 );
 });
+fontIds.F3 = addCapsFont(add);
 var fontRes = Object.keys(fontIds)
 .map(function (k) {
 return "/" + k + " " + fontIds[k] + " 0 R";
 })
 .join(" ");
 var kids = [];
-sheetSides(pages.length).forEach(function (side) {
+sides.forEach(function (side) {
 var stream = side
 .map(function (pi, slot) {
-return "q 1 0 0 1 " + pdfNum(dx + slot * page.w) + " 0 cm\n" + pages[pi] + "\nQ";
+return "q 1 0 0 1 " + pdfNum(forPrint ? dx + slot * page.w : 0) + " 0 cm\n" + pages[pi] + "\nQ";
 })
 .join("\n");
 var cid = add("<< /Length " + stream.length + " >>\nstream\n" + stream + "\nendstream");
@@ -5644,7 +6353,8 @@ kids.length +
 var info = add(
 "<< /Title " + pdfString(doc.fileName || doc.title + " - Cheat Sheet") + " /Producer (Legends Character Creator) >>"
 );
-var out = "%PDF-1.4\n",
+/* the second line marks the file as holding binary data (the font program) */
+var out = "%PDF-1.4\n%\u00e2\u00e3\u00cf\u00d3\n",
 offsets = [];
 objects.forEach(function (body, i) {
 offsets.push(out.length);
@@ -5672,6 +6382,201 @@ xref +
 var bytes = new Uint8Array(out.length);
 for (var i = 0; i < out.length; i++) bytes[i] = out.charCodeAt(i) & 255;
 return bytes;
+}
+/* ---------- cheat sheet cover ----------
+The front and back cover of the booklet: line art drawn with PDF path operators from a few
+formulas (frame lines, scrolls, leaves, diamonds). It uses one dark red on the paper tint
+and no shading, so it prints the same in black and white.
+Everything is measured in points on an A5 page (PDF.page), origin at the bottom left. */
+var COVER = {
+outer: 22 /* the outer double frame: this far from the page's edge */,
+inner: 50 /* the inner double frame, which the corner ornaments interrupt */,
+corner: 84 /* how far a corner ornament runs along each side of the inner frame */,
+title: 25 /* size of the title's letters */,
+name: 13 /* size of the character's name */
+};
+function coverPath(points, paint) {
+return (
+points
+.map(function (p, i) {
+return pdfNum(p[0]) + " " + pdfNum(p[1]) + (i ? " l" : " m");
+})
+.join(" ") +
+" " +
+paint
+);
+}
+/* A scroll: a spiral that winds turns times around center (anticlockwise when turns is
+positive) from the point end inward, its radius shrinking to tight times its start; the
+outer end is the stem that joins it to a frame line or to another scroll. Returns points. */
+function coverScroll(center, end, turns, tight) {
+var dx = end[0] - center[0],
+dy = end[1] - center[1],
+r0 = Math.sqrt(dx * dx + dy * dy),
+a0 = Math.atan2(dy, dx),
+total = Math.abs(turns) * 2 * Math.PI,
+steps = Math.ceil(Math.abs(turns) * 36),
+points = [];
+for (var i = 0; i <= steps; i++) {
+var t = i / steps,
+r = r0 * Math.pow(tight, t),
+a = a0 + (turns < 0 ? -1 : 1) * total * t;
+points.push([center[0] + r * Math.cos(a), center[1] + r * Math.sin(a)]);
+}
+return points;
+}
+/* A leaf: a pointed oval from base to tip, half as wide as width at its widest. Returns the
+points of its outline. */
+function coverLeaf(base, tip, width) {
+var dx = tip[0] - base[0],
+dy = tip[1] - base[1],
+points = [],
+side = function (sign) {
+for (var i = 0; i <= 12; i++) {
+var t = sign > 0 ? i / 12 : 1 - i / 12,
+bulge = (sign * width * Math.sin(Math.PI * Math.pow(t, 0.7))) / 2;
+points.push([base[0] + dx * t - (dy * bulge) / Math.sqrt(dx * dx + dy * dy), base[1] + dy * t + (dx * bulge) / Math.sqrt(dx * dx + dy * dy)]);
+}
+};
+side(1);
+side(-1);
+return points;
+}
+function coverDiamond(x, y, w, h) {
+return [
+[x - w / 2, y],
+[x, y + h / 2],
+[x + w / 2, y],
+[x, y - h / 2]
+];
+}
+/* A round dot as a many-sided shape. */
+function coverDot(x, y, r) {
+var points = [];
+for (var i = 0; i < 16; i++) points.push([x + r * Math.cos((i * Math.PI) / 8), y + r * Math.sin((i * Math.PI) / 8)]);
+return points;
+}
+/* One corner ornament in its own measures: u runs along the frame's horizontal side and v along
+its vertical side, both from the frame's corner into the page. Each shape is drawn twice, the
+second time mirrored in the corner's diagonal, so the ornament is the same on both sides.
+place(u, v) gives the point on the page. Returns operators. */
+function coverCorner(place) {
+var F = COVER.corner,
+ops = [],
+both = function (points, paint, lineWidth) {
+[false, true].forEach(function (mirror) {
+ops.push(
+(lineWidth ? pdfNum(lineWidth) + " w " : "") +
+coverPath(
+points.map(function (p) {
+return mirror ? place(p[1], p[0]) : place(p[0], p[1]);
+}),
+paint
+)
+);
+});
+};
+/* the large scroll that ends the frame line */
+var large = coverScroll([52, 15], [F, 0], 1.55, 0.07);
+both(large, "S", 1.1);
+both(coverDot(large[large.length - 1][0], large[large.length - 1][1], 1.7), "f");
+/* a small scroll turning the other way, out of the large one towards the corner */
+var small = coverScroll([24, 9], [39, 21], -1.3, 0.1);
+both(small, "S", 0.9);
+both(coverDot(small[small.length - 1][0], small[small.length - 1][1], 1.4), "f");
+/* leaves: one along each side, one pair on the diagonal */
+both(coverLeaf([62, 30], [80, 15], 7), "f");
+both(coverLeaf([34, 30], [52, 44], 6.5), "f");
+both(coverDot(F + 7, 0, 1.3), "f");
+ops.push(coverPath(coverLeaf(place(12, 12), place(31, 31), 8), "f"));
+ops.push(coverPath(coverDiamond(place(7, 7)[0], place(7, 7)[1], 5, 5), "f"));
+return ops;
+}
+/* A small ornament for the middle of a page: a diamond between two short lines with a dot at
+each end. */
+function coverDivider(x, y, half) {
+return [
+coverPath(coverDiamond(x, y, 7, 7), "f"),
+"0.7 w " + coverPath([ [x - half, y], [x - 8, y] ], "S"),
+coverPath([ [x + 8, y], [x + half, y] ], "S"),
+coverPath(coverDot(x - half - 3, y, 1.2), "f"),
+coverPath(coverDot(x + half + 3, y, 1.2), "f")
+];
+}
+/* Text in the capitals font, centred on x, with space added between its letters. */
+function coverText(x, y, str, size, spacing) {
+var width = pdfWidth(str, "F3", size) + spacing * (pdfCodes(str).length - 1);
+return (
+"BT /F3 " +
+pdfNum(size) +
+" Tf " +
+pdfNum(spacing) +
+" Tc " +
+pdfNum(x - width / 2) +
+" " +
+pdfNum(y) +
+" Td " +
+pdfString(str) +
+" Tj ET"
+);
+}
+/* One cover page as a content stream. cover = {title, name}; the back cover has the frame and
+an ornament but no text. */
+function coverPage(cover, back) {
+var W = PDF.page.w,
+H = PDF.page.h,
+red = PDF.colors.red,
+ops = [pdfPaper(), "q " + red + " RG " + red + " rg 1 j 1 J"],
+frame = function (inset, lineWidth) {
+ops.push(pdfNum(lineWidth) + " w " + pdfNum(inset) + " " + pdfNum(inset) + " " + pdfNum(W - 2 * inset) + " " + pdfNum(H - 2 * inset) + " re S");
+},
+I = COVER.inner,
+F = COVER.corner;
+frame(COVER.outer, 1.6);
+frame(COVER.outer + 4.5, 0.5);
+/* the inner frame: on each side a double line between two corner ornaments */
+[0, 3.5].forEach(function (inside, k) {
+var lw = k ? "0.4 w " : "0.9 w ",
+a = I + inside;
+ops.push(lw + coverPath([ [I + F, a], [W - I - F, a] ], "S"));
+ops.push(coverPath([ [I + F, H - a], [W - I - F, H - a] ], "S"));
+ops.push(coverPath([ [a, I + F], [a, H - I - F] ], "S"));
+ops.push(coverPath([ [W - a, I + F], [W - a, H - I - F] ], "S"));
+});
+[
+[I, I, 1, 1],
+[W - I, I, -1, 1],
+[I, H - I, 1, -1],
+[W - I, H - I, -1, -1]
+].forEach(function (c) {
+ops = ops.concat(
+coverCorner(function (u, v) {
+return [c[0] + c[2] * u, c[1] + c[3] * v];
+})
+);
+});
+var cx = W / 2,
+cy = H / 2;
+if (back) ops = ops.concat(coverDivider(cx, cy, 34));
+else {
+var words = cover.title.split(" "),
+size = COVER.title,
+lead = size * 1.32,
+top = cy + 30 + ((words.length - 1) * lead) / 2;
+ops = ops.concat(coverDivider(cx, top + size + 20, 34));
+words.forEach(function (word, i) {
+var fit = pdfFitSize(word, "F3", size, (W - 2 * I - 60) * 0.9, 12);
+ops.push(coverText(cx, top - i * lead, word, fit, fit * 0.06));
+});
+var under = top - (words.length - 1) * lead - 30;
+ops = ops.concat(coverDivider(cx, under, 34));
+if (cover.name) {
+var nameSize = pdfFitSize(cover.name, "F3", COVER.name, (W - 2 * I - 60) * 0.85, 8);
+ops.push(coverText(cx, under - 34, cover.name, nameSize, nameSize * 0.12));
+}
+}
+ops.push("Q");
+return ops.join("\n");
 }
 /* ---------- backstory fields ----------
 One list drives the Backstory step, the exported story note and loading that note back.
@@ -5927,6 +6832,12 @@ rule: "| --- | :-: | :-: | --- | --- |"
 specials: { head: "| Special Skill | Rank |", rule: "| --- | :-: |" },
 spells: { find: "| Name |", head: "| Name | Level |", rule: "| --- | :-: |" },
 items: { find: "| Item |", head: "| Item | Qty | Cost | Weight |", rule: "| --- | :-: | :-: | :-: |" },
+/* the Treasure Pouch's own table, since version 1.16 */
+pouch: {
+find: "| Treasure | Qty |",
+head: "| Treasure | Qty | Value | Weight |",
+rule: "| --- | :-: | :-: | :-: |"
+},
 npcs: { find: "| Name | Relation |" },
 facts: { find: "| Question |", head: "| Question | Answer |", rule: "| --- | --- |" }
 };
@@ -5945,7 +6856,8 @@ worn: "(worn)" /* after the armour that is worn, in the Equipment table */,
 carried: "(carried)" /* after the shield that is carried */,
 preparedColumn: "Prepared" /* extra column of a spell table; a prepared spell has preparedYes in it */,
 preparedYes: "Yes",
-treasurePouch: "Treasure Pouch" /* the Equipment row above the coins and gems */,
+treasurePouch: "Treasure Pouch" /* the bold line above the pouch's table (before 1.16: the Equipment row above the coins and gems) */,
+pouchValue: "Pouch value" /* the last row of the pouch's table */,
 stanceNotSet: "not set" /* Stance cell of an NPC whose stance was not chosen */,
 npcDescription: "##### Description" /* heading in an NPC note */,
 emptyText: "x" /* what the NPC template shows for an empty description */
@@ -5956,7 +6868,8 @@ var ALL_PREPARED_RE = /All \d+ prepared/;
 function allPreparedText(count) {
 return "All " + count + " prepared";
 }
-/* Prefix of a sub-item row (pack contents, treasure pouch). */
+/* Prefix of a sub-item row (pack contents, treasure pouch) in notes written before version 1.16;
+kept so the format of those notes stays written down. */
 var NOTE_SUBROW = "\u2003↳ ";
 /* Columns of the NPC table in the story note; loading reads them by name, so older notes still load. */
 var NPC_COLUMNS = [
@@ -6685,6 +7598,12 @@ return !holds(item);
 );
 return "Needs " + t.req.groups.map(allOf).join(" or ");
 }
+/* The one reason for not adding a talent that is the same for every talent it holds for, so the
+browser says it once above the list instead of on each row. */
+var NO_LP = "Not enough LP";
+function isLpShort(why) {
+return !!why && why.indexOf(NO_LP) === 0;
+}
 function whyCannotAdd(t) {
 var count = copiesOf(t.title);
 if (count >= maxOf(t))
@@ -6706,7 +7625,7 @@ if (other) return "You already have a pact (" + other.title + ")";
 }
 var r = unmetRequirementText(t, null);
 if (r) return r;
-if (C.lpSpent + t.cost > totalLp()) return "Not enough LP (" + (totalLp() - C.lpSpent) + " left)";
+if (C.lpSpent + t.cost > totalLp()) return NO_LP + " (" + (totalLp() - C.lpSpent) + " left)";
 if (!t.isAncestry && C.otherLp + t.cost > totalLp() - RULES.ancestryLp)
 return "Only " + (totalLp() - RULES.ancestryLp) + " LP may go to non-ancestry talents";
 return null;
@@ -7302,8 +8221,8 @@ Object.keys(S.packs).forEach(function (slug) {
 if (!D.itemBySlug[slug]) delete S.packs[slug];
 });
 }
-/* Your Gear in the order it is listed, on the page and in the note: items, then the treasure
-pouch with the leftover coins and any gemstones. */
+/* Your Gear in the order it is listed, on the page and in the note: items, then, as a section of
+its own, the Treasure Pouch with the leftover coins and any gemstones. */
 function gearGroups() {
 var owned = ownedItemSlugs(),
 gems = owned.filter(function (slug) {
@@ -7334,16 +8253,55 @@ return m ? (/kg/i.test(m[2]) ? +m[1] : +m[1] / 1000) : DEFAULT_COIN_KG;
 function coinSplit() {
 var c = Math.max(0, Math.round((RULES.gold - C.goldSpent) * 100));
 return [
-{ title: "Gold Coin", n: Math.floor(c / 100) },
-{ title: "Silver Coin", n: Math.floor((c % 100) / 10) },
-{ title: "Copper Coin", n: c % 10 }
+{ title: "Gold Coin", n: Math.floor(c / 100), gp: 1 },
+{ title: "Silver Coin", n: Math.floor((c % 100) / 10), gp: 0.1 },
+{ title: "Copper Coin", n: c % 10, gp: 0.01 }
 ]
 .filter(function (coin) {
 return coin.n > 0;
 })
 .map(function (coin) {
-return { title: coin.title, n: coin.n, kg: coinKg(coin.title) };
+return { title: coin.title, n: coin.n, kg: coinKg(coin.title), gp: coin.gp };
 });
+}
+/* What the Treasure Pouch weighs and is worth, for its coins, its gemstones and both together.
+gear is gearGroups(). A gemstone without a price counts as 0 gp. */
+function pouchTotals(gear) {
+var coins = {
+kg: sum(
+gear.coins.map(function (coin) {
+return coin.kg * coin.n;
+})
+),
+gp: round2(
+sum(
+gear.coins.map(function (coin) {
+return coin.gp * coin.n;
+})
+)
+)
+},
+gems = {
+kg: sum(
+gear.gems.map(function (slug) {
+return (itemKg(D.itemBySlug[slug]) || 0) * S.gear[slug];
+})
+),
+gp: round2(
+sum(
+gear.gems.map(function (slug) {
+return (D.itemBySlug[slug].price || 0) * S.gear[slug];
+})
+)
+)
+};
+return { coins: coins, gems: gems, kg: coins.kg + gems.kg, gp: round2(coins.gp + gems.gp) };
+}
+/* A weight that may be far under a kilogram, as text: grams below 100 g. */
+/* The weight on the sum rows of the Treasure Pouch: always in kg and to the gram, so the coins
+and the gemstones visibly add up to the pouch ("0.78 kg" + "0.004 kg" = "0.784 kg"). */
+function pouchKgTxt(kg) {
+return Math.round(kg * 1000) / 1000 + "\u00a0kg";
 }
 function coinsKg() {
 return sum(
@@ -8244,7 +9202,7 @@ if (!hasChoices(t)) byTitle[t.title] = card;
 });
 return cards;
 }
-/* "· Spellbook picks chosen in step 5." or a to-do link to step 5. */
+/* A to-do link to step 5 while the talent's picks are not all chosen; nothing once they are. */
 function talentPickStatusHtml(card) {
 var t = card.t;
 if (!t.picks.length) return "";
@@ -8261,19 +9219,15 @@ return p.dest;
 ).join(" and ")
 );
 return done
-? '<span class="lcc-mtpick">' +
-lists +
-' picks chosen in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">' +
-stepRef("abil") +
-"</button>.</span>"
+? ""
 : '<span class="lcc-mtpick todo">Choose its ' +
 lists +
 ' picks in <button type="button" class="lcc-linkbtn quiet" data-act="goto" data-to="abil">' +
 stepRef("abil") +
 "</button>.</span>";
 }
-/* One taken talent: name · LP · tree, pick status (a line of its own under them), copy stepper,
-Remove, and its choices. A talent
+/* One taken talent: name · LP · tree, a to-do line under them while picks are missing, copy
+stepper, Remove, and its choices. A talent
 that may be taken more than once has the stepper from its first copy on. */
 function talentCardHtml(card) {
 var t = card.t,
@@ -8554,9 +9508,8 @@ available +
 " available</span></button>"
 );
 }
-/* One tree: its name, then one row per talent when it is open.
-taken = how many of the character's talents come from this tree (shown as "2 taken"). */
-function treeHtml(key, items, open, taken, showLocked) {
+/* One tree: its name, then one row per talent when it is open. */
+function treeHtml(key, items, open, showLocked) {
 var available = items.filter(function (o) {
 return !o.why;
 });
@@ -8568,7 +9521,6 @@ esc(key) +
 '"><summary><span>' +
 esc(treeName(key)) +
 '</span><span class="lcc-tcount">' +
-(taken ? '<span class="lcc-pill lcc-ok">' + taken + " taken</span> " : "") +
 (showLocked && available.length < items.length
 ? available.length + " of " + items.length + " available"
 : "") +
@@ -8595,7 +9547,7 @@ return (
 '"><button type="button" class="lcc-add" data-act="add" data-title="' +
 esc(t.title) +
 '"' +
-(o.why ? " disabled" : "") +
+(o.why ? ' disabled title="' + esc(o.why) + '"' : "") +
 ' aria-label="Add ' +
 esc(t.title) +
 '">+</button><div class="lcc-tmain"><div class="lcc-tname">' +
@@ -8609,7 +9561,7 @@ linkHtml(t.slug) +
 : "") +
 "</div>" +
 requirement +
-(o.why ? '<div class="lcc-why">' + esc(o.why) + "</div>" : "") +
+(o.why && !isLpShort(o.why) ? '<div class="lcc-why">' + esc(o.why) + "</div>" : "") +
 "</div>" +
 '<span class="lcc-pill lcc-cost-pill">' +
 t.cost +
@@ -8650,18 +9602,15 @@ function renderBrowser() {
 var q = S.ui.q.toLowerCase().trim(),
 showLocked = S.ui.showLocked,
 byTree = {},
-takenTrees = {},
 shown = 0,
-locked = 0;
-S.talents.forEach(function (taken) {
-var tree = treeKey(T(taken.title));
-takenTrees[tree] = (takenTrees[tree] || 0) + 1;
-});
+locked = 0,
+lpShort = 0;
 browserTalents(q).forEach(function (t) {
 if (groupOf(t) === OTHER_GROUP) return;
 var why = whyCannotAdd(t);
 if (why) locked++;
 if (why && !showLocked) return;
+if (isLpShort(why)) lpShort++;
 var k = treeKey(t);
 (byTree[k] = byTree[k] || []).push({ t: t, why: why });
 shown++;
@@ -8690,14 +9639,24 @@ if (!q && groupShut(group)) return;
 var items = byTree[k].sort(function (p, r) {
 return (p.why ? 1 : 0) - (r.why ? 1 : 0) || p.t.cost - r.t.cost || p.t.title.localeCompare(r.t.title);
 });
-rows.push(treeHtml(k, items, q || treeIsOpen(k, isAncestryTree(k)), takenTrees[k], showLocked));
+rows.push(treeHtml(k, items, q || treeIsOpen(k, isAncestryTree(k)), showLocked));
 });
 var buttons = document.getElementById("lcc-treebtn");
 if (buttons) buttons.innerHTML = treeButtonsHtml(order, isAncestryTree, q);
 document.getElementById("lcc-browser").innerHTML =
 '<p class="lcc-hint">' +
 (showLocked
-? shown + " talents shown, including locked ones."
+? shown +
+" talents shown, including locked ones." +
+(lpShort
+? " You have " +
+(totalLp() - C.lpSpent) +
+" LP left: " +
+(lpShort === 1 ? "one of them costs" : lpShort + " of them cost") +
+" more, and " +
+(lpShort === 1 ? "has" : "have") +
+" a faded + and no other note."
+: "")
 : plural(shown, "talent") +
 " you can take now." +
 (locked ? " Press “Show locked” to see the rest and what they need." : "")) +
@@ -9113,35 +10072,32 @@ esc(pack.title) +
 "</button></div>"
 );
 }
-/* --- Your Gear: owned items, the treasure pouch, total weight --- */
+/* --- Your Gear: owned items, the Treasure Pouch as a section of its own, total weight --- */
 function yourGearHtml(left) {
 var owned = ownedItemSlugs(),
 gear = gearGroups(),
 coins = gear.coins;
 if (!owned.length && !coins.length) return '<p class="lcc-muted">Nothing bought yet.</p>';
-var gems = gear.gems,
-weight = gearKg(),
+var weight = gearKg(),
 cap = carryCap(),
 over = weight.kg > cap;
+/* One table, so the columns of the items, the pouch and the total line up; the pouch is a
+section of its own with its own heading and column titles. */
 var h =
 '<h4 class="lcc-gearh">Your Gear</h4>' +
-'<table class="lcc-geartbl' +
-(gear.items.length || gems.length ? "" : " noqty") +
-'"><tr><th>Item</th><th class="n">Qty</th><th class="r lcc-gw">Weight</th><th class="r lcc-gw">Cost</th></tr>' +
+'<table class="lcc-geartbl">' +
+(gear.items.length
+? gearHeadHtml("Cost") +
 gear.items
 .map(function (q) {
 return gearRowHtml(q, false, left);
 })
-.join("") +
-pouchRowHtml(coins, gems) +
-gems
-.map(function (q) {
-return gearRowHtml(q, true, left);
-})
-.join("") +
+.join("")
+: '<tr class="lcc-gearnone"><td colspan="4"><span class="lcc-muted">Nothing bought yet.</span></td></tr>') +
+pouchHtml(gear, left) +
 '<tr class="lcc-geartot' +
 (over ? " over" : "") +
-'"><td colspan="2"><b>Total weight</b><span class="lcc-gmeta"><b>' +
+'"><td colspan="2"><b>Total weight</b> <span class="lcc-muted lcc-totof">gear and pouch</span><span class="lcc-gmeta"><b>' +
 kgTxt(weight.kg) +
 "</b> of " +
 cap +
@@ -9158,69 +10114,113 @@ weight.unknown.map(esc).join(", ") +
 ". They are not counted.</p>";
 return h + wornGearHtml(owned);
 }
-/* The Treasure Pouch: a heading row with its weight, then one row per kind of coin left over.
-Gemstones follow as rows of their own (gearRowHtml), with the same mark. */
-var POUCH_MARK = '<span class="lcc-pin" aria-hidden="true">\u2022</span> ';
-function pouchRowHtml(coins, gems) {
-var kg =
-coinsKg() +
-sum(
-gems.map(function (slug) {
-return (itemKg(D.itemBySlug[slug]) || 0) * S.gear[slug];
-})
-);
+/* The column titles of the items and of the Treasure Pouch; the last column is what an item cost
+or what a coin or gemstone is worth. */
+function gearHeadHtml(lastColumn) {
+/* on a phone the pouch has its values at the end of the name column: this title stands over them */
 return (
-'<tr class="lcc-pouch"><td><b>Treasure Pouch</b><span class="lcc-gmeta">' +
-kgTxt(kg) +
-'</span></td><td class="n"></td><td class="r lcc-wt lcc-gw">' +
-kgTxt(kg) +
-'</td><td class="r lcc-gw"></td></tr>' +
-coins.map(coinRowHtml).join("") +
+'<tr class="lcc-gearcols"><th>' +
+(lastColumn === "Value" ? '<span class="lcc-sumgp">Value</span>' : "") +
+'Item</th><th class="n">Qty</th><th class="r lcc-gw">Weight</th><th class="r lcc-gw">' +
+lastColumn +
+"</th></tr>"
+);
+}
+/* The Treasure Pouch, a section of its own under the items: a heading, one row per kind of coin
+left over and per gemstone with what it is worth, then what the coins, the gemstones and the
+whole pouch weigh and are worth. Its weight is part of the total weight. Every weight in the
+pouch is in kg to the gram (pouchKgTxt), so the rows visibly add up to the sums.
+On a phone, where the weight and value columns are hidden, every row of the pouch has its value
+at the end of the name's line (lcc-sumgp) and its weight on the small line under the name. */
+function pouchHtml(gear, left) {
+var totals = pouchTotals(gear),
+coins = gear.coins,
+gems = gear.gems;
+return (
+'<tr class="lcc-pouch"><th colspan="4" scope="colgroup">Treasure Pouch</th></tr>' +
 (coins.length || gems.length
-? ""
+? gearHeadHtml("Value") +
+coins.map(coinRowHtml).join("") +
+gems
+.map(function (q) {
+return gearRowHtml(q, true, left);
+})
+.join("") +
+/* the two kinds on rows of their own only when the pouch holds both */
+(coins.length && gems.length
+? pouchSumHtml("Coins", totals.coins, "") + pouchSumHtml("Gemstones", totals.gems, "")
+: "") +
+pouchSumHtml("Pouch value", totals, " lcc-pouchtot")
 : '<tr class="lcc-inpouch"><td colspan="4"><span class="lcc-muted">Empty: no coins left.</span></td></tr>')
 );
 }
-function coinRowHtml(coin) {
-var grams = Math.round(coinKg(coin.title) * 1000);
+/* A sum row of the pouch: label, weight, value in gp. */
+function pouchSumHtml(label, total, cls) {
 return (
-'<tr class="lcc-inpouch"><td>' +
-POUCH_MARK +
+'<tr class="lcc-pouchsum' +
+cls +
+'"><td><span class="lcc-sumgp">' +
+total.gp +
+"\u00a0gp</span>" +
+label +
+'<span class="lcc-gmeta">' +
+pouchKgTxt(total.kg) +
+'</span></td><td class="n"></td><td class="r lcc-wt lcc-gw">' +
+pouchKgTxt(total.kg) +
+'</td><td class="r lcc-gw lcc-pouchgp">' +
+total.gp +
+"\u00a0gp</td></tr>"
+);
+}
+function coinRowHtml(coin) {
+var value = round2(coin.gp * coin.n) + "\u00a0gp",
+weight = pouchKgTxt(coin.kg * coin.n),
+each = coin.n > 1 ? pouchKgTxt(coin.kg) + " each" : "";
+return (
+'<tr class="lcc-inpouch"><td><span class="lcc-sumgp">' +
+value +
+"</span>" +
 linkHtml(coin.title) +
 '<span class="lcc-gmeta">' +
-kgTxt(coinKg(coin.title) * coin.n) +
+weight +
+(each ? " (" + each + ")" : "") +
 '</span></td><td class="n"><b class="lcc-coinqty">' +
 coin.n +
 '</b></td><td class="r lcc-wt lcc-gw">' +
-kgTxt(coinKg(coin.title) * coin.n) +
-"<small>" +
-grams +
-'\u00a0g each</small></td><td class="r lcc-gw"><span class="lcc-muted">\u2014</span></td></tr>'
+weight +
+(each ? "<small>" + each + "</small>" : "") +
+'</td><td class="r lcc-gw">' +
+value +
+(coin.n > 1 && coin.gp !== 1 ? "<small>" + coin.gp + "\u00a0gp each</small>" : "") +
+"</td></tr>"
 );
 }
-/* An ordinary item (or a gemstone in the pouch): name, quantity stepper, weight, cost. */
 /* What one of several costs and weighs, for the phone's one-line summary: " (2.5 kg, 2 gp each)". */
-function eachTxt(it, n) {
+function eachTxt(it, n, weightOfOne) {
 var parts = [];
-if (itemKg(it) != null) parts.push(weightTxt(it, 1));
-if (it.price != null) parts.push(it.price + " gp");
+if (itemKg(it) != null) parts.push(weightOfOne);
+if (it.price != null) parts.push(it.price + "\u00a0gp");
 return n > 1 && parts.length ? " (" + parts.join(", ") + " each)" : "";
 }
+/* An ordinary item (or a gemstone in the pouch): name, quantity stepper, weight, cost. */
 function gearRowHtml(slug, inPouch, left) {
 var it = D.itemBySlug[slug],
 kg = itemKg(it),
-n = S.gear[slug];
+n = S.gear[slug],
+weight = function (count) {
+return inPouch ? pouchKgTxt(kg * count) : weightTxt(it, count);
+},
+cost = it.price == null ? "no price" : round2(it.price * n) + "\u00a0gp";
 return (
 "<tr" +
 (inPouch ? ' class="lcc-inpouch"' : "") +
 "><td>" +
-(inPouch ? POUCH_MARK : "") +
+(inPouch ? '<span class="lcc-sumgp">' + cost + "</span>" : "") +
 itemNameHtml(it) +
 '<span class="lcc-gmeta">' +
-(kg == null ? "no weight" : weightTxt(it, n)) +
-" · " +
-(it.price == null ? "no price" : round2(it.price * n) + "\u00a0gp") +
-eachTxt(it, n) +
+(kg == null ? "no weight" : weight(n)) +
+(inPouch ? "" : " \u00b7 " + cost) +
+eachTxt(it, n, kg == null ? "" : weight(1)) +
 "</span>" +
 '</td><td class="n">' +
 stepperHtml({
@@ -9235,19 +10235,19 @@ labelUp: "Buy one more " + it.title
 }) +
 '</td><td class="r lcc-wt lcc-gw">' +
 (kg == null
-? '<span class="lcc-muted">—</span>'
+? '<span class="lcc-muted">\u2014</span>'
 : "<span" +
 (/stack/i.test(it.weight)
 ? ' title="The rules give ' + esc(it.weight) + "; 1 Stack counts as " + RULES.stackKg + ' kg"'
 : "") +
 ">" +
-weightTxt(it, n) +
+weight(n) +
 "</span>" +
-(n > 1 ? "<small>" + weightTxt(it, 1) + " each</small>" : "")) +
+(n > 1 ? "<small>" + weight(1) + " each</small>" : "")) +
 '</td><td class="r lcc-gw">' +
 (it.price == null
 ? '<span class="lcc-warn">no price</span>'
-: round2(it.price * n) + " gp" + (n > 1 ? "<small>" + it.price + " gp each</small>" : "")) +
+: round2(it.price * n) + "\u00a0gp" + (n > 1 ? "<small>" + it.price + "\u00a0gp each</small>" : "")) +
 "</td></tr>"
 );
 }
@@ -9345,14 +10345,35 @@ return shopRowHtml(it, left);
 );
 })
 .join("");
-document.getElementById("lcc-shop").innerHTML = h || '<p class="lcc-muted">Nothing matches.</p>';
+/* Why some + buttons are faded, said once in words: a phone has no hover to ask them. */
+var tooDear = sum(
+Object.keys(cats).map(function (cat) {
+return cats[cat].filter(function (it) {
+return it.price != null && it.price > left;
+}).length;
+})
+);
+document.getElementById("lcc-shop").innerHTML = h
+? (tooDear
+? '<p class="lcc-hint lcc-shopshort">You have ' +
+round2(Math.max(0, left)) +
+"\u00a0gp left. " +
+(tooDear === 1 ? "The one item that costs more has" : "The " + tooDear + " items that cost more have") +
+" a faded +.</p>"
+: "") + h
+: '<p class="lcc-muted">Nothing matches.</p>';
 }
-/* + | name (rare, AC) | weight | cost. Items without a price, or too dear, can't be bought. */
+/* + | name (rare, AC) | weight | cost. Items without a price, or too dear, can't be bought.
+On a phone the AC and the weight go on a small line under the name, so the name has the width
+of the row and only the cost stands at the right. */
 function shopRowHtml(it, left) {
 var kg = itemKg(it),
-info = it.armour == null ? "" : "AC " + (it.shopCategory === CAT.SHIELDS ? sgn(it.armour) : it.armour);
+info = it.armour == null ? "" : "AC\u00a0" + (it.shopCategory === CAT.SHIELDS ? sgn(it.armour) : it.armour),
+small = (info ? [info] : []).concat(kg != null ? [weightTxt(it, 1).replace(" ", "\u00a0")] : []);
 return (
-'<tr><td class="lcc-addcell"><button type="button" class="lcc-add" aria-label="Buy ' +
+"<tr" +
+(it.price != null && it.price > left ? ' class="lcc-dear"' : "") +
+'><td class="lcc-addcell"><button type="button" class="lcc-add" aria-label="Buy ' +
 esc(it.title) +
 '"' +
 dataAttrs({ act: "quantity", slug: it.slug, delta: "1" }) +
@@ -9365,6 +10386,7 @@ dataAttrs({ act: "quantity", slug: it.slug, delta: "1" }) +
 itemNameHtml(it) +
 (it.rare ? ' <span class="lcc-muted">rare</span>' : "") +
 (info ? ' <span class="lcc-muted lcc-shopinfo">' + esc(info) + "</span>" : "") +
+(small.length ? '<span class="lcc-gmeta">' + esc(small.join(" · ")) + "</span>" : "") +
 '</td><td class="r lcc-shopwt">' +
 (kg != null ? weightTxt(it, 1) : '<span class="lcc-muted">\u2014</span>') +
 '</td><td class="r lcc-shopcost">' +
@@ -12744,6 +13766,12 @@ S.gear[item.slug] = (S.gear[item.slug] || 0) + (parseInt(r[1], 10) || 1);
 if (r[0].indexOf(NOTE_MARKS.worn) >= 0) S.armour = item.slug;
 if (r[0].indexOf(NOTE_MARKS.carried) >= 0) S.shield = item.slug;
 });
+/* Since 1.16 the Treasure Pouch has a table of its own. Its gemstones are gear; its coins are
+what is left of the gold, so they are not read. */
+tableRows(statsText, NOTE_TABLES.pouch.find).forEach(function (r) {
+var item = itemForCell(r[0]);
+if (item && isGem(item)) S.gear[item.slug] = (S.gear[item.slug] || 0) + (parseInt(r[1], 10) || 1);
+});
 }
 /* NPC table rows, with the description and picture from each NPC's own note. */
 function restoreNpcs(storyText, files) {
@@ -13336,7 +14364,8 @@ prepared.length ? [] : [mdRow(["—", ""])],
 [""]
 );
 }
-/* --- equipment: items, treasure pouch, total weight --- */
+/* --- equipment: a table of the items, a table of the Treasure Pouch (coins and gemstones with
+what they are worth, then the pouch's value), and the total weight of both --- */
 function noteEquipment() {
 var gear = gearGroups(),
 gems = gear.gems,
@@ -13345,31 +14374,40 @@ out = [NOTE_HEADINGS.equipment, "", NOTE_TABLES.items.head, NOTE_TABLES.items.ru
 gear.items.forEach(function (q) {
 out.push(itemRowMd(q));
 });
+if (!gear.items.length) out.push(mdRow(["—", "", "", ""]));
+out.push("");
 if (coins.length || gems.length) {
-out.push(mdRow([NOTE_MARKS.treasurePouch, "", "", ""]));
+var totals = pouchTotals(gear),
+sumRow = function (label, total, strong) {
+var mark = strong ? "**" : "";
+return mdRow([
+"**" + label + "**",
+"",
+mark + gp(total.gp) + mark,
+mark + mdKg(pouchKgTxt(total.kg)) + mark
+]);
+};
+out.push("**" + NOTE_MARKS.treasurePouch + "**", "", NOTE_TABLES.pouch.head, NOTE_TABLES.pouch.rule);
 coins.forEach(function (coin) {
-out.push(mdRow([NOTE_SUBROW + noteLink(coin.title), coin.n, "", mdKg(coin.kg * coin.n)]));
+out.push(mdRow([noteLink(coin.title), coin.n, gp(coin.gp * coin.n), mdKg(pouchKgTxt(coin.kg * coin.n))]));
 });
 gems.forEach(function (q) {
-var it = D.itemBySlug[q],
-n = S.gear[q],
-kg = itemKg(it);
-out.push(
-mdRow([
-NOTE_SUBROW + itemNameMd(it),
-n,
-it.price != null ? gp(it.price * n) : "",
-kg != null ? mdKg(weightTxt(it, n)) : ""
-])
-);
+out.push(itemRowMd(q, true));
 });
+if (coins.length && gems.length)
+out.push(sumRow("Coins", totals.coins, false), sumRow("Gemstones", totals.gems, false));
+out.push(sumRow(NOTE_MARKS.pouchValue, totals, true), "");
 }
-out.push(mdRow(["**Total weight**", "", "", "**" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg"]), "");
+out.push(
+"**Total weight:** **" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg (gear and Treasure Pouch)",
+""
+);
 if (capacityWarning()) out.push("> [!warning] " + capacityWarning(), "");
 return out;
 }
 /* An item's row: name (with its worn or carried mark), quantity, cost, weight. */
-function itemRowMd(slug) {
+/* inPouch: a gemstone, whose weight is written like the other weights of the pouch */
+function itemRowMd(slug, inPouch) {
 var it = D.itemBySlug[slug],
 n = S.gear[slug],
 kg = itemKg(it);
@@ -13379,7 +14417,7 @@ itemNameMd(it) +
 (S.shield === slug ? " " + NOTE_MARKS.carried : ""),
 n,
 it.price != null ? gp(it.price * n) : "",
-kg != null ? mdKg(weightTxt(it, n)) : ""
+kg != null ? mdKg(inPouch ? pouchKgTxt(kg * n) : weightTxt(it, n)) : ""
 ]);
 }
 /* Export: file names, the story, NPC and README notes, building the zip (its writer is core/09-zip.js),
@@ -13732,8 +14770,9 @@ var blob = makeZip(files);
 sendGmCopy(blob, zipBase());
 downloadBlob(blob, zipBase() + ".zip");
 }
-/* Cheat sheet: talent rules text, talent picker, PDF in a new tab. Part of App(root); shared state in
-app/01-main.js.
+/* Cheat sheet: talent rules text, the rules sections on its last pages (Encounter Actions,
+Conditions), the cover, the panel where they are ticked, PDF in a new tab. Part of App(root);
+shared state in app/01-main.js.
 The rules text comes from the site's search index, which is plain text: one line per paragraph,
 an empty line before and after a list, and a table as a long run of empty lines followed by one
 line with all its cells run together. The first line after the Cost field is always the talent's
@@ -13777,11 +14816,15 @@ m = /Cost:{2}[^\n]*\n/.exec(txt);
 if (m) txt = txt.slice(m.index + m[0].length);
 return txt.split(/\n(?:Tree|Group|Following):{2}|\n(?:___|---)\s*(?:\n|$)/)[0];
 }
-/* The rules text as parts in reading order: [{kind: "text" | "list" | "table", lines}]. Parts are
-separated by empty lines; text and lists take turns, and what follows a table's run of empty
-lines starts with the table's own line. The flavour line is not included. */
+/* A talent's rules text as parts; its first line, the flavour text, is not included. */
 function rulesParts(t) {
-var pieces = rulesBody(t)
+return textParts(rulesBody(t), true);
+}
+/* A rules text as parts in reading order: [{kind: "text" | "list" | "table", lines}]. Parts are
+separated by empty lines; text and lists take turns, and what follows a table's run of empty
+lines starts with the table's own line. skipFirstLine leaves the first line out. */
+function textParts(body, skipFirstLine) {
+var pieces = body
 .replace(/^\s+|\s+$/g, "")
 .split(/(\n\s*\n)/),
 parts = [],
@@ -13795,7 +14838,7 @@ return line.replace(/^[*_]+|[*_]+(?=\.?$)/g, "").trim();
 .filter(Boolean),
 lineEnds = i ? pieces[i - 1].split("\n").length - 1 : 0;
 if (!lines.length) continue;
-if (!i) lines = lines.slice(1); /* the flavour text */
+if (!i && skipFirstLine) lines = lines.slice(1);
 if (lineEnds >= CHEAT_TABLE_GAP) {
 parts.push({ kind: "table", lines: lines.slice(0, 1) });
 lines = lines.slice(1);
@@ -13883,6 +14926,119 @@ on: S.cheat[t.title] !== false
 return card.blocks.length > 0;
 });
 }
+/* --- rules sections: groups of rules pages printed whole on the sheet's last pages ---
+key is the section's key in S.cheat (a talent's key is its title, which never starts with a
+bracket); a page belongs to the section when it has all of tags. */
+var CHEAT_SECTIONS = [
+{ key: "(encounter actions)", title: "Encounter Actions", tags: ["action", "encounter"], unit: "action" },
+{ key: "(conditions)", title: "Conditions", tags: ["condition"], unit: "condition" }
+];
+var CHEAT_COVER = "(cover)"; /* key in S.cheat of the front and back cover */
+var COVER_TITLE = "Adventurer’s Handbook";
+/* The line of tags that ends a rules page's text in the search index. */
+var CHEAT_TAG_LINE = /\n[ \t]*keyword(?: [a-z0-9_-]+)+[ \t]*(?:\n|$)/;
+/* "Execution: Double Action" written as a field: name, two colons, value. */
+var CHEAT_FIELD = /^([A-Za-z ]+):{2}[ \t]*(.*)$/;
+/* "Success: The target drops Prone." */
+var CHEAT_OUTCOME = /^([A-Z][A-Za-z -]{1,24}):\s+(\S.*)$/;
+var CHEAT_PLACEHOLDER = /^(x|yes|TBD|todo|Explanation\.?)$/i;
+/* A rules page as an entry of a section: {name, meta, blocks}. An action's kind, cost and target
+(its first line and its fields) become the details beside its name. A table cannot be printed
+(see cheatBlocks), so the entry points to the rules for it. */
+function rulesEntry(e) {
+var meta = [],
+blocks = [];
+textParts(e.text().split(CHEAT_TAG_LINE)[0], false).forEach(function (part, partIndex) {
+if (part.kind === "table") {
+blocks.push({ type: "p", text: "See the table in the rules." });
+return;
+}
+var lines = [];
+part.lines.forEach(function (line, lineIndex) {
+var f = CHEAT_FIELD.exec(line);
+if (f && /^Description$/i.test(f[1])) line = f[2];
+else if (f) {
+if (f[2]) meta.push(/^(Execution|Action)$/i.test(f[1]) ? f[2] : f[1] + ": " + f[2]);
+return;
+} else if (!partIndex && !lineIndex && /^[A-Z][a-z]+ Action$/.test(line)) {
+meta.unshift(line.replace(/ Action$/, ""));
+return;
+}
+if (line && !CHEAT_PLACEHOLDER.test(line)) lines.push(line);
+});
+if (part.kind === "list" && lines.length) blocks.push({ type: "list", items: lines });
+else
+lines.forEach(function (line) {
+var outcome = CHEAT_OUTCOME.exec(line),
+label = CHEAT_LABEL.exec(line);
+blocks.push(
+outcome
+? { type: "p", label: outcome[1], sep: ":", text: outcome[2] }
+: label
+? { type: "p", label: label[1], text: line.slice(label[0].length) }
+: { type: "p", text: line }
+);
+});
+});
+return { name: e.title, meta: meta.join("  ·  "), blocks: blocks };
+}
+/* The entries of a section in the order of their names; pages without any text yet are left
+out. The rules do not change while the page is open, so each section is read once. */
+var sectionEntryCache = {};
+function sectionEntries(sec) {
+if (!sectionEntryCache[sec.key])
+sectionEntryCache[sec.key] = Object.keys(D.bySlug)
+.map(function (slug) {
+return D.bySlug[slug];
+})
+.filter(function (e) {
+return (
+!/template/i.test(e.title) &&
+D.byTitle[e.title.toLowerCase()] === e &&
+sec.tags.every(function (tag) {
+return e.has(tag);
+})
+);
+})
+.sort(compareTitles)
+.map(rulesEntry)
+.filter(function (entry) {
+return entry.blocks.length > 0;
+});
+return sectionEntryCache[sec.key];
+}
+/* The sections the sheet offers, each ticked unless the player unticked it. */
+function cheatSections() {
+return CHEAT_SECTIONS.map(function (sec) {
+return {
+key: sec.key,
+title: sec.title,
+unit: sec.unit,
+entries: sectionEntries(sec),
+on: S.cheat[sec.key] !== false
+};
+}).filter(function (sec) {
+return sec.entries.length > 0;
+});
+}
+/* The character's name as on a book's cover: initials, then the last word in capitals
+("Iron Magus" is "I. MAGUS"); a name of one word is that word. */
+function coverName(name) {
+var words = name
+.trim()
+.split(/\s+/)
+.filter(function (word) {
+return /[A-Za-zÀ-ɏ]/.test(word);
+});
+if (!words.length) return "";
+return words
+.slice(0, -1)
+.map(function (word) {
+return /[A-Za-zÀ-ɏ]/.exec(word)[0].toUpperCase() + ".";
+})
+.concat([words[words.length - 1].toUpperCase()])
+.join(" ");
+}
 /* One ticked talent as it is printed: name (with its copy count), tree, then its rules text.
 card is an entry of cheatTalents(). */
 function cheatTalentEntry(card) {
@@ -13893,10 +15049,19 @@ meta: [treeOf(card.t), copies > 1 ? "taken " + copies + " times" : ""].filter(Bo
 blocks: card.blocks
 };
 }
-/* The cheat sheet as data for the PDF writer: title lines and one entry per ticked talent. */
+/* The cheat sheet as data for the PDF writer: title lines, one entry per ticked talent, the
+ticked rules sections, and the cover's texts when the cover is ticked. */
 function cheatDoc() {
 var primary = anc(S.primary);
 return {
+cover: S.cheat[CHEAT_COVER] !== false ? { title: COVER_TITLE, name: coverName(S.name) } : null,
+sections: cheatSections()
+.filter(function (sec) {
+return sec.on;
+})
+.map(function (sec) {
+return { title: sec.title, entries: sec.entries };
+}),
 title: S.name.trim() || UNNAMED,
 subtitle: [
 "Level " + lvl(),
@@ -13919,55 +15084,101 @@ function cheatFileName() {
 return zipBase() + "_cheat_sheet.pdf";
 }
 /* How to print, depending on how many A5 pages the sheet fills. */
-function printAdvice(talentCount) {
-if (!talentCount) return "";
-var pages = cheatPageCount(cheatDoc());
+function printAdvice(doc) {
+var pages = cheatPageCount(doc);
 if (pages === 1)
-return "It fits on one A5 page: print it on A4 and cut or fold it in half (the right half is blank).";
-if (pages === 2) return "It fits on one side of A4: print it single-sided and fold it in the middle.";
+return "To print: it fits on one A5 page. Print it on A4 and cut or fold it in half (the right half is blank).";
+if (pages === 2) return "To print: it fits on one side of A4. Print it single-sided and fold it in the middle.";
+var booklet = sheetPageCount(pages);
 return (
-"It is a " +
-sheetPageCount(pages) +
-"-page booklet: print it double-sided on A4 (flip on short edge) and fold it in the middle."
+"To print: it is a " +
+booklet +
+"-page booklet on " +
+plural(booklet / 4, "sheet") +
+" of A4. Print it double-sided (flip on short edge) and fold it in the middle."
 );
 }
+/* One tick box of the panel; key is its key in S.cheat. */
+function cheatBoxHtml(key, label, on, note) {
+return (
+'<label class="lcc-cheatitem"><input type="checkbox" data-cheat="' +
+esc(key) +
+'"' +
+(on ? " checked" : "") +
+"><span>" +
+esc(label) +
+(note ? ' <span class="lcc-muted">' + esc(note) + "</span>" : "") +
+"</span></label>"
+);
+}
+/* The panel: what the sheet is, then its four parts as one list in the order they are printed
+(cover, the talents, whose own tick boxes are folded away, the two rules sections), then the two
+buttons: the sheet to print and the same content in reading order for a screen. On a phone the
+screen button and its sentence come first (by style: see 12-save.css). */
 function cheatHtml() {
 var owned = ownedTalentTitles().length,
 list = cheatTalents(),
-n = list.filter(function (c) {
-return c.on;
-}).length;
-if (!owned)
-return '<h4>Cheat Sheet</h4><p class="lcc-hint">Pick some talents first. The cheat sheet is a printable sheet of their rules.</p>';
-if (!list.length)
-return '<h4>Cheat Sheet</h4><p class="lcc-hint">A printable sheet of your talents’ rules. Everything your talents do so far is already in your stats, so there is nothing to print yet.</p>';
+sections = cheatSections(),
+doc = cheatDoc(),
+n = doc.talents.length,
+talentsNote = !owned
+? "No talents picked yet, so the sheet has none."
+: !list.length
+? "Everything your talents do so far is already in your stats, so the sheet lists none of them."
+: "";
 return (
-'<h4>Cheat Sheet</h4><p class="lcc-hint">A printable sheet of your talents’ rules. ' +
-printAdvice(n) +
-"</p>" +
-'<details class="lcc-cheatpick"><summary>Talents on the sheet<span class="lcc-muted lcc-cheatcount">' +
+'<h4>Cheat Sheet</h4><p class="lcc-hint">A booklet for the table: your talents’ rules, then the rules everyone looks up.</p>' +
+'<div class="lcc-cheatlist lcc-cheatparts">' +
+cheatBoxHtml(CHEAT_COVER, "Cover", !!doc.cover, "front and back, with the character’s name") +
+(talentsNote
+? '<p class="lcc-hint lcc-cheatnote">' + talentsNote + "</p>"
+: '<details class="lcc-cheatpick"><summary class="lcc-cheatitem"><span class="lcc-cheatcaret" aria-hidden="true"></span><span>Talents <span class="lcc-muted">' +
 n +
 " of " +
 list.length +
-" ticked</span></summary>" +
+" ticked</span></span></summary>" +
 '<p class="lcc-hint">Talents that are already counted in your stats, spells or techniques are not listed. Untick a talent to leave it off the sheet.</p><div class="lcc-cheatlist">' +
 list
 .map(function (c) {
-return (
-'<label class="lcc-cheatitem"><input type="checkbox" data-cheat="' +
-esc(c.t.title) +
-'"' +
-(c.on ? " checked" : "") +
-"><span>" +
-esc(c.t.title) +
-"</span></label>"
+return cheatBoxHtml(c.t.title, c.t.title, c.on, "");
+})
+.join("") +
+"</div></details>") +
+sections
+.map(function (sec, i) {
+return cheatBoxHtml(
+sec.key,
+sec.title,
+sec.on,
+plural(sec.entries.length, sec.unit) + (i < sections.length - 1 ? ", after your talents" : ", at the end")
 );
 })
 .join("") +
-"</div></details>" +
-'<button type="button" class="lcc-toggle lcc-cheat-btn" data-act="openCheat"' +
-(n ? "" : " disabled") +
-">Open Cheat Sheet (.pdf)</button>"
+"</div>" +
+'<div class="lcc-cheatbtns">' +
+["print", "screen"]
+.map(function (mode) {
+return (
+'<button type="button" class="lcc-toggle lcc-cheat-btn" data-act="openCheat" data-mode="' +
+mode +
+'"' +
+(n || doc.sections.length ? "" : " disabled") +
+">" +
+(mode === "print" ? "Open to print (.pdf)" : "Open to read on a screen (.pdf)") +
+"</button>"
+);
+})
+.join("") +
+"</div>" +
+'<p class="lcc-hint lcc-cheatadvice">' +
+(n || doc.sections.length
+? '<span class="lcc-advprint">' +
+printAdvice(doc) +
+'</span> <span class="lcc-advscreen">To read on a screen: the same content as ' +
+plural(cheatScreenPageCount(doc), "upright page") +
+", in reading order.</span>"
+: "Tick something to print.") +
+"</p>"
 );
 }
 function renderCheat() {
@@ -13977,11 +15188,14 @@ var open = el.querySelector("details") && el.querySelector("details").open;
 el.innerHTML = cheatHtml();
 if (open && el.querySelector("details")) el.querySelector("details").open = true;
 }
-/* Opens the PDF in a new tab. The file name is written into the PDF as its title, which browsers
-show on the tab. */
-function openCheat() {
-var doc = cheatDoc();
-openBlob(new Blob([buildCheatPdf(doc)], { type: "application/pdf" }), doc.fileName);
+/* Opens the PDF in a new tab: laid out to print and fold, or (the button with data-mode
+"screen") its pages in reading order. The file name is written into the PDF as its title,
+which browsers show on the tab. */
+function openCheat(button) {
+var doc = cheatDoc(),
+forPrint = button.getAttribute("data-mode") !== "screen";
+if (!forPrint) doc.fileName = doc.fileName.replace(/\.pdf$/, "_pages.pdf");
+openBlob(new Blob([buildCheatPdf(doc, forPrint)], { type: "application/pdf" }), doc.fileName);
 }
 /* Event handling. Part of App(root); shared state in app/01-main.js.
 Every listener is delegated from root and attached once by attachEvents() (at the end of this file,
