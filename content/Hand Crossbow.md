@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Crossbow]]_
 
 _Thief's basic need._
 
-**Weight**:: 0.25kg
+**Weight**:: 1.5 kg
 **Cost**:: 75 gp
-**Category**:: [[Crossbow]]
-**Properties**:: [[Ammunition]], [[Loading]], [[Ranged]] (10m / 20m)
 **Attack**:: [[Action]]
-**Damage**:: 1d6
-**Type**:: [[Piercing Damage]]
+**Damage**:: 1d4 + ½ [[Precision]]
+**Type**:: [[Piercing Damage|Piercing]]
+**Properties**:: [[Ranged]] (20 m), [[Ammunition]], [[Loading]]
 
 ---
 

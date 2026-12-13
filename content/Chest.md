@@ -1,5 +1,5 @@
 **Cost**: 1 Gold
-**Weight**: 1 Stack
+**Weight**: 10 kg
 
 x
 

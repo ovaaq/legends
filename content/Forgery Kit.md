@@ -1,7 +1,7 @@
 _A small, unassuming kit containing carefully prepared inks, parchments, and seals. With a steady hand and the right knowledge, one can replicate nearly any signature or document, though the law frowns upon such talents._
 
 **Price**:: 1gp
-**Weight**:: 1 Stack
+**Weight**:: 2 kg
 
 This kit contains:
 

@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Sword]]_
 
 _yes._
 
-**Weight**:: 0.25kg
+**Weight**:: 1 kg
 **Cost**:: 2 gp
-**Category**:: [[Sword]]
-**Properties**:: [[Finesse]]
 **Attack**:: [[Double Action]]
-**Damage**:: 2d6 + [[Strength]]
-**Type**:: [[Slashing Damage]]
+**Damage**:: 1d8 + [[Strength]]
+**Type**:: [[Slashing Damage|Slashing]]
+**Properties**:: [[Finesse]], [[Vicious]]
 
 ---
 

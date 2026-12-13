@@ -2,7 +2,8 @@ _[[Common]] [[Hammer]]_
 
 _Hammer for war._
 
-**Weight**:: 1.5kg
+**Weight**:: 1.5 kg
+**Cost**:: 25 gp
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]] or [[Piercing Damage|Piercing]]

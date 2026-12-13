@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Projectile]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Small, sharp and hard to see coming._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.1 kg
 **Cost**:: 2 gp
-**Rank**:: 1
-**Category**:: [[Projectile]]
-**Properties**:: [[Finesse]], [[Light]], [[Ranged]] (1m / 2m), [[Thrown]]
-**Damage**::
+**Attack**:: [[Action]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Piercing Damage|Piercing]]
+**Properties**:: [[Finesse]], [[Thrown]] (6 m)
 
 ---
 

@@ -4,7 +4,7 @@ _[[Heavy Armour]], [[Equipment]]_
 
 _Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
 
-**Weight**:: 1 Stack
+**Weight**:: 12 kg
 **Cost**:: 75 gp
 
 **Armour**:: 16

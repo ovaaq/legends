@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Sword]]_
 
 _Short blade nice nice._
 
-**Weight**:: 0.5kg
+**Weight**:: 1 kg
 **Cost**:: 20 gp
-**Category**:: [[Sword]]
-**Properties**:: [[Finesse]]
 **Attack**:: [[Action]]
-**Damage**:: 1d6
-**Type**:: [[Slashing Damage]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Piercing Damage|Piercing]] or [[Slashing Damage|Slashing]]
+**Properties**:: [[Light]], [[Finesse]]
 
 ---
 

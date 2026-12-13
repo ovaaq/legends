@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Bow]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Light enough to shoot from a saddle._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.5 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Bow]]
-**Properties**:: [[Ammunition]], [[Ranged]] (1m / 2m), [[Two‑Handed]]
-**Damage**::
+**Attack**:: [[Double Action]]
+**Damage**:: 1d8 + [[Precision]]
+**Type**:: [[Piercing Damage|Piercing]]
+**Properties**:: [[Ranged]] (40 m), [[Ammunition]], [[Two-Handed]]
 
 ---
 

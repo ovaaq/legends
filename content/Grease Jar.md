@@ -2,7 +2,7 @@ _[[Adventuring Item]], [[Equipment]]_
 
 _Lore._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.5 kg
 **Cost**:: 5 sp
 
 This jar contains 10 doses of grease. As an [[Double Action]], you can expend 1 dose to coat a 1-meter square surface.

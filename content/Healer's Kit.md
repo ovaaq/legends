@@ -2,7 +2,7 @@ _[[Adventuring Item]], [[Equipment]]_
 
 _Sometimes you get hurt._
 
-**Weight**:: 1 Stack
+**Weight**:: 1.5 kg
 **Cost**:: 2 gp
 
 This kit has 10 uses.

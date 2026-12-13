@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Polearm]]_
 
 _bonk with spikes._
 
-**Weight**:: 0.25kg
-**Cost**:: 2 gp
-**Category**:: [[Polearm]]
-**Properties**:: [[Versatile]]
+**Weight**:: 2.5 kg
+**Cost**:: 5 gp
 **Attack**:: [[Double Action]]
-**Damage**:: 1d4
-**Type**:: [[Piercing Damage]]
+**Damage**:: 1d8 + [[Strength]]
+**Type**:: [[Bludgeoning Damage|Bludgeoning]] or [[Piercing Damage|Piercing]]
+**Properties**:: [[Two-Handed]], [[Defensive]], [[Vicious]]
 
 ---
 

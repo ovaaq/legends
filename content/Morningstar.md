@@ -2,7 +2,7 @@ _[[Common]] [[Hammer]]_
 
 _Flavour text._
 
-**Weight**:: 2.5 kg
+**Weight**:: 2 kg
 **Cost**:: 15 gp
 **Attack**:: [[Double Action]]
 **Damage**:: 1d10 + [[Strength]]

@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Axe]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Hooks a leg as easily as a sheaf._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.5 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Axe]]
-**Properties**:: [[Light]], [[Finesse]]
-**Damage**::
+**Attack**:: [[Action]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Slashing Damage|Slashing]]
+**Properties**:: [[Finesse]], [[Entangling]]
 
 ---
 

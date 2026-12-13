@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Axe]]_
 
 _Big axe._
 
-**Weight**:: 2.5kg
+**Weight**:: 3 kg
 **Cost**:: 20 gp
-**Category**:: [[Axe]]
-**Properties**:: [[Heavy]] (3)
 **Attack**:: [[Triple Action]]
-**Damage**:: 2d12 + [[Strength]]
-**Type**:: [[Slashing Damage]]
+**Damage**:: 2d10 + [[Strength]]
+**Type**:: [[Slashing Damage|Slashing]]
+**Properties**:: [[Two-Handed]], [[Heavy]] (2), [[Entangling]]
 
 ---
 

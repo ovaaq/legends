@@ -2,7 +2,7 @@ _common adventuring gear_
 
 **Description**:: common gear
 **Price**:: 1gp
-**Weight**:: 1 Stack
+**Weight**:: 15 kg
 
 Explorer's Pack includes:
 

@@ -2,7 +2,7 @@
 
 _Lore._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.1 kg
 **Cost**:: 2 gp
 
 Description.

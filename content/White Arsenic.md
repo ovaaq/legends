@@ -2,7 +2,7 @@ _[[Adventuring Item]], [[Equipment]]_
 
 _Lore._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.1 kg
 **Cost**:: 2 gp
 
 If a Creature eats or drinks this poison, it must make a _DC 15 Constitution Saving Throw_.

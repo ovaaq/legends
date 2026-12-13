@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Polearm]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_A walking stick that never lost a fight._
 
-**Weight**:: 2.5 kg
+**Weight**:: 2 kg
 **Cost**:: 3 sp
-
-**Category**:: [[Polearm]]
-**Properties**:: [[Reach]] (2m), [[Versatile]] (1d10)
-**Damage**:: 1d8 [[Bludgeoning Damage]]
+**Attack**:: [[Double Action]]
+**Damage**:: 1d10 + [[Strength]]
+**Type**:: [[Bludgeoning Damage|Bludgeoning]]
+**Properties**:: [[Two-Handed]], [[Defensive]]
 
 ---
 

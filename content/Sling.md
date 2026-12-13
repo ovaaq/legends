@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Projectile]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_A stone, a strap and a good arm._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.1 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Crossbow]]
-**Properties**:: [[Ammunition]], [[Loading]], [[Ranged]] (1m / 2m), [[Two‑Handed]]
-**Damage**::
+**Attack**:: [[Double Action]]
+**Damage**:: 1d6 + [[Precision]]
+**Type**:: [[Bludgeoning Damage|Bludgeoning]]
+**Properties**:: [[Ranged]] (20 m), [[Ammunition]]
 
 ---
 

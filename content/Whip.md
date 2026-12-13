@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Snare]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Crack it once and everyone listens._
 
-**Weight**:: 1 Stack
+**Weight**:: 0.5 kg
 **Cost**:: 2 gp
-**Rank**:: 1
-**Category**:: [[Projectile]]
-**Properties**:: [[Finesse]], [[Light]], [[Ranged]] (1m / 2m), [[Thrown]]
-**Damage**::
-**Type**::
+**Attack**:: [[Double Action]]
+**Damage**:: 1d6 + [[Strength]]
+**Type**:: [[Slashing Damage|Slashing]]
+**Properties**:: [[Finesse]], [[Reach]] (2 m), [[Entangling]]
 
 ---
 

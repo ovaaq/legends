@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Ranged]] (10 m), [[Ammunition]], [[Loading]], [[Special]]
+**Properties**:: [[Ranged]] (10 m), [[Ammunition]], [[Special]]
 
 **Special.** Shooting it makes no sound, so it doesn't reveal where you are.
 

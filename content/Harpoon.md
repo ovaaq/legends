@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Polearm]]_
 
 _Thief's basic need._
 
-**Weight**:: 0.25kg
+**Weight**:: 2 kg
 **Cost**:: 2 gp
-**Category**:: [[Sword]]
-**Properties**:: [[Light]], [[Finesse]], [[Thrown]] (4m / 10m)
-**Attack**:: [[Action]]
-**Damage**:: 1d4
-**Type**:: [[Slashing Damage]] or [[Piercing Damage]]
+**Attack**:: [[Double Action]]
+**Damage**:: 1d8 + [[Strength]]
+**Type**:: [[Piercing Damage|Piercing]]
+**Properties**:: [[Thrown]] (6 m), [[Entangling]]
 
 ---
 

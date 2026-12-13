@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Axe]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Chops wood, chops foes._
 
-**Weight**:: 1 Stack
+**Weight**:: 1 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Axe]]
-**Properties**:: [[Light]], [[Thrown]]
-**Damage**::
+**Attack**:: [[Action]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Slashing Damage|Slashing]]
+**Properties**:: [[Light]], [[Thrown]] (4 m)
 
 ---
 

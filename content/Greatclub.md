@@ -1,11 +1,9 @@
-_[[Weapon]]_
+_[[Common]] [[Hammer]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_A tree branch with ambition._
 
-**Weight**:: 1 Stack
+**Weight**:: 4 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Hammer]]
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d10 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]

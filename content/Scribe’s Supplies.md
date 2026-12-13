@@ -1,7 +1,7 @@
 _A tidy kit of essential tools for any diligent scribe. The wooden box holds quills, inks, and stacks of parchment, ready for letters, records, or hastily scrawled notes. Reliable and practical, it ensures that words are never lost to chance._
 
 **Price**:: 1gp
-**Weight**:: 1 Stack
+**Weight**:: 1 kg
 
 This kit contains:
 

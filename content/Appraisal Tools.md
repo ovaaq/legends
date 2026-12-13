@@ -1,7 +1,7 @@
 _Lore_
 
 **Price**:: 1gp
-**Weight**:: 1 Stack
+**Weight**:: 1 kg
 
 ## This kit contains:
 

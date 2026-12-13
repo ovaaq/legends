@@ -2,7 +2,7 @@ _[[Common]] [[Polearm]]_
 
 _Flavour text._
 
-**Weight**:: 3 kg
+**Weight**:: 5 kg
 **Cost**:: 10 gp
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d8 + [[Strength]]

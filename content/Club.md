@@ -1,14 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Hammer]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Any stick will do._
 
-**Weight**:: 1 Stack
-**Cost**:: 2 gp
-**Rank**:: 1
-**Category**:: [[Hammer]]
+**Weight**:: 1 kg
+**Cost**:: 1 gp
+**Attack**:: [[Action]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Bludgeoning Damage|Bludgeoning]]
 **Properties**::
-**Damage**:: 1d6 + [[Strength]]
-**Type**:: [[Bludgeoning Damage]]
 
 ---
 

@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Hammer]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Armour dents; bones break._
 
-**Weight**:: 1 Stack
+**Weight**:: 2 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Hammer]]
-**Properties**::
-**Damage**::
+**Attack**:: [[Double Action]]
+**Damage**:: 1d10 + [[Strength]]
+**Type**:: [[Bludgeoning Damage|Bludgeoning]]
+**Properties**:: [[Vicious]]
 
 ---
 

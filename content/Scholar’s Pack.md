@@ -2,7 +2,7 @@ _Lore_
 
 **Description**:: common gear
 **Price**:: 1gp
-**Weight**:: 1 Stack
+**Weight**:: 5 kg
 
 Explorer's Pack includes:
 

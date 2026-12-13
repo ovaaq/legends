@@ -3,7 +3,7 @@ _[[Pack]], [[Equipment]]_
 _Lore._
 
 **Description**:: common gear
-**Weight**:: 1 Stack
+**Weight**:: 10 kg
 **Cost**:: 2 gp
 
 Scout's Pack includes:

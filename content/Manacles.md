@@ -1,5 +1,5 @@
 **Cost**: 1 Gold
-**Weight**: 1 Stack
+**Weight**: 1 kg
 
 As a [[Double Action]], you can use Manacles to bind an unwilling [[Small]] or [[Medium]] [[Creature]] within 1 metre of yourself that has the [[Stuck]], [[Incapacitated]] or [[Restrained]] condition if you succeed on a DC 13 [[Sleight of Hand]] [[Check]].
 

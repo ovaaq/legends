@@ -1,13 +1,13 @@
-_[[Weapon]]_
+_[[Common]] [[Polearm]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Throw it far, then go and get it._
 
-**Weight**:: 1 Stack
+**Weight**:: 1 kg
 **Cost**:: 2 gp
-
-**Category**:: [[Projectile]]
-**Properties**:: [[Heavy]] (1), [[Thrown]]
-**Damage**::
+**Attack**:: [[Double Action]]
+**Damage**:: 1d8 + [[Strength]]
+**Type**:: [[Piercing Damage|Piercing]]
+**Properties**:: [[Thrown]] (10 m)
 
 ---
 
