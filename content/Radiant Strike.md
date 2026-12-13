@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Once per turn when you hit with [[Melee Weapon Attack]] you can add 1d4 [[Radiant Damage]]. to damage.
+Once per [[Turn]] when you hit with [[Melee Weapon Attack]] you can add 1d4 [[Radiant Damage]]. to damage.
 
 **Group**:: [[Ancestry Talent]]
 **Following**::

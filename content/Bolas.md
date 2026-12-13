@@ -1,15 +1,15 @@
-_[[Weapon]]_
+_[[Common]] [[Snare]]_
 
 _Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
 
 **Weight**:: 1 kg
-**Cost**:: 2 gp
-**Rank**:: 2
-**Category**:: [[Snare]]
-**Properties**:: [[Finesse]], [[Special]], [[Thrown]], [[Ranged]] (10m / 20m)
+**Cost**:: 1 gp
+**Attack**:: [[Double Action]]
 **Damage**::
+**Type**::
+**Properties**:: [[Finesse]], [[Special]], [[Thrown]], [[Ranged]] (10m)
 
-Attacks with this weapon target only the [[Creature|Creature's]] [[Evasion Class]]. On a hit, a [[Medium]] or smaller creature becomes [[Restrained]]. [[Formless]] [[Creature|Creatures]] are [[Immunity]] to this effect.
+Attacks with this weapon target only the [[Creature|Creature's]] [[Evasion Class]]. On a hit, a [[Medium]] or smaller [[Creature]] becomes [[Stuck]]if you [[Critical Hit]] they become [[Restrained]] instead. [[Formless]] [[Creature|Creatures]] are [[Immunity]] to this effect.
 
 **Escape.** A [[Restrained]] [[Creature]] can attempt an [[Athletics]] or [[Sleight of Hand]] [[Check]] DC 10 to escape.
 

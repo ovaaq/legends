@@ -5,9 +5,10 @@ Attack Procedure
 2. Choose an eligible target.
 3. Pay the Attack's Action cost.
 4. Make an [[Attack Roll]].
-5. Compare the result with the target's indicated Defensive Class.
-6. Determine whether the Attack misses, hits, or scores a [[Critical Hit]].
-7. On a hit, make a [[Damage Roll]] and resolve any additional effects.
+5. Compare the result with the target's [[Armour Class]] or [[Evasion Class]] whichever is higher
+6. Critical hit is when roll nat 20 or attack roll succeeds defensive class by 10 or more
+7. Determine whether the Attack misses, hits, or scores a [[Critical Hit]].
+8. On a hit, make a [[Damage Roll]] and resolve any additional effects.
 
 [[Critical Hit]]
 

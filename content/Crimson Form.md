@@ -1,5 +1,5 @@
 **Requirements**:: [[Mist Form]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _Flavour text_.
 

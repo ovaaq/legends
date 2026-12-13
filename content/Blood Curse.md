@@ -1,5 +1,5 @@
 **Requirements**:: [[Blood Siphon]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _You don’t just cut them. You teach their blood how to escape._
 

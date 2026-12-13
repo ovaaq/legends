@@ -5,7 +5,7 @@ _Lore._
 
 While wearing [[Light Armour]], you ignore the armour's [[Restricting]] property.
 
-]
+**Tree**:: [[Armour Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 

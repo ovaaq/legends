@@ -1,5 +1,5 @@
 **Requirements**:: [[Blood Frenzy]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _With a deliberate pull, you command the blood to leave its body_.
 

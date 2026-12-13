@@ -1,5 +1,5 @@
 **Requirements**:: [[Martial]] [[Rank]] 2+
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 \*Through relentless practice, you have mastered all forms of weaponry. You can now wield even the most complex weapons to your advantage.
 

@@ -1,5 +1,5 @@
 **Requirements**:: [[Vampiric Gift]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _You have learned to siphon vitality from living creatures, turning their essence into your own strength._
 
