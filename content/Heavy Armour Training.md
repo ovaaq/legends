@@ -1,5 +1,5 @@
 **Requirements**:: [[Medium Armour Training]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _lore_
 

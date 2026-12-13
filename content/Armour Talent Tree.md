@@ -7,6 +7,7 @@
 
 - [[Shield Training]]
   - [[Shield Master]]
+  - [[Heavy Shield Training]]
 
 **Theme**:: Effective use of [[Armour]] and [[Shield|Shields]].
 **Group**:: [[Martial Talent]]

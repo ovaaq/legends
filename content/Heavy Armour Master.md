@@ -1,5 +1,5 @@
 **Requirements**:: [[Heavy Armour Training]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _You have mastered the basics of weaponry. Now, your path to martial excellence begins._
 

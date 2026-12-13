@@ -3,22 +3,7 @@
 
 _Flavour text_.
 
-Benefit.
-
-**Tree**:: [[Vampire Talent Tree]]
-**Group**:: [[Innate Talent]]
-**Following**:: [[Vampire Spells II]]
-
----
-
-#talent #innate #vampire #spellcasting #offensive
-
-**Requirement**: [[Blood Spellcasting]]
-**Cost**: 1 Hero Point
-
-_Flavour text_.
-
-You add the following spells to your [[Inborn Spell List]]. Also add one of the following spells to your [[Known Spell]].
+You add the following spells to your [[Innate Spell List]]. Also add one of the following spells to your [[Known Spell]].
 
 [[Bane]]
 [[Charm Humanoid]]
@@ -31,8 +16,10 @@ You add the following spells to your [[Inborn Spell List]]. Also add one of the 
 [[Disguise Self]]
 [[Mage Armour]]
 
+**Tree**:: [[Vampire Talent Tree]]
+**Group**:: [[Innate Talent]]
+**Following**:: [[Vampire Spells II]]
+
 ---
 
-Following Talents: [[Vampire Spells II]]
-
-Part of [[Vampire Talent Tree]]
+#talent #innate #vampire #spellcasting #offensive

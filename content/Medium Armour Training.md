@@ -1,5 +1,5 @@
 **Requirements**:: [[Light Armour Training]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _Lore._
 

@@ -3,7 +3,7 @@ _[[Shield]]_
 _Extra protection._
 
 **Weight**:: 4 kg
-**Cost**:: 5 gp
+**Cost**:: 25 gp
 **Armour**:: +2
 **Properties**:: [[Heavy]] (1)
 

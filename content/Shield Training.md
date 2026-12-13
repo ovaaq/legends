@@ -3,11 +3,11 @@
 
 _Shield good._
 
-Using [[Shield]] will not impose [[Untrained Armour Penalty]].
+Using  [[Light Shield|Light]] or [[Medium Shield]] will not impose [[Untrained Armour Penalty]].
 
 **Tree**:: [[Armour Talent Tree]]
 **Group**:: [[Martial Talent]]
-**Following**:: [[Shield Master]]
+**Following**:: [[Shield Master]], [[Heavy Shield Training]]
 
 ---
 

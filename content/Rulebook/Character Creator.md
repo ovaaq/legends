@@ -187,6 +187,14 @@ border-color: color-mix(in srgb, var(--lcc-ok) 35%, transparent);
 color: var(--lcc-warn);
 border-color: color-mix(in srgb, var(--lcc-warn) 35%, transparent);
 }
+/* A rules page that is still a work in progress (see wipPillHtml). */
+#lcc-app .lcc-pill.lcc-wip {
+color: var(--lcc-warn);
+border-style: dashed;
+border-color: color-mix(in srgb, var(--lcc-warn) 45%, transparent);
+font-size: 0.72rem;
+vertical-align: 0.1em;
+}
 #lcc-app .lcc-pill.lcc-bad {
 color: var(--lcc-bad);
 border-color: var(--lcc-bad);
@@ -1789,6 +1797,16 @@ min-height: 2.1rem;
 border-color: var(--secondary);
 color: var(--secondary);
 }
+/* "WIP" after a spell or technique whose rules page is still a work in progress. */
+#lcc-app .lcc-wipmark {
+margin-left: 0.35rem;
+padding: 0 0.3rem;
+border: 1px dashed currentColor;
+border-radius: 4px;
+font-size: 0.68rem;
+letter-spacing: 0.04em;
+color: var(--lcc-warn);
+}
 #lcc-app button.lcc-chip.on,
 #lcc-app button.lcc-chip.on:hover {
 background: color-mix(in srgb, var(--lcc-ok) 12%, var(--light));
@@ -2445,6 +2463,11 @@ min-width: 0;
 #lcc-app .lcc-wv > b {
 font-size: 1.25rem;
 line-height: 1.25;
+}
+/* "Disadvantage: Heavy (2), Str +1" under the attack of a weapon too heavy for the character */
+#lcc-app .lcc-wv small.lcc-wdis {
+color: var(--lcc-warn);
+font-weight: 600;
 }
 #lcc-app .lcc-wv small {
 font-size: 0.76rem;
@@ -3698,6 +3721,18 @@ border-top-color: color-mix(in srgb, var(--lcc-ok) 22%, transparent);
 min-height: 2.4rem;
 padding: 0.35rem 0.1rem;
 }
+/* Warnings (heavy or untrained gear, too much weight, work-in-progress rules): allowed, so a box
+of their own under the Still open list or the Ready box, in the warning colour. */
+#lcc-app .lcc-warnlist {
+background: color-mix(in srgb, var(--lcc-warn) 6%, var(--light));
+border-color: color-mix(in srgb, var(--lcc-warn) 25%, transparent);
+}
+#lcc-app .lcc-warnlist > b {
+color: var(--lcc-warn);
+}
+#lcc-app .lcc-warnlist ul.lcc-todo li {
+border-top-color: color-mix(in srgb, var(--lcc-warn) 20%, transparent);
+}
 #lcc-app .lcc-cheat {
 margin-top: 1.1rem;
 padding: 0.75rem 0.9rem 0.9rem 0.9rem;
@@ -3840,7 +3875,8 @@ min-height: 2.75rem;
 flex: none;
 font-size: 0.82rem;
 color: #7a4f00;
-min-width: 7.2rem;
+/* as wide as the longest step name ("5 · Spells & Techniques"), so the texts line up */
+min-width: 10.8rem;
 }
 #lcc-app .lcc-todorow span:not(.lcc-chev) {
 flex: 1;
@@ -4383,13 +4419,17 @@ items: [],
 itemBySlug: {},
 formulas: [],
 issues: [],
-rankNames: {}
+rankNames: {},
+wip: {} /* slugs of pages that include the Work in Progress page */
 };
 Object.keys(index).forEach(function (k) {
 var e = new Entry(index[k]);
 if (!e.slug) e.slug = k;
 D.bySlug[e.slug] = e;
+if (/Transclude of work-in-progress/i.test(e._raw)) D.wip[e.slug] = 1;
 var lt = e.title.toLowerCase();
+/* Quartz's tag pages ("tags/defensive") list pages; they are never what a name links to */
+if (/^tags\//.test(e.slug)) return;
 if (!D.byTitle[lt] || e.slug.split("/").length < D.byTitle[lt].slug.split("/").length) D.byTitle[lt] = e;
 });
 var all = Object.keys(D.bySlug).map(function (k) {
@@ -4924,6 +4964,12 @@ if (tradition) dest = "Learned " + tradition[1] + " Spells";
 }
 return dest;
 }
+/* A weapon page starts with its rarity and category ("Common Sword", "Rare Crossbow"): the category
+is the line's last word. "" when the first line is not like that. */
+function weaponCategoryLine(t) {
+var m = /^\s*(?:[A-Z][a-z]+ )?([A-Z][a-z]+)\s*(?:\n|$)/.exec(t);
+return m && !/^(Weapon|Equipment)$/.test(m[1]) ? m[1] : "";
+}
 function parseItem(e) {
 var groups = ["equipment", "alchemical_item", "potion", "adventuring_item", "kit", "pack"];
 if (
@@ -4938,7 +4984,8 @@ var priceS = field(t, "Cost") || field(t, "Price");
 var price = null,
 m;
 if (priceS && (m = /(\d+(?:\.\d+)?)\s*(gp|sp|cp)/i.exec(priceS)))
-price = +m[1] * { gp: 1, sp: 0.1, cp: 0.01 }[m[2].toLowerCase()];
+/* in gp, to the copper: 3 sp is 0.3 gp, not 0.30000000000000004 */
+price = Math.round(+m[1] * { gp: 100, sp: 10, cp: 1 }[m[2].toLowerCase()]) / 100;
 var cat = ITEM_CATEGORIES.filter(function (c) {
 return e.has(c[0]);
 })[0];
@@ -4951,7 +4998,7 @@ tags: e.tags,
 armour: null,
 props: field(t, "Properties") || "",
 damage: field(t, "Damage") || "",
-category: field(t, "Category") || "",
+category: field(t, "Category") || (e.has("weapon") ? weaponCategoryLine(t) : ""),
 rare: e.has("rare")
 };
 var a = field(t, "Armour");
@@ -5050,10 +5097,17 @@ An item is one of
 { type: "talent", name }       the title of a talent
 { type: "ancestry", name }     the title of an ancestry
 { type: "anyCasting" }         the word "Spellcasting": any Spellcasting talent
+{ type: "level", n }           "Level 5+": the character's level
 unmetRequirementText (app/02-derived.js) checks the items against the character. */
 /* Requirement wordings with a fixed shape; item(match) builds the item. Titles are matched after
 these, from D.reqNames. */
 var REQUIREMENT_PATTERNS = [
+{
+pattern: /^Level (\d+)\+?/,
+item: function (m) {
+return { type: "level", n: +m[1] };
+}
+},
 {
 pattern: /^(?:Any )?([A-Z][A-Za-z]+) Rank (\d+)\+?/,
 item: function (m) {
@@ -5160,11 +5214,12 @@ if (x.type === "patron") return "a patron (a Servitude talent)";
 if (x.type === "list") return "something on your " + x.name;
 if (x.type === "learned") return "spells on your " + x.name;
 if (x.type === "anyCasting") return "a Spellcasting talent";
+if (x.type === "level") return "Level " + x.n + "+";
 return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.16";
+var APP_VERSION = "1.17";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -7373,14 +7428,29 @@ return p && p.lifespan ? p.lifespan : "";
 /* Puts the character's numbers in place of attribute names in a rules formula ("8 + Strength"
 becomes "8 + 2"). A sign in front of the name is kept in mind: "- Agility" with Agility -1
 becomes "+ 1", and an attribute of 0 after a sign disappears. calc lists the attributes used. */
+/* Rules pages that include the Work in Progress page ask players to message the rules' author
+before taking what they describe. They can be picked; the lists mark them and the Save Character
+step and the note list them as warnings. */
+var WIP_TIP = "Work in progress: the rules ask you to message their author before taking it.";
+function isWip(slug) {
+return !!D.wip[slug];
+}
+function wipPillHtml(slug) {
+return isWip(slug) ? ' <span class="lcc-pill lcc-wip" title="' + esc(WIP_TIP) + '">Work in progress</span>' : "";
+}
 function attrSub(txt) {
 var used = [];
+/* A half sign before an attribute ("1d4 + half Strength" on a weapon) halves it, rounded down:
+Strength +3 gives 1, Strength -1 gives -1. */
 var out = String(txt || "").replace(
-new RegExp("([+\\-\u2212])?\\s*\\b(" + ATTRS.join("|") + ")\\b", "g"),
-function (m, sg, at) {
+new RegExp("([+\\-\u2212])?\\s*(\u00bd|1/2)?\\s*\\b(" + ATTRS.join("|") + ")\\b", "g"),
+function (m, sg, half, at) {
 var v = C.attr[at] || 0;
+if (half) v = Math.floor(v / 2);
 if (sg === "-" || sg === "\u2212") v = -v;
-used.push(ABBR[at] + " " + sgn(C.attr[at] || 0));
+used.push(
+half ? "half of " + ABBR[at] + " " + sgn(C.attr[at] || 0) + " = " + sgn(v) : ABBR[at] + " " + sgn(C.attr[at] || 0)
+);
 return sg ? (v < 0 ? "\u2212 " + -v : v ? "+ " + v : "") : String(v);
 }
 );
@@ -7555,6 +7625,7 @@ return taken.id !== excludeId && test(T(taken.title));
 function holds(item) {
 if (item.type === "talent") return !!takenCount[item.name.toLowerCase()];
 if (item.type === "ancestry") return ancestries.indexOf(item.name.toLowerCase()) >= 0;
+if (item.type === "level") return lvl() >= item.n;
 if (item.type === "rank")
 return (item.name === "Spellcasting" ? castingRank(ranks) : ranks[item.name] || 0) >= item.n;
 if (item.type === "anyCasting")
@@ -9248,7 +9319,9 @@ esc(treeOf(t));
 return (
 '<div class="lcc-mytalent"><div class="lcc-mthead"><span class="lcc-mtname lcc-mtline"><b>' +
 linkHtml(t.slug) +
-'</b><span class="lcc-mtmeta"><span class="lcc-mtdot"> · </span>' +
+"</b>" +
+wipPillHtml(t.slug) +
+'<span class="lcc-mtmeta"><span class="lcc-mtdot"> · </span>' +
 meta +
 "</span>" +
 talentPickStatusHtml(card) +
@@ -9552,6 +9625,7 @@ esc(t.title) +
 esc(t.title) +
 '">+</button><div class="lcc-tmain"><div class="lcc-tname">' +
 linkHtml(t.slug) +
+wipPillHtml(t.slug) +
 (copies
 ? ' <span class="lcc-pill lcc-ok">' +
 (max > 1 && max < UNLIMITED_COPIES
@@ -9681,11 +9755,12 @@ return (
 '" aria-pressed="' +
 (o.on ? "true" : "false") +
 '"' +
-(o.tip ? ' title="' + esc(o.tip) + '"' : "") +
+(o.tip || isWip(o.slug) ? ' title="' + esc(o.tip || WIP_TIP) + '"' : "") +
 dataAttrs({ act: "togglePick", kind: o.kind, key: o.key, slug: o.slug, replace: o.replaces || null }) +
 (o.disabled ? " disabled" : "") +
 ">" +
 esc(D.bySlug[o.slug].title) +
+(isWip(o.slug) ? '<span class="lcc-wipmark">WIP</span>' : "") +
 "</button>"
 );
 }
@@ -10404,8 +10479,15 @@ return ce ? linkHtml(ce.title, nm) + esc(c.slice(nm.length)) : esc(c);
 /* The Calculated Stats step (AC, EC, HP, resources, special skills, weapon attacks). Part of App(root);
 shared state in app/01-main.js. */
 /* --- weapons: damage dice and properties, for the page and the note --- */
+/* A Finesse weapon's damage uses Precision instead of Strength when Precision is the better of the
+two, like its attack (see weaponAttribute). */
+function finesseText(it, txt) {
+return /Finesse/.test(it.props) && weaponAttribute(it) === "Precision"
+? txt.replace(/\bStrength\b/g, "Precision")
+: txt;
+}
 function weaponInfo(it) {
-var d = attrSub(it.damage.replace(/ Damage$/i, "")),
+var d = attrSub(finesseText(it, it.damage.replace(/ Damage$/i, ""))),
 types = it.dtype
 ? it.dtype
 .replace(/\s*Damage\s*$/i, "")
@@ -10420,7 +10502,7 @@ var props = (it.props || "")
 .map(function (x) {
 x = x.trim();
 var m = /^([^(]+?)\s*(?:\((.*)\))?$/.exec(x);
-return m ? { name: m[1].trim(), extra: m[2] ? attrSub(m[2]).txt : "" } : null;
+return m ? { name: m[1].trim(), extra: m[2] ? attrSub(finesseText(it, m[2])).txt : "" } : null;
 })
 .filter(function (x) {
 return x && x.name;
@@ -10444,7 +10526,8 @@ return linkHtml(tp + " Damage", last ? tp + " Damage" : tp);
 function wPropsHtml(w) {
 return w.props
 .map(function (p) {
-return linkHtml(p.name) + (p.extra ? " (" + esc(p.extra) + ")" : "");
+/* a non-breaking hyphen: "Two-Handed" never breaks between its words */
+return linkHtml(p.name, p.name.replace(/-/g, "\u2011")) + (p.extra ? " (" + esc(p.extra) + ")" : "");
 })
 .join(", ");
 }
@@ -10894,19 +10977,26 @@ return /Ranged|Ammunition/.test(it.props) || /Bow|Crossbow|Sling/i.test(it.categ
 ? "Precision"
 : "Strength";
 }
-function addWeaponStats(st) {
-var martial = C.ranks.Martial || 0;
-Object.keys(S.gear)
+/* The weapons in the character's gear, by title. */
+function ownedWeapons() {
+return Object.keys(S.gear)
 .map(function (slug) {
 return S.gear[slug] > 0 && D.itemBySlug[slug];
 })
 .filter(function (it) {
 return it && it.shopCategory === CAT.WEAPONS;
 })
-.sort(compareTitles)
-.forEach(function (it) {
+.sort(compareTitles);
+}
+function addWeaponStats(st) {
+var martial = C.ranks.Martial || 0;
+ownedWeapons().forEach(function (it) {
 var attr = weaponAttribute(it),
-w = weaponInfo(it);
+w = weaponInfo(it),
+heavy = propN(it.props, "Heavy") || 0;
+/* too weak for a Heavy weapon: its attacks have Disadvantage (also in Warnings) */
+w.disadvantage =
+heavy && C.attr.Strength < heavy ? "Disadvantage: Heavy (" + heavy + "), Str " + sgn(C.attr.Strength) : "";
 addStat(st, {
 title: it.title,
 label: "Attack with " + it.title,
@@ -10919,9 +11009,22 @@ weapon: w
 });
 });
 }
-/* Heavy armour without the Strength for it, and armour or a shield without its training talent. */
+/* Heavy armour or weapons without the Strength for them, and armour or a shield without its
+training talent. */
 function gearWarnings() {
 var warn = [];
+ownedWeapons().forEach(function (it) {
+var heavy = propN(it.props, "Heavy") || 0;
+if (heavy && C.attr.Strength < heavy)
+warn.push(
+it.title +
+" is Heavy (" +
+heavy +
+"): your Strength is " +
+sgn(C.attr.Strength) +
+", so its attacks have Disadvantage."
+);
+});
 [wornArmour(), wornShield()].forEach(function (it) {
 if (!it) return;
 var need = gearRequirements(it);
@@ -11348,7 +11451,9 @@ NOT_STATED +
 esc(x.value) +
 "</b><small>" +
 calcHtml(x.calc) +
-'</small></span><span class="lcc-wv"><span class="lcc-spect">Damage</span><span class="lcc-wdmg">' +
+"</small>" +
+(w.disadvantage ? '<small class="lcc-wdis">' + esc(w.disadvantage) + "</small>" : "") +
+'</span><span class="lcc-wv"><span class="lcc-spect">Damage</span><span class="lcc-wdmg">' +
 wDamageHtml(w) +
 "</span>" +
 (w.dice ? "<small>" + esc(w.dcalc || "no attribute in this weapon’s rules") + "</small>" : "") +
@@ -13186,7 +13291,8 @@ esc(x.text) +
 );
 })
 .join("") +
-'</ul><span class="lcc-muted">You can save anyway; open items are listed in the note.</span></div>'
+'</ul><span class="lcc-muted">You can save anyway; open items are listed in the note.</span></div>' +
+warningsHtml()
 : '<div class="lcc-msg lcc-okmsg">All required steps are done. Ready to save.' +
 (C.lpSpent < totalLp()
 ? " " +
@@ -13195,9 +13301,87 @@ esc(x.text) +
 (totalLp() - C.lpSpent === 1 ? "it" : "them") +
 " later."
 : "") +
-gearReminderHtml() +
 storyRemindersHtml() +
-"</div>";
+"</div>" +
+warningsHtml();
+}
+/* What the rules warn about but allow, as [{ step, text }]: heavy or untrained gear, gear over the
+Carrying Capacity, and what the character took from a rules page that is still a work in
+progress. Listed in this step and at the top of the note. */
+function characterWarnings() {
+var out = [],
+seen = {};
+gearWarnings().forEach(function (text) {
+out.push({ step: "stats", text: text });
+});
+if (capacityWarning())
+out.push({
+step: "gear",
+text: "Your gear weighs " + kgTxt(gearKg().kg) + ", more than you can carry (" + carryCap() + " kg)."
+});
+function wip(step, slug) {
+if (!slug || seen[slug] || !isWip(slug) || !D.bySlug[slug]) return;
+seen[slug] = 1;
+out.push({
+step: step,
+text:
+D.bySlug[slug].title + " is a work in progress: the rules ask you to message their author before taking it."
+});
+}
+[S.primary, S.extra].forEach(function (title) {
+if (title && anc(title)) wip("anc", anc(title).slug);
+});
+S.talents.forEach(function (taken) {
+wip("tal", T(taken.title).slug);
+});
+Object.keys(S.picks).forEach(function (k) {
+(S.picks[k].items || []).forEach(function (slug) {
+wip("abil", slug);
+});
+});
+Object.keys(S.prepared).forEach(function (dest) {
+(S.prepared[dest] || []).forEach(function (slug) {
+wip("abil", slug);
+});
+});
+Object.keys(S.gear).forEach(function (slug) {
+if (S.gear[slug] > 0) wip("gear", slug);
+});
+/* in step order, like the Still open list */
+return out
+.map(function (w, i) {
+return { w: w, step: stepById(w.step).num, i: i };
+})
+.sort(function (a, b) {
+return a.step - b.step || a.i - b.i;
+})
+.map(function (x) {
+return x.w;
+});
+}
+function warningsHtml() {
+var warnings = characterWarnings();
+if (!warnings.length) return "";
+return (
+'<div class="lcc-msg lcc-warnlist"><b>Warnings (' +
+warnings.length +
+')</b><ul class="lcc-todo">' +
+warnings
+.map(function (w) {
+var step = stepById(w.step);
+return (
+'<li><button type="button" class="lcc-todorow" data-act="goto" data-to="' +
+w.step +
+'"><b>' +
+(step ? step.num + " · " + step.title : "") +
+"</b><span>" +
+esc(w.text) +
+'</span><span class="lcc-chev" aria-hidden="true"></span></button></li>'
+);
+})
+.join("") +
+'</ul><span class="lcc-muted">These are allowed; they are listed in the note too.</span></div>'
+);
 }
 /* Backstory sections with nothing in them yet. */
 function emptyStorySections() {
@@ -13246,14 +13430,6 @@ return reminders;
 }
 function storyRemindersHtml() {
 return remindersHtml("Optional, in your backstory:", "story", storyReminders());
-}
-/* Gear that weighs more than the character can carry is allowed, so it is a reminder too. */
-function gearReminderHtml() {
-return capacityWarning()
-? remindersHtml("Worth a look, in your gear:", "gear", [
-{ text: "Your gear weighs " + kgTxt(gearKg().kg) + ", more than you can carry (" + carryCap() + " kg)." }
-])
-: "";
 }
 /* A titled list of rows that jump to a step, and to reminder.focus inside it when given. */
 function remindersHtml(title, step, reminders) {
@@ -14070,6 +14246,14 @@ out.push("> - " + x.text);
 });
 out.push("");
 }
+var warnings = characterWarnings();
+if (warnings.length) {
+out.push("> [!warning] Warnings");
+warnings.forEach(function (w) {
+out.push("> - " + w.text);
+});
+out.push("");
+}
 return out;
 }
 /* --- statistics: ancestry, attributes, skills, saves, derived stats, weapons --- */
@@ -14109,10 +14293,7 @@ return sgn(A[x]);
 ""
 ];
 out = out.concat(noteSkillTables(), noteSpecialSkills(st), noteSaves(st), noteStatTable(st));
-/* armour warnings go with the statistics; the weight warning goes under the Equipment table */
-st.warn.forEach(function (w) {
-out.push("> [!warning] " + w, "");
-});
+/* the gear warnings are in the Warnings list at the top of the note */
 return out.concat(noteWeapons(st));
 }
 function noteSkillTables() {
@@ -14225,7 +14406,7 @@ out.push(
 mdRow([
 noteLink(x.title),
 w.act ? mdLink(w.act) : NOT_STATED,
-x.value,
+x.value + (w.disadvantage ? " (" + mdLink("Disadvantage") + ")" : ""),
 w.dice ? wDamageMd(w, true) : "—",
 w.props.length ? wPropsMd(w) : "—"
 ])
@@ -14402,7 +14583,6 @@ out.push(
 "**Total weight:** **" + mdKg(gearKg().kg) + "** of " + carryCap() + " kg (gear and Treasure Pouch)",
 ""
 );
-if (capacityWarning()) out.push("> [!warning] " + capacityWarning(), "");
 return out;
 }
 /* An item's row: name (with its worn or carried mark), quantity, cost, weight. */

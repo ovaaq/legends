@@ -7,7 +7,7 @@ _Forged to split helmets, and the heads inside them._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d10 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Heavy]] (2), [[Penetrating]]
+**Properties**:: [[Heavy]] (2), [[Two‑Handed]]
 
 ---
 

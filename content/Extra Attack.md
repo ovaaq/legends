@@ -1,4 +1,4 @@
-**Requirements**:: [[Martial Practice]] and [[Martial]] [[Rank]] 4+
+**Requirements**:: [[Level]] 5+ and and [[Martial]] [[Rank]] 4+
 **Cost**:: 5 LP
 
 _More attacks, more hits._

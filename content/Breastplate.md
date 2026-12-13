@@ -5,7 +5,7 @@ _[[Medium Armour]], [[Equipment]]_
 _Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
 
 **Weight**:: 9 kg
-**Cost**:: 2 gp
+**Cost**:: 250 gp
 
 **Armour**:: 16
 **Properties**:: [[Protective]] (2), [[Restricting]] (1), [[Heavy]] (2), [[Metallic]]
