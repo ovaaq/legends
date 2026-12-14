@@ -15,4 +15,4 @@ You can take this [[Talent]] a number of times equal to your [[Level]].
 
 ---
 
-#talent #general #offensive
+#talent #general #offensive #defensive #mobility

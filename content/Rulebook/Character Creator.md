@@ -4267,14 +4267,23 @@ var p = "./";
 for (var i = 0; i < depth; i++) p += "../";
 return p;
 }
+/* The rules index. The site lets browsers keep it for 10 minutes, so right after the rules are
+published a plain fetch (or Quartz's own fetchData) can give the old rules: "no-cache" asks the site
+each time, and an unchanged index costs only a short "not modified" answer. Quartz's copy is the
+fallback when that request fails. */
 function loadIndex() {
+return fetch(rootPath() + "static/contentIndex.json", { cache: "no-cache" })
+.then(function (r) {
+if (!r.ok) throw new Error("The site index answered " + r.status + ".");
+return r.json();
+})
+.catch(function (err) {
 try {
 if (typeof fetchData !== "undefined" && fetchData && fetchData.then) return fetchData;
 } catch (e) {
 /* not on Quartz */
 }
-return fetch(rootPath() + "static/contentIndex.json").then(function (r) {
-return r.json();
+throw err;
 });
 }
 function escapeRegExp(s) {
@@ -5307,7 +5316,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.19";
+var APP_VERSION = "1.20";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
