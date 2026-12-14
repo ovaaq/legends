@@ -123,6 +123,7 @@ ideas
 | [[Lightning Lure.md\|Lightning Lure]]                 |
 | [[Mage Hand.md\|Mage Hand]]                           |
 | [[Message.md\|Message]]                               |
+| [[Metamagic.md\|Metamagic]]                           |
 | [[Mind Sliver.md\|Mind Sliver]]                       |
 | [[Minor Illusion.md\|Minor Illusion]]                 |
 | [[Mocking Taunt.md\|Mocking Taunt]]                   |

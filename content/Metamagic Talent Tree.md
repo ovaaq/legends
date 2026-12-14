@@ -1,5 +1,6 @@
 - [[Metamagic]]
   - [[Increased Metamagic]]
+  - [[Learn Metamagic Options]]
   - [[Greater Metamagic Options]]
     - [[Metamagic Mastery]]
 

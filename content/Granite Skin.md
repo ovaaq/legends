@@ -1,11 +1,9 @@
 **Requirements**:: [[Dwarven Ancestry]] or [[Giant Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Your skin is as hard as stone._
 
-Your skin becomes as hard as stone. You gain a +1 bonus to [[Armour Class]].
-
-This [[Talent]] can be taken twice.
+Your base [[Armour Class]] is 13.
 
 **Group**:: [[Ancestry Talent]]
 **Following**::

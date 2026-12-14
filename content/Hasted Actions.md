@@ -9,7 +9,7 @@ _Flavour._
 
 **Accelerated Reactions.** Once per [[Round]], you can spend 1 [[Haste Point]] to gain an additional [[Reaction]].
 
-**Quick Resolve.** Once per [[Turn]], you can spend 1 [[Haste Point]] to reduce the action cost of a single action by 1, to a minimum of 1.
+**Quick Resolve.** Once per [[Turn]], you can spend 1 [[Haste Point]] to reduce the non spellcasting action cost of a single action by 1, to a minimum of 1.
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]

@@ -1,9 +1,8 @@
 _[[Equipment]]_
 
-[[Buckler]]
-[[Kite Shield]]
-[[Tower Shield]]
-[[Spiked Shield]]
+[[Light Shield]]
+[[Medium Shield]]
+[[Heavy Shield]]
 
 ---
 

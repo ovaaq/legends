@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-**Quick Recovery.** When you finish a [[Short Rest]], gain additional [[Hit Point]] each time you use [[Hit Die]].
+**Quick Recovery.** When you finish a [[Short Rest]], gain additional [[Hit Point]] equal to your [[Constitution]].
 
 **Tree**:: [[Vitality Talent Tree]]
 **Group**:: [[General Talent]]

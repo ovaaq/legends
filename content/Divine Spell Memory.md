@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-You can prepare one additional [[Prepared Spiritual Spells]].
+You can prepare one additional [[Prepared Divine Spells]].
 
 You can take this [[Talent]] multiple times.
 

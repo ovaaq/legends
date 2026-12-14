@@ -1,4 +1,4 @@
-**Requirements**:: [[Martial Initiate]]
+**Requirements**::
 **Cost**:: 2 LP
 
 _Flavour text_.
@@ -9,12 +9,10 @@ Once gained, this increase to your [[Stamina Maximum]] does not change if your [
 
 You can take this [[Talent]] a number of times equal to your [[Level]].
 
-**Tree**:: [[Martial Talent Tree]]
-**Group**:: [[Martial Talent]]
+**Tree**:: [[Capability Talent Tree]]
+**Group**:: [[General Talent]]
 **Following**::
 
 ---
 
-#talent #martial #offensive
-[[Talent]]
-[[Martial Talent]]
+#talent #general #offensive

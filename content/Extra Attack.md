@@ -1,9 +1,9 @@
-**Requirements**:: [[Level]] 5+ and and [[Martial]] [[Rank]] 4+
+**Requirements**:: [[Level]] 5+ and [[Martial]] [[Rank]] 4+
 **Cost**:: 5 LP
 
 _More attacks, more hits._
 
-When you take the [[Attack]] action to make a [[Weapon Attack]] or [[Unarmed Strike]], make two [[Attack|Attacks]] instead of one.
+On your [[Turn]], each [[Weapon Attack]] or [[Unarmed Strike]] you make becomes two [[Attack|Attacks]].
 
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]

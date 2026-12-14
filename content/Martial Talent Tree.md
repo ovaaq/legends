@@ -3,7 +3,6 @@
     - [[Extra Attack]]
   - [[Learn Martial Techniques]]
     - [[Compound Technique]]
-  - [[Increased Stamina]]
   - [[Fighting Stance]]
     - [[Advanced Fighting Stance]]
       - [[Dual Stance]]

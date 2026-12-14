@@ -138,7 +138,6 @@
 | [[Heavy Armour.md\|Heavy Armour]]                                   |
 | [[Hide.md\|Hide]]                                                   |
 | [[History.md\|History]]                                             |
-| [[Hit Die.md\|Hit Die]]                                             |
 | [[Hit Point.md\|Hit Point]]                                         |
 | [[Hit Point Maximum.md\|Hit Point Maximum]]                         |
 | [[Hostile.md\|Hostile]]                                             |
@@ -162,6 +161,7 @@
 | [[Keep Watch.md\|Keep Watch]]                                       |
 | [[Known Spell.md\|Known Spell]]                                     |
 | [[Learned Martial Techniques.md\|Learned Martial Techniques]]       |
+| [[Learned Metamagic Options.md\|Learned Metamagic Options]]         |
 | [[Legend Point.md\|Legend Point]]                                   |
 | [[Legendary Curative Reagent.md\|Legendary Curative Reagent]]       |
 | [[Legendary Essence.md\|Legendary Essence]]                         |
@@ -195,6 +195,7 @@
 | [[Melee Weapon Attack.md\|Melee Weapon Attack]]                     |
 | [[Mental Attribute.md\|Mental Attribute]]                           |
 | [[Metallic.md\|Metallic]]                                           |
+| [[Metamagic Point Maximum.md\|Metamagic Point Maximum]]             |
 | [[Movement Action.md\|Movement Action]]                             |
 | [[Muted.md\|Muted]]                                                 |
 | [[Natural 1.md\|Natural 1]]                                         |

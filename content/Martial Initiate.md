@@ -5,8 +5,6 @@ _You have learned the fundamentals of weaponry. Your path to martial excellence 
 
 Increase your [[Martial]] [[Rank]] by 1.
 
-**Stamina.** Your [[Stamina Maximum]] equals your [[Constitution]]. You spend [[Stamina Point|Stamina Points]] to perform [[Martial Technique|Martial Techniques]] and regain all expended [[Stamina Point|Stamina Points]] when you complete a [[Short Rest]] or [[Long Rest]].
-
 **Martial Techniques.** [[Martial Technique|Martial Techniques]] are specialised combat manoeuvres learned through training and experience. Each technique belongs to one of four categories: [[Offensive Technique|Offensive]], [[Defensive Technique|Defensive]], [[Control Technique|Control]], or [[Support Technique|Support]].
 
 Choose two [[Martial Technique|Martial Techniques]] from the following list and add them to your [[Learned Martial Techniques]].

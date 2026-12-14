@@ -1,4 +1,4 @@
-_[[Shield]]_
+_[[Light Shield]]_
 
 _Extra protection._
 

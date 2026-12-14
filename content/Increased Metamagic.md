@@ -3,7 +3,9 @@
 
 _Flavour text_.
 
-You gain 1 additional [[Metamagic Point]].
+Increase your [[Metamagic Point Maximum]] by 1.
+
+You can take this [[Talent]] a number of times equal to your [[Level]].
 
 **Tree**:: [[Metamagic Talent Tree]]
 **Group**:: [[Spellcasting Talent]]

@@ -1,7 +1,7 @@
 _[[Metamagic]]_
 
-x
+Reduce the action cost of a single spell by 1, to a minimum of 1.
 
 ---
 
-#metamagic
+#metamagic #offensive #utility

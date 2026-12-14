@@ -1,8 +1,8 @@
 _[[1st Level Spell]]_
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
-**Mana**:: 0
+**Mana**:: 1
 **Range**:: 20 metres
 **Duration**:: Instant
 

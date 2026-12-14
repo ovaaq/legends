@@ -1,9 +1,10 @@
 _[[Movement Action]]_
 
 **Execution**:: [[Triple Action]]
+**Stamina**:: 1
 **Target**:: Self
 
-You can move an additional distance equal to three times your [[Walking Speed]] during this [[Turn]]. After taking this action, make a DC 15 [[Constitution Saving Throw]]. On a failure, you gain one level of the [[Winded]] condition. All levels of [[Winded]] gained by sprinting are removed after 10 minutes of rest.
+You can move an additional distance equal to three times your [[Walking Speed]] during this [[Turn]].
 
 ---
 

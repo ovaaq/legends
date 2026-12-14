@@ -4120,15 +4120,16 @@ baseEc: 10,
 attrLimit: 5,
 restHpDiv: 3
 };
-/* Increased Health table: from this Constitution up, the hit die and the hit points per talent. */
+/* Increased Health table: from this Constitution up, the hit points each copy of the talent gives
+(0 or lower: 2, ..., 6 or higher: 8). The rules have no Hit Dice. */
 var HEALTH = [
-{ minCon: 0, die: "d4", hp: 2 },
-{ minCon: 1, die: "d4", hp: 3 },
-{ minCon: 2, die: "d6", hp: 4 },
-{ minCon: 3, die: "d8", hp: 5 },
-{ minCon: 4, die: "d10", hp: 6 },
-{ minCon: 5, die: "d12", hp: 7 },
-{ minCon: 6, die: "d12", hp: 8 }
+{ minCon: -99, hp: 2 },
+{ minCon: 1, hp: 3 },
+{ minCon: 2, hp: 4 },
+{ minCon: 3, hp: 5 },
+{ minCon: 4, hp: 6 },
+{ minCon: 5, hp: 7 },
+{ minCon: 6, hp: 8 }
 ];
 var NUMW = {
 one: 1,
@@ -4151,6 +4152,21 @@ words: how a talent's text names the kind; they are tried in this order, so "ki 
 before "technique" and "cantrip" before "spell". label, plural: what the form calls one of them
 and a group of them. cantrip: for spells, whether the kind is only cantrips or only levelled spells. */
 var PICK_KINDS = [
+/* Metamagic options: a Greater one is one the Greater Metamagic Options page lists */
+{
+tag: "metamagic",
+words: /greater metamagic/,
+label: "Greater Metamagic Option",
+plural: "Greater Metamagic Options",
+within: "Greater Metamagic Options"
+},
+{
+tag: "metamagic",
+words: /metamagic/,
+label: "Metamagic Option",
+plural: "Metamagic Options",
+notWithin: "Greater Metamagic Options"
+},
 { tag: "spell", words: /cantrip/, label: "Cantrip", plural: "Cantrips", cantrip: true },
 { tag: "alchemical_formula", words: /formula/, label: "Alchemical Formula", plural: "Alchemical Formulas" },
 { tag: "rune", words: /rune/, label: "Rune", plural: "Runes" },
@@ -4350,9 +4366,17 @@ this._raw = e.content || "";
 this._text = null;
 }
 Entry.prototype.text = function () {
-if (this._text == null) this._text = decode(this._raw);
+if (this._text == null) this._text = stripQueries(decode(this._raw));
 return this._text;
 };
+/* A Dataview query in a rules page ("TABLE WITHOUT ID ... FROM #talent ... SORT ...") is published
+as its own text: it is not rules text, so it is left out. */
+function stripQueries(s) {
+return s.replace(
+/(^|\n)(?:TABLE|LIST|TASK)\b[^\n]*(?:\n(?:FROM|WHERE|SORT|GROUP BY|FLATTEN|LIMIT)\b[^\n]*)+/g,
+"$1"
+);
+}
 Entry.prototype.has = function (t) {
 return this.tags.indexOf(t) >= 0;
 };
@@ -4398,6 +4422,13 @@ if (!it) return;
 D.items.push(it);
 D.itemBySlug[it.slug] = it;
 },
+/* "Starting Stamina": "Your starting Stamina Maximum equals your Constitution" holds for every
+character. Mana has its own rule (Mana Maximum in app/10-step-stats.js). */
+function startingResource(e, D) {
+if (!/^Starting /.test(e.title)) return;
+var m = /Your starting ([A-Z][a-z]+(?: Point)?) Maximum equals your ([A-Z][a-z]+)/i.exec(e.text());
+if (m && !/^Mana/.test(m[1])) D.startRes.push({ name: m[1], attr: m[2], from: e.title });
+},
 function formula(e, D) {
 if (!/(Save DC|Attack Modifier)$/.test(e.title)) return;
 var f = parseFormula(e);
@@ -4419,6 +4450,7 @@ items: [],
 itemBySlug: {},
 formulas: [],
 issues: [],
+startRes: [] /* resource maximums every character has: { name, attr, from } */,
 rankNames: {},
 wip: {} /* slugs of pages that include the Work in Progress page */
 };
@@ -4450,6 +4482,7 @@ D.saves.sort(function (p, q) {
 return ATTRS.indexOf(p.attr) - ATTRS.indexOf(q.attr);
 });
 addGemstones(D);
+addShieldClasses(D);
 D.items.sort(compareTitles);
 D.talents.forEach(function (t) {
 t.ranks.forEach(function (gain) {
@@ -4727,6 +4760,8 @@ ranks: [],
 ec: 0,
 speed: 0,
 ac: 0,
+baseAc: 0,
+trains: [],
 resources: [],
 resMax: [],
 resInc: [],
@@ -4785,8 +4820,37 @@ if (
 (m = /\+(\d+) bonus to (?:your )?Armour Class/i.exec(t) || /Increase your Armour Class by (\d+)/i.exec(t))
 )
 talent.ac = +m[1];
-talent.health = /Increase your Hit Point Maximum/i.test(t) && /Hit Die/i.test(t);
+/* Granite Skin: "Your base Armour Class is 13" (used when better than the worn armour) */
+if ((m = /Your base Armour Class is (\d+)/i.exec(t))) talent.baseAc = +m[1];
+talent.trains = trainedClasses(t);
+/* Increased Health: "Increase your Hit Point Maximum and current Hit Points by the amount shown in
+the table below" (the table is HEALTH) */
+talent.health = /Increase your Hit Point Maximum and current Hit Points by the amount shown/i.test(t);
 talent.mana = /Increase your Mana Maximum by your Sorcery/i.test(t);
+}
+/* The armour or shield classes a training talent covers: "Using Light or Medium Shield will not
+impose Untrained Armour Penalty" gives ["Light Shield", "Medium Shield"]. */
+function trainedClasses(t) {
+var m = /(?:Using|Wearing)\s+(.+?)\s+will not impose Untrained Armour Penalty/i.exec(t);
+if (!m) return [];
+var parts = m[1].split(/\s*(?:,|\bor\b|\band\b)\s*/).filter(Boolean),
+kind = /\b(Armour|Shield)s?$/.exec(parts[parts.length - 1]);
+return parts.map(function (part) {
+part = part.replace(/^(?:an?|the)\s+/i, "").replace(/Shields$/, "Shield");
+return /\b(Armour|Shield)$/.test(part) || !kind ? part : part + " " + kind[1];
+});
+}
+/* A shield's class (Light, Medium, Heavy): its page's first line ("Light Shield"), or the class
+page that lists it ("Heavy Shield" lists Tower Shield). */
+function addShieldClasses(D) {
+["Light", "Medium", "Heavy"].forEach(function (cls) {
+var page = D.byTitle[cls.toLowerCase() + " shield"];
+if (!page) return;
+page.links.forEach(function (slug) {
+var it = D.itemBySlug[slug];
+if (it && !it.shieldClass) it.shieldClass = cls;
+});
+});
 }
 /* Resource pools: fixed amounts (Ki Points, Rage Dice...), maximums equal to an attribute, and
 increases of a maximum by an attribute. */
@@ -4798,6 +4862,10 @@ while ((m = re.exec(t))) {
 var amount = num(m[1]);
 if (amount > 0) talent.resources.push({ name: resName(m[2], D), amount: amount });
 }
+/* Metamagic: "Your Metamagic Point Maximum is 2"; Increased Metamagic: "Increase your Metamagic
+Point Maximum by 1" */
+re = /(?:Your ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Point) Maximum is|Increase your ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Point) Maximum by) (\d+)\b/g;
+while ((m = re.exec(t))) talent.resources.push({ name: resName(m[1] || m[2], D), amount: +m[3], max: true });
 re = /Your ([A-Z][a-z]+(?: Point)?) Maximum equals your ([A-Z][a-z]+)/g;
 while ((m = re.exec(t))) talent.resMax.push({ name: m[1], attr: m[2] });
 re =
@@ -4828,7 +4896,7 @@ var m,
 re = /(?:These|The following) [^.\n]*? (?:are|is) added to your ([A-Z][A-Za-z ]*? List)/g;
 while ((m = re.exec(t))) talent.addsLists.push(m[1]);
 talent.unlocks = /are unlocked/i.test(t);
-talent.picks = parsePicks(t);
+talent.picks = parsePicks(t, D);
 var prep =
 /choose a number of spells from your ([A-Z][A-Za-z ]*?) equal to (\d+) \+ ([A-Z][a-z]+) \+ ([A-Z][a-z]+) Rank and add them to your ([A-Z][A-Za-z ]*?)(?: list)?\./i.exec(
 t
@@ -4870,6 +4938,8 @@ return k.words.test(words);
 if (!kind) return null;
 var asked = { tag: kind.tag, label: kind.label, level: level ? +level[1] : null };
 if (kind.cantrip != null) asked.cantrip = kind.cantrip;
+if (kind.within) asked.within = kind.within;
+if (kind.notWithin) asked.notWithin = kind.notWithin;
 if (asked.level) asked.label = ordinalTag(asked.level) + " Level " + asked.label;
 return asked;
 }
@@ -4889,18 +4959,18 @@ pool  where the items come from: { type: "own" } (the talent's own list),
 { type: "list", list } (a named list) or { type: "unlocked" } (items already unlocked)
 dest  the list on the character sheet the items are added to
 text  the rules sentence, shown above the choices */
-function parsePicks(t) {
+function parsePicks(t, D) {
 var picks = [];
 /* Lines, and the sentences within a line (each full stop stays with its sentence). */
 t.replace(/\.\s+/g, ".\n")
 .split("\n")
 .forEach(function (sentence) {
-var pick = parsePickSentence(sentence.trim());
+var pick = parsePickSentence(sentence.trim(), D);
 if (pick) picks.push(pick);
 });
 return picks;
 }
-function parsePickSentence(s) {
+function parsePickSentence(s, D) {
 if (
 !/\b(?:choose|select|learn)\b/i.test(s) ||
 /a number of/i.test(s) ||
@@ -4916,7 +4986,13 @@ namedDest = named ? named[1].trim() : "",
 alts = source.quantity
 .split(/\s+or\s+/i)
 .map(function (alt) {
-return alt.split(/\s+and\s+|,\s*/i).map(function (part) {
+/* "two Metamagic options, or one Greater Metamagic option," leaves an empty part */
+return alt
+.split(/\s+and\s+|,\s*/i)
+.filter(function (part) {
+return part.trim();
+})
+.map(function (part) {
 return parsePart(part, namedDest);
 });
 })
@@ -4924,7 +5000,7 @@ return parsePart(part, namedDest);
 return parts.length && parts.every(Boolean);
 });
 if (!alts.length) return null;
-return { alts: alts, pool: source.pool, dest: pickDestination(namedDest, source), text: s };
+return { alts: alts, pool: source.pool, dest: pickDestination(namedDest, source, D), text: s };
 }
 /* Splits what follows "Choose" into the quantity text ("two Cantrips") and the pool the items come
 from; null when the sentence names neither a list nor a destination. */
@@ -4950,13 +5026,15 @@ if (!quantity) return null;
 if (/unlocked/i.test(quantity) && pool.type === "own") pool = { type: "unlocked" };
 return { quantity: quantity, pool: pool };
 }
-/* The sheet list a pick fills: the one its sentence names, otherwise "Known <kind>s" from what is
-picked. Spells learned from a tradition's spell list go to that tradition's Learned list. */
-function pickDestination(namedDest, source) {
+/* The sheet list a pick fills: the one its sentence names, otherwise "Learned <kind>s" when the
+rules have that page ("Learned Metamagic Options"), else "Known <kind>s". Spells learned from a
+tradition's spell list go to that tradition's Learned list. */
+function pickDestination(namedDest, source, D) {
 var dest = namedDest;
 if (!dest) {
-var kind = nounKind(source.quantity);
-dest = kind ? "Known " + kind.label.replace(/^\d\w\w Level /, "") + "s" : "Choices";
+var kind = nounKind(source.quantity),
+kinds = kind ? kind.label.replace(/^\d\w\w Level /, "") + "s" : "";
+dest = !kind ? "Choices" : D && D.byTitle["learned " + kinds.toLowerCase()] ? "Learned " + kinds : "Known " + kinds;
 }
 if (/^Learned Spells?(?: List)?$/i.test(dest) && source.pool.list) {
 var tradition = /^(\w+) Spell List$/i.exec(source.pool.list);
@@ -5018,6 +5096,8 @@ return x.replace(/^\s*[-*]\s*/, "").trim();
 : [];
 }
 it.armourType = e.has("light") ? "Light" : e.has("medium") ? "Medium" : e.has("heavy") ? "Heavy" : null;
+var sc = /^\s*(Light|Medium|Heavy) Shield\s*(?:\n|$)/.exec(t);
+it.shieldClass = it.shopCategory === CAT.SHIELDS && sc ? sc[1] : null;
 return it;
 }
 /* --- gemstones as shop items ---
@@ -5098,10 +5178,17 @@ An item is one of
 { type: "ancestry", name }     the title of an ancestry
 { type: "anyCasting" }         the word "Spellcasting": any Spellcasting talent
 { type: "level", n }           "Level 5+": the character's level
+{ type: "maximum", name, n }   "Metamagic Point Maximum > 5": a resource maximum of at least n
 unmetRequirementText (app/02-derived.js) checks the items against the character. */
 /* Requirement wordings with a fixed shape; item(match) builds the item. Titles are matched after
 these, from D.reqNames. */
 var REQUIREMENT_PATTERNS = [
+{
+pattern: /^([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)*) Maximum\s*(>=|\u2265|>)\s*(\d+)/,
+item: function (m) {
+return { type: "maximum", name: m[1], n: m[2] === ">" ? +m[3] + 1 : +m[3] };
+}
+},
 {
 pattern: /^Level (\d+)\+?/,
 item: function (m) {
@@ -5215,11 +5302,12 @@ if (x.type === "list") return "something on your " + x.name;
 if (x.type === "learned") return "spells on your " + x.name;
 if (x.type === "anyCasting") return "a Spellcasting talent";
 if (x.type === "level") return "Level " + x.n + "+";
+if (x.type === "maximum") return x.name + " Maximum " + x.n + "+";
 return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.17";
+var APP_VERSION = "1.19";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -7580,18 +7668,28 @@ c.ec = 0;
 c.health = 0;
 c.mana = 0;
 c.res = {};
-c.resMax = [];
+c.resLabel = {}; /* "Metamagic Point Maximum" for a pool the rules call a maximum */
+/* Starting Stamina and the like hold for everyone; a talent may still name one (older rules) */
+c.resMax = D.startRes.slice();
+c.baseAc = null; /* the best "base Armour Class" a talent gives: { value, title } */
 S.talents.forEach(function (taken) {
 var t = T(taken.title);
 c.speed += t.speed;
 c.ac += t.ac;
+if (t.baseAc && (!c.baseAc || t.baseAc > c.baseAc.value)) c.baseAc = { value: t.baseAc, title: t.title };
 c.ec += t.ec;
 if (t.health) c.health++;
 if (t.mana) c.mana++;
 t.resources.forEach(function (resource) {
 c.res[resource.name] = (c.res[resource.name] || 0) + resource.amount;
+if (resource.max) c.resLabel[resource.name] = resource.name + " Maximum";
 });
-c.resMax = c.resMax.concat(t.resMax);
+t.resMax.forEach(function (r) {
+var known = c.resMax.some(function (x) {
+return x.name === r.name;
+});
+if (!known) c.resMax.push(r);
+});
 });
 }
 /* LP spent in all (lpSpent), on ancestry (ancLp, the additional ancestry included) and on the rest. */
@@ -7626,6 +7724,7 @@ function holds(item) {
 if (item.type === "talent") return !!takenCount[item.name.toLowerCase()];
 if (item.type === "ancestry") return ancestries.indexOf(item.name.toLowerCase()) >= 0;
 if (item.type === "level") return lvl() >= item.n;
+if (item.type === "maximum") return resourceMaximum(item.name, excludeId) >= item.n;
 if (item.type === "rank")
 return (item.name === "Spellcasting" ? castingRank(ranks) : ranks[item.name] || 0) >= item.n;
 if (item.type === "anyCasting")
@@ -7701,14 +7800,57 @@ if (!t.isAncestry && C.otherLp + t.cost > totalLp() - RULES.ancestryLp)
 return "Only " + (totalLp() - RULES.ancestryLp) + " LP may go to non-ancestry talents";
 return null;
 }
+/* A resource maximum ("Metamagic Point", "Stamina") as the talents give it, leaving out the taken
+talent excludeId: fixed amounts, a starting maximum equal to an attribute, and increases. */
+function resourceMaximum(name, excludeId) {
+var total = 0,
+attr = function (a) {
+return C.attr[a] || 0;
+},
+fromAttr = false;
+D.startRes.forEach(function (r) {
+if (r.name !== name) return;
+fromAttr = true;
+total += Math.max(0, attr(r.attr));
+});
+S.talents.forEach(function (taken) {
+if (taken.id === excludeId) return;
+var t = T(taken.title);
+t.resources.forEach(function (r) {
+if (r.name === name) total += r.amount;
+});
+t.resMax.forEach(function (r) {
+if (r.name === name && !fromAttr) {
+fromAttr = true;
+total += Math.max(0, attr(r.attr));
+}
+});
+t.resInc.forEach(function (r) {
+if (r.name === name) total += Math.max(r.min, attr(r.attr));
+});
+});
+return total;
+}
+/* The talent that trains a class of armour or shield ("Light Armour", "Heavy Shield"), read from
+the talents' "will not impose Untrained Armour Penalty" sentences; then the old names. */
+function trainingFor(cls, isShield, armourType) {
+var t = cls
+? D.talents.filter(function (x) {
+return x.trains.indexOf(cls) >= 0;
+})[0]
+: null;
+if (t) return t.title;
+var old = isShield ? "Shield Training" : armourType ? armourType + " Armour Training" : null;
+return old && T(old) ? old : null;
+}
 /* --- shared queries: used by several steps, the note and the checks --- */
 /* What a worn armour or shield asks of the character: Strength for Heavy gear, and a training
 talent (when that talent exists in the rules). Used by Starting Equipment and the stat warnings. */
 function gearRequirements(it) {
 var heavy = propN(it.props, "Heavy") || 0,
 isShield = it.shopCategory === CAT.SHIELDS,
-training = isShield ? "Shield Training" : it.armourType ? it.armourType + " Armour Training" : null;
-if (training && !T(training)) training = null;
+cls = isShield ? (it.shieldClass ? it.shieldClass + " Shield" : null) : it.armourType ? it.armourType + " Armour" : null,
+training = trainingFor(cls, isShield, it.armourType);
 return {
 heavy: heavy,
 strongEnough: !heavy || C.attr.Strength >= heavy,
@@ -8055,6 +8197,13 @@ note. Part of App(root); shared state in app/01-main.js. */
 function matchKind(slug, k) {
 var e = D.bySlug[slug];
 if (!e || !e.has(k.tag)) return false;
+/* "Greater Metamagic option": one the Greater Metamagic Options page lists (or does not) */
+var listed = function (title) {
+var page = D.byTitle[title.toLowerCase()];
+return !!page && page.links.indexOf(slug) >= 0;
+};
+if (k.within && !listed(k.within)) return false;
+if (k.notWithin && listed(k.notWithin)) return false;
 if (k.tag === "spell" && k.cantrip != null && e.has("cantrip") !== k.cantrip) return false;
 /* a spell without a level tag is offered at every level */
 if (k.level && spellLevel(e) && spellLevel(e) !== k.level) return false;
@@ -8168,9 +8317,9 @@ if (level) return { key: String(level), label: ordinalTag(level) + " Level Spell
 return { key: "9z", label: "Spells" };
 }
 var kind = PICK_KINDS.filter(function (k) {
-return e.has(k.tag);
+return matchKind(s, k);
 })[0];
-return kind ? { key: "m" + kind.tag, label: kind.plural } : { key: "m", label: "Options" };
+return kind ? { key: "m" + kind.label, label: kind.plural } : { key: "m", label: "Options" };
 }
 /* The slugs as [{label, items}], groups in itemGroup's order and items by title. */
 function grouped(list) {
@@ -10579,7 +10728,7 @@ st.warn   warnings about worn armour and shield
 st.carryWarn  the warning that the gear weighs more than the Carrying Capacity, or ""
 st.saves  saving throws: [{ title, attr, value, calc }]
 st.specials  special skills grouped by tradition (see specialStats)
-Numbers the note's frontmatter needs: hp, restHp, hitDice, deathSave, ac, ec, protective,
+Numbers the note's frontmatter needs: hp, restHp, deathSave, ac, ec, protective,
 restricting, armTitle, mana, resourceMax (e.g. resourceMax.Stamina). */
 function stats() {
 var st = { warn: [], list: [], resourceMax: {} };
@@ -10626,7 +10775,6 @@ health =
 HEALTH.filter(function (row) {
 return A.Constitution >= row.minCon;
 }).pop() || HEALTH[0],
-dieSize = health.die,
 hpPerTalent = health.hp,
 healthTalents = ownedTalents(function (t) {
 return t.health;
@@ -10654,19 +10802,6 @@ kind: "core",
 value: st.restHp,
 calc: "HP " + st.hp + " / " + RULES.restHpDiv + " + Con " + fmtNum(A.Constitution) + " (round down)"
 });
-var diceCount = 1 + healthTalents.length;
-st.hitDice = String(diceCount) + dieSize; /* e.g. "2" + "d6" */
-addStat(st, {
-title: "Hit Die",
-kind: "core",
-value: st.hitDice,
-calc:
-diceCount +
-(diceCount === 1 ? " die" : " dice") +
-": 1 base" +
-(healthTalents.length ? " + " + healthTalents[0].title + "\u00a0" + healthTalents.length : ""),
-after: "die size " + dieSize + " (Con\u00a0" + sgn(A.Constitution) + ")"
-});
 st.deathSave = A.Constitution; /* the modifier added to the d20 */
 }
 function addDefenceStats(st) {
@@ -10685,14 +10820,16 @@ return t.ac;
 ecOf = function (t) {
 return t.ec;
 };
-st.ac = (arm ? arm.armour : RULES.baseAc) + (sh ? sh.armour : 0) + sum(acTalents.map(acOf));
+/* a talent's base Armour Class (Granite Skin 13) counts when it is better than the armour's */
+var talentBase = C.baseAc && C.baseAc.value > (arm ? arm.armour : RULES.baseAc) ? C.baseAc : null;
+st.ac = (talentBase ? talentBase.value : arm ? arm.armour : RULES.baseAc) + (sh ? sh.armour : 0) + sum(acTalents.map(acOf));
 addStat(st, {
 title: "Armour Class",
 kind: "core",
 value: st.ac,
 calc: joinCalc(
 [
-arm ? arm.title + " " + arm.armour : "unarmoured " + RULES.baseAc,
+talentBase ? talentBase.title + " " + talentBase.value : arm ? arm.title + " " + arm.armour : "unarmoured " + RULES.baseAc,
 sh ? sh.title + " " + fmtNum(sh.armour) : ""
 ].concat(sourceTexts(talentSources(acTalents, acOf)))
 )
@@ -10801,7 +10938,7 @@ Object.keys(C.res)
 .forEach(function (name) {
 addStat(st, {
 title: name,
-label: resPlural(name),
+label: C.resLabel[name] || resPlural(name),
 kind: "resource",
 value: C.res[name],
 calc: joinCalc(groupRepeats(gainSources("resources", name)))
@@ -11037,7 +11174,7 @@ need.training +
 " for " +
 it.title +
 ": untrained armour stops spellcasting (see " +
-(need.isShield ? "Shield Training" : "Untrained Armour Penalty") +
+"Untrained Armour Penalty" +
 ")."
 );
 });
@@ -11279,7 +11416,6 @@ and Protective are in the Armour box and Evasion Class in its own box; the rest 
 var CORE_STATS = [
 { title: "Hit Point Maximum", page: "card" },
 { title: "Long Rest", page: "card", noteLink: OB + "Long Rest" + CB + " Hit Point Gain" },
-{ title: "Hit Die", page: "card" },
 { title: "Armour Class", page: "armour" },
 { title: "Evasion Class", page: "evasion" },
 { title: "Protective", page: "armour", noteOnlyIfAboveZero: true },
@@ -11370,7 +11506,7 @@ calcHtml(ec.calc) +
 "</small></span></div>"
 );
 }
-/* The core stat cards, with a Death Save card after Hit Die (in the note it is a row of the
+/* The core stat cards, with a Death Save card after Long Rest (in the note it is a row of the
 Saving Throws table, so it is not one of CORE_STATS). */
 function coreCardsHtml(st, by) {
 var deathSave = statCardHtml({
@@ -11385,7 +11521,7 @@ CORE_STATS.filter(function (c) {
 return c.page === "card" && by[c.title];
 })
 .map(function (c) {
-return statCardHtml(by[c.title]) + (c.title === "Hit Die" ? deathSave : "");
+return statCardHtml(by[c.title]) + (c.title === "Long Rest" ? deathSave : "");
 })
 .join("") +
 "</div>"
@@ -14171,7 +14307,6 @@ out.push(
 "speed: " + C.speed,
 "carrying_capacity: " + carryCap(),
 "hp: " + st.hp,
-"hit_dice: " + st.hitDice,
 "ac: " + st.ac,
 "ec: " + st.ec,
 "mana: " + st.mana
@@ -14966,7 +15101,6 @@ var CHEAT_NUMERIC = [
 /^You gain an? \+\d+ bonus to [A-Za-z ]+\.$/i,
 /^(Once gained, )?this increase\b.*\bdoes not change\b/i,
 /^This increase to your\b/i,
-/^You also gain one Hit Die of the indicated size\.$/i,
 /^You can prepare (\w+) additional Prepared [A-Za-z ]+\.$/i,
 /^Wearing (Light|Medium|Heavy) Armour will not impose Untrained Armour Penalty\.$/i,
 /^Learn (one|two|three|four|five|six|\d+|an?) [^.]*\bfrom the (list|table) below\.$/i

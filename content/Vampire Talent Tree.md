@@ -17,6 +17,7 @@
       - [[Greater Metamagic Options|Greater Metamagic Options]]
         - [[Metamagic Mastery|Metamagic Mastery]]
       - [[Increased Metamagic|Increased Metamagic]]
+      - [[Learn Metamagic Options|Learn Metamagic Options]]
     - [[Increased Mana|Increased Mana]]
   - [[Vampire Spells I|Vampire Spells I]]
     - [[Vampire Spells II|Vampire Spells II]]

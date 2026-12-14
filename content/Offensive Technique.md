@@ -6,7 +6,7 @@
 | [[Backstab.md\|Backstab]]                 | **▶▶▶⚡〇**                                          | 0       | Melee  | Bludgeoning                                | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Blinding Strike.md\|Blinding Strike]]   | [[Free Action]]\*                                   | 2       | -     | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Brute Strike.md\|Brute Strike]]         | [[Free Action]]\*                                   | 1       | Melee  | [[Heavy.md\|Heavy]]     | [[Offensive Technique.md\|Offensive Technique]] |
-| [[Charging Strike.md\|Charging Strike]]   | [[Free Action]]\*                                   | 1       | Melee  | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
+| [[Charging Strike.md\|Charging Strike]]   | [[Free Action.md\|Free Action]] | 1       | Melee  | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Counter Strike.md\|Counter Strike]]     | [[Reaction]]\*                                      | 2       | Melee  | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Dazing Strike.md\|Dazing Strike]]       | [[Free Action]]\*                                   | 2       | -     | -                                         | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Deflect Missile.md\|Deflect Missile]]   | [[Reaction]]\*                                      | 2       | Any    | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
