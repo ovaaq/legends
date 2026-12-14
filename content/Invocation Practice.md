@@ -5,7 +5,7 @@ _Flavour text_.
 
 Increase your [[Invocation]] [[Rank]] by 1.
 
-This [[Talent]] can be taken seven times.
+You can take this [[Talent]] a number of times equal to your [[Level]], up to 7 times.
 
 **Tree**:: [[Pact Talent Tree]]
 **Group**:: [[Pact Talent]]

@@ -5,7 +5,7 @@ _You continue honing your skills toward martial mastery._
 
 Increase your [[Martial]] [[Rank]] by 1.
 
-This [[Talent]] can be taken seven times.
+You can take this [[Talent]] a number of times equal to your [[Level]], up to 7 times.
 
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
