@@ -15,7 +15,6 @@
 | [[Feinting Attack.md\|Feinting Attack]]   | [[Free Action]]\*                                   | 1       | Any    | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Glancing Blow.md\|Glancing Blow]]       | [[Free Action]]\*                                   | 1       | Melee  | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Hold the Line.md\|Hold the Line]]       | [[Free Action]]\*                                   | 1       | Melee  | [[Heavy.md\|Heavy]]     | [[Offensive Technique.md\|Offensive Technique]] |
-| [[Immovable Stance.md\|Immovable Stance]] | [[Free Action]]\*                                   | 1       | Melee  | [[Heavy.md\|Heavy]]     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Mighty Blow.md\|Mighty Blow]]           | [[Free Action]]\*                                   | 2       | -     | -                                         | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Obscuring Attack.md\|Obscuring Attack]] | [[Free Action]]\*                                   | 1       | Melee  | [[Heavy.md\|Heavy]]     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Pinning Shot.md\|Pinning Shot]]         | [[Free Action]]\*                                   | 2       | -     | -                                         | [[Offensive Technique.md\|Offensive Technique]] |
@@ -27,7 +26,6 @@
 | [[Riposte.md\|Riposte]]                   | [[Free Action]]\*                                   | 1       | Melee  | [[Finesse.md\|Finesse]] | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Shattering Slam.md\|Shattering Slam]]   | [[Free Action]]\*                                   | 1       | Melee  | [[Heavy.md\|Heavy]]     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Slashing Strike.md\|Slashing Strike]]   | [[Free Action]]\*                                   | 1       | Melee  | Slashing                                   | [[Offensive Technique.md\|Offensive Technique]] |
-| [[Sneak Attack.md\|Sneak Attack]]         | [[Free Action]]\*                                   | 0       | Any    | [[Finesse.md\|Finesse]] | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Sweeping Attack.md\|Sweeping Attack]]   | [[Free Action]]\*                                   | 1       | Melee  | [[Heavy.md\|Heavy]]     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Trick Shot.md\|Trick Shot]]             | [[Action.md\|Action]]           | 1       | Range  | [[Ranged]] or [[Thrown]]                   | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Trip Attack.md\|Trip Attack]]           | [[Free Action]]\*                                   | 1       | Melee  | Any                                        | [[Offensive Technique.md\|Offensive Technique]] |

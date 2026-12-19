@@ -3,7 +3,7 @@
 
 _Dodging._
 
-**Uncanny Dodge.** When an [[Attack]] hits you, provided you are not [[Restrained]] or wearing [[Armour]] with the [[Restricting]] property, you can use your [[Reaction]] to halve the damage taken.
+**Uncanny Dodge.** When an [[Attack]] hits you, you can use your [[Reaction]] and spend 1 [[Stamina Point]] to halve its damage. This costs 1 more [[Stamina Point]] for each point of your [[Armour|Armour's]] [[Restricting]] value. You can't do this while [[Restrained]].
 
 **Tree**:: [[Evasion Talent Tree]]
 **Group**:: [[Martial Talent]]

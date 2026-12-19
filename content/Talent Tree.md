@@ -31,7 +31,6 @@ A [[Talent Tree]] is a structured group of [[Talent|Talents]] arranged in a prog
 ### General Talent Trees
 
 - [[Capability Talent Tree|Capability Talent Tree]] - Increased skill and doing.
-- [[Haste Talent Tree|Haste Talent Tree]] - Extremely fast reactions and actions.
 - [[Healer Talent Tree|Healer Talent Tree]] - Healing others through medical skill.
 - [[Inspirer Talent Tree|Inspirer Talent Tree]] - Inspiring others to their highest potential.
 - [[Luck Talent Tree|Luck Talent Tree]] - Luck helping you and even others.
@@ -52,6 +51,7 @@ A [[Talent Tree]] is a structured group of [[Talent|Talents]] arranged in a prog
 
 - [[Armour Talent Tree|Armour Talent Tree]] - Effective use of [[Armour|Armour]] and [[Shield|Shields]].
 - [[Evasion Talent Tree|Evasion Talent Tree]] - Evading incoming attacks and area effects.
+- [[Haste Talent Tree|Haste Talent Tree]] - Acting faster than anyone.
 - [[Ki Talent Tree|Ki Talent Tree]] - Harnessing Ki to enhance martial prowess.
 - [[Martial Talent Tree|Martial Talent Tree]] - Martial masters with [[Martial Technique|Martial Techniques]].
 - [[Rage Talent Tree|Rage Talent Tree]] - Fighting with pure rage.

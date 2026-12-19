@@ -1,12 +1,12 @@
 _[[Cantrip]]_
 
-**Casting**:: [[Triple Action]]
+**Casting**:: [[Double Action]]
 **Components**:: F, V, S
 **Mana**:: 0
 **Range**:: Melee
 **Duration**:: Instant
 
-**Effect**:: You make your bite magically venomous. Make a [[Melee Spell Attack]] against the target. On a hit, the target takes 2d6 [[Poison Damage]].
+**Effect**:: You make your bite magically venomous. Make a [[Melee Spell Attack]] against the target. On a hit, the target takes 1d10 [[Poison Damage]].
 
 **Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
 

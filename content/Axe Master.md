@@ -5,12 +5,6 @@
 
 When you deal damage with an [[Axe]], its weapon damage die increases by one tier.
 
-- 1d4 becomes 1d6
-- 1d6 becomes 1d8
-- 1d8 becomes 1d10
-- 1d10 becomes 1d12
-- 1d12 becomes 3d4
-
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::

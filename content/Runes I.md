@@ -11,7 +11,6 @@ These [[Rune|Runes]] are added to your [[Rune List]]. Additionally, choose one [
 | [[Rune of Health.md\|Rune of Health]]         | [[Armour.md\|Armour]]                             |
 | [[Rune of Magic.md\|Rune of Magic]]           | [[Weapon.md\|Weapon]]                             |
 | [[Rune of Might.md\|Rune of Might]]           | [[Weapon.md\|Weapon]]                             |
-| [[Rune of Protection.md\|Rune of Protection]] | [[Armour.md\|Armour]]                             |
 | [[Rune of Reactivity.md\|Rune of Reactivity]] | [[Weapon]] or [[Armour]]                                             |
 | [[Rune of Repulsion.md\|Rune of Repulsion]]   | [[Shield.md\|Shield]]                             |
 | [[Rune of Returning.md\|Rune of Returning]]   | [[Object]] less than 10kg                                            |

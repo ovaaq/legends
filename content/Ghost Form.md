@@ -5,20 +5,20 @@ _Flavour text_.
 
 You gain 2 additional [[Spirit Point|Spirit Points]].
 
-**Ghost Form.** As and [[Action]], you can spend 1 [[Spirit Point]] to assume a semi-ethereal, ghostlike form, along with any [[Object|Objects]] you are carrying. This form lasts for 10 minutes, until you dismiss it as a [[Action]] or become [[Unconscious]] or [[Dead]].
+**Ghost Form.** As an [[Action]], you can spend 2 [[Spirit Point|Spirit Points]] to take on a semi-ethereal, ghostly form, along with everything you're carrying. It lasts for 10 minutes, until you end it as a [[Free Action]], or until you fall [[Unconscious]] or die.
 
-While [[Ghost Form]] is active:
+While in [[Ghost Form]]:
 
 - Your [[Walking Speed]] is halved.
-- You gain [[Resistance]] to [[Physical Damage]].
-- You are [[Immunity]] to being [[Stuck]], [[Restrained]], or otherwise physically bound.
-- You have disadvantage to any [[Strength]], [[Agility]], [[Precision]] based [[Attack|Attacks]], [[Check|Checks]] and [[Saving Throw|Saving Throws]].
+- You have [[Resistance]] to [[Physical Damage]].
+- You can't become [[Stuck]], [[Restrained]] or [[Immobilized]].
+- You have [[Disadvantage]] on [[Attack|Attacks]], [[Check|Checks]] and [[Saving Throw|Saving Throws]] that use [[Strength]], [[Agility]] or [[Precision]].
 
-ee]]
+**Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]
 **Following**:: [[Ghostwalk]]
 
 ---
 
-#talent #defensive #mobility
+#talent #spiritual #afterlife #defensive #mobility
 [[Talent]]

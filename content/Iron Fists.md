@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Your [[Unarmed Strike]] deal 1d6 + [[Strength]] damage.
+Your [[Unarmed Strike]] deal 1d4 + [[Strength]] damage.
 
 **Tree**:: [[Ki Talent Tree]]
 **Group**:: [[Martial Talent]]

@@ -8,6 +8,7 @@ _Strand of magic that x._
 | [[Empathetic Connection.md\|Empathetic Connection]] | [[Double Action.md\|Double Action]] | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
 | [[Guiding Strike.md\|Guiding Strike]]               | [[Action.md\|Action]]               | V, S, M\*    | 0    | 4 metres  | 1 minute                                                           |
 | [[Mind Sliver.md\|Mind Sliver]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres | Instant                                                            |
+| [[Mocking Taunt.md\|Mocking Taunt]]                 | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 10 metres | Instant                                                            |
 | [[Mortal Dread.md\|Mortal Dread]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 4 metres  | Instant                                                            |
 | [[Psychic Shock.md\|Psychic Shock]]                 | [[Double Action.md\|Double Action]] | V, S        | 0    | 40 metres | Instant                                                            |
 | [[Shillelagh.md\|Shillelagh]]                       | [[Action.md\|Action]]               | V, S, M\*    | 0    | Touch     | 1 minute                                                           |

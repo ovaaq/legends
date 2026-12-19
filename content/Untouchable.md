@@ -1,9 +1,9 @@
 **Requirements**:: [[Elusive]]
-**Cost**:: 2 LP
+**Cost**:: 3 LP
 
 _No hit please._
 
-**Untouchable.** When an [[Attack]] hits you, provided you are not [[Restrained]] or wearing [[Armour]] with the [[Restricting]] property, you can use your [[Reaction]] to cause it to miss instead. Once you use this [[Talent]], you can’t use it again until you finish a [[Long Rest]].
+**Untouchable.** When an [[Attack]] hits you, you can use your [[Reaction]] and spend 2 [[Stamina Point|Stamina Points]] to make it miss instead. This costs 1 more [[Stamina Point]] for each point of your [[Armour|Armour's]] [[Restricting]] value. You can't do this while [[Restrained]].
 
 **Tree**:: [[Evasion Talent Tree]]
 **Group**:: [[Martial Talent]]

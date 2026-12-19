@@ -12,13 +12,13 @@ _\*Varying amounts of [[Emerald]], consumed by the spell._
 
 For each [[Karat]] of [[Emerald]] used, the spell can produce up to.
 
-|     Type of Material     |   Weight    |
-| :----------------------: | :---------: |
-|  Stone, Plant, Ceramics  |    10kg     |
-| Wood, Leather, Parchment |     1kg     |
-|      Common Metals       |    0.1kg    |
-|       Rare Metals        |     10g     |
-|        Gemstones         | 1 [[Karat]] |
+|          Type of Material           |   Weight    |
+| :---------------------------------: | :---------: |
+|       Stone, Plant, Ceramics        |    10kg     |
+|      Wood, Leather, Parchment       |     1kg     |
+|            Common Metals            |    0.1kg    |
+|             Rare Metals             |     10g     |
+| 1 [[Karat]] [[Gemstone\|Gemstones]] | 1 [[Karat]] |
 
 Objects created by this spell cannot be used as the target of this spell again.
 

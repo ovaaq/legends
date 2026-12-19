@@ -1,5 +1,5 @@
 **Requirements**:: [[Dwarven Ancestry]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _Flavour text_.
 

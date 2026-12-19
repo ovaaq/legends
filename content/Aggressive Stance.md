@@ -1,6 +1,6 @@
-Before you make an [[Melee Attack]], you can choose to roll two dice and take the result furthest from 10. If both dice are equally distant from 10, take the higher result.
+Before you make a [[Melee Attack]], you can roll two d20s and use the one furthest from 10. If both are equally far, use the higher. You can't do this while you have [[Advantage]] or [[Disadvantage]] on the roll.
 
 ---
 
-#fighting_stance
+#fighting_stance #advanced\
 [[Fighting Stance]]

@@ -26,10 +26,12 @@
 | [[Guiding Strike.md\|Guiding Strike]]           | [[Action.md\|Action]]               | V, S, M\*    | 0    | 4 metres   | 1 minute                                                                                     |
 | [[Ignite.md\|Ignite]]                           | [[Double Action.md\|Double Action]] | F, V, S, M\* | 0    | 40 metres  | Instant                                                                                      |
 | [[Infestation.md\|Infestation]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres  | Instant                                                                                      |
+| [[Lightning Lure.md\|Lightning Lure]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 10 metres  | Instant                                                                                      |
 | [[Mage Hand.md\|Mage Hand]]                     | [[Double Action.md\|Double Action]] | V, S        | 0    | 10 metres  | 1 minute                                                                                     |
 | [[Message.md\|Message]]                         | [[Triple Action.md\|Triple Action]] | F, V        | 0    | 40 meters  | 1 round                                                                                      |
 | [[Mind Sliver.md\|Mind Sliver]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres  | Instant                                                                                      |
 | [[Minor Illusion.md\|Minor Illusion]]           | [[Triple Action.md\|Triple Action]] | F, S        | 0    | 10 metres  | 1 minute                                                                                     |
+| [[Mocking Taunt.md\|Mocking Taunt]]             | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 10 metres  | Instant                                                                                      |
 | [[Mortal Dread.md\|Mortal Dread]]               | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 4 metres   | Instant                                                                                      |
 | [[Prestidigitation.md\|Prestidigitation]]       | [[Triple Action.md\|Triple Action]] | S, V        | 0    | 2 metres   | 1 hour                                                                                       |
 | [[Prismatic Ray.md\|Prismatic Ray]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 40 metres  | Instant                                                                                      |
@@ -47,11 +49,11 @@
 | [[Thaumaturgy.md\|Thaumaturgy]]                 | [[Double Action.md\|Double Action]] | V           | 0    | 10 metres  | 1 minute                                                                                     |
 | [[Thunderbolt.md\|Thunderbolt]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres  | Instant                                                                                      |
 | [[Thunderclap.md\|Thunderclap]]                 | [[Triple Action.md\|Triple Action]] | S           | 0    | 20 metres  | Instant                                                                                      |
-| [[Venom Fang.md\|Venom Fang]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | Melee      | Instant                                                                                      |
+| [[Venom Fang.md\|Venom Fang]]                   | [[Double Action.md\|Double Action]] | F, V, S     | 0    | Melee      | Instant                                                                                      |
 | [[Vine Lash.md\|Vine Lash]]                     | [[Double Action.md\|Double Action]] | V, S, M\*    | 0    | 4 metres   | Instant                                                                                      |
 | [[Water Bolt.md\|Water Bolt]]                   | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 20 metres  | Instant                                                                                      |
 | [[Wind Slash.md\|Wind Slash]]                   | [[Double Action.md\|Double Action]] | V, S        | 0    | 40 metres  | Instant                                                                                      |
-| [[Withering Touch.md\|Withering Touch]]         | [[Double Action.md\|Double Action]] | F, S        | 0    | Melee      | Instant                                                                                      |
+| [[Withering Touch.md\|Withering Touch]]         | [[Triple Action.md\|Triple Action]] | F, S        | 0    | Melee      | Instant                                                                                      |
 
 ---
 

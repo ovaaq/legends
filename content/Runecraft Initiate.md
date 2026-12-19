@@ -10,9 +10,9 @@ These [[Rune|Runes]] are added to your [[Rune List]].
 ##### 1st Level Runes
 
 - [[Rune of Might]]
-- [[Rune of Protection]]
 - [[Rune of Strength]]
 - [[Rune of Vitality]]
+- some rune
 
 **Runic Knowledge.** Choose two [[1st Level Rune|1st Level Runes]] from your [[Rune List]] and add them to your [[Known Runes List]].
 

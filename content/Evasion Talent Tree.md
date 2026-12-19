@@ -11,5 +11,4 @@
 
 ---
 
-#martial #talent_tree\
-[[Talent Tree]]
+#martial #talent_tree

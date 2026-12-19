@@ -1,5 +1,5 @@
 **Requirements**:: [[Halfling Ancestry]]
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _Flavour text_.
 
@@ -10,5 +10,5 @@ When you roll a 1 on an [[Attack Roll]], [[Check]], or [[Saving Throw]], you may
 
 ---
 
-#talent #halfling  #ancestry #defensive
+#talent #halfling  #ancestry #defensive #utility #offensive
 [[Talent]][[Ancestry Talent]]

@@ -1,11 +1,11 @@
 **Requirements**:: [[Always Prepared]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour text_.
 
 You gain 1 additional [[Haste Point]].
 
-**Tempo Shift.** Once per round, you may spend 1 [[Haste Point]] to move your position up in the [[Initiative Order]] by one.
+**Tempo Shift.** At the start of each [[Round]], you can spend 1 [[Haste Point]] to swap places in the [[Initiative Order]] with the [[Creature]] directly ahead of you. The new order lasts for the rest of the Encounter.
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ You gain 1 additional [[Haste Point]].
 
 ---
 
-#talent #general #haste #utility
+#talent #martial #haste #utility
 [[Talent]][[General Talent]]

@@ -9,8 +9,8 @@ _[[Cantrip]]_
 **Effect**:: A blinding light shoots forth from your palm. Each [[Creature]] in a 4-metre [[Cone]] must make a [[Constitution Saving Throw]].
 
 **Success:** No effect.
-**Failure:** Target takes 1d4 [[Fire Damage]].
-**Critical Failure:** Target takes 1d4 [[Fire Damage]] and is [[Blinded]] until the start of your next turn.
+**Failure:** Target takes 1d8 [[Fire Damage]].
+**Critical Failure:** Target takes 1d8 [[Fire Damage]] and is [[Blinded]] until the start of your next turn.
 
 **Upcasting**:: For each 2 additional two mana spent, the damage increases by 1d6.
 

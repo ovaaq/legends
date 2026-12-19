@@ -4,7 +4,7 @@ _Flavour text_
 
 Increase your [[Evasion Class]] by 1.
 
-This [[Talent]] can be taken 5 times.
+You can take this [[Talent]] a number of times equal to your [[Level]], up to 5 times.
 
 **Tree**:: [[Evasion Talent Tree]]
 **Group**:: [[Martial Talent]]

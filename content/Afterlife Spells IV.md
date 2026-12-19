@@ -18,7 +18,7 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Spirit of Death]]
 - [[Nightmare]]
 - [[Death Ward]]
--
+- [[Vanish]]
 
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]

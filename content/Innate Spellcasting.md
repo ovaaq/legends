@@ -1,5 +1,5 @@
 **Requirements**:: [[Learned Innate Spells]] has [[Spell|Spells]]
-**Cost**:: 5 LP
+**Cost**:: 4 LP
 
 _Magic flows in your blood._
 

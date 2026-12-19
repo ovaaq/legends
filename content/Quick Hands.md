@@ -1,11 +1,11 @@
 **Requirements**:: [[Hasted Actions]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour text_.
 
 You gain 1 additional [[Haste Point]].
 
-Your quick hands allow you to act with unusual speed. You can spend 1 [[Action]] to make a [[Sleight of Hand]] [[Check]] or to take the [[Disarm Trap]], or [[Pick Lock]] action.
+You can make a [[Sleight of Hand]] [[Check]], or take the [[Disarm Trap]] or [[Pick Lock]] action, as a single [[Action]].
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ Your quick hands allow you to act with unusual speed. You can spend 1 [[Action]]
 
 ---
 
-#talent #general #haste #utility
+#talent #martial #haste #utility
 [[Talent]][[General Talent]]

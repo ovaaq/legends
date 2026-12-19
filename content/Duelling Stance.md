@@ -1,4 +1,4 @@
-Once per turn, when you hit a [[Creature]] with an [[Attack]], it loses one available [[Reaction]].
+Once per [[Turn]], when you hit a [[Creature]] with an [[Attack]], it can't use a [[Reaction]] until the start of its next [[Turn]].
 
 ---
 

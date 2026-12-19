@@ -32,7 +32,6 @@
 | [[Silencing Strike.md\|Silencing Strike]]                      |
 | [[Slashing Strike.md\|Slashing Strike]]                        |
 | [[Slowing Strike.md\|Slowing Strike]]                          |
-| [[Sneak Attack.md\|Sneak Attack]]                              |
 | [[Spring Up.md\|Spring Up]]                                    |
 | [[Taunting Strike.md\|Taunting Strike]]                        |
 | [[Trick Shot.md\|Trick Shot]]                                  |

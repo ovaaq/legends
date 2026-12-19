@@ -3,12 +3,13 @@
 
 _You have mastered the basics of weaponry. Now, your path to martial excellence begins._
 
-While you are not [[Restrained]] or wearing [[Armour]] with the [[Restricting]] property
-You can nimbly dodge out of the way of certain area effects, such as a red dragon’s fiery breath or an Ice Storm spell. When you are subjected to an effect that calls for an [[Agility Saving Throw]], you treat your result as one tier higher than rolled:
+When you make an [[Agility Saving Throw]], your result counts as one tier better than rolled:
 
-- A [[Critical Failure]] becomes a [[Failure]]
-- A [[Failure]] becomes a [[Success]]
-- A [[Success]] becomes a [[Critical Success]]
+- A [[Critical Failure]] becomes a [[Failure]].
+- A [[Failure]] becomes a [[Success]].
+- A [[Success]] becomes a [[Critical Success]].
+
+You lose this benefit while you're [[Incapacitated]] or [[Restrained]], or while you're wearing [[Armour]] with the [[Restricting]] property.
 
 **Tree**:: [[Evasion Talent Tree]]
 **Group**:: [[Martial Talent]]

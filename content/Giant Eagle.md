@@ -20,4 +20,4 @@ _[[Medium]] [[Natural Beast]]_
 [[Creature]]
 [[Natural Beast]]
 
-![[99 - Files/Pasted image 20260108121419.png]]
+![[Pasted image 20260108121419.png]]

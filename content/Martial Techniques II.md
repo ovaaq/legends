@@ -15,7 +15,6 @@ The following [[2nd Level Martial technique|2nd Level Martial techniques]] are u
 | [[Deflect Missile.md\|Deflect Missile]]           | [[Reaction]]\*                                      | 2       | Any       | Any                                    | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Exposing Strike.md\|Exposing Strike]]           | [[Free Action]]\*                                   | 2       | -        | -                                     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Hold the Line.md\|Hold the Line]]               | [[Free Action]]\*                                   | 1       | Melee     | [[Heavy.md\|Heavy]] | [[Offensive Technique.md\|Offensive Technique]] |
-| [[Immovable Stance.md\|Immovable Stance]]         | [[Free Action]]\*                                   | 1       | Melee     | [[Heavy.md\|Heavy]] | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Intercept.md\|Intercept]]                       | [[Reaction]]\*                                      | 2       | Melee     | Any                                    | [[Control Technique.md\|Control Technique]]     |
 | [[Mighty Blow.md\|Mighty Blow]]                   | [[Free Action]]\*                                   | 2       | -        | -                                     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Obscuring Attack.md\|Obscuring Attack]]         | [[Free Action]]\*                                   | 1       | Melee     | [[Heavy.md\|Heavy]] | [[Offensive Technique.md\|Offensive Technique]] |

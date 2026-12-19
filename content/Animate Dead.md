@@ -4,7 +4,7 @@ _[[3rd Level Spell]]_
 **Components**:: F, V, S, M\*
 **Mana**:: 3
 **Range**:: 10 metres
-**Duration**:: Permanent
+**Duration**:: 7 days
 
 _\*A 2-[[Karat]] [[Tourmaline]], consumed by the [[Spell]]._
 

@@ -9,8 +9,8 @@ _[[Cantrip]]_
 **Effect**:: You summon a wound in your enemy. Choose one target you can see within range. Target must make a [[Constitution Saving Throw]].
 
 **Success:** Target takes no damage.
-**Failure:** Target takes 1d8 [[Necrotic Damage]].
-**Critical Failure:** Target takes 1d8 [[Necrotic Damage]] and gains [[Bleeding]]\(1) condition.
+**Failure:** Target takes 1d12 [[Necrotic Damage]].
+**Critical Failure:** Target takes 1d12 [[Necrotic Damage]] and gains [[Bleeding]]\(1) condition.
 
 **Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
 

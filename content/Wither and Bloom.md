@@ -10,12 +10,12 @@ _[[2nd Level Spell]]_
 
 **Critical Success:** No effect.
 **Success:** A target takes half damage.
-**Failure:** A target takes 1d8 [[Necrotic Damage]].
+**Failure:** A target takes 2d8 [[Necrotic Damage]].
 **Critical Failure:** A target takes double damage.
 
 In addition, one [[Creature]] of your choice in that area regains [[Hit Point|Hit Points]] equalling half the total damage dealt.
 
-**Upcasting**:: For each 1 additional mana spentthe radius increases by 1 metre.
+**Upcasting**:: For each 1 additional mana spent the radius increases by 1 metre.
 
 **Type**:: [[Distortion Magic]]
 

@@ -1,5 +1,5 @@
 **Requirements**:: [[Uncanny Dodge]]
-**Cost**:: 3 LP
+**Cost**:: 2 LP
 
 _elusive._
 

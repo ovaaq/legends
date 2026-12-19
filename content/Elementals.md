@@ -15,7 +15,7 @@ earth + water = clay elemental
 Final Fusion
 air + fire + earth + water combo elemental
 
-![[99 - Files/Pasted image 20250912200155.png]]
+![[Pasted image 20250912200155.png]]
 
 Elemental Transformation
 air elemental

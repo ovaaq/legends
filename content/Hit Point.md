@@ -1,7 +1,5 @@
 ---
 publish: true
-aliases:
-  - HP
 ---
 
 ---

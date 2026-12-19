@@ -1,5 +1,4 @@
 - [[Increased Attribute]]
-- [[Increased Stamina]]
 - [[Skill Practice]]
   - [[Reliable Talent]]
   - [[Jack of All Trades]]

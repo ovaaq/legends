@@ -1,4 +1,4 @@
-![[99 - Files/Pasted image 20260706220234.png|250]]
+![[Pasted image 20260706220234.png|250]]
 
 _[[Heavy Armour]], [[Equipment]]_
 

@@ -1,6 +1,6 @@
 _[[Cantrip]]_
 
-**Casting**:: [[Double Action]]
+**Casting**:: [[Triple Action]]
 **Components**:: F, S
 **Mana**:: 0
 **Range**:: Melee

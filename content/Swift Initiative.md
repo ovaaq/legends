@@ -1,11 +1,11 @@
 **Requirements**:: [[Hasted Actions]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour._
 
 You gain 1 additional [[Haste Point]].
 
-You gain 1d4 bonus to your [[Initiative]] [[Check]].
+**Swift Initiative.** After you roll an [[Initiative]] [[Check]], you can spend 1 [[Haste Point]] to roll an additional d20 and use the higher result.
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ You gain 1d4 bonus to your [[Initiative]] [[Check]].
 
 ---
 
-#talent #general #haste #utility
+#talent #martial #haste #utility
 [[Talent]][[General Talent]]

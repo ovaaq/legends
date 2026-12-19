@@ -7,7 +7,6 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 #### 3rd Level Spells
 
-- [[Vanish]]
 - [[Blazing Step]]
 - [[Fly]]
 - [[Haste]]
@@ -22,6 +21,7 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Nearest Summoning Stone]]
 - [[Stasis]]
 - [[Unseen Step]]
+-
 - x
 - x
 - x

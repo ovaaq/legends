@@ -1,4 +1,4 @@
-![[99 - Files/Pasted image 20260706215627.png|250]]
+![[Pasted image 20260706215627.png|250]]
 
 _[[Medium Armour]], [[Equipment]]_
 

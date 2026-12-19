@@ -9,4 +9,4 @@ _[[Gemstone]]_
 | 4 [[Karat]] [[Tourmaline]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Tourmaline]] | 10 g   | 200 gp |
 
-![[99 - Files/Pasted image 20260823101559.png]]
+![[Pasted image 20260823101559.png]]

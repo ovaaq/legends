@@ -17,7 +17,7 @@
 | [[Call Object.md\|Call Object]]                         | [[Double Action.md\|Double Action]] | V, S        | 1    | 20 metres | Instant                                                            |
 | [[Call to Duel.md\|Call to Duel]]                       | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
 | [[Charm Humanoid.md\|Charm Humanoid]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 hour                                                             |
-| [[Chromatic Orb.md\|Chromatic Orb]]                     | [[Double Action.md\|Double Action]] | V, S, M\*    | 1    | 20 metres | Instant                                                            |
+| [[Chromatic Orb.md\|Chromatic Orb]]                     | [[Triple Action.md\|Triple Action]] | V, S, M\*    | 1    | 20 metres | Instant                                                            |
 | [[Colour Spray.md\|Colour Spray]]                       | **▶▶▶⚡〇**                                              | F, V, S, M\* | 1    | 20 metres | Instant                                                            |
 | [[Command.md\|Command]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | Instant                                                            |
 | [[Comprehend Languages.md\|Comprehend Languages]]       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self      | 1 hour                                                             |

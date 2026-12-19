@@ -1,6 +1,5 @@
 ---
 publish: true
-title: Character Creator
 ---
 
 Use this form to create your character. See [[2 Character Creation|Character Creation]] for detailed guidance.

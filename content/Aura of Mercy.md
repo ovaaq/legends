@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-**Aura of Mercy.** When a [[Creature]] other than you within 2 metres takes [[Damage]] dealt by another [[Creature]], you can cause that damage to become [[Non-lethal Damage]].
+**Aura of Mercy.** When a [[Creature]] other than you within 2 metres takes [[Damage]] dealt by another [[Creature]], you can choose that  the [[Damage]] to become [[Non-lethal Damage]].
 
 **Tree**:: [[Harmony Talent Tree]]
 **Group**:: [[Divine Talent]]

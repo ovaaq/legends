@@ -12,7 +12,7 @@ Having a halfling ancestry you unlock multiple [[Ancestry Talent|Ancestry Talent
 | ------------------------------------------------------------------ | ---- | ------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | [[Animal Connection.md\|Animal Connection]]     | 1 LP | [[Halfling Ancestry.md\|Halfling Ancestry]]      | -                                                                 |
 | [[Brave Soul.md\|Brave Soul]]                   | 1 LP | [[Halfling Ancestry.md\|Halfling Ancestry]]      | -                                                                 |
-| [[Fortune’s Favour.md\|Fortune’s Favour]]       | 1 LP | [[Halfling Ancestry.md\|Halfling Ancestry]]      | -                                                                 |
+| [[Fortune’s Favour.md\|Fortune’s Favour]]       | 2 LP | [[Halfling Ancestry.md\|Halfling Ancestry]]      | -                                                                 |
 | [[Halfling Spells I.md\|Halfling Spells I]]     | 2 LP | [[Halfling Ancestry.md\|Halfling Ancestry]]      | [[Halfling Spells II.md\|Halfling Spells II]]   |
 | [[Halfling Spells II.md\|Halfling Spells II]]   | 2 LP | [[Halfling Spells I.md\|Halfling Spells I]]      | [[Halfling Spells III.md\|Halfling Spells III]] |
 | [[Halfling Spells III.md\|Halfling Spells III]] | 2 LP | [[Halfling Spells II.md\|Halfling Spells II]]    | [[Halfling Spells IV.md\|Halfling Spells IV]]   |

@@ -1,8 +1,8 @@
-_[[3rd Level Spell]]_
+_[[4th Level Spell]]_
 
 **Casting**:: [[Reaction]]
 **Components**:: F, V, S
-**Mana**:: 3
+**Mana**:: 4
 **Range**:: Self
 **Duration**:: 1 [[Turn]]
 
@@ -16,10 +16,10 @@ At the start of your next [[Turn]], you return to an unoccupied space of your ch
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                      |
-| -------------------------------------------------------------------- |
-| [[Afterlife Spells III.md\|Afterlife Spells III]] |
-| [[Spacetime Spells III.md\|Spacetime Spells III]] |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Afterlife Spells IV.md\|Afterlife Spells IV]] |
+| [[Spacetime Spells IV.md\|Spacetime Spells IV]] |
 
 ---
 

@@ -9,10 +9,9 @@
     - [[Cunning Action]]
       - [[Action Surge]]
 
-**Theme**:: Extremely fast reactions and actions.
-**Group**:: [[General Talent]]
+**Theme**:: Acting faster than anyone.
+**Group**:: [[Martial Talent]]
 
 ---
 
-#talent_tree #general
-[[Talent Tree]]
+#talent_tree #martial

@@ -5,9 +5,9 @@ _Flavour._
 
 You gain 1 additional [[Haste Point]].
 
-You have [[Advantage]] on [[Attack Roll|Attack Rolls]] against [[Flat-Footed]] targets.
+You have [[Advantage]] on [[Attack Roll|Attack Rolls]] against [[Flat-Footed]] [[Creature|Creatures]].
 
-**First Movement.** Before the first round of [[Encounter]], you may spend 1 [[Haste Point]] to move up to your [[Walking Speed]].
+**First Movement.** When an [[Encounter]] begins, before anyone takes a [[Turn]], you can spend 1 [[Haste Point]] to move up to your [[Walking Speed]].
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -15,5 +15,5 @@ You have [[Advantage]] on [[Attack Roll|Attack Rolls]] against [[Flat-Footed]] t
 
 ---
 
-#talent #general #haste #offensive #mobility
+#talent #martial #haste #offensive #mobility
 [[Talent]][[General Talent]]

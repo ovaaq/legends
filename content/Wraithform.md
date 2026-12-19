@@ -5,9 +5,9 @@ _Flavour text_.
 
 You gain 2 additional [[Spirit Point|Spirit Points]].
 
-While your [[Ghost Form]] is active, you gain a [[Flying Speed]] equal to your [[Walking Speed]]. You also gain [[Darkvision]] and can see through [[Magical]] darkness.
+**Wraith.** While in [[Ghost Form]], you have a [[Flying Speed]] equal to your current [[Walking Speed]], and you have [[Darkvision]] that also sees through [[Magical]] darkness.
 
-**Life Drain.** While your [[Ghost Form]] is active, you can spend 1 [[Spirit Point]] as a [[Double Action]] to drain the life force of a [[Creature]] within 1 metre of you. The target must make a [[Constitution Saving Throw]] against your [[Spiritual Spell Save DC]].
+**Life Drain.** While in [[Ghost Form]], you can use a [[Double Action]] and spend 1 [[Spirit Point]] to drain a living [[Creature]] within 1 metre of you. The target must make a [[Constitution Saving Throw]] against your [[Spiritual Spell Save DC]].
 
 **Critical Success:** No effect.
 **Success:** The target takes half damage.

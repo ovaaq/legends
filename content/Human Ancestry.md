@@ -21,7 +21,7 @@ Having a human ancestry you unlock multiple [[Ancestry Talent|Ancestry Talents]]
 | [[Relentless Endurance.md\|Relentless Endurance]] | 2 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 | [[Resourceful.md\|Resourceful]]                   | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 | [[Social Chameleon.md\|Social Chameleon]]         | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
-| [[Versatile Heritage.md\|Versatile Heritage]]     | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
+| [[Versatile Heritage.md\|Versatile Heritage]]     | 2 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 | [[Wayfinder.md\|Wayfinder]]                       | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 
 ---

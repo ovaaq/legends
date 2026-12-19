@@ -1,4 +1,4 @@
-![[99 - Files/Pasted image 20260706220020.png|250]]
+![[Pasted image 20260706220020.png|250]]
 
 _[[Common]] [[Heavy Armour]]_
 

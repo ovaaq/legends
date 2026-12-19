@@ -1,11 +1,11 @@
 **Requirements**:: [[Hasted Actions]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour text_.
 
 You gain 1 additional [[Haste Point]].
 
-You are immune to the [[Flat-Footed]] condition.
+You can't become [[Flat-Footed]].
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ You are immune to the [[Flat-Footed]] condition.
 
 ---
 
-#talent #general #haste #defensive
+#talent #martial #haste #defensive
 [[Talent]][[General Talent]]

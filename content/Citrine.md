@@ -9,4 +9,4 @@ _[[Gemstone]]_
 | 4 [[Karat]] [[Citrine]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Citrine]] | 10 g   | 200 gp |
 
-![[99 - Files/Pasted image 20260823102250.png]]
+![[Pasted image 20260823102250.png]]

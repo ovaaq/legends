@@ -1,4 +1,4 @@
-![[99 - Files/Pasted image 20260706215443.png|250]]
+![[Pasted image 20260706215443.png|250]]
 
 _[[Light Armour]], [[Equipment]]_
 

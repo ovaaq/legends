@@ -5,7 +5,7 @@ _Flavour text_.
 
 You gain 1 additional [[Haste Point]].
 
-**Accelerated Execution.** You can spend 3 [[Haste Point|Haste Points]] to take another turn immediately after your current [[Turn]]. You can use this effect once per [[Round]].
+**Action Surge.** Once per [[Encounter]], you can spend 3 [[Haste Point|Haste Points]] to take an extra [[Turn]] immediately after your current one.
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ You gain 1 additional [[Haste Point]].
 
 ---
 
-#talent #general #haste #offensive #mobility
+#talent #martial #haste #offensive #mobility
 [[Talent]][[General Talent]]

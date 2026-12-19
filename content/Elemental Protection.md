@@ -4,13 +4,13 @@ _[[3rd Level Spell]]_
 **Components**:: V, S
 **Mana**:: 3
 **Range**:: Touch
-**Duration**:: [[Concentration]], 1 minute
+**Duration**:: [[Concentration]], 1 hour
 
-**Effect**:: touch one [[Willing]] [[Creature]] it gains [[Resistance]] to one [[Elemental Damage]].
+**Effect**:: You touch a [[Willing]] [[Creature]] and choose one [[Elemental Damage]] type. For the duration, the target has [[Resistance]] to that damage type.
 
-**Upcasting**:: For each 3 additional mana spent, you can target one additional [[Willing]] [[Creature]].
+**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Willing]] [[Creature]]. All targets gain [[Resistance]] to the same damage type.
 
-**Type**:: [[Distortion Magic]]
+**Type**:: [[Warding Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |

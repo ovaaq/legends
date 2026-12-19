@@ -1,14 +1,14 @@
-_[[2nd Level Spell]]_
+_[[4th Level Spell]]_
 
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: Permanent
 
 _\*A 1-[[Karat]] [[Tourmaline]], consumed by the [[Spell]]._
 
-**Effect**:: You animate a pile of bones or the corpse of a [[Small]] [[Creature]] within range. It becomes a [[Beast Skeleton]] if you chose bones, or a [[Zombie]] if you chose a corpse. You can control a number of these [[Undead]] equal to your [[Spellcasting]] [[Rank]].
+**Effect**:: You animate a pile of bones or the corpse of a [[Small]] [[Creature]] within range. It becomes a [[Skeleton]] if you chose bones, or a [[Zombie]] if you chose a corpse. You can control a number of these [[Undead]] equal to your [[Spellcasting]] [[Rank]].
 
 On each of your [[Turn|Turns]], you can use a [[Double Action]] to mentally issue one command to all [[Undead]] you created with this [[Spell]] within 20 metres. Once given a command, the [[Undead]] continues to follow it until the task is complete. If given no command, it only defends itself against hostile [[Creature|Creatures]].
 
@@ -21,4 +21,4 @@ On each of your [[Turn|Turns]], you can use a [[Double Action]] to mentally issu
 
 ---
 
-#spell #3rd #utility #offensive
+#spell #4th #utility #offensive

@@ -9,8 +9,9 @@ Learn two [[Fighting Stance|Fighting Stances]] from the list below. You can alwa
 
 | Fighting Stances                                                 |
 | ---------------------------------------------------------------- |
-| [[Aggressive Stance.md\|Aggressive Stance]]   |
+| [[Aiming Stance.md\|Aiming Stance]]           |
 | [[Balanced Stance.md\|Balanced Stance]]       |
+| [[Brutal Stance.md\|Brutal Stance]]           |
 | [[Defensive Stance.md\|Defensive Stance]]     |
 | [[Interceptor Stance.md\|Interceptor Stance]] |
 | [[Steady Stance.md\|Steady Stance]]           |

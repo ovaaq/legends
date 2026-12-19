@@ -8,6 +8,7 @@ These [[Rune|Runes]] are added to your [[Rune List]]. Additionally, choose one [
 | 3rd Level Rune                                                         | Item                                     |
 | ---------------------------------------------------------------------- | ---------------------------------------- |
 | [[Rune of Flight.md\|Rune of Flight]]               | [[Object.md\|Object]] |
+| [[Rune of Protection.md\|Rune of Protection]]       | [[Armour.md\|Armour]] |
 | [[Rune of Spellbreaking.md\|Rune of Spellbreaking]] | [[Object.md\|Object]] |
 
 **Tree**:: [[Runecraft Talent Tree]]

@@ -12,9 +12,3 @@ You gain +1 [[Strength]] and can wield two-handed weapons in one hand without pe
 ---
 
 #talent #innate #vampire #offensive
-
----
-
-Following Talents: [[Vampiric Ascension]]
-
-Part of [[Vampire Talent Tree]]

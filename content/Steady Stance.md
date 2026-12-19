@@ -1,4 +1,4 @@
-As an [[Action]], you gain [[Advantage]] on your next [[Attack Roll]] this turn. You can only use this [[Action]] if you have not yet moved during this turn. After using it, your [[Walking Speed]] becomes 0 metres until the end of the current [[Turn]].
+If you haven't moved this [[Turn]], you can use an [[Action]] to steady yourself. Your next [[Ranged Attack]] this [[Turn]] has [[Advantage]], and your [[Walking Speed]] is 0 until the end of the Turn.
 
 ---
 

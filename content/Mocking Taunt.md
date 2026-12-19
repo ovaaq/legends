@@ -6,11 +6,11 @@ _[[Cantrip]]_
 **Range**:: 10 metres
 **Duration**:: Instant
 
-**Effect**:: You attempt to draw the attention of a target. Choose one target you can see within range. The target must make a [[Charisma Saving Throw]].
+**Effect**:: You hurl a magically barbed insult that goads a foe into fighting you. Choose one [[Creature]] within range that can hear and understand you. The target must make a [[Charisma Saving Throw]].
 
-**Success:** Target takes no damage.
-**Failure:** Target takes 1d8 [[Psychic Damage]].
-**Critical Failure:** Target takes 1d8 [[Psychic Damage]] and must attack you on its next turn.
+**Success:** No effect.
+**Failure:** The target takes 1d6 [[Psychic Damage]] and has [[Disadvantage]] on [[Attack|Attacks]] against [[Creature|Creatures]] other than you until the end of its next [[Turn]].
+**Critical Failure:** The target takes 1d6 [[Psychic Damage]] and must [[Attack]] you on its next [[Turn]].
 
 **Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
 
@@ -22,4 +22,4 @@ _[[Cantrip]]_
 
 ---
 
-#spell #template
+#spell #cantrip #control #offensive

@@ -5,7 +5,7 @@ _Flavour._
 
 You gain 1 additional [[Haste Point]].
 
-**Opening Strike.** During your first [[Turn]] of an [[Encounter]], you may spend 2 [[Haste Point|Haste Points]] to take an additional [[Turn]]. This [[Turn]] occurs at your Initiative count −10.
+**Opening Strike.** On your first [[Turn]] of an [[Encounter]], you can spend 2 [[Haste Point|Haste Points]] to take an extra [[Turn]] later in the same [[Round]], at your Initiative count −10. You can't take any other extra [[Turn]] this [[Round]].
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ You gain 1 additional [[Haste Point]].
 
 ---
 
-#talent #general #haste #offensive
+#talent #martial #haste #offensive
 [[Talent]][[General Talent]]

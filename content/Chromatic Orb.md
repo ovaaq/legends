@@ -1,6 +1,6 @@
 _[[1st Level Spell]]_
 
-**Casting**:: [[Double Action]]
+**Casting**:: [[Triple Action]]
 **Components**:: V, S, M\*
 **Mana**:: 1
 **Range**:: 20 metres
@@ -8,9 +8,9 @@ _[[1st Level Spell]]_
 
 _\*[[Crystal Ball]]_
 
-**Effect**:: You hurl an orb of energy at a target within range. Choose [[Acid Damage]], [[Cold Damage]], [[Fire Damage]], [[Lightning Damage]] or [[Poison Damage]] for the type of orb you create, and then make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 3d8 damage of the chosen type.
+**Effect**:: You hurl an orb of energy at a target within range. Choose [[Acid Damage]], [[Cold Damage]], [[Fire Damage]], [[Lightning Damage]] or [[Poison Damage]] for the type of orb you create, and then make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d8 damage of the chosen type.
 
-If you roll the same number on two or more of the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an [[Ranged Spell Attack]] against the new target, and make a new damage roll.
+If you roll the same number on the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an [[Ranged Spell Attack]] against the new target, and make a new damage roll.
 
 **Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
 

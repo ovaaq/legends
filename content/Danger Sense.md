@@ -3,8 +3,7 @@
 
 _Flavour text_.
 
-While you are not [[Restrained]] or wearing [[Armour]] with the [[Restricting]] property
-You have [[Advantage]] on [[Agility Saving Throw|Agility Saving Throws]] against effects that you can see, such as traps and spells. To gain this benefit, you can't be [[Blinded]], [[Deafened]], or [[Incapacitated]].
+You have [[Advantage]] on [[Agility Saving Throw|Agility Saving Throws]] against effects you can see, such as traps and spells. You lose this benefit while you're [[Incapacitated]] or [[Restrained]], or while you're wearing [[Armour]] with the [[Restricting]] property.
 
 **Tree**:: [[Evasion Talent Tree]]
 **Group**:: [[Martial Talent]]
@@ -13,4 +12,3 @@ You have [[Advantage]] on [[Agility Saving Throw|Agility Saving Throws]] against
 ---
 
 #talent #martial #evasion #defensive
-[[Talent]] [[General Talent]]

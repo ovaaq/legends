@@ -3,7 +3,9 @@
 
 _You have learned how to improvise use of reagents themselves._
 
-**Combat Alchemy.** Select one [Reagent](Reagent.md) you possess and one [Creature](Creature.md) within 4 metres. The target makes a [Constitution Saving Throw](Constitution%20Saving%20Throw.md). If you choose a curative reagent, no [Saving Throw](Saving%20Throw.md) is required.
+**Combat Alchemy.** As a [[Triple Action]], expend one [[Reagent]] you carry and choose one [[Creature]] you can see within 4 metres. The Reagent's type and rarity determine the effect, as shown in the table below.
+
+If you expend a damaging Reagent, the target makes a [[Constitution Saving Throw]] against your [[Alchemy Save DC]].
 
 **Critical Success:** No effect.
 **Success:** A target takes half damage.
@@ -24,5 +26,5 @@ _You have learned how to improvise use of reagents themselves._
 
 ---
 
-#talent #general #offensive #control
+#talent #alchemy #offensive #support
 [[Talent]]

@@ -5,24 +5,20 @@ _Flavour text_.
 
 You gain 2 additional [[Spirit Point|Spirit Points]].
 
-**Possession.** While your [[Ghost Form]] is active, you can spend 2 [[Spirit Point|Spirit Points]] as a [[Double Action]] to attempt to possess a [[Humanoid]] within 1 metre of you. The target must make a [[Charisma Saving Throw]] against your [[Spiritual Spell Save DC]].
+**Possession.** While in [[Ghost Form]], you can use a [[Double Action]] and spend 3 [[Spirit Point|Spirit Points]] to possess a [[Humanoid]] within 1 metre of you. The target must make a [[Charisma Saving Throw]] against your [[Spiritual Save DC]].
 
-**Critical Success:** The target becomes immune to your possession for 24 hours.
-**Success:** No effect.
-**Failure:** The target is possessed for 1 minute
-**Critical Failure:** The target is possessed for 1 minute and has [[Disadvantage]] on its first [[Saving Throw]] to end the possession.
+**Critical Success:** The target is immune to your Possession for 24 hours.\
+**Success:** No effect.\
+**Failure:** The target is [[Possessed]] by you for 1 minute.\
+**Critical Failure:** The target is [[Possessed]] by you for 1 minute and it has [[Disadvantage]] on its first [[Saving Throw]] to end the possession.
 
-While possessing the target, you merge with its body and do not take an independent [[Turn]]. Instead, you act during the target’s [[Turn]] and control its movement, speech, and actions. You can use the target’s physical [[Attribute|Attributes]], senses, [[Speed|Speeds]], natural weapons, equipped weapons, and ordinary actions. The target remains aware of its surroundings and remembers everything that occurs while possessed, but cannot control its body.
+While possessing the target, you merge into its body and don't take your own [[Turn]]. On the target's [[Turn]], you control its movement, speech and actions, using its physical [[Attribute|Attributes]], senses, [[Speed|Speeds]] and equipped weapons. You can't use your own or the target's [[Talent|Talents]], [[Spell|Spells]] or [[Martial Technique|Martial Techniques]]. The target stays aware and remembers everything.
 
-Whenever the target takes damage, you take half that amount as damage of the same type. This shared damage cannot be reduced or prevented.
+Whenever the target takes damage, you take half as much of the same type. This damage can't be reduced or prevented.
 
-At the end of each of its Turns, the target repeats the [[Charisma Saving Throw]], ending the possession on a [[Success]] or [[Critical Success]].
+At the end of each of its [[Turn|Turns]], the target repeats the save, ending the possession on a Success or Critical Success. You can't make the target harm itself or do anything obviously self-destructive; if you try, the possession ends. Another [[Creature]] can end it with a [[Triple Action]] [[Spirituality]] ([[Exorcism]]) [[Check]] against your [[Spiritual Save DC]].
 
-You cannot force the target to deliberately harm itself or perform an obviously self-destructive act. If you attempt to do so, the possession ends before the act is performed.
-
-As an [[Action]], you can end the possession. The possession also ends if you or the target falls [[Unconscious]] or dies.
-
-When the possession ends, you appear in the nearest unoccupied space within 1 metre of the target. The target then becomes immune to your Possession for 24 hours.
+On the target's [[Turn]], you can end the possession as a [[Free Action]]. It also ends if either of you falls [[Unconscious]] or dies. When it ends, you appear in the nearest unoccupied space within 1 metre of the target, and the target is immune to your possession for 24 hours.
 
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]

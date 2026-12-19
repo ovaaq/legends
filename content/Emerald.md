@@ -9,4 +9,4 @@ _[[Gemstone]]_
 | 4 [[Karat]] [[Emerald]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Emerald]] | 10 g   | 200 gp |
 
-![[99 - Files/Pasted image 20260818071349.png]]
+![[Pasted image 20260818071349.png]]

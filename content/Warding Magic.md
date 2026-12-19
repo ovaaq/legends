@@ -22,6 +22,7 @@ _Strand of magic that x._
 | [[Moonfire.md\|Moonfire]]                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres | Instant                                                            |
 | [[Protective Dome.md\|Protective Dome]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self      | 8 hours                                                            |
 | [[Warding Wind.md\|Warding Wind]]                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres | Instant                                                            |
+| [[Elemental Protection.md\|Elemental Protection]]       | [[Double Action.md\|Double Action]] | V, S        | 3    | Touch     | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Negate Strike.md\|Negate Strike]]                     | [[Reaction]]\*                                          | F, V, S     | 3    | Self      | Instant                                                            |
 | [[Stasis.md\|Stasis]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | Touch     | 1 Hour                                                             |
 | [[Death Ward.md\|Death Ward]]                           | **▶▶▶⚡〇**                                              | F, V, S, M\* | 4    | 20 metres | Instant                                                            |

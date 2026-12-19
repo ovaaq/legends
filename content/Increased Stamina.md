@@ -9,10 +9,10 @@ Once gained, this increase to your [[Stamina Maximum]] does not change if your [
 
 You can take this [[Talent]] a number of times equal to your [[Level]].
 
-**Tree**:: [[Capability Talent Tree]]
-**Group**:: [[General Talent]]
+**Tree**:: [[Martial Talent Tree]]
+**Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #general #offensive #defensive #mobility
+#talent #martial #offensive #defensive #mobility

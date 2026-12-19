@@ -5,7 +5,7 @@ _Flavour text_.
 
 You gain 1 additional [[Haste Point]].
 
-Your quick thinking and agility allow you to act with speed and precision. You can use 1 [[Action]] to take the [[Dash]], [[Dodge]], or [[Hide]] action.
+**Cunning Action.** Once per [[Turn]], you can take the [[Dash]], [[Deliver Potion]] or [[Hide]] action as a single [[Action]].
 
 **Tree**:: [[Haste Talent Tree]]
 **Group**:: [[General Talent]]
@@ -13,5 +13,5 @@ Your quick thinking and agility allow you to act with speed and precision. You c
 
 ---
 
-#talent #general #haste #mobility #defensive
+#talent #martial #haste #mobility #defensive
 [[Talent]][[General Talent]]

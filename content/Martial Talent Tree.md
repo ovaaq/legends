@@ -1,4 +1,5 @@
 - [[Martial Initiate]]
+  - [[Increased Stamina]]
   - [[Martial Practice]]
     - [[Extra Attack]]
   - [[Learn Martial Techniques]]
