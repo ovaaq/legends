@@ -4,25 +4,25 @@ _Great products, pricy and slow to make, but definitely useful stuff._
 
 Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison|Poisons]], and [[Alchemical Item|Alchemical Items]]. Potions grant beneficial effects to those who drink them, while Poisons are detrimental or even lethal. Alchemical Items cover everything else, including exploding vials, area effects, and concoctions that affect terrain or multiple targets.
 
-| Alchemical Item                                                               | Cost | Weight | Duration |
-| ----------------------------------------------------------------------------- | ---- | ------ | -------- |
-| [[98 - Meta/Templates/Alchemical Item Template.md\|Alchemical Item Template]] | -   | 0.1 kg | -       |
-| [[Alchemist's Fire.md\|Alchemist's Fire]]                  | 1 gp | 0.1 kg | Instant  |
-| [[Alchemist's Frost.md\|Alchemist's Frost]]                | 1 gp | 0.1 kg | Instant  |
-| [[Alkahest.md\|Alkahest]]                                  | 1 gp | 0.1 kg | Instant  |
-| [[Common Acid.md\|Common Acid]]                            | 1 gp | 0.1 kg | Instant  |
-| [[Dragonfire Vial.md\|Dragonfire Vial]]                    | 1 gp | 0.1 kg | Instant  |
-| [[Freeze Powder.md\|Freeze Powder]]                        | -   | 0.1 kg | -       |
-| [[Glue Vial.md\|Glue Vial]]                                | 1 gp | 0.1 kg | Instant  |
-| [[Healing Salve.md\|Healing Salve]]                        | 1 gp | 0.1 kg | -       |
-| [[Leidenfrost.md\|Leidenfrost]]                            | 1 gp | 0.1 kg | Instant  |
-| [[Liquid Lightning.md\|Liquid Lightning]]                  | 1 gp | 0.1 kg | Instant  |
-| [[Magical Ink.md\|Magical Ink]]                            | 1 gp | 0.1 kg | Instant  |
-| [[Oil Flask.md\|Oil Flask]]                                | 1 gp | 0.1 kg | Instant  |
-| [[Skyflare.md\|Skyflare]]                                  | 1 gp | 0.1 kg | Instant  |
-| [[Smoke Powder.md\|Smoke Powder]]                          | 1 gp | 0.1 kg | Instant  |
-| [[Solvent.md\|Solvent]]                                    | 1 gp | 0.1 kg | Instant  |
-| [[Thunderboom Stick.md\|Thunderboom Stick]]                | 1 gp | 0.1 kg | Instant  |
+| Alchemical Item                                                               | Cost  | Weight | Duration |
+| ----------------------------------------------------------------------------- | ----- | ------ | -------- |
+| [[98 - Meta/Templates/Alchemical Item Template.md\|Alchemical Item Template]] | -    | 0.1 kg | -       |
+| [[Alchemist's Fire.md\|Alchemist's Fire]]                  | 15 gp | 0.1 kg | Instant  |
+| [[Alchemist's Frost.md\|Alchemist's Frost]]                | 1 gp  | 0.1 kg | Instant  |
+| [[Alkahest.md\|Alkahest]]                                  | 1 gp  | 0.1 kg | Instant  |
+| [[Common Acid.md\|Common Acid]]                            | 1 gp  | 0.1 kg | Instant  |
+| [[Dragonfire Vial.md\|Dragonfire Vial]]                    | 1 gp  | 0.1 kg | Instant  |
+| [[Freeze Powder.md\|Freeze Powder]]                        | -    | 0.1 kg | -       |
+| [[Glue Vial.md\|Glue Vial]]                                | 1 gp  | 0.1 kg | Instant  |
+| [[Healing Salve.md\|Healing Salve]]                        | 1 gp  | 0.1 kg | -       |
+| [[Leidenfrost.md\|Leidenfrost]]                            | 1 gp  | 0.1 kg | Instant  |
+| [[Liquid Lightning.md\|Liquid Lightning]]                  | 1 gp  | 0.1 kg | Instant  |
+| [[Magical Ink.md\|Magical Ink]]                            | 1 gp  | 0.1 kg | Instant  |
+| [[Oil Flask.md\|Oil Flask]]                                | 1 gp  | 0.1 kg | Instant  |
+| [[Skyflare.md\|Skyflare]]                                  | 1 gp  | 0.1 kg | Instant  |
+| [[Smoke Powder.md\|Smoke Powder]]                          | 1 gp  | 0.1 kg | Instant  |
+| [[Solvent.md\|Solvent]]                                    | 1 gp  | 0.1 kg | Instant  |
+| [[Thunderboom Stick.md\|Thunderboom Stick]]                | 1 gp  | 0.1 kg | Instant  |
 
 | Poison & Antidote                                            | Cost | Weight | Duration        |
 | ------------------------------------------------------------ | ---- | ------ | --------------- |

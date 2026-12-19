@@ -3,7 +3,7 @@
 
 _Fast hands to lock and load._
 
-When using a [[Crossbow]], you ignore the [[Loading]] property, and shooting at a target within 1 metre does not impose [[Disadvantage]] on your [[Attack Roll]].
+When you use a [[Crossbow]], you ignore the [[Loading]] property, and making a [[Ranged Attack]] while a hostile [[Creature]] is within 1 metre of you doesn't impose [[Disadvantage]] on your [[Attack Roll]].
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

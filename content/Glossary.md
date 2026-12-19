@@ -69,6 +69,7 @@
 | [[Critical Hit.md\|Critical Hit]]                                   |
 | [[Critical Success.md\|Critical Success]]                           |
 | [[Crossbow.md\|Crossbow]]                                           |
+| [[Curative Reagent.md\|Curative Reagent]]                           |
 | [[Cursed.md\|Cursed]]                                               |
 | [[Damage Modifiers.md\|Damage Modifiers]]                           |
 | [[Damage Roll.md\|Damage Roll]]                                     |
@@ -151,6 +152,7 @@
 | [[Improve Comfort.md\|Improve Comfort]]                             |
 | [[Incapacitated.md\|Incapacitated]]                                 |
 | [[Incorporeal.md\|Incorporeal]]                                     |
+| [[Inert Reagent.md\|Inert Reagent]]                                 |
 | [[Ingested Poison.md\|Ingested Poison]]                             |
 | [[Inhaled Poison.md\|Inhaled Poison]]                               |
 | [[Initiative Order.md\|Initiative Order]]                           |
@@ -158,6 +160,7 @@
 | [[Inspect.md\|Inspect]]                                             |
 | [[Instinct.md\|Instinct]]                                           |
 | [[Intelligence Saving Throw.md\|Intelligence Saving Throw]]         |
+| [[Intricate.md\|Intricate]]                                         |
 | [[Investigation.md\|Investigation]]                                 |
 | [[Invisible.md\|Invisible]]                                         |
 | [[Invocation.md\|Invocation]]                                       |
@@ -225,6 +228,7 @@
 | [[Piercing Damage.md\|Piercing Damage]]                             |
 | [[Poison Damage.md\|Poison Damage]]                                 |
 | [[Poisoned.md\|Poisoned]]                                           |
+| [[Poisonous Reagent.md\|Poisonous Reagent]]                         |
 | [[Polearm.md\|Polearm]]                                             |
 | [[Possessed.md\|Possessed]]                                         |
 | [[Potion.md\|Potion]]                                               |
@@ -254,6 +258,7 @@
 | [[Rare Volatile Reagent.md\|Rare Volatile Reagent]]                 |
 | [[Reach.md\|Reach]]                                                 |
 | [[Reaction.md\|Reaction]]                                           |
+| [[Reactive Reagent.md\|Reactive Reagent]]                           |
 | [[Reagent.md\|Reagent]]                                             |
 | [[Recall Knowledge.md\|Recall Knowledge]]                           |
 | [[Religion.md\|Religion]]                                           |
@@ -344,6 +349,7 @@
 | [[Versatile.md\|Versatile]]                                         |
 | [[Vicious.md\|Vicious]]                                             |
 | [[Visible.md\|Visible]]                                             |
+| [[Volatile Reagent.md\|Volatile Reagent]]                           |
 | [[Vulnerability.md\|Vulnerability]]                                 |
 | [[Warding Magic.md\|Warding Magic]]                                 |
 | [[Weakness.md\|Weakness]]                                           |

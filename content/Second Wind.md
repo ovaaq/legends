@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-You can use an [[Action]] to gain [[Hit Point|Hit Points]] equal to 2d10 + 3 × [[Constitution]]. Once you use this [[Talent]], you can’t use it again until you finish a [[Long Rest]].
+You can use an [[Action]] to gain [[Hit Point|Hit Points]] equal to 2d10 + 5. Once you use this [[Talent]], you can’t use it again until you finish a [[Long Rest]].
 
 **Tree**:: [[Vitality Talent Tree]]
 **Group**:: [[General Talent]]

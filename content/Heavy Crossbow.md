@@ -7,7 +7,7 @@ _Punches through a shield and the knight behind it._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d8 + [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Ranged]] (60 m), [[Ammunition]], [[Two-Handed]], [[Loading]], [[Heavy]] (2), [[Penetrating]]
+**Properties**:: [[Intricate]], [[Ranged]] (60 m), [[Ammunition]], [[Two-Handed]], [[Loading]], [[Heavy]] (2), [[Penetrating]]
 
 ---
 

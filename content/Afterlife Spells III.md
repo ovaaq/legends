@@ -11,6 +11,7 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Bestow Curse]]
 - [[Drain Life]]
 - [[Fear]]
+- [[Fly]]
 - [[Major Illusion]]
 - [[Phantom Steed]]
 - [[Remove Curse]]
@@ -18,7 +19,6 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Spirit Guardians]]
 - [[Stasis]]
 - [[Summon Spirit]]
--
 
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]

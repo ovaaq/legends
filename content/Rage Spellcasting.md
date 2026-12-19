@@ -1,4 +1,4 @@
-**Requirements**:: [[Battle Rager]] and [[Spellcasting]]
+**Requirements**:: [[Battle Rager]] and [[Spellcasting]] [[Rank]] 1+
 **Cost**:: 2 LP
 
 _Flavour text_.

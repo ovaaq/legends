@@ -1,18 +1,14 @@
 _[[1st Level Alchemical Formula]]_
 
+**Creates**:: [[White Arsenic]]
+**DC**:: 15
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
+**Ingredients**:: 1 [[Common]] [[Poisonous Reagent]], 1 [[Common]] [[Inert Reagent]], [[Glass Vial]]
 **Range**:: Touch
 **Duration**:: Instant
 
-**Ingredients**:: 1 [[Common Poisonous Reagent]], 1 [[Common Reactive Reagent]], [[Glass Vial]]
-
-**Effect**:: You attempt to craft a [[White Arsenic]]. Make an [[Crafting]] ([[Alchemy]]) [[Check]] DC 15.
-
-**Critical Success:** You create two vials [[White Arsenic]].
-**Success:** You create one [[White Arsenic]].
-**Failure:** Time is wasted, but ingredients are saved.
-**Critical Failure:** Ingredients are lost. Roll 1d12 on the [[Alchemy Hazard Table]].
+![[Alchemy Check]]
 
 ---
 

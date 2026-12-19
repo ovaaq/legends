@@ -7,7 +7,7 @@ _Shooting is easy way to harm._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d10 + [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Ranged]] (40 m), [[Ammunition]], [[Two-Handed]], [[Loading]]
+**Properties**:: [[Intricate]], [[Ranged]] (40 m), [[Ammunition]], [[Two-Handed]], [[Loading]]
 
 ---
 

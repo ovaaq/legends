@@ -27,7 +27,7 @@ The following [[1st Level Ki Technique|1st Level Ki techniques]] are unlocked. S
 | [[Ki Recovery.md\|Ki Recovery]]               | [[Double Action.md\|Double Action]] | 1  | Self      |
 | [[Ki Shackles.md\|Ki Shackles]]               | [[Double Action.md\|Double Action]] | 1  | 20 metres |
 | [[Ki Step.md\|Ki Step]]                       | [[Double Action.md\|Double Action]] | 1  | 10 metres |
-| [[Ki Strike.md\|Ki Strike]]                   | [[Double Action.md\|Double Action]] | 1  | 20 metres |
+| [[Ki Strike.md\|Ki Strike]]                   | [[Double Action.md\|Double Action]] | 1  | Touch     |
 | [[Ki Surge.md\|Ki Surge]]                     | [[Double Action.md\|Double Action]] | 1  | 20 metres |
 | [[Ki Ward.md\|Ki Ward]]                       | [[Double Action.md\|Double Action]] | 1  | 20 metres |
 | [[Ki Wave.md\|Ki Wave]]                       | [[Double Action.md\|Double Action]] | 1  | 20 metres |

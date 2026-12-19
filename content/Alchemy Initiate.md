@@ -19,15 +19,19 @@ These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical 
 - [[Venomous Oil Formula]]
 - [[White Arsenic Formula]]
 
-**Alchemy Book.** You gain [[Alchemy Book]], which is used to record your [[Alchemical Formula|Alchemical Formulas]]. Choose four [[1st Level Alchemical Formula|1st Level Alchemical Formulas]] from your [[Alchemical Formula List]] and add them to your [[Alchemy Book]].
+**Alchemy Book.** You gain an [[Alchemy Book]], which is used to record your [[Alchemical Formula|Alchemical Formulas]]. Choose four [[1st Level Alchemical Formula|1st Level Alchemical Formulas]] from your [[Alchemical Formula List]] and add them to your [[Alchemy Book]].
 
-**Copying Alchemical Formula.** You can copy any formula to your [[Alchemy Book]] you can freely study. Copying takes 1 hour per [[Alchemical Formula]] level.
+**Alchemy Check.** When an [[Alchemical Formula]] calls for a [[Crafting]] ([[Alchemy]]) [[Check]], roll 1d20 + [[Intelligence]] + [[Crafting]] [[Rank]] + [[Alchemy]] [[Rank]].
+
+**Copying Alchemical Formulas.** You can copy an [[Alchemical Formula]] you are free to study into your [[Alchemy Book]]. Copying takes 1 hour per level of the [[Alchemical Formula]].
+
+When any of your alchemy talents requires a [[Creature]] to make a [[Saving Throw]], it uses your [[Alchemy Save DC]].
 
 ![[Alchemy Save DC]]
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[Crafting Talent]]
-**Following**:: [[Alchemy Practice]], [[Learn Alchemical Formulas]], [[Experimental Elixir]], [[Improvised Alchemy]], [[Favourable Exposure]], [[Alchemical Formulas I]]
+**Following**:: [[Alchemy Practice]], [[Learn Alchemical Formulas]], [[Experimental Elixir]], [[Combat Alchemy]], [[Favourable Exposure]], [[Alchemical Formulas I]]
 
 ---
 

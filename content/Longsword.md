@@ -7,7 +7,7 @@ _Sword for war._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d10 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Vicious]], [[Versatile]] (2d8 + [[Strength]])
+**Properties**:: [[Vicious]], [[Versatile]] (3d6 + [[Strength]])
 
 ---
 

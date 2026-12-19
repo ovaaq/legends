@@ -7,7 +7,7 @@ _A stone, a strap and a good arm._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d6 + [[Precision]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Ranged]] (20 m), [[Ammunition]]
+**Properties**:: [[Intricate]], [[Ranged]] (20 m), [[Ammunition]]
 
 ---
 

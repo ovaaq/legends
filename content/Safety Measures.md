@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-When you roll [[Alchemy Hazard Table]] roll twice and choose the effect.
+When you roll on the [[Alchemy Hazard Table]], roll twice and choose which result applies. You have [[Advantage]] on [[Saving Throw|Saving Throws]] against effects from that table.
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[General Talent]]
@@ -11,5 +11,5 @@ When you roll [[Alchemy Hazard Table]] roll twice and choose the effect.
 
 ---
 
-#talent #general #utility
+#talent #crafting #utility
 [[Talent]]

@@ -3,7 +3,7 @@
 
 \*In your hands, axes are exceptionally lethal.
 
-When you deal damage with an [[Axe]], its weapon damage die increases by one tier.
+When you hit with an [[Axe]], you deal 1 additional damage for each [[Action]] the [[Attack]] cost.
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

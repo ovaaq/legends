@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-potions are more effective as your body can take all of the goods.
+When you drink a [[Potion]], its duration is doubled for you, and if it restores [[Hit Point|Hit Points]], it restores additional [[Hit Point|Hit Points]] equal to your [[Alchemy]] [[Rank]].
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[General Talent]]

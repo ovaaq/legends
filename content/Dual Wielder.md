@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-When you are wielding a one-handed [[Weapon]] in each hand and make an [[Attack]] with one of them, your next [[Attack]] this [[Turn]] with the other [[Weapon]] costs one fewer [[Action]] than normal, to a minimum of one [[Action]].
+While you wield a one-handed [[Weapon]] in each hand, when you make an [[Attack]] with one of them, your next [[Attack]] that [[Turn]] with the other [[Weapon]] costs one fewer [[Action]] than normal, to a minimum of one [[Action]].
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

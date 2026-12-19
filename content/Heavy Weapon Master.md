@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-You can make a [[Triple Action]] [[Attack]] with a [[Heavy]] [[Melee Weapon]] as a [[Double Action]].
+When you make an [[Attack]] with a [[Heavy]] [[Melee Weapon]] that costs a [[Triple Action]], you can make it as a [[Double Action]] instead.
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

@@ -13,7 +13,7 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | [[1st Level Spell.md\|1st Level Spell]] | 83          |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 72          |
 | [[3rd Level Spell.md\|3rd Level Spell]] | 54          |
-| [[4th Level Spell.md\|4th Level Spell]] | 25          |
+| [[4th Level Spell.md\|4th Level Spell]] | 33          |
 | [[5th Level Spell.md\|5th Level Spell]] | 8           |
 | [[6th Level Spell.md\|6th Level Spell]] | 4           |
 
@@ -26,9 +26,9 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | [[Evocation Magic.md\|Evocation Magic]]     | 32          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 25          |
 | [[Warding Magic.md\|Warding Magic]]         | 25          |
+| [[Decay Magic.md\|Decay Magic]]             | 22          |
 | [[Summon Magic.md\|Summon Magic]]           | 17          |
 | [[Restoration Magic.md\|Restoration Magic]] | 15          |
-| [[Decay Magic.md\|Decay Magic]]             | 14          |
 | [[Revelation Magic.md\|Revelation Magic]]   | 14          |
 | [[Projection Magic.md\|Projection Magic]]   | 13          |
 | [[Alteration Magic.md\|Alteration Magic]]   | 12          |
@@ -59,6 +59,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Antimagic Field.md\|Antimagic Field]]                                                         | **▶▶▶⚡〇**                                              | F, V, S, M\* | 6    | 20 metres           | Instant                                                            |
 | [[Arcane Anchor.md\|Arcane Anchor]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Arcane Blast.md\|Arcane Blast]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 minutes          | Instant                                                            |
+| [[Arcane Eye.md\|Arcane Eye]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Arcane Mark.md\|Arcane Mark]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | Touch               | 1 week                                                             |
 | [[Arcane Shield.md\|Arcane Shield]]                                                             | [[Reaction]]\*                                          | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Attack each target within 3 metres from you.md\|Attack each target within 3 metres from you]] | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
@@ -123,6 +124,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Dispel Magic.md\|Dispel Magic]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 20 metres           | Instant                                                            |
 | [[Displace Object.md\|Displace Object]]                                                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Dissonant Whispers.md\|Dissonant Whispers]]                                                   | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres           | Instant                                                            |
+| [[Divination.md\|Divination]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Drain Life.md\|Drain Life]]                                                                   | [[Triple Action.md\|Triple Action]] | V, S        | 3    | touch               | Instant                                                            |
 | [[Druidcraft.md\|Druidcraft]]                                                                   | [[Triple Action.md\|Triple Action]] | S, V        | 0    | 2 metres            | 1 hour                                                             |
 | [[Duplicate.md\|Duplicate]]                                                                     | 10 minutes                                             | F, V, S, M\* | 3    | Touch               | Instant                                                            |
@@ -156,6 +158,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Force Wave.md\|Force Wave]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |
 | [[Fortune's Favour.md\|Fortune's Favour]]                                                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Frailty.md\|Frailty]]                                                                         | **▶▶▶⚡〇**                                              | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
+| [[Freedom of Movement.md\|Freedom of Movement]]                                                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Freeze Area.md\|Freeze Area]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 20 metres           | Instant                                                            |
 | [[Frost Armour.md\|Frost Armour]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self                | 1 hour                                                             |
 | [[Gentle Repose.md\|Gentle Repose]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | Touch               | Permanent                                                          |
@@ -171,6 +174,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Guiding Strike.md\|Guiding Strike]]                                                           | [[Action.md\|Action]]               | V, S, M\*    | 0    | 4 metres            | 1 minute                                                           |
 | [[Gust of Wind.md\|Gust of Wind]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Hail of Thorns.md\|Hail of Thorns]]                                                           | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 2 metres            | Instant                                                            |
+| [[Hallucinatory Terrain.md\|Hallucinatory Terrain]]                                             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Healing Spirit.md\|Healing Spirit]]                                                           | [[Double Action.md\|Double Action]] | F, V, S     | 2    | 10 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Healing Wave.md\|Healing Wave]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 4 metres            | Instant                                                            |
 | [[Healing Word.md\|Healing Word]]                                                               | [[Action.md\|Action]]               | V           | 1    | 20 metres           | Instant                                                            |
@@ -231,11 +235,12 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Mortal Dread.md\|Mortal Dread]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 4 metres            | Instant                                                            |
 | [[Necrotic Bolt.md\|Necrotic Bolt]]                                                             | **▶▶▶⚡〇**                                              | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Negate Strike.md\|Negate Strike]]                                                             | [[Reaction]]\*                                          | F, V, S     | 3    | Self                | Instant                                                            |
-| [[Nightmare.md\|Nightmare]]                                                                     | **▶▶▶⚡〇**                                              | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
+| [[Nightmare.md\|Nightmare]]                                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Obscure Senses.md\|Obscure Senses]]                                                           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Parasite.md\|Parasite]]                                                                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Pass Without Trace.md\|Pass Without Trace]]                                                   | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self                | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Phantasmal Force.md\|Phantasmal Force]]                                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Phantasmal Killer.md\|Phantasmal Killer]]                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Phantom Steed.md\|Phantom Steed]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 10 metres           | 1 hour                                                             |
 | [[Plant Growth.md\|Plant Growth]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres           | Instant                                                            |
 | [[Pocket Vault.md\|Pocket Vault]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
@@ -275,11 +280,13 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Sending.md\|Sending]]                                                                         | [[Triple Action.md\|Triple Action]] | V, S        | 3    | 20 metres           | Instant                                                            |
 | [[Sense Spirits.md\|Sense Spirits]]                                                             | [[Triple Action.md\|Triple Action]] | F, S        | 1    | Self                | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Shadow Cloak.md\|Shadow Cloak]]                                                               | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 20 metres           | Instant                                                            |
+| [[Shadow of Moil.md\|Shadow of Moil]]                                                           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Shape Earth.md\|Shape Earth]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |
 | [[Shared Health.md\|Shared Health]]                                                             | [[Double Action.md\|Double Action]] | F, S        | 1    | 10 metres           | Instant                                                            |
 | [[Shatter.md\|Shatter]]                                                                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Shield of Faith.md\|Shield of Faith]]                                                         | [[Double Action.md\|Double Action]] | V           | 1    | 20 metres           | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Shillelagh.md\|Shillelagh]]                                                                   | [[Action.md\|Action]]               | V, S, M\*    | 0    | Touch               | 1 minute                                                           |
+| [[Sickening Radiance.md\|Sickening Radiance]]                                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Silence.md\|Silence]]                                                                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 Metres           | [[Concentration]], 10 Minutes                                      |
 | [[Silent Image.md\|Silent Image]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | 10 minutes                                                         |
 | [[Skywrite.md\|Skywrite]]                                                                       | 10 minutes                                             | F, S        | 1    | Sight               | 1 day                                                              |
@@ -293,6 +300,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Speed Armour.md\|Speed Armour]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
 | [[Spider Climb.md\|Spider Climb]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
 | [[Spirit Guardians.md\|Spirit Guardians]]                                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | [[Aura]] (4 metres) | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Spirit of Death.md\|Spirit of Death]]                                                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Spiritual Weapon.md\|Spiritual Weapon]]                                                       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
 | [[Starry Wisp.md\|Starry Wisp]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 40 metres           | Instant                                                            |
 | [[Stasis.md\|Stasis]]                                                                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | Touch               | 1 Hour                                                             |

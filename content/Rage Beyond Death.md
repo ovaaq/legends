@@ -5,9 +5,9 @@ _Flavour text_.
 
 You gain 1 additional [[Rage Point]].
 
-Starting at 11th level, your rage can keep you fighting despite grievous wounds. If you drop to 0 hit points while you're raging and don't die outright, you can make a DC 10 Constitution saving throw. If you succeed, you drop to 1 hit point instead.
+**Rage Beyond Death.** While raging, when you are reduced to 0 [[Hit Point|Hit Points]], you gain [[Dying]] and [[Exhausted]] (1) as normal, but you don't become [[Unconscious]], fall [[Prone]] or drop what you are holding. You keep taking your [[Turn|Turns]] and make [[Death Saving Throw|Death Saving Throws]] as normal.
 
-Each time you use this feature after the first, the DC increases by 5. When you finish a short or long rest, the DC resets to 10.
+If your rage ends while you have 0 [[Hit Point|Hit Points]], you immediately fall [[Unconscious]] and [[Prone]].
 
 **Tree**:: [[Rage Talent Tree]]
 **Group**:: [[Martial Talent]]

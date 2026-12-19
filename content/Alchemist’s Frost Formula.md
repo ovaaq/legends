@@ -1,18 +1,14 @@
 _[[1st Level Alchemical Formula]]_
 
+**Creates**:: [[Alchemist's Frost]]
+**DC**:: 15
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
+**Ingredients**:: 2 [[Common]] [[Inert Reagent]], [[Glass Vial]]
 **Range**:: Touch
 **Duration**:: Instant
 
-**Ingredients**:: 2 [[Common Volatile Reagent]], [[Glass Vial]]
-
-**Effect**:: You attempt to craft a [[Alchemist's Frost]]. Make an [[Crafting]] ([[Alchemy]]) [[Check]] DC 15.
-
-**Critical Success:** You create two [[Alchemist's Frost|Alchemist's Frosts]].
-**Success:** You create one [[Alchemist's Frost]].
-**Failure:** Time is wasted, but ingredients are saved.
-**Critical Failure:** Ingredients are lost. Roll 1d12 on the [[Alchemy Hazard Table]].
+![[Alchemy Check]]
 
 ---
 

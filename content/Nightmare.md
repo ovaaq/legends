@@ -1,6 +1,6 @@
 _[[4th Level Spell]]_
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 4
 **Range**:: 20 metres

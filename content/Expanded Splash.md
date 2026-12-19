@@ -1,15 +1,15 @@
-**Requirements**:: [[Improvised Alchemy]]
+**Requirements**:: [[Combat Alchemy]]
 **Cost**:: 1 LP
 
 _Flavour text_.
 
-Choose two [[Alchemical Formula|Alchemical Formulas]] from the [[Alchemical Formula List]] and add them to your [[Alchemy Book]].
+When you use [[Combat Alchemy]], each other [[Creature]] within 1 metre of the target is also affected, but takes only half the damage the target would, or regains half as many [[Hit Point|Hit Points]]. Each of those [[Creature|Creatures]] makes its own [[Saving Throw]].
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[Crafting Talent]]
-**Following**:: [[aa3]]
+**Following**:: [[Alchemical Weapon]]
 
 ---
 
-#talent #general #utility
+#talent #crafting #utility #offensive
 [[Talent]]

@@ -3,7 +3,12 @@
 
 _Flavour text_.
 
-You attempt to break solution reverseengineer into recipe, DC hard but if succes you gain recipe, otherwise potion is wasted, X material cost
+You can study one [[Alchemical Item]] to learn how it was made. This takes 1 hour per level of its [[Alchemical Formula]], requires [[Alchemist’s Supplies]], and expends two [[Common Reagent|Common Reagents]]. Make a [[Crafting]] ([[Alchemy]]) [[Check]] against the formula's DC + 5.
+
+**Critical Success:** You add the [[Alchemical Formula]] to your [[Alchemy Book]], and the item is not destroyed.
+**Success:** You add the [[Alchemical Formula]] to your [[Alchemy Book]]. The item is destroyed.
+**Failure:** The item is destroyed.
+**Critical Failure:** The item is destroyed. Roll 1d12 on the [[Alchemy Hazard Table]].
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[Crafting Talent]]
@@ -11,5 +16,5 @@ You attempt to break solution reverseengineer into recipe, DC hard but if succes
 
 ---
 
-#talent #general #utility
+#talent #crafting #utility
 [[Talent]]

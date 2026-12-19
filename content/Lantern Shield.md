@@ -2,8 +2,8 @@ _[[Shield]]_
 
 _Flavour text._
 
-**Weight**::
-**Cost**::
+**Weight**:: 4.5 kg
+**Cost**:: 40 gp
 **Armour**:: +2
 **Properties**:: [[Heavy]] (1), [[Special]]
 

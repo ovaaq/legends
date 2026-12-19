@@ -8,10 +8,10 @@
     - [[Revised Experiment]]
       - [[Catalytic Infusion]]
         - [[Desired Outcome]]
-  - [[Improvised Alchemy]]
+  - [[Combat Alchemy]]
     - [[Expanded Splash]]
-      - [[aa3]]
-        - [[aa4]]
+      - [[Alchemical Weapon]]
+        - [[Concentrated Dose]]
   - [[Favourable Exposure]]
     - [[Chemical Tolerance]]
       - [[Adapting Effect]]
@@ -30,5 +30,3 @@
 
 #talent_tree #crafting
 [[Talent Tree]]
-
-Scientific Method

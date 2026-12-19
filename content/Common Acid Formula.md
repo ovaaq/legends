@@ -1,18 +1,14 @@
 _[[1st Level Alchemical Formula]]_
 
+**Creates**:: [[Common Acid]]
+**DC**:: 15
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
+**Ingredients**:: 1 [[Common]] [[Volatile Reagent]], 1 [[Common]] [[Reactive Reagent]], [[Glass Vial]]
 **Range**:: Touch
 **Duration**:: Instant
 
-**Ingredients**:: 1 [[Common Volatile Reagent]], 1 [[Common Reactive Reagent]], [[Glass Vial]]
-
-**Effect**:: You attempt to craft a [[Common Acid]]. Make an [[Crafting]] ([[Alchemy]]) [[Check]] DC 15.
-
-**Critical Success:** You create two [[Common Acid|Common Acids]].
-**Success:** You create one [[Common Acid]].
-**Failure:** Time is wasted, but ingredients are saved.
-**Critical Failure:** Ingredients are lost. Roll 1d12 on the [[Alchemy Hazard Table]].
+![[Alchemy Check]]
 
 ---
 

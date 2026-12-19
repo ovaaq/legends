@@ -25,6 +25,7 @@ These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical 
 | [[Transmuter's Stone Formula.md\|Transmuter's Stone Formula]]       |
 | [[Truth Potion Formula.md\|Truth Potion Formula]]                   |
 | [[Wakefulness Potion Formula.md\|Wakefulness Potion Formula]]       |
+| [[Water Walking Potion Formula.md\|Water Walking Potion Formula]]   |
 | [[Weightlessness Potion Formula.md\|Weightlessness Potion Formula]] |
 | [[Witchsight Potion.md\|Witchsight Potion]]                         |
 

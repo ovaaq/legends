@@ -2,8 +2,8 @@ _[[Common]] [[Sword]]_
 
 _Flavour text._
 
-**Weight**::
-**Cost**::
+**Weight**:: 0.5 kg
+**Cost**:: 5 gp
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]

@@ -1,9 +1,9 @@
 **Requirements**:: [[Sharpshooter]] and [[Martial]] [[Rank]] 3+
-**Cost**:: 1 LP
+**Cost**:: 2 LP
 
 _Flavour text_.
 
-x
+When you make a [[Ranged Attack]] with a [[Weapon]], you can treat a d20 roll of 7 or lower as an 8.
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

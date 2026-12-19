@@ -3,6 +3,7 @@ recipe for [[Alchemical Item]].
 | -------------------------------------------------------------------------------------------------- |
 | [[Alchemist's Fire Formula.md\|Alchemist's Fire Formula]]                       |
 | [[Alchemist’s Frost Formula.md\|Alchemist’s Frost Formula]]                     |
+| [[Amnesia Potion Formula.md\|Amnesia Potion Formula]]                           |
 | [[Amphibian Potion Formula.md\|Amphibian Potion Formula]]                       |
 | [[Anti-Potion Formula.md\|Anti-Potion Formula]]                                 |
 | [[Beast Scent Potion Formula.md\|Beast Scent Potion Formula]]                   |
@@ -35,6 +36,7 @@ recipe for [[Alchemical Item]].
 | [[Healing Salve Formula.md\|Healing Salve Formula]]                             |
 | [[Homonculus Formula.md\|Homonculus Formula]]                                   |
 | [[Immunity Potion Formula.md\|Immunity Potion Formula]]                         |
+| [[Invisibility Potion Formula.md\|Invisibility Potion Formula]]                 |
 | [[Invisible Fire Formula.md\|Invisible Fire Formula]]                           |
 | [[Knockout Drops Formula.md\|Knockout Drops Formula]]                           |
 | [[Lifeblood Potion Formula.md\|Lifeblood Potion Formula]]                       |
@@ -71,6 +73,7 @@ recipe for [[Alchemical Item]].
 | [[Vitality Potion Formula.md\|Vitality Potion Formula]]                         |
 | [[Wakefulness Potion Formula.md\|Wakefulness Potion Formula]]                   |
 | [[Water Breathing Potion Formula.md\|Water Breathing Potion Formula]]           |
+| [[Water Walking Potion Formula.md\|Water Walking Potion Formula]]               |
 | [[Weightlessness Potion Formula.md\|Weightlessness Potion Formula]]             |
 | [[White Arsenic Formula.md\|White Arsenic Formula]]                             |
 | [[Witchsight Potion.md\|Witchsight Potion]]                                     |

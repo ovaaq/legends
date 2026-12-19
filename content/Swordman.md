@@ -3,6 +3,8 @@
 
 _Flavour text_
 
+Your [[Sword]] [[Attack|Attacks]] treat the target's [[Protective]] as 1 lower.
+
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**:: [[Sword Master]]

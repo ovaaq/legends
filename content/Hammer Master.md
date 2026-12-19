@@ -3,7 +3,7 @@
 
 \*Through relentless practice, you have mastered all forms of weaponry. You can now wield even the most complex weapons to your advantage.
 
-When you score a [Critical Hit](Critical%20Hit.md) with a [Hammer](Hammer.md), the target becomes [Dazed](Dazed.md) until the start of your next turn.
+When you score a [[Critical Hit]] with a [[Hammer]] that lacks the [[Light]] property, the target becomes [[Dazed]] until the start of your next [[Turn]].
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

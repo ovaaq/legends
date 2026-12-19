@@ -7,7 +7,7 @@ _Light enough to shoot from a saddle._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Ranged]] (40 m), [[Ammunition]], [[Two-Handed]]
+**Properties**:: [[Intricate]], [[Ranged]] (40 m), [[Ammunition]], [[Two-Handed]]
 
 ---
 

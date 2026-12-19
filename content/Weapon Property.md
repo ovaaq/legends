@@ -10,6 +10,7 @@ A [[Weapon]] can have multiple properties that influence how it is used and what
 | [[Entangling.md\|Entangling]]   |
 | [[Finesse.md\|Finesse]]         |
 | [[Heavy.md\|Heavy]]             |
+| [[Intricate.md\|Intricate]]     |
 | [[Light.md\|Light]]             |
 | [[Loading.md\|Loading]]         |
 | [[Penetrating.md\|Penetrating]] |

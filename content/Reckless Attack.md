@@ -1,11 +1,11 @@
 **Requirements**:: [[Battle Rager]]
-**Cost**:: 2 LP
+**Cost**:: 4 LP
 
 _Flavour text_.
 
 You gain 1 additional [[Rage Point]].
 
-**Reckless Attack.** When you make your first [[Attack]] on your [[Turn]], you can choose to attack recklessly. Until the end of that Turn, you have [[Advantage]] on [[Melee Attack|Melee Attacks]] using [[Strength]]. However, [[Attack|Attacks]] against you have [[Advantage]] until the start of your next [[Turn]].
+**Reckless Attack.** When you make your first [[Attack]] on your [[Turn]], you can choose to attack recklessly. Until the end of that [[Turn]], you have [[Advantage]] on [[Melee Attack|Melee Attacks]] using [[Strength]]. [[Attack|Attacks]] against you have [[Advantage]] until the start of your next [[Turn]].
 
 **Tree**:: [[Rage Talent Tree]]
 **Group**:: [[Martial Talent]]

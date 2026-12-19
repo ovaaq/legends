@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-You ignore one turn - Ignore smoke, gas, or suffocation effects temporarily.
+You can hold your breath for 10 minutes, and you are immune to harmful effects that must be breathed in, such as [[Inhaled Poison|Inhaled Poisons]], gas, smoke and fumes, including those from the [[Alchemy Hazard Table]].
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[Crafting Talent]]

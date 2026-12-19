@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-+1 product on succesfull check
+When you get a [[Success]] or [[Critical Success]] on a [[Crafting]] ([[Alchemy]]) [[Check]] for an [[Alchemical Formula]] whose level is lower than your [[Alchemy]] [[Rank]], you create one additional item.
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[General Talent]]
@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent #general #utility
+#talent #crafting #utility
 [[Talent]]

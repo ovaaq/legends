@@ -7,7 +7,7 @@ _Drops a rider at a hundred metres._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d8 + [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Ranged]] (80 m), [[Ammunition]], [[Two-Handed]], [[Heavy]] (1)
+**Properties**:: [[Intricate]], [[Ranged]] (80 m), [[Ammunition]], [[Two-Handed]], [[Heavy]] (1)
 
 ---
 

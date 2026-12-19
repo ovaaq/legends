@@ -2,10 +2,10 @@ _[[1st Level Ki Technique]]_
 
 **Execution**:: [[Double Action]]
 **Ki**:: 1
-**Range**:: 20 metres
+**Range**:: Touch
 **Duration**:: Instant
 
-**Effect**:: Make [[Unarmed Strike]] on a hit it deals additional 3d8 damage.
+**Effect**:: Make an [[Unarmed Strike]]. On a hit, it deals an additional 2d8 damage.
 
 ---
 

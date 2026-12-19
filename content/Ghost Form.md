@@ -11,6 +11,7 @@ While in [[Ghost Form]]:
 
 - Your [[Walking Speed]] is halved.
 - You have [[Resistance]] to [[Physical Damage]].
+- [[Armour]] you wear loses its [[Protective]] property.
 - You can't become [[Stuck]], [[Restrained]] or [[Immobilized]].
 - You have [[Disadvantage]] on [[Attack|Attacks]], [[Check|Checks]] and [[Saving Throw|Saving Throws]] that use [[Strength]], [[Agility]] or [[Precision]].
 

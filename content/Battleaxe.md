@@ -7,7 +7,7 @@ _Bites deep and lets go slowly._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d10 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Versatile]] (2d8 + [[Strength]])
+**Properties**:: [[Versatile]] (3d6 + [[Strength]])
 
 ---
 
