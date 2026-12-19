@@ -90,6 +90,7 @@ ideas
 | [[Blade Ward.md\|Blade Ward]]                         |
 | [[Celestial Spells I.md\|Celestial Spells I]]         |
 | [[Chaos Burst.md\|Chaos Burst]]                       |
+| [[Charged Cantrips.md\|Charged Cantrips]]             |
 | [[Charming Smile.md\|Charming Smile]]                 |
 | [[Chill Touch.md\|Chill Touch]]                       |
 | [[Close Wounds.md\|Close Wounds]]                     |
@@ -100,6 +101,7 @@ ideas
 | [[Dazed.md\|Dazed]]                                   |
 | [[Divine Spellcasting.md\|Divine Spellcasting]]       |
 | [[Druidcraft.md\|Druidcraft]]                         |
+| [[Dual Concentration.md\|Dual Concentration]]         |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]             |
 | [[Eldritch Blast.md\|Eldritch Blast]]                 |
 | [[Elven Spells I.md\|Elven Spells I]]                 |
@@ -132,6 +134,7 @@ ideas
 | [[Mortal Dread.md\|Mortal Dread]]                     |
 | [[Pact Spellcasting.md\|Pact Spellcasting]]           |
 | [[Poison Spray.md\|Poison Spray]]                     |
+| [[Potent Cantrips.md\|Potent Cantrips]]               |
 | [[Prepared Arcane Spells.md\|Prepared Arcane Spells]] |
 | [[Prestidigitation.md\|Prestidigitation]]             |
 | [[Prismatic Ray.md\|Prismatic Ray]]                   |
@@ -151,7 +154,6 @@ ideas
 | [[Spectral Grasp.md\|Spectral Grasp]]                 |
 | [[Spectral Reach.md\|Spectral Reach]]                 |
 | [[Spell.md\|Spell]]                                   |
-| [[Spell Duelist.md\|Spell Duelist]]                   |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |
 | [[Starry Wisp.md\|Starry Wisp]]                       |
 | [[Static Charge.md\|Static Charge]]                   |

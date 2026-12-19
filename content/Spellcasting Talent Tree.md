@@ -1,11 +1,10 @@
 - [[Increased Mana]]
-  - [[Spelldrive]]
-    - [[Mega boost blast]]
-  - [[Spell Duelist]]
-    - [[Spell Parry]]
-  - [[Spell Holding]]
-    - [[Multitasking Concentration]]
+  - [[Charged Cantrips]]
+    - [[Potent Cantrips]]
   - [[Spell Sniper]]
+    - [[Spell Duelist]]
+  - [[Steady Concentration]]
+    - [[Dual Concentration]]
 
 **Theme**:: General spellcasting talents.
 **Group**:: [[Spellcasting Talent]]

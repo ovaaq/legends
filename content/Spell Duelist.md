@@ -1,9 +1,9 @@
-**Requirements**:: [[Spellcasting]] [[Rank]] 4+
+**Requirements**:: [[Spell Sniper]] and [[Spellcasting]] [[Rank]] 3+
 **Cost**:: 3 LP
 
 _More attacks more hits?_
 
-Add your [[Spellcasting]] [[Rank]] [[Cantrip]] damage.
+![[Work in Progress]]
 
 **Tree**:: [[Spellcasting Talent Tree]]
 **Group**:: [[Spellcasting Talent]]

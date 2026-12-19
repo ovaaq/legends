@@ -1,8 +1,8 @@
 _[[Metamagic]]_
 
-When you miss with a [[Spell Attack]], you can reroll the d20, and you must use the new roll.
+**Metamagic**:: 2
 
-You can apply this option after you see the result of the attack roll.
+When you miss with a [[Spell Attack]], you can reroll the d20 for that one [[Attack Roll]], and you must use the new roll.
 
 ---
 

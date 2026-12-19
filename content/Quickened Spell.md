@@ -1,6 +1,8 @@
 _[[Metamagic]]_
 
-Reduce the action cost of a single spell by 1, to a minimum of 1.
+**Metamagic**:: Half the spell level, rounded up (minimum 1)
+
+When you cast a [[Spell]] that has a casting time of a [[Double Action]] or [[Triple Action]], you can reduce its casting time by one [[Action]].
 
 ---
 
