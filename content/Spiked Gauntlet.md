@@ -4,8 +4,8 @@ _A fist with opinions._
 
 **Weight**:: 0.5 kg
 **Cost**:: 5 gp
-**Attack**:: [[Action]]
-**Damage**:: 1d4 + ½ [[Strength]]
+**Attack**:: [[Double Action]]
+**Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]] or [[Piercing Damage|Piercing]]
 **Properties**:: [[Light]], [[Special]]
 

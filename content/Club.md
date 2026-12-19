@@ -7,7 +7,7 @@ _Any stick will do._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**::
+**Properties**:: [[Light]]
 
 ---
 

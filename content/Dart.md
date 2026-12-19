@@ -7,7 +7,7 @@ _Small, sharp and hard to see coming._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Finesse]], [[Thrown]] (6 m)
+**Properties**:: [[Finesse]], [[Thrown]] (6 m), [[Quickdraw]]
 
 ---
 

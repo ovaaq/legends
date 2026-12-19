@@ -7,7 +7,7 @@ _Thrown with a tight spin, it whirls around the enemy's legs and hits with a hea
 **Attack**:: [[Double Action]]
 **Damage**::
 **Type**::
-**Properties**:: [[Finesse]], [[Special]], [[Thrown]], [[Ranged]] (10m)
+**Properties**:: [[Finesse]], [[Thrown]] (10 m), [[Special]]
 
 Attacks with this weapon target only the [[Creature|Creature's]] [[Evasion Class]]. On a hit, a [[Medium]] or smaller [[Creature]] becomes [[Stuck]]if you [[Critical Hit]] they become [[Restrained]] instead. [[Formless]] [[Creature|Creatures]] are [[Immunity]] to this effect.
 

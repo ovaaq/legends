@@ -7,7 +7,7 @@ _Thief's basic need._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Finesse]], [[Vicious]]
+**Properties**:: [[Deadly]], [[Vicious]]
 
 ---
 

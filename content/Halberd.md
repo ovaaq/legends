@@ -7,7 +7,7 @@ _Axe, spike and hook on one long pole._
 **Attack**:: [[Triple Action]]
 **Damage**:: 3d6 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]] or [[Piercing Damage|Piercing]]
-**Properties**:: [[Two-Handed]], [[Reach]] (1 m), [[Heavy]] (3), [[Penetrating]]
+**Properties**:: [[Two-Handed]], [[Reach]] (2 m), [[Heavy]] (3), [[Penetrating]]
 
 ---
 

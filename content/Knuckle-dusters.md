@@ -4,8 +4,8 @@ _Flavour text._
 
 **Weight**:: 0.5 kg
 **Cost**:: 2 gp
-**Attack**:: [[Action]]
-**Damage**:: 1d4 + ½ [[Strength]]
+**Attack**:: [[Double Action]]
+**Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
 **Properties**:: [[Light]], [[Finesse]]
 

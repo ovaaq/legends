@@ -7,7 +7,7 @@ _Hammer for war._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d6 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Reach]] (1 m), [[Thrown]] (6 m), [[Versatile]] (2d6 + [[Strength]])
+**Properties**:: [[Reach]] (2 m), [[Thrown]] (6 m), [[Versatile]] (2d6 + [[Strength]])
 
 ---
 

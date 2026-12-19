@@ -7,7 +7,7 @@ _A tree branch with ambition._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d10 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Two-Handed]], [[Heavy]] (2)
+**Properties**:: [[Two-Handed]], [[Heavy]] (2), [[Deadly]]
 
 ---
 

@@ -1,13 +1,11 @@
 _[[1st Level Ki Technique]]_
 
-**Execution**:: [[Free Action]]\*
+**Execution**:: [[Double Action]]
 **Ki**:: 1
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*When your [[Unarmed Strike]] hits a [[Creature]]._
-
-**Effect**:: Your [[Unarmed Strike]] deals additional 2d8 damage.
+**Effect**:: Make [[Unarmed Strike]] on a hit it deals additional 3d8 damage.
 
 ---
 

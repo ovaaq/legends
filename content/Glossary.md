@@ -1,5 +1,6 @@
 | Glossary                                                                               |
 | -------------------------------------------------------------------------------------- |
+| [[Accurate.md\|Accurate]]                                           |
 | [[Acid Damage.md\|Acid Damage]]                                     |
 | [[Action.md\|Action]]                                               |
 | [[Advantage.md\|Advantage]]                                         |
@@ -35,6 +36,7 @@
 | [[Carry.md\|Carry]]                                                 |
 | [[Channelling.md\|Channelling]]                                     |
 | [[Character Sheet.md\|Character Sheet]]                             |
+| [[Charging.md\|Charging]]                                           |
 | [[Charisma Saving Throw.md\|Charisma Saving Throw]]                 |
 | [[Charmed.md\|Charmed]]                                             |
 | [[Check.md\|Check]]                                                 |
@@ -74,9 +76,11 @@
 | [[Dash.md\|Dash]]                                                   |
 | [[Dazed.md\|Dazed]]                                                 |
 | [[Dead.md\|Dead]]                                                   |
+| [[Deadly.md\|Deadly]]                                               |
 | [[Deafened.md\|Deafened]]                                           |
 | [[Death Saving Throw.md\|Death Saving Throw]]                       |
 | [[Decay Magic.md\|Decay Magic]]                                     |
+| [[Defensive.md\|Defensive]]                                         |
 | [[Defensive Action.md\|Defensive Action]]                           |
 | [[Deliver Potion.md\|Deliver Potion]]                               |
 | [[Demoralize.md\|Demoralize]]                                       |
@@ -191,6 +195,7 @@
 | [[Medium.md\|Medium]]                                               |
 | [[Medium Armour.md\|Medium Armour]]                                 |
 | [[Melee Attack.md\|Melee Attack]]                                   |
+| [[Melee Range.md\|Melee Range]]                                     |
 | [[Melee Spell Attack.md\|Melee Spell Attack]]                       |
 | [[Melee Weapon Attack.md\|Melee Weapon Attack]]                     |
 | [[Mental Attribute.md\|Mental Attribute]]                           |
@@ -232,6 +237,7 @@
 | [[Prone.md\|Prone]]                                                 |
 | [[Protective.md\|Protective]]                                       |
 | [[Psychic Damage.md\|Psychic Damage]]                               |
+| [[Quickdraw.md\|Quickdraw]]                                         |
 | [[Radiant Damage.md\|Radiant Damage]]                               |
 | [[Raise Shield.md\|Raise Shield]]                                   |
 | [[Ranged.md\|Ranged]]                                               |
@@ -322,7 +328,7 @@
 | [[Trip.md\|Trip]]                                                   |
 | [[Triple Action.md\|Triple Action]]                                 |
 | [[Turn.md\|Turn]]                                                   |
-| [[Two‑Handed.md\|Two‑Handed]]                                       |
+| [[Two-Handed.md\|Two-Handed]]                                       |
 | [[Unarmed Strike.md\|Unarmed Strike]]                               |
 | [[Uncommon Curative Reagent.md\|Uncommon Curative Reagent]]         |
 | [[Uncommon Essence.md\|Uncommon Essence]]                           |

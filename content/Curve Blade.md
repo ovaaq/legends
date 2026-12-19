@@ -5,9 +5,9 @@ _Long, light and patient._
 **Weight**:: 2 kg
 **Cost**:: 80 gp
 **Attack**:: [[Triple Action]]
-**Damage**:: 3d6 + [[Strength]]
+**Damage**:: 2d8 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Two-Handed]], [[Finesse]], [[Vicious]]
+**Properties**:: [[Two-Handed]], [[Finesse]], [[Vicious]], [[Accurate]]
 
 ---
 

@@ -7,7 +7,7 @@ _Throw it far, then go and get it._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Thrown]] (10 m)
+**Properties**:: [[Thrown]] (10 m), [[Quickdraw]]
 
 ---
 

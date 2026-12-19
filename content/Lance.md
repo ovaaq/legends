@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d8 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Reach]] (2 m), [[Heavy]] (3), [[Charge]], [[Special]]
+**Properties**:: [[Reach]] (2 m), [[Heavy]] (3), [[Charging]], [[Special]]
 
 **Special.** You can wield it in one hand while you're mounted. Otherwise it needs both hands.
 

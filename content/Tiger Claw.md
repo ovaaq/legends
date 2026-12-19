@@ -1,1 +1,15 @@
-[[Weapon]], [[Equipment]]
+_[[Common]] [[Sword]]_
+
+_Flavour text._
+
+**Weight**::
+**Cost**::
+**Attack**:: [[Action]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Slashing Damage|Slashing]] or [[Piercing Damage|Piercing]]
+**Properties**:: [[Light]], [[Finesse]], [[Vicious]]
+
+---
+
+#equipment #weapon
+[[Weapon]]

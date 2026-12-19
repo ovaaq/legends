@@ -7,7 +7,7 @@ _Piercing through._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Finesse]], [[Vicious]]
+**Properties**:: [[Finesse]], [[Accurate]]
 
 ---
 

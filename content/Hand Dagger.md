@@ -1,1 +1,17 @@
+_[[Common]] [[Sword]]_
+
+_Flavour text._
+
+**Weight**::
+**Cost**::
+**Attack**:: [[Action]]
+**Damage**:: 1d4 + ½ [[Strength]]
+**Type**:: [[Piercing Damage|Piercing]]
+**Properties**:: [[Light]], [[Accurate]], [[Quickdraw]]
+
+---
+
+#equipment #weapon
+[[Weapon]]
+
 ![[99 - Files/Pasted image 20260827105150.png]]

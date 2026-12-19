@@ -1,1 +1,17 @@
-[[Weapon]], [[Equipment]]
+_[[Shield]]_
+
+_Flavour text._
+
+**Weight**::
+**Cost**::
+**Armour**:: +2
+**Properties**:: [[Heavy]] (1), [[Special]]
+
+**Special.** It holds a lit [[Lantern]], and its blade can attack as a [[Dagger]].
+
+---
+
+#shield #armour #equipment
+[[Armour]]
+[[Equipment]]
+[[Shield]]

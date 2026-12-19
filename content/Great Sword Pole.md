@@ -7,7 +7,7 @@ _bonk with spikes._
 **Attack**:: [[Triple Action]]
 **Damage**:: 3d6 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Two-Handed]], [[Reach]] (1 m), [[Heavy]] (2), [[Vicious]]
+**Properties**:: [[Two-Handed]], [[Reach]] (2 m), [[Heavy]] (2), [[Vicious]]
 
 ---
 

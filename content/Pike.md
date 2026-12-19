@@ -7,7 +7,7 @@ _Keeps the cavalry honest._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d8 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Two-Handed]], [[Reach]] (2 m), [[Heavy]] (2), [[Charge]]
+**Properties**:: [[Two-Handed]], [[Reach]] (2 m), [[Heavy]] (2), [[Charging]]
 
 ---
 

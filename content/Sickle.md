@@ -7,7 +7,7 @@ _Hooks a leg as easily as a sheaf._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Finesse]], [[Entangling]]
+**Properties**:: [[Light]], [[Finesse]]
 
 ---
 

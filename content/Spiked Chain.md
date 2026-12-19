@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d6 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Two-Handed]], [[Finesse]], [[Reach]] (1 m), [[Entangling]]
+**Properties**:: [[Two-Handed]], [[Finesse]], [[Reach]] (2 m), [[Entangling]]
 
 ---
 

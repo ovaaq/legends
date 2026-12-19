@@ -7,7 +7,7 @@ _Piercing through._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d6 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]] or [[Slashing Damage|Slashing]]
-**Properties**:: [[Reach]] (1 m), [[Versatile]] (2d6 + [[Strength]]), [[Special]]
+**Properties**:: [[Reach]] (2 m), [[Versatile]] (2d6 + [[Strength]]), [[Special]]
 
 **Special.** Folding or unfolding the spear takes 1 [[Action]]. Folded, it is 1 m long and can't be used to attack.
 

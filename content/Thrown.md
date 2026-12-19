@@ -1,17 +1,22 @@
-Make a [[Ranged Attack]] by throwing this [[Weapon]] up to the listed distance, or double that distance with [[Disadvantage]].
+You can throw this [[Weapon]] to make a [[Ranged Attack]] against a target up to X metres away, or up to double that distance with [[Disadvantage]]. You can't throw it farther than that. Use the same [[Attribute]] as for a [[Melee Attack]] with this [[Weapon]].
 
-| Weapon                                               | Category | Attack                                                 | Damage               | Type                                                           | Properties                                                            |
-| ---------------------------------------------------- | -------- | ------------------------------------------------------ | -------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------- |
-| [[Bolas.md\|Bolas]]               | -       | [[Double Action.md\|Double Action]] | -                   | -                                                             | [[Finesse]], [[Special]], [[Thrown]], [[Ranged]] (10m)                |
-| [[Dagger.md\|Dagger]]             | -       | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Piercing Damage\|Piercing]] or [[Slashing Damage\|Slashing]] | [[Light]], [[Finesse]], [[Thrown]] (4 m)                              |
-| [[Dart.md\|Dart]]                 | -       | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Piercing Damage.md\|Piercing]]            | [[Finesse]], [[Thrown]] (6 m)                                         |
-| [[Handaxe.md\|Handaxe]]           | -       | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Slashing Damage.md\|Slashing]]            | [[Light]], [[Thrown]] (4 m)                                           |
-| [[Harpoon.md\|Harpoon]]           | -       | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]   | [[Piercing Damage.md\|Piercing]]            | [[Thrown]] (6 m), [[Entangling]]                                      |
-| [[Javelin.md\|Javelin]]           | -       | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]   | [[Piercing Damage.md\|Piercing]]            | [[Thrown]] (10 m)                                                     |
-| [[Light hammer.md\|Light hammer]] | -       | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Bludgeoning Damage.md\|Bludgeoning]]      | [[Light]], [[Thrown]] (4 m)                                           |
-| [[Net.md\|Net]]                   | -       | [[Double Action.md\|Double Action]] | -                   | -                                                             | [[Thrown]] (3 m), [[Special]]                                         |
-| [[Spear.md\|Spear]]               | -       | [[Double Action.md\|Double Action]] | 1d6 + [[Strength]]   | [[Piercing Damage.md\|Piercing]]            | [[Reach]] (1 m), [[Thrown]] (6 m), [[Versatile]] (2d6 + [[Strength]]) |
+| Weapon                                                   | Category                                         | Attack                                                 | Damage               | Type                                                           | Properties                                                            |
+| -------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------ | -------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------- |
+| [[Bolas.md\|Bolas]]                   | [[Snare.md\|Snare]]           | [[Double Action.md\|Double Action]] | -                   | -                                                             | [[Finesse]], [[Thrown]] (10 m), [[Special]]                           |
+| [[Boomerang.md\|Boomerang]]           | [[Projectile.md\|Projectile]] | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Bludgeoning Damage.md\|Bludgeoning]]      | [[Thrown]] (10 m), [[Special]]                                        |
+| [[Dagger.md\|Dagger]]                 | [[Sword.md\|Sword]]           | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Piercing Damage\|Piercing]] or [[Slashing Damage\|Slashing]] | [[Light]], [[Finesse]], [[Thrown]] (4 m), [[Quickdraw]]               |
+| [[Dart.md\|Dart]]                     | [[Projectile.md\|Projectile]] | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Piercing Damage.md\|Piercing]]            | [[Finesse]], [[Thrown]] (6 m), [[Quickdraw]]                          |
+| [[Handaxe.md\|Handaxe]]               | [[Axe.md\|Axe]]               | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Slashing Damage.md\|Slashing]]            | [[Light]], [[Thrown]] (4 m), [[Quickdraw]]                            |
+| [[Harpoon.md\|Harpoon]]               | [[Polearm.md\|Polearm]]       | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]   | [[Piercing Damage.md\|Piercing]]            | [[Thrown]] (6 m), [[Special]]                                         |
+| [[Javelin.md\|Javelin]]               | [[Polearm.md\|Polearm]]       | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]   | [[Piercing Damage.md\|Piercing]]            | [[Thrown]] (10 m), [[Quickdraw]]                                      |
+| [[Light hammer.md\|Light hammer]]     | [[Hammer.md\|Hammer]]         | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Bludgeoning Damage.md\|Bludgeoning]]      | [[Light]], [[Thrown]] (4 m), [[Quickdraw]]                            |
+| [[Net.md\|Net]]                       | [[Snare.md\|Snare]]           | [[Double Action.md\|Double Action]] | -                   | -                                                             | [[Thrown]] (3 m), [[Special]]                                         |
+| [[Ring Blade.md\|Ring Blade]]         | [[Projectile.md\|Projectile]] | [[Double Action.md\|Double Action]] | 1d6 + [[Strength]]   | [[Slashing Damage.md\|Slashing]]            | [[Finesse]], [[Thrown]] (10 m), [[Vicious]]                           |
+| [[Spear.md\|Spear]]                   | [[Polearm.md\|Polearm]]       | [[Double Action.md\|Double Action]] | 1d6 + [[Strength]]   | [[Piercing Damage.md\|Piercing]]            | [[Reach]] (2 m), [[Thrown]] (6 m), [[Versatile]] (2d6 + [[Strength]]) |
+| [[Throwing Knife.md\|Throwing Knife]] | [[Sword.md\|Sword]]           | [[Action.md\|Action]]               | 1d4 + ½ [[Strength]] | [[Piercing Damage.md\|Piercing]]            | [[Finesse]], [[Thrown]] (6 m), [[Quickdraw]], [[Vicious]]             |
 
 ---
 
 #weapon #property #keyword
+
+[[Weapon Property]]

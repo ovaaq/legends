@@ -2,21 +2,25 @@ A [[Weapon]] can have multiple properties that influence how it is used and what
 
 | Weapon Property                                    |
 | -------------------------------------------------- |
+| [[Accurate.md\|Accurate]]       |
 | [[Ammunition.md\|Ammunition]]   |
+| [[Charging.md\|Charging]]       |
+| [[Deadly.md\|Deadly]]           |
+| [[Defensive.md\|Defensive]]     |
 | [[Entangling.md\|Entangling]]   |
 | [[Finesse.md\|Finesse]]         |
 | [[Heavy.md\|Heavy]]             |
 | [[Light.md\|Light]]             |
 | [[Loading.md\|Loading]]         |
 | [[Penetrating.md\|Penetrating]] |
+| [[Quickdraw.md\|Quickdraw]]     |
 | [[Ranged.md\|Ranged]]           |
 | [[Reach.md\|Reach]]             |
 | [[Special.md\|Special]]         |
 | [[Thrown.md\|Thrown]]           |
-| [[Two‑Handed.md\|Two‑Handed]]   |
+| [[Two-Handed.md\|Two-Handed]]   |
 | [[Versatile.md\|Versatile]]     |
 | [[Vicious.md\|Vicious]]         |
-| [[Weapon.md\|Weapon]]           |
 
 ---
 

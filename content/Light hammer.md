@@ -7,7 +7,7 @@ _Small enough to throw, solid enough to matter._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Light]], [[Thrown]] (4 m)
+**Properties**:: [[Light]], [[Thrown]] (4 m), [[Quickdraw]]
 
 ---
 
