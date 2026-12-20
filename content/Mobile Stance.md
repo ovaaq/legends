@@ -2,5 +2,5 @@ If you move at least 3 metres on your [[Turn]], [[Ranged Attack|Ranged Attacks]]
 
 ---
 
-#fighting_stance #advanced\
+#fighting_stance
 [[Fighting Stance]]

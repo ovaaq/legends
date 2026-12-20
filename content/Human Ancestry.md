@@ -17,7 +17,7 @@ Having a human ancestry you unlock multiple [[Ancestry Talent|Ancestry Talents]]
 | [[Human Spells V.md\|Human Spells V]]             | 2 LP | [[Human Spells IV.md\|Human Spells IV]]   | [[Human Spells VI.md\|Human Spells VI]]   |
 | [[Human Spells VI.md\|Human Spells VI]]           | 2 LP | [[Human Spells V.md\|Human Spells V]]     | -                                                           |
 | [[Long Stride.md\|Long Stride]]                   | 1 LP | [[Elven Ancestry]] or [[Human Ancestry]]                     | -                                                           |
-| [[Moment of Glory.md\|Moment of Glory]]           | 2 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
+| [[Moment of Glory.md\|Moment of Glory]]           | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 | [[Relentless Endurance.md\|Relentless Endurance]] | 2 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 | [[Resourceful.md\|Resourceful]]                   | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |
 | [[Social Chameleon.md\|Social Chameleon]]         | 1 LP | [[Human Ancestry.md\|Human Ancestry]]     | -                                                           |

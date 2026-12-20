@@ -79,7 +79,7 @@
 | [[Telepathy.md\|Telepathy]]                             | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
 | [[Temporal Life.md\|Temporal Life]]                     | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 hour                                                             |
 | [[Thunderous Smite.md\|Thunderous Smite]]               | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
-| [[Thunderwave.md\|Thunderwave]]                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres | Instant                                                            |
+| [[Thunderwave.md\|Thunderwave]]                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | Instant                                                            |
 | [[Unearthly Chorus.md\|Unearthly Chorus]]               | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Unseen Servant.md\|Unseen Servant]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 hour                                                             |
 | [[Wind Step.md\|Wind Step]]                             | [[Reaction.md\|Reaction]]           | F, V, S, M\* | 0    | 20 metres | Instant                                                            |

@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Your animal companion's [[Hit Point Maximum]] gains bonus of 5 × your [[Spirituality]] [[Rank]].
+Your animal companion's [[Hit Point Maximum]] gains bonus of 5 × your [[Channelling]] [[Rank]].
 
 **Beast Bond.** Whenever you regain [[Hit Point|Hit Points]] from magical sources, your animal companion regains the same amount of [[Hit Point|Hit Points]].
 

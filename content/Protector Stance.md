@@ -3,4 +3,4 @@ When an [[Attack]] targets another [[Creature]] within 1 metre of you, you can u
 ---
 
 #fighting_stance #advanced
-[[Fighting Stance]]
+[[Advanced Fighting Stance]]

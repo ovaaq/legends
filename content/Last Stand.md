@@ -1,5 +1,5 @@
 **Requirements**:: [[Second Wind]]
-**Cost**:: 3 LP
+**Cost**:: 4 LP
 
 _Flavour text_.
 

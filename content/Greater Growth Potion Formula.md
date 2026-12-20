@@ -4,7 +4,7 @@ _[[4th Level Alchemical Formula]]_
 **DC**:: 21
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
-**Ingredients**:: 1 [[Common Poisonous Reagent]], 1 [[Common Reactive Reagent]], [[Glass Vial]]
+**Ingredients**:: 1 [[Uncommon]] [[Reactive Reagent]], 1 [[Rare]] [[Curative Reagent]], [[Glass Vial]]
 **Range**:: Touch
 **Duration**:: Instant
 

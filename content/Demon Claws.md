@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Your [[Unarmed Strike|Unarmed Strikes]] deal additional 1d4 [[Shadow Damage]].
+Once per [[Turn]], your [[Unarmed Strike|Unarmed Strikes]] deal additional 1d4 [[Shadow Damage]].
 
 **Tree**:: [[Fiendish Ancestry]]
 **Group**:: [[Ancestry Talent]]

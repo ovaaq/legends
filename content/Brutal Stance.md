@@ -2,5 +2,5 @@ Once per [[Turn]], when you hit with a [[Melee Attack]] that uses [[Strength]], 
 
 ---
 
-#fighting_stance
+#fighting_stance #advanced
 [[Advanced Fighting Stance]]

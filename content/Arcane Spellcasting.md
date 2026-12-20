@@ -10,7 +10,7 @@ These [[Spell|Spells]] are added to your [[Arcane Spell List]].
 ##### Cantrips
 
 - [[Acid Splash]]
-- [[Animate Paper]]
+- [[Arcane Mark]]
 - [[Arcane Blast]]
 - [[Dancing Lights]]
 - [[Fire Bolt]]
@@ -24,7 +24,6 @@ These [[Spell|Spells]] are added to your [[Arcane Spell List]].
 - [[Prestidigitation]]
 - [[Prismatic Ray]]
 - [[Ray of Frost]]
-- [[Shape Earth]]
 - [[Telekinetic Throw]]
 - [[Thunderbolt]]
 - [[Water Bolt]]

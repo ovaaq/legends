@@ -3,4 +3,4 @@ When another [[Creature]] within 1 metre of you is targeted by a [[Melee Attack]
 ---
 
 #fighting_stance
-[[Advanced Fighting Stance]]
+[[Fighting Stance]]

@@ -3,7 +3,7 @@
 
 _Time bends around you, each second stretched by unnatural swiftness. The world slows, but you surge forward, a shadow that no one can hope to outrun._
 
-You gain an additional [[Reaction]] each turn, and your [[Walking Speed]] increases by 4 meters.
+You gain an  additional [[Reaction]] each [[Round]], and your [[Walking Speed]] increases by 4 meters.
 
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]

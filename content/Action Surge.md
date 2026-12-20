@@ -1,5 +1,5 @@
 **Requirements**:: [[Cunning Action]]
-**Cost**:: 3 LP
+**Cost**:: 5 LP
 
 _Flavour text_.
 

@@ -2,5 +2,5 @@ Before you make a [[Melee Attack]], you can roll two d20s and use the one furthe
 
 ---
 
-#fighting_stance #advanced\
+#fighting_stance
 [[Fighting Stance]]

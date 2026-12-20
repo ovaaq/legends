@@ -2,5 +2,5 @@ Once per [[Turn]], when you make a [[Weapon Attack]] that uses [[Precision]], yo
 
 ---
 
-#fighting_stance
+#fighting_stance #advanced
 [[Advanced Fighting Stance]]

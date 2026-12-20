@@ -5,7 +5,7 @@ _The faster you go, the slower everyone else gets._
 
 Increase your [[Walking Speed]] by 1 metre.
 
-This [[Talent]] can be taken 3 times.
+This [[Talent]] can be taken 2 times.
 
 **Tree**:: [[Mobility Talent Tree]]
 **Group**:: [[General Talent]]

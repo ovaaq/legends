@@ -1,4 +1,4 @@
-**Requirements**:: [[Dwarven Ancestry]], [[Giant Ancestry]]
+**Requirements**:: [[Dwarven Ancestry]] or [[Giant Ancestry]]
 **Cost**:: 1 LP
 
 _Flavour text_.

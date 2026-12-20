@@ -9,11 +9,11 @@ Learn two [[Fighting Stance|Fighting Stances]] from the list below. You can alwa
 
 | Fighting Stances                                                 |
 | ---------------------------------------------------------------- |
-| [[Aiming Stance.md\|Aiming Stance]]           |
+| [[Aggressive Stance.md\|Aggressive Stance]]   |
 | [[Balanced Stance.md\|Balanced Stance]]       |
-| [[Brutal Stance.md\|Brutal Stance]]           |
 | [[Defensive Stance.md\|Defensive Stance]]     |
 | [[Interceptor Stance.md\|Interceptor Stance]] |
+| [[Mobile Stance.md\|Mobile Stance]]           |
 | [[Steady Stance.md\|Steady Stance]]           |
 
 **Tree**:: [[Martial Talent Tree]]

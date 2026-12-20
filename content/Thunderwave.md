@@ -1,12 +1,10 @@
 _[[1st Level Spell]]_
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 1
 **Range**:: 20 metres
 **Duration**:: Instant
-
-_\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Effect**:: A wave of thunderous force sweeps out from you. Each creature in a 15-foot cube originating from you must make a Constitution saving throw. On a failed save, a creature takes 2d8 thunder damage and is pushed 10 feet away from you. On a successful save, the creature takes half as much damage and isn’t pushed.
 
