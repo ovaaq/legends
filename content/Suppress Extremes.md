@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-**Shared Burden.** When another [[Creature]] loses [[Hit Point|Hit Points]] from damage, you can use your [[Reaction]] to halve the damage it takes. You take the other half as [[Radiant Damage]]. You can do this once per [[Long Rest]].
+**Suppress Extremes.** Once per [[Long Rest]], as an [[Action]], you can surround yourself with an aura of moderation for 1 minute. While it lasts, an [[Attack]] against a [[Creature]] within 6 metres of you can't be a [[Critical Hit]], and a [[Critical Success]] or [[Critical Failure]] on a [[Saving Throw]] made by such a [[Creature]] becomes a [[Success]] or [[Failure]] instead. This includes you.
 
 **Tree**:: [[Harmony Talent Tree]]
 **Group**:: [[Divine Talent]]

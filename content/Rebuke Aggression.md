@@ -5,7 +5,7 @@ _Flavour text_.
 
 You gain 2 additional [[Faith Point|Faith Points]].
 
-**Rebuke Aggression.** When an aggressor you can see within 6 metres causes another [[Creature]] to lose [[Hit Point|Hit Points]], you can use your [[Reaction]] and spend 1 [[Faith Point]] per 10 [[Hit Point|Hit Points]] lost, rounded up. For each [[Faith Point]] spend target takes 1d12 [[Radiant Damage]].
+**Rebuke Aggression.** When a [[Creature]] you can see within 6 metres deals [[Damage]] to a [[Creature]] other than you, you can use your [[Reaction]] and spend a number of [[Faith Point|Faith Points]] up to your [[Prayer]] [[Rank]]. That [[Creature]] takes 1d12 [[Radiant Damage]] for each [[Faith Point]] spent, up to the amount of [[Damage]] it dealt.
 
 **Tree**:: [[Harmony Talent Tree]]
 **Group**:: [[Divine Talent]]

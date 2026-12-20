@@ -6273,7 +6273,31 @@ return (b.label ? [{ text: b.label + (b.sep || "."), font: "F2" }] : []).concat(
 { text: b.text, font: "F1" }
 ]);
 }
+/* A weapon form: its name in bold, then a line per field ("Properties: Light, Thrown").
+A formula box (Divine Save DC): a bar down its left side, the formula's name in bold and the
+formula under it, as the site shows the embedded page. */
+var BOX = { bar: 1.5, indent: 9, pad: 3 };
+function fieldRuns(r) {
+return [
+{ text: r.label + ":", font: "F2" },
+{ text: r.value, font: "F1" }
+];
+}
+function boxLines(b, m) {
+return wrap([{ text: b.title, font: "F2" }], m.size, width - BOX.indent).concat(
+wrap([{ text: b.text, font: "F1" }], m.size, width - BOX.indent)
+);
+}
 function blockHeight(b, m) {
+if (b.type === "fields")
+return (
+m.lead +
+b.rows.reduce(function (h, r) {
+return h + wrap(fieldRuns(r), m.size, width).length * m.lead;
+}, 0) +
+m.after
+);
+if (b.type === "box") return boxLines(b, m).length * m.lead + BOX.pad + m.after;
 if (b.type === "list")
 return (
 b.items.reduce(function (h, it) {
@@ -6284,6 +6308,41 @@ return h + lines.length * m.lead;
 return wrap(blockRuns(b), m.size, width).length * m.lead + m.after;
 }
 function block(b, m) {
+if (b.type === "fields") {
+need(m.lead * Math.min(2, 1 + b.rows.length));
+paragraph([{ text: b.title, font: "F2" }], m.size, m.lead, 0);
+b.rows.forEach(function (r) {
+paragraph(fieldRuns(r), m.size, m.lead, 0);
+});
+y -= m.after;
+return;
+}
+if (b.type === "box") {
+var h = blockHeight(b, m) - m.after;
+need(h);
+var top = y;
+y -= BOX.pad;
+paragraph([{ text: b.title, font: "F2" }], m.size, m.lead, BOX.indent);
+paragraph([{ text: b.text, font: "F1" }], m.size, m.lead, BOX.indent);
+/* the bar ends under the last line's letters; the space after the box is the usual
+space after a block, so a talent that ends with a box ends like any other */
+ops.push(
+PDF.colors.red +
+" RG " +
+pdfNum(BOX.bar) +
+" w " +
+pdfNum(M.left + BOX.bar / 2) +
+" " +
+pdfNum(top - 1) +
+" m " +
+pdfNum(M.left + BOX.bar / 2) +
+" " +
+pdfNum(y - BOX.pad) +
+" l S"
+);
+y -= m.after;
+return;
+}
 if (b.type === "list") {
 b.items.forEach(function (it) {
 need(m.lead);
@@ -15737,6 +15796,10 @@ character is made; left out of the cheat sheet. */
 var CHEAT_NUMERIC = [
 /^Increase your .+ by .+\.$/i,
 /^Increase the Rank of\b/i,
+/^Increase one of your (Attributes|Saving Throw Ranks?|General Skills?|Expertises?)\b[^.]* by \d+\b[^.]*\.$/i,
+/^Increase (your )?[A-Z][A-Za-z ]+ Rank by \d+\.$/,
+/^Each time you take the .+ talent, gain (\d+|one|two|an?) additional [A-Za-z ]+\.$/i,
+/^Your Carrying Capacity increases by [\d.,]+ ?kg\.$/i,
 /^You gain (\d+|one|two|three|four|an?) additional [A-Za-z ]+\.$/i,
 /^You gain an? \+\d+ bonus to [A-Za-z ]+\.$/i,
 /^(Once gained, )?this increase\b.*\bdoes not change\b/i,
@@ -15752,9 +15815,33 @@ var CHEAT_SKIP = [
 /^(Cantrips|\d+(st|nd|rd|th) Level [A-Z][A-Za-z ]+)$/,
 /^(This Talent can be taken|You can take this Talent)\b/i,
 /^(Choose|Select) (one|two|three|four|five|six|\d+|an?) [^.]*\b(add (them|it) to|learn)\b/i,
+/^You unlock the .+ below and learn (one|two|three|\d+) of them\b/i,
 /^(x|Benefit\.?|yes|TBD|todo)$/i,
-/^Transclude of /i /* what the search index leaves of a formula embedded in the rules page */
+/^Transclude of /i /* an embedded page that is not a formula (see embedBlock) */
 ];
+/* "Transclude of divine-save-dc": what the search index leaves of a page embedded in the rules
+page. A formula page (Divine Save DC, Weapon Attack Modifier) is printed as a box, as on the
+site; any other embed (the Work in Progress notice) is left out. */
+var CHEAT_EMBED = /^Transclude of (\S+)\s*$/i;
+function embedBlock(line) {
+var m = CHEAT_EMBED.exec(line),
+e = m && D.bySlug[m[1].toLowerCase()];
+if (!e || /work.in.progress/i.test(e.slug)) return null;
+var text = e
+.text()
+.split(CHEAT_TAG_LINE)[0]
+.replace(/\s+/g, " ")
+.trim();
+if (!text || !/[=+]/.test(text) || text.length > 160) return null;
+return { type: "box", title: e.title, text: text };
+}
+/* A weapon form (Study of Spellblade's Throwing Weapon): a short name line followed by field
+lines ("Properties", two colons, "Light, Thrown (10 m)"). Printed as on the site: the name in bold, then one
+line per field with its name in bold. */
+var CHEAT_FORM_FIELD = /^([A-Z][A-Za-z ]{1,24}):{2}[ \t]*(\S.*)$/;
+function isFormName(line) {
+return line.length <= 40 && !/[.:!?]$/.test(line) && /^[A-Z]/.test(line) && !CHEAT_FORM_FIELD.test(line);
+}
 var CHEAT_OPTIONS = /^Choose one of the following options?\.?$/i;
 /* A run of this many line ends or more is where a table stood. */
 var CHEAT_TABLE_GAP = 4;
@@ -15832,7 +15919,8 @@ goes the way of the paragraph above it: printed with it, or left out with it. A 
 printed (its columns are lost in the search index), so the sheet points to the rules for it. */
 function cheatBlocks(t, option) {
 var out = [],
-lastKept = false;
+lastKept = false,
+skippedChoice = false;
 rulesParts(t).forEach(function (part) {
 if (part.kind === "list") {
 if (lastKept) out.push({ type: "list", items: part.lines });
@@ -15842,21 +15930,44 @@ if (part.kind === "table") {
 if (lastKept) out.push({ type: "p", text: "See the table in this talent’s rules." });
 return;
 }
-part.lines.forEach(function (line) {
+var lines = part.lines;
+for (var i = 0; i < lines.length; i++) {
+var line = lines[i];
+if (isFormName(line) && CHEAT_FORM_FIELD.test(lines[i + 1] || "")) {
+var rows = [];
+while (CHEAT_FORM_FIELD.test(lines[i + 1] || "")) {
+var f = CHEAT_FORM_FIELD.exec(lines[++i]);
+rows.push({ label: f[1], value: f[2] });
+}
+out.push({ type: "fields", title: line, rows: rows });
+lastKept = true;
+skippedChoice = false;
+continue;
+}
+var embed = CHEAT_EMBED.test(line) && embedBlock(line);
+if (embed) {
+out.push(embed);
+lastKept = false;
+skippedChoice = false;
+continue;
+}
 if (CHEAT_OPTIONS.test(line)) {
 var chosen = option && keptSentences(option).join(" ");
 if (chosen) out.push({ type: "p", label: "Chosen", text: chosen });
 lastKept = false; /* the options under it are not printed */
-return;
+continue;
 }
-var block = CHEAT_SKIP.some(function (re) {
+var skip = CHEAT_SKIP.some(function (re) {
 return re.test(line);
-})
-? null
-: paragraphBlock(line);
+}),
+/* the heading of a left-out list ("Greater Metamagic Options" under "You unlock the
+options below and learn one of them.") goes with it */
+heading = skippedChoice && isFormName(line),
+block = skip || heading ? null : paragraphBlock(line);
+skippedChoice = (skip || heading) && !/^(x|Benefit\.?|yes|TBD|todo|Transclude of .*)$/i.test(line);
 if (block) out.push(block);
 lastKept = !!block;
-});
+}
 });
 return out;
 }
