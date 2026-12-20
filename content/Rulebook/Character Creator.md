@@ -3026,8 +3026,9 @@ margin: 0.1rem auto 0 auto;
 overflow: visible;
 max-width: none;
 }
-/* The donut fills the card: it grows with the card's width (up to 270px) and the donut and its
-legend sit in the middle of the height the Role Profile beside it gives the row. */
+/* The donut grows with the card's width up to 220px, with room around it; the donut and its
+legend sit in the middle of the height the Role Profile beside it gives the row, so any spare
+height is shared above and below rather than left under the legend. */
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-donutwrap {
 flex: 1 1 auto;
 flex-direction: column;
@@ -3038,7 +3039,7 @@ gap: 1rem;
 margin-top: 0.5rem;
 }
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-donutwrap svg {
-width: min(100%, 270px);
+width: min(100%, 220px);
 height: auto;
 aspect-ratio: 1;
 }
@@ -3076,7 +3077,7 @@ flex-direction: column;
 justify-content: flex-start;
 }
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-donutwrap svg {
-width: min(100%, 220px);
+width: min(100%, 190px);
 }
 }
 @media (max-width: 760px) {
@@ -4868,11 +4869,12 @@ talent.maxCopies = m[1] === "once" ? 1 : m[1] === "twice" ? 2 : m[1] === "thrice
 return;
 }
 m =
-/(?:can take|may take|can be taken)[^.]*?a number of times equal to (?:(twice|two times|three times|thrice) )?your Level/i.exec(
+/(?:can take|may take|can be taken)[^.]*?a number of times equal to (?:(twice|two times|three times|thrice|half of|half) )?your Level/i.exec(
 t
 );
 if (m) {
-talent.perLevel = !m[1] ? 1 : /three|thrice/i.test(m[1]) ? 3 : 2;
+/* "half of your Level" (the Practice talents): rounded down, as the core rules round everything */
+talent.perLevel = !m[1] ? 1 : /half/i.test(m[1]) ? 0.5 : /three|thrice/i.test(m[1]) ? 3 : 2;
 talent.maxCopies = UNLIMITED_COPIES;
 /* "..., up to 7 times": the per-level count stops there (Martial and the other Practice talents) */
 var cap = /your Level,? up to (\d+|[a-z]+) times/i.exec(t);
@@ -7746,7 +7748,8 @@ return g.label.replace(/ Spells$/, "") + ": " + g.items.map(itemFn).join(", ");
 }
 function maxOf(t) {
 if (!t.perLevel) return t.maxCopies;
-var n = Math.max(1, t.perLevel * lvl());
+/* "half of your Level" is rounded down, so none at level 1; a whole multiple allows at least one */
+var n = t.perLevel < 1 ? Math.floor(t.perLevel * lvl()) : Math.max(1, t.perLevel * lvl());
 return t.perLevelCap ? Math.min(n, t.perLevelCap) : n;
 }
 function castingRank(r) {
@@ -7941,11 +7944,15 @@ function whyCannotAdd(t) {
 var count = copiesOf(t.title);
 if (count >= maxOf(t))
 return t.perLevel
-? "Already taken " +
+? !maxOf(t)
+? "Available from level " + Math.ceil(1 / t.perLevel) + " (limit half your level, rounded down)"
+: "Already taken " +
 plural(maxOf(t), "time") +
 " (limit " +
 (t.perLevelCap && maxOf(t) === t.perLevelCap
 ? t.perLevelCap
+: t.perLevel < 1
+? "half your level"
 : (t.perLevel > 1 ? t.perLevel + " × " : "") + "your level") +
 ")"
 : maxOf(t) === 1
@@ -11664,11 +11671,16 @@ var cost = [field(src.text, "Execution"), field(src.text, "Ki") ? field(src.text
 .join(", ");
 extras.push({ title: src.title, text: (cost ? "(" + cost + ") " : "") + "+" + m[1] + " on a hit" });
 }
-/* Demon Claws: "Your Unarmed Strikes deal additional 1d4 Shadow Damage" */
-m = /Unarmed Strikes? deals? (?:an )?additional (\d+d\d+)(?: ([A-Z][a-z]+))? damage/i.exec(src.text);
+/* Demon Claws: "Once per Turn, your Unarmed Strikes deal additional 1d4 Shadow Damage" */
+m = /(Once per (?:Turn|Round),\s*)?(?:your )?Unarmed Strikes? deals? (?:an )?additional (\d+d\d+)(?: ([A-Z][a-z]+))? damage/i.exec(
+src.text
+);
 if (m) {
 changed = true;
-extras.push({ title: src.title, text: "+" + m[1] + (m[2] ? " " + m[2] : "") + " on every hit" });
+extras.push({
+title: src.title,
+text: "+" + m[2] + (m[3] ? " " + m[3] : "") + (m[1] ? " " + m[1].replace(/,\s*$/, "").toLowerCase() : " on every hit")
+});
 }
 });
 if (!changed) return;

@@ -5,9 +5,9 @@ _Flavour text_.
 
 You gain 1 additional [[Faith Point]].
 
-**Endless Mercy.** Whenever you deal [[Damage]], you can choose it to be [[Non-lethal Damage]].
+**Endless Mercy.** When [[Damage]] you deal reduces a [[Creature]] to 0 [[Hit Point|Hit Points]], you can make it [[Non-lethal Damage]]. The [[Creature]] falls [[Unconscious]] but does not gain the [[Dying]] condition.
 
-**Commandments of Harmony.** These are the commandments that every follower of Harmony must follow. Sacrilege leads to loss of powers if you do not confess and atone your disobedience in a way that pleases deity.
+**Commandments of Harmony.** Every follower of Harmony must keep these commandments. If you break one, you lose your divine powers until you confess and atone in a way that pleases your deity.
 
 - You shall oppose those who seek domination over others.
 - You shall never strike first unless innocent lives are in immediate danger.

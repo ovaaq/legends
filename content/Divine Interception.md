@@ -5,7 +5,7 @@ _Flavour text_.
 
 You gain 2 additional [[Faith Point|Faith Points]].
 
-**Divine Interception.** When a [[Creature]] you can see within 6 metres makes an [[Attack Roll]] against a [[Creature]] other than you, you can spend 1 [[Faith Point]] and use your [[Reaction]] to impose a −2 penalty on the [[Attack Roll]].
+**Divine Interception.** When a [[Creature]] you can see within 6 metres hits a [[Creature]] other than you with an [[Attack]], you can use your [[Reaction]] and spend 1 [[Faith Point]] to reduce the [[Attack Roll]] by your [[Prayer]] [[Rank]], which can turn the hit into a miss.
 
 **Tree**:: [[Harmony Talent Tree]]
 **Group**:: [[Divine Talent]]
