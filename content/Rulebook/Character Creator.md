@@ -1,5 +1,6 @@
 ---
 publish: true
+title: Character Creator
 ---
 
 Use this form to create your character. See [[2 Character Creation|Character Creation]] for detailed guidance.
@@ -2472,6 +2473,52 @@ font-weight: 600;
 font-size: 0.76rem;
 color: var(--lcc-muted);
 }
+/* "Ki Strike: +2d8 on a hit" under the Unarmed Strike's damage */
+#lcc-app .lcc-wv small.lcc-wextra {
+color: var(--darkgray);
+}
+/* --- Companion (Animal Companion): the chosen creature's numbers, notes and actions --- */
+#lcc-app .lcc-companions {
+gap: 0.6rem;
+margin: 0.75rem 0 0.8rem 0;
+}
+#lcc-app .lcc-comp + .lcc-comp {
+border-top: 1px solid var(--lcc-line);
+padding-top: 0.6rem;
+}
+#lcc-app .lcc-comphead {
+display: flex;
+flex-wrap: wrap;
+align-items: baseline;
+gap: 0.2rem 0.6rem;
+font-weight: 600;
+}
+#lcc-app .lcc-compstats {
+display: grid;
+grid-template-columns: repeat(5, minmax(0, 1fr));
+gap: 0.3rem 1rem;
+margin-top: 0.3rem;
+}
+#lcc-app .lcc-compstats > span {
+display: flex;
+flex-direction: column;
+min-width: 0;
+}
+#lcc-app .lcc-compstats b {
+font-size: 1.15rem;
+line-height: 1.25;
+}
+#lcc-app .lcc-compnote {
+margin: 0.4rem 0 0 0;
+font-size: 0.86rem;
+color: var(--lcc-muted);
+}
+#lcc-app .lcc-compfeat {
+margin: 0.4rem 0 0 0;
+padding-left: 1.1rem;
+font-size: 0.9rem;
+line-height: 1.4;
+}
 #lcc-app .lcc-wdmg {
 font-size: 0.95rem;
 line-height: 1.3;
@@ -2668,6 +2715,9 @@ color: var(--lcc-warn);
 }
 /* Small screens and other media. */
 @media (max-width: 600px) {
+#lcc-app .lcc-compstats {
+grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 #lcc-app .lcc-armgrid .lcc-armv > .lcc-stitle {
 min-height: 2.5em;
 display: flex;
@@ -2976,18 +3026,21 @@ margin: 0.1rem auto 0 auto;
 overflow: visible;
 max-width: none;
 }
+/* The donut fills the card: it grows with the card's width (up to 270px) and the donut and its
+legend sit in the middle of the height the Role Profile beside it gives the row. */
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-donutwrap {
-flex: none;
+flex: 1 1 auto;
 flex-direction: column;
 align-items: center;
-justify-content: flex-start;
+justify-content: center;
 flex-wrap: nowrap;
-gap: 0.9rem;
-margin-top: 0.7rem;
+gap: 1rem;
+margin-top: 0.5rem;
 }
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-donutwrap svg {
-width: 170px;
-height: 170px;
+width: min(100%, 270px);
+height: auto;
+aspect-ratio: 1;
 }
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-anlegcol {
 flex-direction: row;
@@ -3023,8 +3076,7 @@ flex-direction: column;
 justify-content: flex-start;
 }
 #lcc-app .lcc-angrid > .lcc-anbox:first-child .lcc-donutwrap svg {
-width: 150px;
-height: 150px;
+width: min(100%, 220px);
 }
 }
 @media (max-width: 760px) {
@@ -4094,6 +4146,7 @@ var RULES = {
 lp: 20,
 ancestryLp: 5,
 extraAncestryLp: 1,
+untrainedAttack: -5 /* Untrained Armour Penalty: to attack rolls in armour or a shield without its training */,
 gold: 200,
 pbBudget: 5,
 pbMin: -2,
@@ -4594,6 +4647,13 @@ RULES.extraAncestryLp = +m[1];
 }
 ],
 [
+"Untrained Armour Penalty",
+/take a [−-](\d+) penalty to Attack Rolls/i,
+function (m) {
+RULES.untrainedAttack = -m[1];
+}
+],
+[
 "2.6 Buy Starting Equipment",
 /starting fund of (\d+)/i,
 function (m) {
@@ -4776,6 +4836,12 @@ resInc: [],
 health: false,
 mana: false,
 attrChoice: 0,
+attrGain: {},
+carry: 0,
+protective: null,
+perTake: null,
+creature: null,
+companionHp: null,
 skillPractice: null,
 options: [],
 picks: [],
@@ -4808,6 +4874,9 @@ t
 if (m) {
 talent.perLevel = !m[1] ? 1 : /three|thrice/i.test(m[1]) ? 3 : 2;
 talent.maxCopies = UNLIMITED_COPIES;
+/* "..., up to 7 times": the per-level count stops there (Martial and the other Practice talents) */
+var cap = /your Level,? up to (\d+|[a-z]+) times/i.exec(t);
+if (cap) talent.perLevelCap = num(cap[1]) || undefined;
 return;
 }
 if (
@@ -4823,7 +4892,24 @@ var m,
 re = /Increase (?:your )?([A-Z][A-Za-z]+) Rank by (\d+)/g;
 while ((m = re.exec(t))) talent.ranks.push({ name: m[1], amount: +m[2] });
 if ((m = /Increase your Evasion Class by (\d+)/i.exec(t))) talent.ec = +m[1];
-if ((m = /Increase your Walking Speed by (\d+) metre/i.exec(t))) talent.speed = +m[1];
+if ((m = /Increase your Walking Speed by (\d+) met(?:re|er)/i.exec(t))) talent.speed = +m[1];
+else if ((m = /your Walking Speed increases by (\d+) met(?:re|er)/i.exec(t)) && unconditional(t, m.index))
+talent.speed = +m[1];
+/* a fixed attribute gain: "You gain +1 Strength" (Elevated Strength), "Increase your Strength by 1" */
+var attrs = ATTRS.join("|"),
+re2 = new RegExp("(?:\\bgain \\+(\\d+) (" + attrs + ")|Increase your (" + attrs + ") by (\\d+))\\b", "gi");
+while ((m = re2.exec(t))) {
+if (!unconditional(t, m.index)) continue;
+var attr = properAttr(m[2] || m[3]);
+if (attr) talent.attrGain[attr] = (talent.attrGain[attr] || 0) + +(m[1] || m[4]);
+}
+if ((m = /Your Carrying Capacity increases by ([\d.]+) kg/i.exec(t))) talent.carry = +m[1];
+/* Heavy Armour Master: "While wearing Heavy Armour, the armour's Protective value is increased by 1" */
+if ((m = /While wearing (Light|Medium|Heavy) Armour, the armour\S* Protective value is increased by (\d+)/i.exec(t)))
+talent.protective = { armourType: m[1][0].toUpperCase() + m[1].slice(1).toLowerCase(), amount: +m[2] };
+/* Relentless Endurance: "Each time you take the Increased Stamina talent, gain 1 additional Stamina Point" */
+if ((m = /Each time you take the ([A-Z][A-Za-z' ]+?) talent, gain (\d+|[a-z]+) additional ([A-Z][a-z]+) Points?/i.exec(t)))
+talent.perTake = { talent: m[1], amount: num(m[2]) || 1, name: m[3] };
 if (
 (m = /\+(\d+) bonus to (?:your )?Armour Class/i.exec(t) || /Increase your Armour Class by (\d+)/i.exec(t))
 )
@@ -4835,6 +4921,25 @@ talent.trains = trainedClasses(t);
 the table below" (the table is HEALTH) */
 talent.health = /Increase your Hit Point Maximum and current Hit Points by the amount shown/i.test(t);
 talent.mana = /Increase your Mana Maximum by your Sorcery/i.test(t);
+}
+/* Whether the words at index are always in effect: not in a sentence that starts "While", "When",
+"If" or "During" (Symbiotic Physique: "While your Living Armour is active, your Walking Speed
+increases by 2 metres"), and not a table cell, where one option's text runs straight on from the
+option's name (Totem of Body: "Hare's SwiftnessYour Walking Speed increases by 2 metres"). */
+function unconditional(t, index) {
+var before = t.slice(0, index),
+start = Math.max(before.lastIndexOf("."), before.lastIndexOf("\n")),
+sentence = before.slice(start + 1).trim();
+if (/^(?:While|When|If|During)\b/i.test(sentence)) return false;
+return !(sentence && /^[A-Z]/.test(t.charAt(index)) && !/[,;:]$/.test(sentence));
+}
+/* An attribute name as ATTRS spells it ("strength" -> "Strength"), or "" when it is none. */
+function properAttr(name) {
+return (
+ATTRS.filter(function (a) {
+return a.toLowerCase() === String(name).toLowerCase();
+})[0] || ""
+);
 }
 /* The armour or shield classes a training talent covers: "Using Light or Medium Shield will not
 impose Untrained Armour Penalty" gives ["Light Shield", "Medium Shield"]. */
@@ -4880,9 +4985,26 @@ re =
 /Increase your (?!Mana )([A-Z][a-z]+(?: Point)?) Maximum by your ([A-Z][a-z]+) \(minimum (?:increase of )?(\d+)\)/g;
 while ((m = re.exec(t))) talent.resInc.push({ name: m[1], attr: m[2], min: +m[3] });
 }
-/* Choices made when taking the talent: an attribute, Skill Practice skills, or one lettered option. */
+/* Choices made when taking the talent: an attribute, Skill Practice skills, one lettered option, or
+a creature (Animal Companion). */
 function parseChoices(talent, t) {
 var m;
+/* Animal Companion: "taking the form and statistics of a Natural Beast with Threat Level 2 or
+lower. Its creature type is Fey Spirit, and its Intelligence is -1." */
+if ((m = /form and statistics of an? (Natural|Magical) Beast with Threat Level (?:of )?(\d+)( or lower)?/i.exec(t))) {
+var type = /Its creature type is ([A-Z][A-Za-z ]*?)[,.]/.exec(t),
+int = /its Intelligence is ([+\u2212-]?\d+)/i.exec(t);
+talent.creature = {
+kind: m[1][0].toUpperCase() + m[1].slice(1).toLowerCase(),
+maxThreat: +m[2],
+orLower: !!m[3],
+type: type ? type[1] : "",
+intelligence: int ? int[1].replace("\u2212", "-") : ""
+};
+}
+/* Beast Bond: "Your animal companion's Hit Point Maximum gains bonus of 5 × your Spirituality Rank" */
+if ((m = /companion\S* Hit Point Maximum gains (?:a )?bonus of (\d+) \u00d7 your ([A-Z][a-z]+) Rank/i.exec(t)))
+talent.companionHp = { per: +m[1], rank: m[2] };
 if ((m = /Increase one of your Attributes by (\d+)/i.exec(t))) talent.attrChoice = +m[1];
 var one = /Increase the Rank of one of your General Skills or Expertises by (\d+)/i.exec(t);
 if (one) {
@@ -4903,7 +5025,7 @@ function parseSpellRules(talent, t, e, D) {
 var m,
 re = /(?:These|The following) [^.\n]*? (?:are|is) added to your ([A-Z][A-Za-z ]*? List)/g;
 while ((m = re.exec(t))) talent.addsLists.push(m[1]);
-talent.unlocks = /are unlocked/i.test(t);
+talent.unlocks = /are unlocked|\bYou unlock the\b/i.test(t);
 talent.picks = parsePicks(t, D);
 var prep =
 /choose a number of spells from your ([A-Z][A-Za-z ]*?) equal to (\d+) \+ ([A-Z][a-z]+) \+ ([A-Z][a-z]+) Rank and add them to your ([A-Z][A-Za-z ]*?)(?: list)?\./i.exec(
@@ -4924,13 +5046,17 @@ memory = /^(\w+) Spell Memory$/.exec(e.title);
 if (memory) dest = "Prepared " + memory[1] + " Spells";
 talent.memory = { n: num(m[1]), dest: dest };
 }
+/* "The following 1st Level Martial techniques are unlocked": a linked item of another level (a
+stray link below the table, such as Blinding Strike on Martial Techniques I) is not offered */
+var unlockLevel = /The following (\d)(?:st|nd|rd|th) Level [^.\n]*? (?:are|is) unlocked/i.exec(t);
 talent.pickLinks = e.links.filter(function (s) {
 var x = D.bySlug[s];
 return (
 x &&
 PICK_TAGS.some(function (tag) {
 return x.has(tag);
-})
+}) &&
+!(unlockLevel && spellLevel(x) && spellLevel(x) !== +unlockLevel[1])
 );
 });
 }
@@ -4970,13 +5096,24 @@ text  the rules sentence, shown above the choices */
 function parsePicks(t, D) {
 var picks = [];
 /* Lines, and the sentences within a line (each full stop stays with its sentence). */
-t.replace(/\.\s+/g, ".\n")
-.split("\n")
-.forEach(function (sentence) {
-var pick = parsePickSentence(sentence.trim(), D);
+var sentences = t.replace(/\.\s+/g, ".\n").split("\n");
+sentences.forEach(function (sentence, i) {
+sentence = sentence.trim();
+var pick = parsePickSentence(sentence, D) || parseUnlockAndLearn(sentence, (sentences[i + 1] || "").trim(), D);
 if (pick) picks.push(pick);
 });
 return picks;
+}
+/* Greater Metamagic Options: "You unlock the Greater Metamagic options below and learn one of them."
+with the next sentence "Add it to your Learned Metamagic Options." read as one pick from the
+talent's own list. */
+function parseUnlockAndLearn(s, next, D) {
+var m = /\bunlock the (.+?) (?:below|listed below) and (?:learn|choose|select) (one|two|three|four|a|an|\d+) of them\.?$/i.exec(s),
+add = m && /^Add (?:it|them) to your ([A-Z][A-Za-z ]*?)(?: list)?\.?$/.exec(next);
+if (!add) return null;
+var pick = parsePickSentence("Choose " + m[2] + " " + m[1] + " from the list below and add them to your " + add[1] + ".", D);
+if (pick) pick.text = s + " " + next;
+return pick;
 }
 function parsePickSentence(s, D) {
 if (
@@ -5186,7 +5323,7 @@ An item is one of
 { type: "ancestry", name }     the title of an ancestry
 { type: "anyCasting" }         the word "Spellcasting": any Spellcasting talent
 { type: "level", n }           "Level 5+": the character's level
-{ type: "maximum", name, n }   "Metamagic Point Maximum > 5": a resource maximum of at least n
+{ type: "maximum", name, n }   "Metamagic Point Maximum 6+" (or "> 5"): a resource maximum of at least n
 unmetRequirementText (app/02-derived.js) checks the items against the character. */
 /* Requirement wordings with a fixed shape; item(match) builds the item. Titles are matched after
 these, from D.reqNames. */
@@ -5195,6 +5332,12 @@ var REQUIREMENT_PATTERNS = [
 pattern: /^([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)*) Maximum\s*(>=|\u2265|>)\s*(\d+)/,
 item: function (m) {
 return { type: "maximum", name: m[1], n: m[2] === ">" ? +m[3] + 1 : +m[3] };
+}
+},
+{
+pattern: /^([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)*) Maximum\s+(\d+)\+/,
+item: function (m) {
+return { type: "maximum", name: m[1], n: +m[2] };
 }
 },
 {
@@ -5315,7 +5458,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.20";
+var APP_VERSION = "1.21";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -6989,6 +7132,11 @@ find: "| Treasure | Qty |",
 head: "| Treasure | Qty | Value | Weight |",
 rule: "| --- | :-: | :-: | :-: |"
 },
+companions: {
+find: "| Companion |",
+head: "| Companion | Threat | HP | Armour | Evasion | Speed |",
+rule: "| --- | :-: | :-: | :-: | :-: | --- |"
+},
 npcs: { find: "| Name | Relation |" },
 facts: { find: "| Question |", head: "| Question | Answer |", rule: "| --- | --- |" }
 };
@@ -7576,6 +7724,7 @@ return nameFn(n) + " +" + t.skillPractice.manyBy;
 : ""
 );
 if (c.option) out.push(shortOption(c.option));
+if (c.creature && D.bySlug[c.creature]) out.push("Companion: " + nameFn(D.bySlug[c.creature].title));
 t.picks.forEach(function (spec, si) {
 var its = ((S.picks[pickKey(taken.id, si)] || {}).items || []).filter(function (q) {
 return D.bySlug[q];
@@ -7596,7 +7745,9 @@ return g.label.replace(/ Spells$/, "") + ": " + g.items.map(itemFn).join(", ");
 .join(" \u00b7 ");
 }
 function maxOf(t) {
-return t.perLevel ? Math.max(1, t.perLevel * lvl()) : t.maxCopies;
+if (!t.perLevel) return t.maxCopies;
+var n = Math.max(1, t.perLevel * lvl());
+return t.perLevelCap ? Math.min(n, t.perLevelCap) : n;
 }
 function castingRank(r) {
 var m = 0;
@@ -7660,6 +7811,10 @@ S.talents.forEach(function (taken) {
 var t = T(taken.title);
 if (t.attrChoice && taken.choice && taken.choice.attr)
 c.inc[taken.choice.attr] = (c.inc[taken.choice.attr] || 0) + t.attrChoice;
+/* a fixed gain such as Elevated Strength's +1 Strength */
+Object.keys(t.attrGain || {}).forEach(function (a) {
+c.inc[a] = (c.inc[a] || 0) + t.attrGain[a];
+});
 });
 ATTRS.forEach(function (a) {
 c.limit[a] = RULES.attrLimit + (c.adj[a] || 0);
@@ -7789,8 +7944,10 @@ return t.perLevel
 ? "Already taken " +
 plural(maxOf(t), "time") +
 " (limit " +
-(t.perLevel > 1 ? t.perLevel + " × " : "") +
-"your level)"
+(t.perLevelCap && maxOf(t) === t.perLevelCap
+? t.perLevelCap
+: (t.perLevel > 1 ? t.perLevel + " × " : "") + "your level") +
+")"
 : maxOf(t) === 1
 ? "Already taken (can be taken once)"
 : "Already taken " + plural(maxOf(t), "time");
@@ -7939,7 +8096,68 @@ if (it.type === "ancestry" && mine.indexOf(it.name) >= 0 && !hit) hit = it.name;
 return hit;
 }
 function hasChoices(t) {
-return !!(t.attrChoice || t.skillPractice || t.options.length);
+return !!(t.attrChoice || t.skillPractice || t.options.length || t.creature);
+}
+/* --- creatures a talent lets the player choose (Animal Companion) --- */
+/* A creature page read for the sheet: its first line ("Large Natural Beast"), the stat fields, and
+its features and actions ("Bite. As a Double Action, ..."), each { name, text }. */
+function creatureInfo(slug) {
+var e = D.bySlug[slug];
+if (!e) return null;
+var text = e.text(),
+tagLine = text.indexOf("\n" + e.tags.join(" ")),
+body = tagLine > 0 ? text.slice(0, tagLine) : text,
+first = (/^\s*([^\n]*)/.exec(body) || [])[1] || "",
+threat = field(body, "Threat"),
+features = [];
+/* the attribute table is published as one run of text, so the first feature may follow its last
+number on the same line ("...-2-4Bite.") */
+body = body.replace(/(\d)([A-Z][A-Za-z\u2019' -]{1,40}\.(?:\s|$))/g, "$1\n$2");
+body.split("\n").forEach(function (line) {
+var m = /^([A-Z][A-Za-z\u2019' -]{1,40})\.(?:\s+(.+))?$/.exec(line.trim());
+if (m && line.indexOf(C2) < 0) features.push({ name: m[1], text: (m[2] || "").trim() });
+});
+return {
+slug: slug,
+title: e.title,
+kindLine: /Beast|Creature|Humanoid|Undead|Spirit/.test(first) ? first.trim() : "",
+threat: threat != null && /^\d+$/.test(threat) ? +threat : null,
+hp: parseInt(field(body, "HP"), 10),
+armour: field(body, "Armour") || "",
+evasion: field(body, "Evasion") || "",
+speed: field(body, "Speed") || "",
+features: features
+};
+}
+/* The creatures a talent's choice may take, by title: pages tagged creature, beast and the kind
+("natural", "magical"). allowed is false for one over the Threat Level or with none in the rules. */
+function creatureOptions(t) {
+var spec = t.creature,
+kindTag = spec.kind.toLowerCase();
+return Object.keys(D.bySlug)
+.filter(function (slug) {
+var e = D.bySlug[slug];
+return e.has("creature") && e.has("beast") && e.has(kindTag);
+})
+.map(function (slug) {
+var info = creatureInfo(slug);
+info.allowed = info.threat != null && (spec.orLower ? info.threat <= spec.maxThreat : info.threat === spec.maxThreat);
+return info;
+})
+.sort(function (x, y) {
+return y.allowed - x.allowed || x.title.localeCompare(y.title);
+});
+}
+/* The chosen creatures, one per taken copy that has one: { talent, taken, info }. */
+function chosenCreatures() {
+var out = [];
+S.talents.forEach(function (taken) {
+var t = T(taken.title),
+slug = t.creature && taken.choice && taken.choice.creature;
+var info = slug && creatureInfo(slug);
+if (info) out.push({ talent: t, taken: taken, info: info });
+});
+return out;
 }
 /* A talent without a tree or group: the group is not listed in Add Talents; the tree sorts last. */
 var OTHER_GROUP = "Other Talents",
@@ -8072,7 +8290,7 @@ t.picks.forEach(function (spec, si) {
 var key = pickKey(taken.id, si),
 pick = (S.picks[key] = S.picks[key] || { alt: 0, items: [] }),
 pool = poolFor(spec, t);
-if (pick.alt >= spec.alts.length) pick.alt = 0;
+if (!(pick.alt >= 0 && pick.alt < spec.alts.length)) pick.alt = 0; /* also a record written without one */
 pick.items = (pick.items || []).filter(function (s) {
 return pool.indexOf(s) >= 0;
 });
@@ -8101,7 +8319,20 @@ S.talents.forEach(function (taken) {
 var t = T(taken.title);
 taken.choice = taken.choice || {};
 var attr = t.attrChoice && taken.choice.attr;
-if (attr && C.attr[attr] > C.limit[attr]) taken.choice.attr = "";
+if (attr && C.attr[attr] > C.limit[attr]) {
+taken.choice.attr = "";
+taken.choice.attrWas = attr; /* told in the To do (another talent such as Elevated Strength filled it) */
+}
+/* a creature the rules no longer allow (gone, or its Threat Level now too high) is cleared */
+var creature = taken.choice.creature;
+if (
+creature &&
+!(t.creature &&
+creatureOptions(t).some(function (x) {
+return x.slug === creature && x.allowed;
+}))
+)
+taken.choice.creature = "";
 });
 }
 /* Worn armour and the carried shield must still be owned. */
@@ -8543,7 +8774,15 @@ return (v >= 1 || v === 0 ? Math.round(v * 10) / 10 : round2(v)) + " kg";
 }
 function carryCap() {
 var c = RULES.carry;
-return Math.max(0, c.base + c.per * (C.attr[c.attr] || 0));
+return Math.max(0, c.base + c.per * (C.attr[c.attr] || 0) + talentCarry());
+}
+/* Carrying Capacity talents add (Elevated Strength: 12.5 kg). */
+function talentCarry() {
+return sum(
+S.talents.map(function (taken) {
+return T(taken.title).carry || 0;
+})
+);
 }
 /* The warning shown in Your Gear and in Calculated Stats while the gear weighs more than the
 character can carry; "" otherwise. */
@@ -9554,7 +9793,8 @@ function choiceHtml(taken, t) {
 var h =
 (t.attrChoice ? attributeChoiceHtml(taken, t) : "") +
 (t.skillPractice ? skillPracticeHtml(taken, t.skillPractice) : "") +
-(t.options.length ? optionChoiceHtml(taken, t) : "");
+(t.options.length ? optionChoiceHtml(taken, t) : "") +
+(t.creature ? creatureChoiceHtml(taken, t) : "");
 return h ? '<div class="lcc-choicebox">' + h + "</div>" : "";
 }
 /* Attributes that would go over their limit are disabled. */
@@ -9648,6 +9888,54 @@ sortedTitles(D.skills).map(option).join("") +
 sortedTitles(D.experts).map(option).join("") +
 "</optgroup></select>"
 );
+}
+/* A creature for Animal Companion: the pages of its kind, those over the Threat Level (or with no
+Threat Level in the rules yet) disabled. */
+function creatureChoiceHtml(taken, t) {
+var spec = t.creature,
+options = creatureOptions(t);
+return (
+"<label>" +
+esc(spec.kind) +
+" Beast, Threat Level " +
+spec.maxThreat +
+(spec.orLower ? " or lower" : "") +
+'</label><select data-choice="creature" data-id="' +
+taken.id +
+'"><option value="">Choose…</option>' +
+creatureOptionsHtml(
+options.filter(function (x) {
+return x.allowed;
+}),
+taken
+) +
+(options.some(function (x) {
+return !x.allowed;
+})
+? '<optgroup label="Not choosable (Threat Level too high, or none in the rules yet)">' +
+creatureOptionsHtml(
+options.filter(function (x) {
+return !x.allowed;
+}),
+taken
+) +
+"</optgroup>"
+: "") +
+"</select>" +
+(options.length ? "" : '<p class="lcc-hint">The rules have no ' + esc(spec.kind) + " Beast pages yet.</p>")
+);
+}
+function creatureOptionsHtml(list, taken) {
+return list
+.map(function (x) {
+return optionHtml(
+x.slug,
+x.title + (x.allowed ? " (Threat " + x.threat + ")" : ""),
+taken.choice.creature === x.slug,
+!x.allowed
+);
+})
+.join("");
 }
 function optionChoiceHtml(taken, t) {
 return (
@@ -10747,6 +11035,8 @@ addResourceStats(st);
 addRankStats(st);
 st.specials = specialStats(st);
 addWeaponStats(st);
+addUnarmedStats(st);
+st.companions = companionStats();
 st.warn = st.warn.concat(gearWarnings());
 st.saves = saveStats();
 return st;
@@ -10857,12 +11147,26 @@ st.restricting ? "− " + arm.title + " Restricting " + st.restricting : ""
 ].concat(sourceTexts(talentSources(ecTalents, ecOf)))
 )
 });
-st.protective = arm ? propN(arm.props, "Protective") : null;
+/* Heavy Armour Master: +1 to the Protective value of worn Heavy armour that has one */
+var armourProt = arm ? propN(arm.props, "Protective") : null,
+protTalents = armourProt
+? ownedTalents(function (t) {
+return t.protective && t.protective.armourType === arm.armourType;
+})
+: [],
+protOf = function (t) {
+return t.protective.amount;
+};
+st.protective = armourProt ? armourProt + sum(protTalents.map(protOf)) : armourProt;
 addStat(st, {
 title: "Protective",
 kind: "core",
 value: st.protective || 0,
-calc: st.protective ? arm.title : arm ? arm.title + " has none" : "no armour worn"
+calc: armourProt
+? joinCalc([arm.title + " " + armourProt].concat(sourceTexts(talentSources(protTalents, protOf))))
+: arm
+? arm.title + " has none"
+: "no armour worn"
 });
 }
 function addMovementStats(st) {
@@ -10902,7 +11206,20 @@ addStat(st, {
 title: "Carrying Capacity",
 kind: "core",
 value: capacity + " kg",
-calc: carry.base + " + " + carry.per + " × " + ABBR[carry.attr] + " " + fmtNum(C.attr[carry.attr] || 0)
+calc: joinCalc(
+[carry.base + " + " + carry.per + " × " + ABBR[carry.attr] + " " + fmtNum(C.attr[carry.attr] || 0)].concat(
+sourceTexts(
+talentSources(
+ownedTalents(function (t) {
+return t.carry;
+}),
+function (t) {
+return t.carry;
+}
+)
+)
+)
+)
 });
 st.carryWarn = capacityWarning();
 }
@@ -10959,7 +11276,14 @@ increases = [];
 S.talents.forEach(function (taken) {
 var t = T(taken.title);
 t.resInc.forEach(function (inc) {
-if (inc.name === name) increases.push({ title: t.title, value: Math.max(inc.min, A[inc.attr] || 0) });
+if (inc.name !== name) return;
+increases.push({ title: t.title, value: Math.max(inc.min, A[inc.attr] || 0) });
+/* Relentless Endurance: each copy of Increased Stamina gives 1 more Stamina Point */
+ownedTalents(function (u) {
+return u.perTake && u.perTake.talent.toLowerCase() === t.title.toLowerCase() && u.perTake.name === name;
+}).forEach(function (u) {
+increases.push({ title: u.title, value: u.perTake.amount });
+});
 });
 });
 var total =
@@ -11041,11 +11365,18 @@ var t = T(taken.title);
 return t.title + " " + (t.tree || "") + " " + t.entry.text();
 })
 .join(" ");
+/* Untrained Armour Penalty: "−5 penalty to Attack Rolls", so every attack modifier (Ki, spells) */
+var untrained = untrainedGear();
 D.formulas.forEach(function (f) {
 var result = evalFormula(f.expr);
 if (!result) return;
-var isAttack = /Modifier$/.test(f.title),
-value = isAttack ? sgn(result.total) : result.total,
+var isAttack = /Modifier$/.test(f.title);
+if (isAttack && untrained)
+result = {
+total: result.total + RULES.untrainedAttack,
+calc: result.calc + " − untrained " + untrained.title + " " + Math.abs(RULES.untrainedAttack)
+};
+var value = isAttack ? sgn(result.total) : result.total,
 base = traditionOf(f.title),
 isSpell = / Spell (Save DC|Attack Modifier)$/.test(f.title),
 tradition = isSpell ? base + " Spells" : base,
@@ -11105,11 +11436,19 @@ function addMartialAttack(martial) {
 if (!martial || C.ranks.Martial == null || martial.hasAttack) return;
 var A = C.attr,
 attr = (A.Precision || 0) > (A.Strength || 0) ? "Precision" : "Strength";
+var untrained = untrainedGear(),
+penalty = untrained ? RULES.untrainedAttack : 0;
 martial.hasAttack = true;
 martial.cells.push({
 title: "Weapon Attack Modifier",
-val: sgn((A[attr] || 0) + C.ranks.Martial),
-calc: ABBR[attr] + " " + fmtNum(A[attr] || 0) + " + Martial " + C.ranks.Martial,
+val: sgn((A[attr] || 0) + C.ranks.Martial + penalty),
+calc:
+ABBR[attr] +
+" " +
+fmtNum(A[attr] || 0) +
+" + Martial " +
+C.ranks.Martial +
+(untrained ? " − untrained " + untrained.title + " " + Math.abs(penalty) : ""),
 atk: true,
 spell: false
 });
@@ -11133,8 +11472,19 @@ return it && it.shopCategory === CAT.WEAPONS;
 })
 .sort(compareTitles);
 }
+/* The worn armour or shield the character lacks the training for (Untrained Armour Penalty), or null. */
+function untrainedGear() {
+return (
+[wornArmour(), wornShield()].filter(function (it) {
+return it && !gearRequirements(it).trained;
+})[0] || null
+);
+}
 function addWeaponStats(st) {
-var martial = C.ranks.Martial || 0;
+var martial = C.ranks.Martial || 0,
+untrained = untrainedGear(),
+penalty = untrained ? RULES.untrainedAttack : 0,
+penaltyCalc = untrained ? " − untrained " + untrained.title + " " + Math.abs(penalty) : "";
 ownedWeapons().forEach(function (it) {
 var attr = weaponAttribute(it),
 w = weaponInfo(it),
@@ -11146,12 +11496,196 @@ addStat(st, {
 title: it.title,
 label: "Attack with " + it.title,
 kind: "weapon",
-value: sgn(C.attr[attr] + martial),
-calc: ABBR[attr] + " " + fmtNum(C.attr[attr]) + " + Martial Rank " + martial,
+value: sgn(C.attr[attr] + martial + penalty),
+calc: ABBR[attr] + " " + fmtNum(C.attr[attr]) + " + Martial Rank " + martial + penaltyCalc,
 after: w.dice ? w.dice + (w.types.length ? " " + w.types.join(" or ") + " Damage" : "") : "",
 pre: "Attack",
 weapon: w
 });
+});
+}
+/* --- companions (Animal Companion): the chosen creature's page, with what the talents change --- */
+/* Each chosen creature with its Hit Point Maximum (the page's HP plus Beast Bond and the like) and
+the talent's notes ("Fey Spirit", "Intelligence -1"). */
+function companionStats() {
+return chosenCreatures().map(function (c) {
+var info = c.info,
+spec = c.talent.creature,
+hpTalents = ownedTalents(function (t) {
+return t.companionHp;
+}),
+hpBonus = hpTalents.map(function (t) {
+var name = t.companionHp.rank,
+rank = isSkill(D, name) ? rankTotal("skills", name) : isExpertise(name) ? rankTotal("expertise", name) : C.ranks[name] || 0;
+return { title: t.title, value: t.companionHp.per * rank, calc: t.companionHp.per + " × " + t.companionHp.rank + " Rank " + rank };
+}),
+hp = isNaN(info.hp) ? null : info.hp + sum(hpBonus.map(function (b) {
+return b.value;
+}));
+return {
+talent: c.talent.title,
+info: info,
+hp: hp,
+hpCalc: isNaN(info.hp)
+? "no HP in the rules yet"
+: joinCalc(
+[info.title + " " + info.hp].concat(
+hpBonus.map(function (b) {
+return b.title + " " + b.calc;
+})
+)
+),
+hpBonus: hpBonus.length > 0,
+notes: [
+spec.type ? "Type: " + spec.type : "",
+spec.intelligence ? "Intelligence " + spec.intelligence.replace("-", "\u2212") + " (set by " + c.talent.title + ")" : ""
+].filter(Boolean)
+};
+});
+}
+function companionsBoxHtml(st) {
+if (!st.companions.length) return "";
+return (
+'<div class="lcc-minibox lcc-companions"><span class="lcc-boxh">Companion</span>' +
+st.companions
+.map(function (c) {
+var info = c.info,
+cells = [
+["Threat", info.threat == null ? NOT_STATED : String(info.threat)],
+["HP", c.hp == null ? NOT_STATED : String(c.hp)],
+["Armour", info.armour || NOT_STATED],
+["Evasion", info.evasion || NOT_STATED],
+["Speed", info.speed || NOT_STATED]
+];
+return (
+'<div class="lcc-comp"><div class="lcc-comphead">' +
+linkHtml(info.title, info.title) +
+'<small class="lcc-muted">' +
+esc([info.kindLine, "from " + c.talent].filter(Boolean).join(" · ")) +
+"</small></div>" +
+'<div class="lcc-compstats">' +
+cells
+.map(function (x) {
+return '<span><span class="lcc-spect">' + x[0] + "</span><b>" + esc(x[1]) + "</b>" + (x[0] === "HP" && c.hpBonus ? "<small>" + esc(c.hpCalc) + "</small>" : "") + "</span>";
+})
+.join("") +
+"</div>" +
+(c.notes.length ? '<p class="lcc-compnote">' + esc(c.notes.join(" · ")) + "</p>" : "") +
+(info.features.length
+? '<ul class="lcc-compfeat">' +
+info.features
+.map(function (f) {
+return (
+"<li><b>" +
+esc(f.name) +
+".</b> " +
+(f.text ? esc(f.text) : '<span class="lcc-muted">(no text in the rules yet)</span>') +
+"</li>"
+);
+})
+.join("") +
+"</ul>"
+: "") +
+"</div>"
+);
+})
+.join("") +
+"</div>"
+);
+}
+/* --- Unarmed Strike: a row of its own once a talent or a picked technique changes or uses it --- */
+/* The owned talents and picked spells or techniques whose text names an Unarmed Strike, each once. */
+function unarmedSources() {
+var out = [],
+seen = {};
+var add = function (title, text) {
+if (!seen[title] && /Unarmed Strike/i.test(text)) {
+seen[title] = 1;
+out.push({ title: title, text: text });
+}
+};
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+add(t.title, t.entry.text());
+});
+Object.keys(S.picks).forEach(function (k) {
+(S.picks[k].items || []).forEach(function (slug) {
+var e = D.bySlug[slug];
+if (e) add(e.title, e.text());
+});
+});
+return out;
+}
+/* The Unarmed Strike page gives the action, the attack (Strength + Martial Rank) and the damage
+(equal to Strength, minimum 1). Talents may change the action ("as an Action instead of a Double
+Action": Rapid Punches) or the damage ("deal 1d4 + Strength damage": Iron Fists); a technique that
+adds damage on a hit (Ki Strike) is listed under the damage. */
+function addUnarmedStats(st) {
+var page = D.byTitle["unarmed strike"],
+sources = unarmedSources();
+if (!page || !sources.length) return;
+var A = C.attr,
+martial = C.ranks.Martial || 0,
+untrained = untrainedGear(),
+penalty = untrained ? RULES.untrainedAttack : 0,
+act = field(page.text(), "Execution") || "",
+str = A.Strength || 0,
+dice = String(Math.max(1, str)),
+dcalc = "Str " + sgn(str) + " (minimum 1)",
+extras = [],
+changed = false;
+/* Only wordings that change or add to the strike make the row: a talent that merely names it
+(Improved Critical, Extra Attack, Commander's Strike) does not. */
+sources.forEach(function (src) {
+var m = /make an Unarmed Strike as an? ((?:Free |Double |Triple |Bonus )?Action) instead/i.exec(src.text);
+if (m) {
+changed = true;
+act = m[1].replace(/\b\w/g, function (c) {
+return c.toUpperCase();
+});
+}
+/* "Your Unarmed Strike deal 1d4 + Strength damage" (Iron Fists); Ki Unlocked's "Unarmed Strikes
+deal 1d4 Strength damage" is read the same way, as 1d4 + Strength */
+m = /\bUnarmed Strikes? deals? (\d+d\d+)(?:\s*([+\u2212-])?\s*([A-Z][a-z]+))? (?:Bludgeoning )?damage/i.exec(src.text);
+if (m && (!m[3] || ATTRS.indexOf(m[3]) >= 0)) {
+changed = true;
+var d = attrSub(m[1] + (m[3] ? " " + (m[2] || "+") + " " + m[3] : ""));
+dice = d.txt;
+dcalc = src.title + (d.calc ? ": " + d.calc : "");
+}
+/* Ki Strike: "Make an Unarmed Strike. On a hit, it deals an additional 2d8 damage" */
+m = /Make an Unarmed Strike\. On a hit, it deals an additional (\d+d\d+) damage/i.exec(src.text);
+if (m) {
+changed = true;
+/* a technique of its own: say what it costs ("Double Action, 1 Ki") so it does not read as a
+bonus on every strike */
+var cost = [field(src.text, "Execution"), field(src.text, "Ki") ? field(src.text, "Ki") + " Ki" : ""]
+.filter(Boolean)
+.join(", ");
+extras.push({ title: src.title, text: (cost ? "(" + cost + ") " : "") + "+" + m[1] + " on a hit" });
+}
+/* Demon Claws: "Your Unarmed Strikes deal additional 1d4 Shadow Damage" */
+m = /Unarmed Strikes? deals? (?:an )?additional (\d+d\d+)(?: ([A-Z][a-z]+))? damage/i.exec(src.text);
+if (m) {
+changed = true;
+extras.push({ title: src.title, text: "+" + m[1] + (m[2] ? " " + m[2] : "") + " on every hit" });
+}
+});
+if (!changed) return;
+addStat(st, {
+title: page.title,
+label: "Attack with " + page.title,
+kind: "weapon",
+value: sgn(str + martial + penalty),
+calc:
+"Str " +
+fmtNum(str) +
+" + Martial Rank " +
+martial +
+(untrained ? " − untrained " + untrained.title + " " + Math.abs(penalty) : ""),
+after: dice + " Bludgeoning Damage",
+pre: "Attack",
+weapon: { act: act, dice: dice, dcalc: dcalc, types: ["Bludgeoning"], props: [], extras: extras }
 });
 }
 /* Heavy armour or weapons without the Strength for them, and armour or a shield without its
@@ -11181,7 +11715,9 @@ warn.push(
 need.training +
 " for " +
 it.title +
-": untrained armour stops spellcasting (see " +
+": " +
+sgn(RULES.untrainedAttack) +
+" to attack rolls and no spellcasting (see " +
 "Untrained Armour Penalty" +
 ")."
 );
@@ -11463,7 +11999,8 @@ coreCardsHtml(st, by) +
 (st.carryWarn ? '<p class="lcc-carrywarn">' + esc(capacityWarningShort()) + "</p>" : "") +
 resourcesBoxHtml(st) +
 specialSkillsHtml(st) +
-weaponsBoxHtml(st)
+weaponsBoxHtml(st) +
+companionsBoxHtml(st)
 );
 }
 function statWarningHtml(warning) {
@@ -11601,6 +12138,11 @@ calcHtml(x.calc) +
 wDamageHtml(w) +
 "</span>" +
 (w.dice ? "<small>" + esc(w.dcalc || "no attribute in this weapon’s rules") + "</small>" : "") +
+(w.extras || [])
+.map(function (x) {
+return '<small class="lcc-wextra">' + linkHtml(x.title, x.title) + ": " + esc(x.text) + "</small>";
+})
+.join("") +
 "</span></div>"
 );
 }
@@ -11731,12 +12273,30 @@ var g = String(t.group || "")
 if (!g || g === "Other") g = t.isAncestry ? "Ancestry Talent" : "No group";
 return g.replace(/ Talents?$/i, "");
 }
-/* Each taken talent once, with how many copies were taken and its analysis tags. */
+/* Each taken talent once, with how many copies were taken and its analysis tags. The additional
+ancestry's LP comes last as an Ancestry entry with no tags, so the LP charts add up to the LP spent
+(it has no power or role tags, so the type and role charts leave it out). Empty when no talent is
+taken: an additional ancestry alone is no analysis. */
 function analysedTalents() {
-return ownedTalentTitles().map(function (title) {
+var out = ownedTalentTitles().map(function (title) {
 var t = T(title);
 return { t: t, copies: copiesOf(title), tags: analysisTags(t) };
 });
+if (out.length && S.extra && anc(S.extra))
+out.push({
+t: {
+title: S.extra,
+cost: RULES.extraAncestryLp,
+group: "Ancestry Talent",
+tree: S.extra,
+picks: [],
+addsLists: [],
+unlocks: false
+},
+copies: 1,
+tags: []
+});
+return out;
 }
 function itemGiver(t) {
 return !!(t.picks.length || t.addsLists.length || t.unlocks);
@@ -13350,10 +13910,19 @@ skillsMissing =
 t.skillPractice &&
 (c.mode === "many" ? (c.skills || []).filter(Boolean).length < t.skillPractice.many : !c.skill);
 if (t.attrChoice && !c.attr)
-out.push(problem("tal", t.title + ": choose an attribute.", "Choices needed"));
+out.push(
+problem(
+"tal",
+t.title +
+(c.attrWas ? ": " + c.attrWas + " reached its limit, so it was cleared; choose another attribute." : ": choose an attribute."),
+"Choices needed"
+)
+);
 if (skillsMissing) out.push(problem("tal", t.title + ": choose skills.", "Choices needed"));
 if (t.options.length && !c.option)
 out.push(problem("tal", t.title + ": choose an option.", "Choices needed"));
+if (t.creature && !c.creature)
+out.push(problem("tal", t.title + ": choose the creature.", "Choices needed"));
 });
 if (C.lpSpent > total)
 out.push(
@@ -13873,7 +14442,16 @@ return skill.title === title;
 : [],
 options: t.options.filter(function (option) {
 return names.indexOf(shortOption(option)) >= 0;
+}),
+/* "Companion: Wolf" (Animal Companion) */
+creature: t.creature
+? links
+.map(function (title) {
+var e = entryFor(title);
+return e && e.has("creature") ? e.slug : "";
 })
+.filter(Boolean)[0] || ""
+: ""
 };
 }
 /* Talent rows: "Talent (choices) | copies | LP". The additional ancestry has a row of its own. */
@@ -13899,9 +14477,10 @@ var choice = {};
 if (t.attrChoice && chosen.attrs[i]) choice.attr = chosen.attrs[i];
 if (chosen.options.length) choice.option = chosen.options[Math.min(i, chosen.options.length - 1)];
 if (chosen.skills.length) restorePracticeChoice(choice, t.skillPractice, chosen.skills, nameCell);
+if (chosen.creature) choice.creature = chosen.creature;
 S.talents.push({ id: S.nextId++, title: t.title, choice: choice });
 }
-var understood = chosen.attrs.length || chosen.skills.length || chosen.options.length;
+var understood = chosen.attrs.length || chosen.skills.length || chosen.options.length || chosen.creature;
 if (!understood && chosen.text.replace(/[\s;,]/g, "")) missed.push("the choices for " + t.title);
 });
 }
@@ -14347,6 +14926,12 @@ return x.kind === "weapon";
 return x.title + " " + x.value + (x.after ? ", " + x.after : "");
 })
 ),
+yamlList(
+"companions",
+st.companions.map(function (c) {
+return noteLink(c.info.title);
+})
+),
 yamlList("talents", talents.map(noteLink)),
 yamlMap(
 "talent_counts",
@@ -14437,7 +15022,40 @@ return sgn(A[x]);
 ];
 out = out.concat(noteSkillTables(), noteSpecialSkills(st), noteSaves(st), noteStatTable(st));
 /* the gear warnings are in the Warnings list at the top of the note */
-return out.concat(noteWeapons(st));
+return out.concat(noteWeapons(st), noteCompanions(st));
+}
+/* The chosen companions: a row of numbers each, then its notes and features as a list. */
+function noteCompanions(st) {
+if (!st.companions.length) return [];
+var out = ["", NOTE_TABLES.companions.head, NOTE_TABLES.companions.rule];
+st.companions.forEach(function (c) {
+var info = c.info;
+out.push(
+mdRow([
+noteLink(info.title) + " (" + noteLink(c.talent) + ")",
+info.threat == null ? NOT_STATED : info.threat,
+c.hp == null ? NOT_STATED : c.hp + (c.hpBonus ? " (" + c.hpCalc + ")" : ""),
+info.armour || NOT_STATED,
+info.evasion || NOT_STATED,
+info.speed || NOT_STATED
+])
+);
+});
+st.companions.forEach(function (c) {
+var lines = c.notes.concat(
+c.info.features.map(function (f) {
+return "**" + f.name + ".** " + (f.text || "(no text in the rules yet)");
+})
+);
+if (lines.length)
+out = out.concat(
+["", "**" + c.info.title + "**"],
+lines.map(function (x) {
+return "- " + x;
+})
+);
+});
+return out;
 }
 function noteSkillTables() {
 var A = C.attr,
@@ -14550,7 +15168,9 @@ mdRow([
 noteLink(x.title),
 w.act ? mdLink(w.act) : NOT_STATED,
 x.value + (w.disadvantage ? " (" + mdLink("Disadvantage") + ")" : ""),
-w.dice ? wDamageMd(w, true) : "—",
+w.dice ? wDamageMd(w, true) + (w.extras || []).map(function (x) {
+return "; " + noteLink(x.title) + ": " + x.text;
+}).join("") : "—",
 w.props.length ? wPropsMd(w) : "—"
 ])
 );
