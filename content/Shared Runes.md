@@ -3,13 +3,13 @@
 
 _Flavour text_.
 
-Your maximum number of active [[Shield Rune|Shield Runes]] increases to 8.
+You have 2 additional [[Shield Rune|Shield Runes]].
 
-**Transfer Runes.** You can use an [[Action]] to transfer up to [[Runecraft]] [[Rank]] active [[Shield Rune|Shield Runes]] to another [Creature](Creature.md). The runes last for 1 hour or until the [Creature](Creature.md) takes damage from an attack, hazard, or spell. The next time the [Creature](Creature.md) takes damage from one of these sources, for each rune roll 1d6 and subtract the result from the damage. The [[Shield Rune|Shield Runes]] then vanish.
+**Transfer Runes.** As an [[Action]], you can move a number of your [[Shield Rune|Shield Runes]] up to your [[Runecraft]] [[Rank]] onto a [[Willing]] [[Creature]] you touch, where they last for 1 hour. The next time that [[Creature]] takes [[Damage]] from an [[Attack]], hazard or [[Spell]], roll 1d6 for each of those runes and reduce the [[Damage]] by the total. The runes then vanish.
 
 **Tree**:: [[Runecraft Talent Tree]]
 **Group**:: [[Crafting Talent]]
-**Following**:: [[Arcane Exemplar Form]]
+**Following**:: [[Runic Mantle]]
 
 ---
 

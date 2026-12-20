@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-You can imbue one [[Object]] with two [[Rune|Runes]] instead of one.
+You can inscribe two different [[Rune|Runes]] on one [[Object]]. Each still counts against your maximum number of active [[Rune|Runes]]. If both give a bonus to the same roll or value, only the higher bonus applies.
 
 **Tree**:: [[Runecraft Talent Tree]]
 **Group**:: [[Crafting Talent]]

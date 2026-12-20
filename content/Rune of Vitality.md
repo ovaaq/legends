@@ -1,9 +1,9 @@
-_[[1st Level Rune]]_
+_[[2nd Level Rune]]_
 
 **Item**:: Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]]
 
-![[Work in Progress]]
+While wearing the item, your [[Hit Point Maximum]] increases by twice your [[Runecraft]] [[Rank]].
 
 ---
 
-#rune #1st #defensive
+#rune #2nd #defensive

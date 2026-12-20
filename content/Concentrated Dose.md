@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Add your [[Alchemy]] [[Rank]] to the [[Damage]] of a [[Reagent]] you use with [[Combat Alchemy]] or [[Alchemical Weapon]], or half your [[Rank]] to healing.
+Add your [[Alchemy]] [[Rank]] to the [[Damage]] of a [[Reagent]] you use with [[Combat Alchemy]] or [[Alchemical Weapon]], or half your [[Alchemy]] [[Rank]] to healing.
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[General Talent]]

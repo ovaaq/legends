@@ -6,7 +6,7 @@
   - [[art1]]
     - [[Runic Recharge]]
       - [[Shared Schemas]]
-        - [[Arcane Exemplar Form]]
+        - [[Runic Mantle]]
   - [[Schemas I]]
     - [[Schemas II]]
       - [[Schemas III]]

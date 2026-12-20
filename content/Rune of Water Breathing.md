@@ -1,9 +1,9 @@
-_[[2nd Level Rune]]_
+_[[1st Level Rune]]_
 
-**Item**:: [[Object]]
+**Item**:: Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]]
 
-Benefit.
+While wearing the item, you can breathe underwater.
 
 ---
 
-#rune #2nd
+#rune #1st #utility

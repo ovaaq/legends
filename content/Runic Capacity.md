@@ -3,7 +3,9 @@
 
 _Flavour text_.
 
-The maximum number of active [[Rune|Runes]] increases by 1.
+The maximum number of active [[Rune|Runes]] you can have increases by 1.
+
+You can take this [[Talent]] a number of times equal to your [[Runecraft]] [[Rank]].
 
 **Tree**:: [[Runecraft Talent Tree]]
 **Group**:: [[Crafting Talent]]

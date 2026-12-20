@@ -6,7 +6,7 @@
   - [[Runic Shield]]
     - [[Runic Recharge]]
       - [[Shared Runes]]
-        - [[Arcane Exemplar Form]]
+        - [[Runic Mantle]]
   - [[Spell Runes]]
   - [[Runes I]]
     - [[Runes II]]

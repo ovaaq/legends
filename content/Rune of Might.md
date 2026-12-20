@@ -1,4 +1,4 @@
-_[[1st Level Rune]]_
+_[[2nd Level Rune]]_
 
 **Item**:: [[Weapon]]
 
@@ -6,4 +6,4 @@ The [[Weapon]] grants a +1 bonus to [[Attack Roll|Attack Rolls]] and [[Damage Ro
 
 ---
 
-#rune #1st #offensive
+#rune #2nd #offensive

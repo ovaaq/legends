@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Choose two [[Rune|Runes]] from the [[Rune List]] and add them to your [[Known Runes List]].
+Choose three [[Rune|Runes]] from the [[Rune List]] and add them to your [[Known Runes List]].
 
 You can take this [[Talent]] multiple times.
 

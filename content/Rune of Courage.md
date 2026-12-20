@@ -1,9 +1,9 @@
 _[[2nd Level Rune]]_
 
-**Item**:: [[Object]]
+**Item**:: Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]]
 
-Benefit.
+While wearing the item, you have [[Advantage]] on [[Saving Throw|Saving Throws]] against becoming [[Frightened]].
 
 ---
 
-#rune #2nd
+#rune #2nd #defensive

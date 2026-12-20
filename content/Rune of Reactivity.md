@@ -1,4 +1,4 @@
-_[[1st Level Rune]]_
+_[[2nd Level Rune]]_
 
 **Item**:: [[Weapon]] or [[Armour]]
 
@@ -6,4 +6,4 @@ While wearing this [[Weapon]] or [[Armour]], a [[Creature]] has [[Advantage]] on
 
 ---
 
-#rune #1st #defensive
+#rune #2nd #defensive

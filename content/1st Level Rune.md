@@ -1,17 +1,18 @@
 [[Rune]]
 
-| 1st Level Rune                                                   | Item                                                                 |
-| ---------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [[Rune of Ammunition.md\|Rune of Ammunition]] | [[Bow]] or [[Crossbow]]                                              |
-| [[Rune of Health.md\|Rune of Health]]         | [[Armour.md\|Armour]]                             |
-| [[Rune of Magic.md\|Rune of Magic]]           | [[Weapon.md\|Weapon]]                             |
-| [[Rune of Might.md\|Rune of Might]]           | [[Weapon.md\|Weapon]]                             |
-| [[Rune of Reactivity.md\|Rune of Reactivity]] | [[Weapon]] or [[Armour]]                                             |
-| [[Rune of Repulsion.md\|Rune of Repulsion]]   | [[Shield.md\|Shield]]                             |
-| [[Rune of Returning.md\|Rune of Returning]]   | [[Object]] less than 10kg                                            |
-| [[Rune of Strength.md\|Rune of Strength]]     | [[Armour.md\|Armour]]                             |
-| [[Rune of Swiftness.md\|Rune of Swiftness]]   | Shoes                                                                |
-| [[Rune of Vitality.md\|Rune of Vitality]]     | Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]] |
+| 1st Level Rune                                                             | Item                                                                 |
+| -------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| [[Rune of Accuracy.md\|Rune of Accuracy]]               | [[Weapon.md\|Weapon]]                             |
+| [[Rune of Ammunition.md\|Rune of Ammunition]]           | [[Bow]] or [[Crossbow]]                                              |
+| [[Rune of Defence.md\|Rune of Defence]]                 | [[Armour]] or [[Shield]]                                             |
+| [[Rune of Health.md\|Rune of Health]]                   | [[Armour.md\|Armour]]                             |
+| [[Rune of Magic.md\|Rune of Magic]]                     | [[Weapon.md\|Weapon]]                             |
+| [[Rune of Message.md\|Rune of Message]]                 | Two [[Object\|Objects]]                                              |
+| [[Rune of Repulsion.md\|Rune of Repulsion]]             | [[Shield.md\|Shield]]                             |
+| [[Rune of Returning.md\|Rune of Returning]]             | [[Object]] less than 10kg                                            |
+| [[Rune of Striking.md\|Rune of Striking]]               | [[Weapon.md\|Weapon]]                             |
+| [[Rune of Swiftness.md\|Rune of Swiftness]]             | Shoes                                                                |
+| [[Rune of Water Breathing.md\|Rune of Water Breathing]] | Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]] |
 
 [[Rune of Magic]]
 [[Rune of Repulsion]]

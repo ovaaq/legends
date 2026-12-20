@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Whenever you create an experimental elixir, roll a d8 on the table below, not a d6. Roll twice and choose which result it has.
+Whenever you create an experimental elixir, roll twice and choose which result it has.
 
 | d8  | Effect                                                                                           |
 | :-: | :----------------------------------------------------------------------------------------------- |
