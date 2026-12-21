@@ -1,4 +1,4 @@
-_[[Metamagic]]_
+_[[Greater Metamagic]]_
 
 **Metamagic**:: 2
 

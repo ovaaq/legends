@@ -3,6 +3,7 @@ _Elves are a graceful and long-lived people, closely attuned to the rhythms of n
 **Size**:: [[Medium]]
 **Speed**:: 7 metres
 **Lifespan**:: 700 years
+**Additional**:: 1 LP
 
 ### Elven Ancestry Talents
 

@@ -1,5 +1,7 @@
 _Celestial lore._
 
+**Additional**:: 1 LP
+
 **Extended Lifespan.** Your celestial blood grants you a lifespan twice that of your ancestry.
 
 **Angelic Features.** Your hair may be golden, silver, or bronze. Your appearance is more refined and beautiful, and your skin has a warm, pale complexion.

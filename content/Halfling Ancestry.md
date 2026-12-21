@@ -3,6 +3,7 @@ _Smallfolk are nimble and cheerful folk, drawn to gentle hills, fertile farmland
 **Size**:: [[Small]]
 **Speed**:: 6 metres
 **Lifespan**:: 70 years
+**Additional**:: 1 LP
 
 ### Halfling Ancestry Talents
 

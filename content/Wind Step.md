@@ -14,13 +14,9 @@ _[[1st Level Spell]]_
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Beast Spells I.md\|Beast Spells I]]           |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Draconic Spells I.md\|Draconic Spells I]]     |
 | [[Elemental Spells I.md\|Elemental Spells I]]   |
 | [[Elven Spells I.md\|Elven Spells I]]           |
-| [[Innate Spells I.md\|Innate Spells I]]         |
 | [[Spacetime Spells I.md\|Spacetime Spells I]]   |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 

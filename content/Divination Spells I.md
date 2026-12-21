@@ -24,7 +24,7 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Ice Knife]]
 - [[Identify]]
 - [[Illusory Script]]
-- [[Wind Step]]
+-
 - [[Long Strider]]
 - [[Silent Image]]
 - [[Sleep]]

@@ -3,6 +3,7 @@ _Carved from the heart of stone itself, dwarves are a long lasting and enduring 
 **Size**:: [[Medium]]
 **Speed**:: 6 metres
 **Lifespan**:: 350 years
+**Additional**:: 1 LP
 
 ### Dwarven Ancestry Talents
 

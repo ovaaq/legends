@@ -27,7 +27,7 @@ These spells are added to your [[Pact Spell List]]:
 - [[Summon Familiar]]
 - [[Frost Armour]]
 - [[Tailwind Strike]]
-- [[Wind Step]]
+-
 
 **Tree**:: [[Draconic Talent Tree]]
 **Group**:: [[Pact Talent]]

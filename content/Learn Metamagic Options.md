@@ -3,7 +3,7 @@
 
 _Flavour text_.
 
-Select two unlocked [[Metamagic|Metamagic options]], or one unlocked [[Greater Metamagic Options|Greater Metamagic option]], and add them to your [[Learned Metamagic Options]].
+Select two unlocked [[Metamagic|Metamagic options]], or one unlocked [[Greater Metamagic|Greater Metamagic option]], and add them to your [[Learned Metamagic Options]].
 
 You can take this [[Talent]] multiple times.
 

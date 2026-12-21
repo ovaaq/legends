@@ -1,4 +1,4 @@
-**Requirements**:: [[Greater Metamagic Options]]
+**Requirements**:: [[Greater Metamagic]]
 **Cost**:: 3 LP
 
 _One change to a spell was never going to be enough for you._

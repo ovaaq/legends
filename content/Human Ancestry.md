@@ -3,6 +3,7 @@ _Humans are a versatile people, known for their adaptability and drive to travel
 **Size**:: [[Medium]]
 **Speed**:: 7 metres
 **Lifespan**:: 80 years
+**Additional**:: 1 LP
 
 ### Human Ancestry Talents
 

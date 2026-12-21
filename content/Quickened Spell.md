@@ -1,4 +1,4 @@
-_[[Metamagic]]_
+_[[Greater Metamagic]]_
 
 **Metamagic**:: Half the spell level, rounded up (minimum 1)
 

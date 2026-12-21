@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spellcasting]] or [[Divine Spellcasting]] or [[Spiritual Spellcasting]] or [[Innate Spellcasting]]
 **Cost**:: 4 LP
 
-_You reshape your spells as you cast them to suit your needs._
+_You reshape your spells to suit your needs._
 
 **Metamagic Points.** Your [[Metamagic Point Maximum]] is 2. You regain all expended [[Metamagic Point|Metamagic Points]] when you finish a [[Long Rest]].
 
@@ -30,7 +30,7 @@ _You reshape your spells as you cast them to suit your needs._
 
 **Tree**:: [[Metamagic Talent Tree]]
 **Group**:: [[Spellcasting Talent]]
-**Following**:: [[Greater Metamagic Options]], [[Increased Metamagic]], [[Learn Metamagic Options]]
+**Following**:: [[Greater Metamagic]], [[Increased Metamagic]], [[Learn Metamagic Options]]
 
 ---
 

@@ -299,15 +299,53 @@ display: inline-flex;
 align-items: center;
 justify-content: center;
 }
+/* The + of an add button is drawn with two bars rather than the "+" character, whose place in
+its line differs from font to font (on the site's font it sat low in the circle). The button
+keeps its "+" text, hidden, and its aria-label. */
 #lcc-app .lcc-add {
+position: relative;
 width: 2.2rem;
 height: 2.2rem;
 padding: 0;
 border-radius: 50%;
-font-size: 1.1rem;
-font-weight: 700;
+font-size: 0 !important;
 color: var(--secondary);
 border-color: color-mix(in srgb, var(--secondary) 45%, transparent);
+}
+#lcc-app .lcc-add::before,
+#lcc-app .lcc-add::after {
+content: "";
+position: absolute;
+left: 50%;
+top: 50%;
+width: 0.7rem;
+height: 2px;
+border-radius: 1px;
+background: currentColor;
+transform: translate(-50%, -50%);
+}
+#lcc-app .lcc-add::after {
+transform: translate(-50%, -50%) rotate(90deg);
+}
+/* The − and + of a stepper are drawn the same way. */
+#lcc-app .lcc-sbtn[data-delta] {
+position: relative;
+font-size: 0 !important;
+}
+#lcc-app .lcc-sbtn[data-delta]::before,
+#lcc-app .lcc-sbtn[data-delta="1"]::after {
+content: "";
+position: absolute;
+left: 50%;
+top: 50%;
+width: 0.65rem;
+height: 2px;
+border-radius: 1px;
+background: currentColor;
+transform: translate(-50%, -50%);
+}
+#lcc-app .lcc-sbtn[data-delta="1"]::after {
+transform: translate(-50%, -50%) rotate(90deg);
 }
 #lcc-app table {
 width: 100%;
@@ -1238,13 +1276,12 @@ display: grid;
 grid-template-columns: 1.8rem 1fr auto;
 gap: 0.6rem;
 align-items: start;
-padding: 0.2rem 0;
+padding: 0.35rem 0;
 border-top: 1px dashed var(--lcc-line);
 }
 #lcc-app .lcc-talent > .lcc-add {
 width: 1.8rem;
 height: 1.8rem;
-font-size: 1rem;
 }
 #lcc-app .lcc-talent.blocked .lcc-tname {
 opacity: 0.7;
@@ -1522,7 +1559,17 @@ min-height: 1.8rem;
 }
 #lcc-app .lcc-talent > .lcc-cost-pill {
 align-self: start;
-margin-top: 0.25rem;
+margin-top: 0.12rem;
+}
+/* A row with nothing under the name: the +, the name (however it wraps) and the cost share one
+centre line. A row with a requirement or reason under the name keeps them at its top. */
+#lcc-app .lcc-talent.lcc-oneline {
+align-items: center;
+}
+#lcc-app .lcc-talent.lcc-oneline > .lcc-add,
+#lcc-app .lcc-talent.lcc-oneline > .lcc-cost-pill {
+align-self: center;
+margin-top: 0;
 }
 #lcc-app .lcc-req.met {
 color: var(--lcc-ok);
@@ -1663,7 +1710,6 @@ min-height: 2.5rem;
 #lcc-app .lcc-talent > .lcc-add {
 width: 2.5rem;
 height: 2.5rem;
-font-size: 1.1rem;
 }
 #lcc-app .lcc-cost-pill {
 grid-column: 2;
@@ -1975,7 +2021,7 @@ padding-top: 0.45rem;
 color: var(--darkgray);
 font-size: 1rem;
 font-weight: 700;
-padding-bottom: 0.9rem;
+padding-bottom: 1.4rem;
 }
 #lcc-app .lcc-totof {
 font-size: 0.8rem;
@@ -2007,8 +2053,10 @@ display: block;
 font-size: 0.75rem;
 color: var(--lcc-muted);
 }
+/* the total stands apart from the pouch above it: space, its rule, space */
 #lcc-app .lcc-geartot td {
 border-top: 2px solid var(--lcc-line);
+padding-top: 0.7rem;
 }
 #lcc-app .lcc-geartot.over td b {
 color: var(--lcc-bad);
@@ -2059,9 +2107,9 @@ padding-left: 0;
 padding-right: 0.2rem;
 }
 #lcc-app .lcc-shoptbl .lcc-add {
+display: block; /* not inline: an inline button rests on the text's baseline, 3px low */
 width: 1.8rem;
 height: 1.8rem;
-font-size: 1rem;
 }
 #lcc-app .lcc-shoptbl .lcc-shopwt {
 width: 5.5rem;
@@ -2249,7 +2297,6 @@ padding-right: 0.25rem;
 #lcc-app .lcc-shoptbl .lcc-add {
 width: 2.5rem;
 height: 2.5rem;
-font-size: 1.1rem;
 }
 #lcc-app .lcc-packbox,
 #lcc-app .lcc-shopbox,
@@ -4791,6 +4838,11 @@ primary: e.has("common"),
 size: size,
 speed: isNaN(speed) ? null : speed,
 lifespan: field(t, "Lifespan"),
+/* its "Additional" field ("3 LP"): what taking it as the additional ancestry costs; null uses the
+Choose an Ancestry rule (RULES.extraAncestryLp) */
+extraLp: (function (m) {
+return m ? +m[1] : null;
+})(/Additional:{2}\s*(\d+)\s*LP/i.exec(t)),
 sizeStep: 0,
 speedBonus: 0
 };
@@ -5460,7 +5512,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.21";
+var APP_VERSION = "1.22";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -6273,19 +6325,117 @@ return (b.label ? [{ text: b.label + (b.sep || "."), font: "F2" }] : []).concat(
 { text: b.text, font: "F1" }
 ]);
 }
-/* A weapon form: its name in bold, then a line per field ("Properties: Light, Thrown").
-A formula box (Divine Save DC): a bar down its left side, the formula's name in bold and the
-formula under it, as the site shows the embedded page. */
-var BOX = { bar: 1.5, indent: 9, pad: 3 };
+/* A weapon form: its name in bold, then a line per field ("Properties: Light, Thrown"). */
 function fieldRuns(r) {
 return [
 { text: r.label + ":", font: "F2" },
 { text: r.value, font: "F1" }
 ];
 }
-function boxLines(b, m) {
-return wrap([{ text: b.title, font: "F2" }], m.size, width - BOX.indent).concat(
-wrap([{ text: b.text, font: "F1" }], m.size, width - BOX.indent)
+/* A picked option (a metamagic option or rune): its name in bold with its details beside it,
+then its rules text. */
+function subRuns(b) {
+return [{ text: b.name, font: "F2" }].concat(b.meta ? [{ text: " ·  " + b.meta, font: "F1" }] : []);
+}
+/* A table { head, rows }: columns as wide as their longest cell, narrowed together when the
+table is wider than the page; a cell's text wraps within its column. The head is bold over a
+darker rule, the rows have thin rules between them. */
+var TABLE = { pad: 4, minCol: 34, rule: 0.4, gap: 2, sizeLess: 0.5 };
+/* A picked option (Metamagic, Rune) stands this far in from its talent's text; inset is the
+indent of the blocks being measured or drawn. */
+var SUB_INSET = 10,
+inset = 0;
+/* Column widths that fit maxW: each column gets at least its longest word; the rest of the width
+goes to the columns by how much more their longest cell needs, so short columns stay on one
+line and only the long ones wrap. */
+function fitColumns(natural, rows, size, head, maxW) {
+if (sum(natural) <= maxW) return natural;
+var least = natural.map(function (w, c) {
+return Math.min(
+w,
+Math.max.apply(
+null,
+rows.map(function (r, ri) {
+return Math.max.apply(
+null,
+String(r[c] || "")
+.split(/\s+/)
+.map(function (word) {
+return pdfWidth(word, ri === 0 && head ? "F2" : "F1", size);
+})
+);
+})
+) +
+2 * TABLE.pad
+);
+});
+var floor = sum(least);
+if (floor >= maxW)
+return least.map(function (w) {
+return (w * maxW) / floor;
+});
+var more = natural.map(function (w, c) {
+return w - least[c];
+}),
+want = sum(more);
+return least.map(function (w, c) {
+return w + ((maxW - floor) * more[c]) / want;
+});
+}
+function tableLayout(b, m) {
+var size = m.size - TABLE.sizeLess,
+rows = (b.head.length ? [b.head] : []).concat(b.rows),
+n = Math.max.apply(
+null,
+rows.map(function (r) {
+return r.length;
+})
+),
+widths = [];
+for (var c = 0; c < n; c++)
+widths.push(
+Math.max(
+TABLE.minCol,
+Math.max.apply(
+null,
+rows.map(function (r, ri) {
+return pdfWidth(r[c] || "", ri === 0 && b.head.length ? "F2" : "F1", size);
+})
+) +
+2 * TABLE.pad
+)
+);
+widths = fitColumns(widths, rows, size, b.head.length > 0, width - inset);
+var lines = rows.map(function (r, ri) {
+var font = ri === 0 && b.head.length ? "F2" : "F1";
+return widths.map(function (w, c) {
+return wrap([{ text: r[c] || "", font: font }], size, w - 2 * TABLE.pad);
+});
+});
+return {
+size: size,
+lead: m.lead - 1,
+widths: widths,
+width: sum(widths),
+cells: lines,
+head: !!b.head.length,
+heights: lines.map(function (cells) {
+return (
+Math.max.apply(
+null,
+cells.map(function (l) {
+return Math.max(1, l.length);
+})
+) *
+(m.lead - 1) +
+2 * TABLE.gap
+);
+})
+};
+}
+function hline(x1, x2, yy, color, lw) {
+ops.push(
+color + " RG " + pdfNum(lw) + " w " + pdfNum(x1) + " " + pdfNum(yy) + " m " + pdfNum(x2) + " " + pdfNum(yy) + " l S"
 );
 }
 function blockHeight(b, m) {
@@ -6293,67 +6443,96 @@ if (b.type === "fields")
 return (
 m.lead +
 b.rows.reduce(function (h, r) {
-return h + wrap(fieldRuns(r), m.size, width).length * m.lead;
+return h + wrap(fieldRuns(r), m.size, width - inset).length * m.lead;
 }, 0) +
 m.after
 );
-if (b.type === "box") return boxLines(b, m).length * m.lead + BOX.pad + m.after;
+if (b.type === "table") return sum(tableLayout(b, m).heights) + m.after;
+if (b.type === "sub") {
+inset += SUB_INSET;
+var hs =
+wrap(subRuns(b), m.size, width - inset).length * m.lead +
+b.blocks.reduce(function (h, x) {
+return h + blockHeight(x, m);
+}, 0) +
+(b.blocks.length ? 0 : m.after);
+inset -= SUB_INSET;
+return hs;
+}
 if (b.type === "list")
 return (
 b.items.reduce(function (h, it) {
-var lines = wrap([{ text: it, font: "F1" }], m.size, width - m.listIndent);
+var lines = wrap([{ text: it, font: "F1" }], m.size, width - inset - m.listIndent);
 return h + lines.length * m.lead;
 }, 0) + m.afterList
 );
-return wrap(blockRuns(b), m.size, width).length * m.lead + m.after;
+return wrap(blockRuns(b), m.size, width - inset).length * m.lead + m.after;
 }
 function block(b, m) {
 if (b.type === "fields") {
 need(m.lead * Math.min(2, 1 + b.rows.length));
-paragraph([{ text: b.title, font: "F2" }], m.size, m.lead, 0);
+paragraph([{ text: b.title, font: "F2" }], m.size, m.lead, inset);
 b.rows.forEach(function (r) {
-paragraph(fieldRuns(r), m.size, m.lead, 0);
+paragraph(fieldRuns(r), m.size, m.lead, inset);
 });
 y -= m.after;
 return;
 }
-if (b.type === "box") {
-var h = blockHeight(b, m) - m.after;
-need(h);
-var top = y;
-y -= BOX.pad;
-paragraph([{ text: b.title, font: "F2" }], m.size, m.lead, BOX.indent);
-paragraph([{ text: b.text, font: "F1" }], m.size, m.lead, BOX.indent);
-/* the bar ends under the last line's letters; the space after the box is the usual
-space after a block, so a talent that ends with a box ends like any other */
-ops.push(
-PDF.colors.red +
-" RG " +
-pdfNum(BOX.bar) +
-" w " +
-pdfNum(M.left + BOX.bar / 2) +
-" " +
-pdfNum(top - 1) +
-" m " +
-pdfNum(M.left + BOX.bar / 2) +
-" " +
-pdfNum(y - BOX.pad) +
-" l S"
+if (b.type === "table") {
+var L = tableLayout(b, m),
+x0 = M.left + inset;
+L.cells.forEach(function (cells, ri) {
+var h = L.heights[ri];
+/* the head stays with the first row */
+need(h + (ri === 0 && L.head && L.heights[1] ? L.heights[1] : 0));
+var top = y,
+x = x0;
+cells.forEach(function (lines, c) {
+lines.forEach(function (ln, li) {
+ln.forEach(function (seg) {
+text(
+x + TABLE.pad + seg.x,
+top - TABLE.gap - (li + 1) * L.lead + 2,
+seg.text,
+seg.font,
+L.size,
+PDF.colors.ink
 );
+});
+});
+x += L.widths[c];
+});
+y = top - h;
+var last = ri === L.cells.length - 1;
+if (!last || ri === 0)
+hline(x0, x0 + L.width, y, ri === 0 && L.head ? PDF.colors.muted : PDF.colors.rule, TABLE.rule);
+});
 y -= m.after;
+return;
+}
+if (b.type === "sub") {
+inset += SUB_INSET;
+var headLines = wrap(subRuns(b), m.size, width - inset).length;
+need(headLines * m.lead + (b.blocks.length ? Math.min(blockHeight(b.blocks[0], m), 2 * m.lead) : 0));
+paragraph(subRuns(b), m.size, m.lead, inset);
+b.blocks.forEach(function (x) {
+block(x, m);
+});
+if (!b.blocks.length) y -= m.after;
+inset -= SUB_INSET;
 return;
 }
 if (b.type === "list") {
 b.items.forEach(function (it) {
 need(m.lead);
 var y0 = y;
-paragraph([{ text: it, font: "F1" }], m.size, m.lead, m.listIndent);
-text(M.left + m.bullet, y0 - m.lead, "•", "F1", m.size, PDF.colors.red);
+paragraph([{ text: it, font: "F1" }], m.size, m.lead, inset + m.listIndent);
+text(M.left + inset + m.bullet, y0 - m.lead, "•", "F1", m.size, PDF.colors.red);
 });
 y -= m.afterList;
 return;
 }
-paragraph(blockRuns(b), m.size, m.lead, 0);
+paragraph(blockRuns(b), m.size, m.lead, inset);
 y -= m.after;
 }
 /* The page's first line of text sits this far under the top margin: the character's name, a
@@ -6409,7 +6588,15 @@ text(M.left, y, ln[0].text, "F3", TALENT.size, PDF.colors.red);
 });
 if (tal.meta) paragraph([{ text: tal.meta, font: "F1" }], 8.5, TALENT.meta, 0, PDF.colors.meta);
 y -= TALENT.head;
-tal.blocks.forEach(function (b) {
+tal.blocks.forEach(function (b, i) {
+/* a formula (keep) is never alone at the top of a page: the paragraph before it moves on
+with it, unless the two would fill most of a page */
+var h = blockHeight(b, BODY),
+all = h;
+for (var j = i + 1; j < tal.blocks.length && tal.blocks[j].keep; j++) all += blockHeight(tal.blocks[j], BODY);
+/* a label over picked options (keepNext) stays with the start of the first one */
+if (b.keepNext && tal.blocks[i + 1]) all += Math.min(blockHeight(tal.blocks[i + 1], BODY), 3 * BODY.lead);
+if (all > h && all < 0.5 * (P.h - M.top - M.bottom)) need(all);
 block(b, BODY);
 });
 /* the last block has already added the space that follows a block */
@@ -7917,9 +8104,15 @@ if (!known) c.resMax.push(r);
 });
 });
 }
+/* What taking an ancestry as the additional one costs: its own "Additional" field, else the
+rule's cost. */
+function extraLpOf(title) {
+var a = anc(title);
+return a && a.extraLp != null ? a.extraLp : RULES.extraAncestryLp;
+}
 /* LP spent in all (lpSpent), on ancestry (ancLp, the additional ancestry included) and on the rest. */
 function computeLp(c) {
-c.lpSpent = S.extra ? RULES.extraAncestryLp : 0;
+c.lpSpent = S.extra ? extraLpOf(S.extra) : 0;
 c.ancLp = c.lpSpent;
 S.talents.forEach(function (taken) {
 var t = T(taken.title);
@@ -9495,7 +9688,8 @@ return optionHtml(x.title, x.title, S.primary === x.title);
 })
 .join("") +
 '</select><div class="lcc-hint">Sets size, speed and lifespan.</div></div>';
-var canExtra = C.lpSpent - (S.extra ? RULES.extraAncestryLp : 0) + RULES.extraAncestryLp <= totalLp();
+/* LP left once the current additional ancestry is given back */
+var lpFree = totalLp() - C.lpSpent + (S.extra ? extraLpOf(S.extra) : 0);
 h +=
 '<div><label for="lcc-f-extra">Additional ancestry <span class="lcc-muted">(optional)</span></label><select id="lcc-f-extra" data-set="extra"><option value="">None</option>' +
 D.ancestries
@@ -9503,14 +9697,21 @@ D.ancestries
 return x.title !== S.primary;
 })
 .map(function (x) {
-return optionHtml(x.title, x.title, S.extra === x.title, !canExtra && S.extra !== x.title);
+var cost = extraLpOf(x.title),
+short = cost > lpFree && S.extra !== x.title;
+return optionHtml(
+x.title,
+x.title + " · " + cost + " LP" + (short ? " (only " + Math.max(0, lpFree) + " left)" : ""),
+S.extra === x.title,
+short
+);
 })
 .join("") +
-'</select><div class="lcc-hint">Costs ' +
-RULES.extraAncestryLp +
-" LP, which counts toward the " +
+'</select><div class="lcc-hint">' +
+(S.extra ? esc(S.extra) + " costs " + extraLpOf(S.extra) + " LP" : "Each costs the LP shown") +
+". It counts toward your " +
 RULES.ancestryLp +
-" ancestry LP.</div></div></div>";
+" LP minimum on ancestry.</div></div></div>";
 var p = anc(S.primary);
 if (p) {
 h +=
@@ -9819,7 +10020,7 @@ return (
 '<div class="lcc-mytalent"><div class="lcc-mthead"><span class="lcc-mtname lcc-mtline"><b>' +
 linkHtml(S.extra) +
 '</b><span class="lcc-mtmeta"><span class="lcc-mtdot"> · </span>' +
-RULES.extraAncestryLp +
+extraLpOf(S.extra) +
 "\u00a0LP · Additional ancestry</span></span></div></div>"
 );
 }
@@ -10128,6 +10329,8 @@ t.reqText.replace(/([A-Z][A-Za-z ]*? List) must not be empty/g, "at least one sp
 return (
 '<div class="lcc-talent' +
 (o.why ? " blocked" : "") +
+/* a row of one line (no requirement or reason under the name) centres its +, name and cost */
+(!requirement && !(o.why && !isLpShort(o.why)) ? " lcc-oneline" : "") +
 '"><button type="button" class="lcc-add" data-act="add" data-title="' +
 esc(t.title) +
 '"' +
@@ -12357,7 +12560,7 @@ if (out.length && S.extra && anc(S.extra))
 out.push({
 t: {
 title: S.extra,
-cost: RULES.extraAncestryLp,
+cost: extraLpOf(S.extra),
 group: "Ancestry Talent",
 tree: S.extra,
 picks: [],
@@ -15251,7 +15454,7 @@ return out;
 /* --- talents, in the order they were added --- */
 function noteTalents() {
 var out = ["", NOTE_HEADINGS.talents, "", NOTE_TABLES.talents.head, NOTE_TABLES.talents.rule];
-if (S.extra) out.push(mdRow([noteLink(S.extra) + " " + NOTE_MARKS.extraAncestry, 1, RULES.extraAncestryLp]));
+if (S.extra) out.push(mdRow([noteLink(S.extra) + " " + NOTE_MARKS.extraAncestry, 1, extraLpOf(S.extra)]));
 ownedTalentTitles().forEach(function (title) {
 var t = T(title),
 copies = talentCopies(title),
@@ -15800,6 +16003,7 @@ var CHEAT_NUMERIC = [
 /^Increase (your )?[A-Z][A-Za-z ]+ Rank by \d+\.$/,
 /^Each time you take the .+ talent, gain (\d+|one|two|an?) additional [A-Za-z ]+\.$/i,
 /^Your Carrying Capacity increases by [\d.,]+ ?kg\.$/i,
+/^You learn (one|two|three|four|five|six|\d+) [^.]*\bfrom the list below\.$/i,
 /^You gain (\d+|one|two|three|four|an?) additional [A-Za-z ]+\.$/i,
 /^You gain an? \+\d+ bonus to [A-Za-z ]+\.$/i,
 /^(Once gained, )?this increase\b.*\bdoes not change\b/i,
@@ -15820,8 +16024,8 @@ var CHEAT_SKIP = [
 /^Transclude of /i /* an embedded page that is not a formula (see embedBlock) */
 ];
 /* "Transclude of divine-save-dc": what the search index leaves of a page embedded in the rules
-page. A formula page (Divine Save DC, Weapon Attack Modifier) is printed as a box, as on the
-site; any other embed (the Work in Progress notice) is left out. */
+page. A formula page (Divine Save DC, Weapon Attack Modifier) is printed as a plain paragraph,
+"Divine Save DC = 8 + Sorcery + Prayer"; any other embed (the Work in Progress notice) is left out. */
 var CHEAT_EMBED = /^Transclude of (\S+)\s*$/i;
 function embedBlock(line) {
 var m = CHEAT_EMBED.exec(line),
@@ -15833,7 +16037,133 @@ var text = e
 .replace(/\s+/g, " ")
 .trim();
 if (!text || !/[=+]/.test(text) || text.length > 160) return null;
-return { type: "box", title: e.title, text: text };
+return {
+type: "p",
+keep: true /* kept on a page with the paragraph before it (see the PDF writer) */,
+text: text.toLowerCase().indexOf(e.title.toLowerCase()) === 0 ? text : e.title + " = " + text
+};
+}
+/* --- tables ---
+The search index runs a table's cells together, so a table is read from the rules page itself
+(its HTML on the site): the nth table of the page is the nth table run of the index. Pages are
+fetched once, while the sheet's panel is shown; until a page is in, or when it cannot be
+fetched (offline), the sheet points to the rules for the table. */
+var cheatTables = {} /* slug: [{ head: [..], rows: [ [..] ] }], or false when the page could not be read */,
+cheatTablesWanted = {},
+cheatTablesLoading = {};
+function tableBlock(slug, index) {
+cheatTablesWanted[slug] = true;
+var tables = cheatTables[slug],
+tb = tables && tables[index];
+return tb && tb.rows.length ? { type: "table", head: tb.head, rows: tb.rows } : null;
+}
+function readTables(html) {
+var doc = new DOMParser().parseFromString(html, "text/html"),
+root = doc.querySelector("article") || doc.body;
+function cells(tr) {
+return [].slice.call(tr.children).map(function (c) {
+return c.textContent.replace(/\s+/g, " ").trim();
+});
+}
+return [].slice.call(root.querySelectorAll("table")).map(function (tb) {
+var trs = [].slice.call(tb.querySelectorAll("tr")),
+head = trs.length && trs[0].querySelector("th") ? cells(trs.shift()) : [];
+return {
+head: head,
+rows: trs.map(cells).filter(function (r) {
+return r.join("");
+})
+};
+});
+}
+/* Fetches the pages whose tables the sheet wants and has not read yet; shows the panel again
+when they are in, so its page count includes them. Returns a promise for when all are in. */
+function loadCheatTables() {
+var slugs = Object.keys(cheatTablesWanted).filter(function (s) {
+return !(s in cheatTables) && !cheatTablesLoading[s];
+});
+slugs.forEach(function (s) {
+cheatTablesLoading[s] = fetch(rootPath() + s)
+.then(function (r) {
+if (!r.ok) throw new Error(r.status);
+return r.text();
+})
+.then(readTables)
+.then(
+function (t) {
+cheatTables[s] = t;
+},
+function () {
+cheatTables[s] = false;
+}
+)
+.then(function () {
+delete cheatTablesLoading[s];
+});
+});
+var pending = Object.keys(cheatTablesLoading).map(function (s) {
+return cheatTablesLoading[s];
+});
+if (!pending.length) return Promise.resolve();
+return Promise.all(pending).then(function () {
+if (slugs.length) {
+sectionEntryCache = {};
+renderCheat();
+}
+});
+}
+/* --- picked options ---
+A talent that lets the player pick options from a list prints no list. For Metamagic Options
+and Runes the full rules of each picked one take its place. Spells, Martial and Ki Techniques
+and Alchemical Formulas are left out: they get cards and sheets of their own. */
+var CHEAT_PICK_PRINTED = ["metamagic", "rune"];
+/* A paragraph that only says what to choose ("Runic Knowledge. Choose two 1st Level Runes from
+your Rune List and add them to your Known Runes List."): the choice is made in the creator, so
+it is left out, and the picked options are printed where it stood. */
+var CHEAT_CHOICE = [
+/^(Choose|Select) (one|two|three|four|five|six|\d+|an?) [^.]*\b(add (them|it) to|learn)\b[^.]*\.$/i,
+/^You learn (one|two|three|four|five|six|\d+) [^.]*\bfrom the list below\.$/i,
+/^Add (it|them) to your\b[^.]*\.$/i
+];
+function isChoiceParagraph(line) {
+var label = CHEAT_LABEL.exec(line),
+sentences = splitSentences(label ? line.slice(label[0].length) : line);
+return sentences.every(function (x) {
+return CHEAT_CHOICE.some(function (re) {
+return re.test(x.trim());
+});
+});
+}
+function isPickTitle(line) {
+var e = D.byTitle[(line || "").toLowerCase()];
+return !!e && !e.has("talent") && !e.has("spell");
+}
+function isPickList(lines) {
+var n = lines.filter(isPickTitle).length;
+return lines.length >= 2 && n >= Math.ceil(lines.length * 0.8);
+}
+function pickedBlocks(t, copies) {
+var seen = {},
+out = [];
+copies.forEach(function (taken) {
+t.picks.forEach(function (spec, si) {
+((S.picks[pickKey(taken.id, si)] || {}).items || []).forEach(function (slug) {
+var e = D.bySlug[slug];
+if (
+!e ||
+seen[slug] ||
+!CHEAT_PICK_PRINTED.some(function (tag) {
+return e.has(tag);
+})
+)
+return;
+seen[slug] = true;
+var entry = rulesEntry(e, true);
+out.push({ type: "sub", name: entry.name, meta: entry.meta, blocks: entry.blocks });
+});
+});
+});
+return out;
 }
 /* A weapon form (Study of Spellblade's Throwing Weapon): a short name line followed by field
 lines ("Properties", two colons, "Light, Thrown (10 m)"). Printed as on the site: the name in bold, then one
@@ -15917,22 +16247,44 @@ return label
 option is the option the player chose, shown instead of the list of options. A list or table
 goes the way of the paragraph above it: printed with it, or left out with it. A table cannot be
 printed (its columns are lost in the search index), so the sheet points to the rules for it. */
-function cheatBlocks(t, option) {
+function cheatBlocks(t, option, picked) {
 var out = [],
 lastKept = false,
-skippedChoice = false;
+skippedChoice = false,
+tableIndex = 0,
+headingAt = -1 /* where the last block that is only a heading line ("Metamagic Options") is */,
+pickedAt = -1 /* where the list of options stood */,
+choiceLabel = ""; /* the left-out choice paragraph's label ("Metamagic Options"), over the picks */
+picked = picked || [];
+/* a list of options goes, with the heading above it; the picked options take its place */
+function dropOptionList() {
+if (headingAt >= 0 && headingAt === out.length - 1) {
+out.pop();
+if (pickedAt > out.length) pickedAt = out.length;
+}
+if (pickedAt < 0) pickedAt = out.length;
+headingAt = -1;
+lastKept = false;
+}
 rulesParts(t).forEach(function (part) {
 if (part.kind === "list") {
-if (lastKept) out.push({ type: "list", items: part.lines });
+if (t.picks.length && isPickList(part.lines)) dropOptionList();
+else if (lastKept) out.push({ type: "list", items: part.lines });
 return;
 }
 if (part.kind === "table") {
-if (lastKept) out.push({ type: "p", text: "See the table in this talent’s rules." });
+var index = tableIndex++;
+if (lastKept)
+out.push(tableBlock(t.entry.slug, index) || { type: "p", text: "See the table in this talent’s rules." });
 return;
 }
 var lines = part.lines;
 for (var i = 0; i < lines.length; i++) {
 var line = lines[i];
+if (t.picks.length && isPickTitle(line) && (isPickTitle(lines[i + 1]) || isPickTitle(lines[i - 1]))) {
+dropOptionList();
+continue;
+}
 if (isFormName(line) && CHEAT_FORM_FIELD.test(lines[i + 1] || "")) {
 var rows = [];
 while (CHEAT_FORM_FIELD.test(lines[i + 1] || "")) {
@@ -15951,6 +16303,15 @@ lastKept = false;
 skippedChoice = false;
 continue;
 }
+if (t.picks.length && isChoiceParagraph(line)) {
+var lead = CHEAT_LABEL.exec(line);
+if (lead) choiceLabel = lead[1];
+pickedAt = out.length;
+headingAt = -1;
+lastKept = false;
+skippedChoice = true;
+continue;
+}
 if (CHEAT_OPTIONS.test(line)) {
 var chosen = option && keptSentences(option).join(" ");
 if (chosen) out.push({ type: "p", label: "Chosen", text: chosen });
@@ -15967,8 +16328,17 @@ block = skip || heading ? null : paragraphBlock(line);
 skippedChoice = (skip || heading) && !/^(x|Benefit\.?|yes|TBD|todo|Transclude of .*)$/i.test(line);
 if (block) out.push(block);
 lastKept = !!block;
+headingAt = block && !block.label && isFormName(line) ? out.length - 1 : -1;
 }
 });
+if (picked.length)
+out.splice.apply(
+out,
+[pickedAt >= 0 ? pickedAt : out.length, 0].concat(
+choiceLabel ? [{ type: "p", label: choiceLabel, text: "", keepNext: true }] : [],
+picked
+)
+);
 return out;
 }
 /* Talents the cheat sheet offers: those with rules to read at the table. A talent whose whole
@@ -15983,7 +16353,7 @@ var takenCopies = talentCopies(t.title);
 return {
 t: t,
 takenCopies: takenCopies,
-blocks: cheatBlocks(t, takenCopies[0].choice.option),
+blocks: cheatBlocks(t, takenCopies[0].choice.option, pickedBlocks(t, takenCopies)),
 on: S.cheat[t.title] !== false
 };
 })
@@ -16007,26 +16377,56 @@ var CHEAT_FIELD = /^([A-Za-z ]+):{2}[ \t]*(.*)$/;
 /* "Success: The target drops Prone." */
 var CHEAT_OUTCOME = /^([A-Z][A-Za-z -]{1,24}):\s+(\S.*)$/;
 var CHEAT_PLACEHOLDER = /^(x|yes|TBD|todo|Explanation\.?)$/i;
-/* A rules page as an entry of a section: {name, meta, blocks}. An action's kind, cost and target
-(its first line and its fields) become the details beside its name. A table cannot be printed
-(see cheatBlocks), so the entry points to the rules for it. */
-function rulesEntry(e) {
+/* A rules page as an entry: {name, meta, blocks}. An action's kind, cost and target (its first
+line and its fields) become the details beside its name. picked: the page is an option the
+player picked (a metamagic option or rune): its first line, which only says what kind of page
+it is ("Greater Metamagic", "1st Level Rune"), is left out, its Effect or Description field is
+its text, and its Type field is left out. A table is read from the rules page (see tableBlock),
+else the entry points to the rules for it. */
+function rulesEntry(e, picked) {
 var meta = [],
-blocks = [];
-textParts(e.text().split(CHEAT_TAG_LINE)[0], false).forEach(function (part, partIndex) {
+blocks = [],
+tableIndex = 0,
+text = e.text().split(CHEAT_TAG_LINE)[0];
+if (picked) {
+/* the line of the page's tags ("martial_technique 2nd offensive control") ends its text */
+var lines = text.split("\n"),
+end = lines.length;
+for (var k = lines.length - 1; k > 0; k--) {
+var words = lines[k].trim().split(/\s+/);
+if (
+words[0] &&
+words.every(function (w) {
+return e.has(w);
+})
+) {
+end = k;
+break;
+}
+}
+text = lines.slice(0, end).join("\n");
+}
+textParts(text, false).forEach(function (part, partIndex) {
 if (part.kind === "table") {
-blocks.push({ type: "p", text: "See the table in the rules." });
+blocks.push(tableBlock(e.slug, tableIndex++) || { type: "p", text: "See the table in the rules." });
 return;
 }
 var lines = [];
 part.lines.forEach(function (line, lineIndex) {
 var f = CHEAT_FIELD.exec(line);
-if (f && /^Description$/i.test(f[1])) line = f[2];
+if (f && /^(Description|Effect)$/i.test(f[1])) line = f[2];
 else if (f) {
-if (f[2]) meta.push(/^(Execution|Action)$/i.test(f[1]) ? f[2] : f[1] + ": " + f[2]);
+if (f[2] && !(picked && /^Type$/i.test(f[1])))
+meta.push(/^(Execution|Action)$/i.test(f[1]) ? f[2] : f[1] + ": " + f[2]);
+return;
+} else if (!partIndex && !lineIndex && picked && !/[.!?]$/.test(line)) {
 return;
 } else if (!partIndex && !lineIndex && /^[A-Z][a-z]+ Action$/.test(line)) {
 meta.unshift(line.replace(/ Action$/, ""));
+return;
+} else if (CHEAT_EMBED.test(line)) {
+var embed = embedBlock(line);
+if (embed) blocks.push(embed);
 return;
 }
 if (line && !CHEAT_PLACEHOLDER.test(line)) lines.push(line);
@@ -16252,15 +16652,21 @@ if (!el) return;
 var open = el.querySelector("details") && el.querySelector("details").open;
 el.innerHTML = cheatHtml();
 if (open && el.querySelector("details")) el.querySelector("details").open = true;
+loadCheatTables();
 }
 /* Opens the PDF in a new tab: laid out to print and fold, or (the button with data-mode
 "screen") its pages in reading order. The file name is written into the PDF as its title,
 which browsers show on the tab. */
+/* The PDF waits for any table still being fetched (usually none: they are fetched while the
+panel is shown). */
 function openCheat(button) {
-var doc = cheatDoc(),
-forPrint = button.getAttribute("data-mode") !== "screen";
+var forPrint = button.getAttribute("data-mode") !== "screen";
+cheatDoc();
+loadCheatTables().then(function () {
+var doc = cheatDoc();
 if (!forPrint) doc.fileName = doc.fileName.replace(/\.pdf$/, "_pages.pdf");
 openBlob(new Blob([buildCheatPdf(doc, forPrint)], { type: "application/pdf" }), doc.fileName);
+});
 }
 /* Event handling. Part of App(root); shared state in app/01-main.js.
 Every listener is delegated from root and attached once by attachEvents() (at the end of this file,
