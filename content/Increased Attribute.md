@@ -5,7 +5,7 @@ _Flavour text_.
 
 Increase one of your [[Attribute|Attributes]] by 1, up to your [[Attribute Limit]].
 
-This [[Talent]] can be taken 5 times.
+You can take this [[Talent]] multiple times.
 
 **Tree**:: [[Capability Talent Tree]]
 **Group**:: [[General Talent]]
