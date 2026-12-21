@@ -646,17 +646,98 @@ align-self: auto;
 font-size: 0.82rem;
 }
 }
-/* Level Up beside the level select; Unlimited Funds beside the gold left */
-#lcc-app .lcc-levelup {
-margin: 0.3rem 0 0 0.15rem;
+/* The site styles every checkbox as an Obsidian task-list box: a -1.4rem left margin, a 2px shift
+and a faint border. Inside the form a checkbox sits where it is put, with a visible border. */
+#lcc-app input[type="checkbox"] {
+margin: 0;
+transform: none;
+flex: none;
+width: 1.1rem;
+height: 1.1rem;
+border-color: color-mix(in srgb, var(--darkgray) 55%, transparent);
+}
+#lcc-app input[type="checkbox"]:focus-visible {
+outline: 2px solid var(--secondary);
+outline-offset: 2px;
+border-color: var(--secondary);
+}
+/* Read out by screen readers, not shown */
+#lcc-app .lcc-sronly {
+position: absolute;
+width: 1px;
+height: 1px;
+overflow: hidden;
+clip-path: inset(50%);
 white-space: nowrap;
 }
-#lcc-app .lcc-funds {
+/* Level Up: a pill button on the select's line */
+#lcc-app .lcc-levelrow {
+display: flex;
+gap: 0.5rem;
+align-items: stretch;
+}
+#lcc-app .lcc-levelrow select {
+width: 9.5rem;
+flex: none;
+}
+#lcc-app button.lcc-levelup {
+border: 1px solid var(--lcc-border);
+border-radius: 999px;
+min-height: 2.4rem;
+min-width: 6.5rem;
+padding: 0.35rem 0.95rem;
+font-weight: 600;
+white-space: nowrap;
+background: transparent;
+color: var(--darkgray);
+}
+#lcc-app button.lcc-levelup:disabled {
+opacity: 1;
+color: var(--lcc-muted);
+border-style: dashed;
+font-weight: 400;
+}
+/* The gold bar: the gold left at the left, the Unlimited Funds chip at the right */
+#lcc-app .lcc-goldbar {
+justify-content: space-between;
+}
+#lcc-app .lcc-pill.lcc-gold {
+white-space: normal;
+max-width: 100%;
+}
+#lcc-app label.lcc-funds {
 display: inline-flex;
 align-items: center;
-gap: 0.3rem;
-font-size: 0.9rem;
+gap: 0.5rem;
+margin: 0;
+font-weight: 400;
+font-size: 0.88rem;
+white-space: nowrap;
 cursor: pointer;
+border: 1px solid var(--lcc-border);
+border-radius: 999px;
+padding: 0.3rem 0.85rem 0.3rem 0.7rem;
+min-height: 2.2rem;
+}
+#lcc-app label.lcc-funds:hover {
+border-color: var(--secondary);
+}
+#lcc-app label.lcc-funds:has(:checked) {
+background: color-mix(in srgb, var(--secondary) 10%, var(--light));
+border-color: var(--secondary);
+}
+@media (max-width: 600px) {
+#lcc-app .lcc-goldbar {
+flex-direction: column;
+align-items: flex-start;
+}
+#lcc-app .lcc-levelrow select {
+width: auto;
+flex: 1 1 auto;
+}
+#lcc-app button.lcc-levelup {
+min-height: 2.75rem;
+}
 }
 /* Sticky progress bar and step menu. */
 #lcc-app .lcc-nav {
@@ -975,7 +1056,21 @@ position: relative;
 white-space: nowrap;
 }
 #lcc-app .lcc-whogrid {
-grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 9.5rem;
+grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+}
+/* A narrow card (a sidebar beside it, a split window): Name and Player on the first row, Level with
+Level Up on the second. The phone rule below still makes one column. */
+#lcc-app #lcc-who {
+container-type: inline-size;
+}
+@container (max-width: 700px) {
+#lcc-app .lcc-whogrid {
+grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+row-gap: 0.8rem;
+}
+#lcc-app .lcc-whogrid > div:last-child {
+grid-column: 1 / -1;
+}
 }
 #lcc-app .lcc-alegend {
 margin-top: 0.4rem;
@@ -1008,7 +1103,7 @@ width: 2.75rem;
 height: 2.75rem;
 }
 #lcc-app .lcc-whogrid {
-grid-template-columns: minmax(0, 1fr) 8.5rem;
+grid-template-columns: minmax(0, 1fr);
 }
 #lcc-app .lcc-whogrid > div:first-child {
 grid-column: 1/-1;
@@ -3956,20 +4051,6 @@ align-items: center;
 #lcc-app .lcc-todo-hint {
 color: var(--lcc-warn);
 }
-#lcc-app .lcc-check {
-display: inline-flex;
-align-items: center;
-gap: 0.35rem;
-margin: 0;
-font-weight: normal;
-font-size: 0.88rem;
-white-space: nowrap;
-border: 1px solid var(--lcc-border);
-border-radius: 999px;
-padding: 0.35rem 0.8rem;
-min-height: 2.4rem;
-cursor: pointer;
-}
 #lcc-app ul.lcc-todo {
 padding-left: 1.1rem;
 list-style: none;
@@ -5621,7 +5702,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.24";
+var APP_VERSION = "1.25";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -9511,11 +9592,9 @@ loadBoxHtml() +
 '<section class="lcc-card" id="lcc-who"><div class="lcc-top"><div class="lcc-grid lcc-whogrid lcc-grow">' +
 textFieldHtml("name", "Character name") +
 textFieldHtml("player", "Player") +
-'<div><label for="lcc-f-level">Level</label><select id="lcc-f-level" data-set="level">' +
+'<div><label for="lcc-f-level">Level</label><div class="lcc-levelrow"><select id="lcc-f-level" data-set="level">' +
 levelOptionsHtml() +
-'</select><button type="button" class="lcc-linkbtn lcc-levelup" data-act="levelUp"' +
-(lvl() >= RULES.maxLevel ? " disabled" : "") +
-'>Level Up</button></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Reset</button></div></section>' +
+'</select><button type="button" class="lcc-levelup" data-act="levelUp">Level Up</button></div></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Reset</button></div></section>' +
 STEPS.map(function (step) {
 return stepCardHtml(step, STEP_BODIES[step.id] && STEP_BODIES[step.id]());
 }).join("");
@@ -9636,6 +9715,8 @@ return x.text;
 };
 if (id === "gear") {
 var spent = round2(C.goldSpent);
+if (goldLeft() < 0)
+return { tone: "todo", word: "Over budget", tip: round2(-goldLeft()) + " gp more than your " + RULES.gold + " gp" };
 if (capacityWarning())
 return {
 tone: "todo",
@@ -9643,7 +9724,7 @@ word: "Over capacity",
 tip: "Gear weighs " + kgTxt(gearKg().kg) + " of " + carryCap() + " kg"
 };
 return spent > 0
-? { tone: "ok", word: "Done", tip: spent + " gp spent" }
+? { tone: "ok", word: "Done", tip: S.unlimitedGold ? spent + " gp of gear, Unlimited Funds" : spent + " gp spent" }
 : { tone: resting, word: "Optional", tip: "Optional", quiet: true };
 }
 if (id === "stats") return { tone: resting, word: "Automatic", tip: "Calculated for you", quiet: true };
@@ -11148,27 +11229,39 @@ behind it is in app/04-gear-data.js). Part of App(root); shared state in app/01-
 Your Gear. */
 function gearBodyHtml() {
 return (
-'<div id="lcc-gearbar"></div><div id="lcc-packs"></div><div class="lcc-shopbox" id="lcc-shopbox"><h4 class="lcc-shoph" id="lcc-shopsum">Shop</h4><input type="search" id="lcc-shopq" placeholder="Search items…" value="' +
+'<span id="lcc-goldlive" class="lcc-sronly" aria-live="polite"></span><div id="lcc-gearbar"></div><div id="lcc-packs"></div><div class="lcc-shopbox" id="lcc-shopbox"><h4 class="lcc-shoph" id="lcc-shopsum">Shop</h4><input type="search" id="lcc-shopq" placeholder="Search items…" value="' +
 esc(S.ui.shopQ) +
 '"><div id="lcc-shop"></div></div><div id="lcc-cart"></div>'
 );
 }
 /* Unlimited Funds: everything in the shop can be bought, and the starting gold stays in the pouch */
 function renderGear() {
-var left = buyLimit();
+var left = buyLimit(),
+gold = goldLeft(),
+worth = round2(C.goldSpent);
 document.getElementById("lcc-gearbar").innerHTML =
-'<div class="lcc-bar"><span class="lcc-pill ' +
-(left < 0 ? "lcc-bad" : "lcc-ok") +
+'<div class="lcc-bar lcc-goldbar"><span class="lcc-pill lcc-gold ' +
+(gold < 0 ? "lcc-bad" : "lcc-ok") +
 '">' +
-(S.unlimitedGold
-? "<b>Unlimited Funds</b>: gear worth " + round2(C.goldSpent) + " gp, " + RULES.gold + " gp kept"
-: "<b>" + left + "</b> of " + RULES.gold + " gp left") +
-'</span><label class="lcc-funds"><input type="checkbox" data-flag="unlimitedGold"' +
+(gold < 0
+? "<b>" + round2(-gold) + "</b> gp over budget"
+: "<b>" +
+gold +
+"</b> of " +
+RULES.gold +
+" gp left" +
+(S.unlimitedGold ? " \u00b7 " + (worth ? worth + " gp of gear free" : "gear free") : "")) +
+'</span><label class="lcc-funds" title="Buy anything in the shop; your gold is not spent"><input type="checkbox" data-flag="unlimitedGold"' +
 (S.unlimitedGold ? " checked" : "") +
 "> Unlimited Funds</label></div>" +
 (S.unlimitedGold
-? '<p class="lcc-hint">Buy anything the shop sells; prices are not taken from your gold, and the saved character says Unlimited Funds was used.</p>'
+? '<p class="lcc-hint">Shop prices are not taken from your gold. The saved character notes that Unlimited Funds was used.</p>'
+: gold < 0
+? '<p class="lcc-hint">Remove some gear, or tick Unlimited Funds.</p>'
 : "");
+var live = document.getElementById("lcc-goldlive"),
+said = document.querySelector("#lcc-gearbar .lcc-gold").textContent;
+if (live && live.textContent !== said) live.textContent = said;
 document.getElementById("lcc-packs").innerHTML = packsHtml(left);
 document.getElementById("lcc-cart").innerHTML = yourGearHtml(left);
 renderShop(left);
@@ -14585,7 +14678,10 @@ attributeProblems(),
 S.primary ? [] : [problem("anc", "Choose a primary ancestry.", "Choose an ancestry")],
 backgroundProblems(),
 talentProblems(),
-abilityProblems()
+abilityProblems(),
+goldLeft() < 0
+? [problem("gear", "Your gear costs " + round2(-goldLeft()) + " gp more than your gold.", "Over budget")]
+: []
 );
 }
 function problem(step, text, short, soft) {
@@ -17180,6 +17276,8 @@ with data-act="<action>"; CLICK_ACTIONS maps each action to a function that rece
 rules check): what Undo goes back to when an edit makes the rules check remove talents (a lower
 level drops copies over the limit). */
 var lastGoodState = null;
+/* The level before the last Level Up, for the Undo in its message */
+var undoLevel = null;
 function snapshotWithoutPortrait() {
 return JSON.stringify(S, function (k, v) {
 return k === "portrait" ? undefined : v;
@@ -17737,14 +17835,30 @@ closeToast: hideToast,
 toggleNavMenu: toggleNavMenu,
 goto: goToStep /* data-to, data-focus (optional) */,
 reset: resetCharacter /* data-armed */,
-levelUp: levelUp
+levelUp: levelUp,
+undoLevelUp: undoLevelUp
 };
 /* The level select and the Level Up button (off at the highest level) as S has them */
 function syncLevel() {
 var sel = document.getElementById("lcc-f-level"),
-up = root.querySelector(".lcc-levelup");
+up = root.querySelector(".lcc-levelup"),
+top = lvl() >= RULES.maxLevel;
 if (sel && sel.value !== String(lvl())) sel.value = String(lvl());
-if (up) up.disabled = lvl() >= RULES.maxLevel;
+if (!up) return;
+up.disabled = top;
+up.textContent = top ? "Max level" : "Level Up";
+up.title = top
+? "Level " + RULES.maxLevel + " is the highest level"
+: "Go to level " + (lvl() + 1) + " (+" + (totalLp(lvl() + 1) - totalLp()) + " LP)";
+}
+/* Undo in the Level Up message: only the level goes back; talents taken at the new level are then
+checked by the rules as usual (with their own message and Undo); the level before is undoLevel */
+function undoLevelUp() {
+if (undoLevel == null) return;
+S.level = undoLevel;
+undoLevel = null;
+hideToast();
+commit();
 }
 /* Level Up: one level more, with its LP. Talents taken before keep the attribute values they were
 worked out from (see stampCopies); new copies use the current ones. */
@@ -17753,15 +17867,39 @@ var from = lvl();
 if (from >= RULES.maxLevel) return;
 S.level = from + 1;
 commit();
+undoLevel = from;
+if (lvl() >= RULES.maxLevel) document.getElementById("lcc-f-level").focus();
+/* the talents whose copies now keep the attribute values they were worked out from */
+var kept = uniq(
+S.talents
+.filter(function (taken) {
+return frozenCopy(taken) && taken.at.attrs && Object.keys(taken.at.attrs).length;
+})
+.map(function (taken) {
+return taken.title;
+})
+),
+names =
+kept.length > 3
+? kept.slice(0, 3).join(", ") + " and others"
+: kept.length > 1
+? kept.slice(0, -1).join(", ") + " and " + kept[kept.length - 1]
+: kept[0];
 toast(
+esc(
 "Level " +
 lvl() +
-": " +
+": +" +
 (totalLp() - totalLp(from)) +
-" more LP, " +
+" LP. You have " +
 (totalLp() - C.lpSpent) +
-" to spend. Talents you already have keep the attribute values they were taken with.",
-TOAST_MS.long
+" LP to spend." +
+(lvl() >= RULES.maxLevel ? " That is the highest level." : "") +
+(kept.length
+? " " + names + " you already have " + (kept.length > 1 ? "keep their" : "keeps its") + " amounts if you change attributes now."
+: "")
+) + ' <button type="button" class="lcc-linkbtn" data-act="undoLevelUp">Undo</button>',
+kept.length ? TOAST_MS.long : undefined
 );
 }
 function onClick(ev) {
@@ -17771,6 +17909,12 @@ var action = CLICK_ACTIONS[button.getAttribute("data-act")];
 if (action) action(button);
 }
 /* --- changes (selects, checkboxes, file inputs) --- */
+/* After a redraw, focus the control that was changed again, so the keyboard keeps its place */
+function refocus(attr, value) {
+var all = root.querySelectorAll("[" + attr + "]");
+for (var i = 0; i < all.length; i++)
+if (all[i].getAttribute(attr) === value) return all[i].focus();
+}
 function setTalentChoice(el, key) {
 var taken = takenById(el.getAttribute("data-id"));
 if (!taken) return;
@@ -17800,6 +17944,7 @@ function (el, title) {
 S.cheat[title] = el.checked;
 saveState(S);
 renderCheat();
+refocus("data-cheat", title);
 }
 ],
 [
@@ -17816,6 +17961,7 @@ commit();
 function (el, key) {
 S[key] = el.checked;
 commit();
+refocus("data-flag", key);
 }
 ],
 [
