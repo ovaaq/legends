@@ -11,7 +11,7 @@ These [[Rune|Runes]] are added to your [[Rune List]]. Additionally, choose one [
 | [[Rune of Ammunition.md\|Rune of Ammunition]]           | [[Bow]] or [[Crossbow]]                                              |
 | [[Rune of Communication.md\|Rune of Communication]]     | Two [[Object\|Objects]]                                              |
 | [[Rune of Defence.md\|Rune of Defence]]                 | [[Armour]] or [[Shield]]                                             |
-| [[Rune of Health.md\|Rune of Health]]                   | [[Armour.md\|Armour]]                             |
+| [[Rune of Healing.md\|Rune of Healing]]                 | [[Armour.md\|Armour]]                             |
 | [[Rune of Magic.md\|Rune of Magic]]                     | [[Weapon.md\|Weapon]]                             |
 | [[Rune of Repulsion.md\|Rune of Repulsion]]             | [[Shield.md\|Shield]]                             |
 | [[Rune of Returning.md\|Rune of Returning]]             | [[Object]] less than 10kg                                            |

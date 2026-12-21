@@ -1,16 +1,16 @@
-_[[1st Level Martial Technique]]_
+_[[2nd Level Martial technique]]_
 
 **Execution**:: [[Action]]
-**Stamina**:: 1
+**Stamina**:: 2
 **Range**:: 1 metre
 **Weapon**:: None
 **Duration**:: 1 [[Turn]]
 
-**Effect**:: You switch places with one [[Willing]] [[Creature]] within 1 metre of you. Until the start of your next [[Turn]], any [[Attack]] made against the target is reduced by your [[Martial]] [[Rank]], provided it remains within 1 metre of you.
+**Effect**:: You switch places with one [[Willing]] [[Creature]] within 1 metre of you. Until the start of your next [[Turn]], [[Attack Roll|Attack Rolls]] against that Creature are reduced by your [[Martial]] [[Rank]] while it remains within 1 metre of you.
 
 **Type**:: [[Support Technique]]
 
 ---
 
-#martial_technique #1st #support #mobility\
+#martial_technique #2nd #support #mobility\
 [[Martial Technique]]

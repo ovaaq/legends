@@ -8,7 +8,7 @@ _[[1st Level Martial Technique]]_
 
 _\*When you get hit by an [[Attack]]._
 
-**Effect**:: You fall [[Prone]] and feign death. Make a DC 13 [[Deception]] [[Check]]. On a success, [[Creature|Creatures]] that witnessed you fall believe you are dead. Moving or taking an [[Action]] ends the deception.
+**Effect**:: You fall [[Prone]] and feign death. Make a [[Deception]] [[Check]] contested by the [[Insight]] of each [[Creature]] that sees you fall. Each Creature you beat believes you are dead until you move, take an [[Action]], or take [[Damage]].
 
 **Type**:: [[Defensive Technique]]
 

@@ -1,10 +1,10 @@
 _[[1st Level Martial Technique]]_
 
-**Execution**:: [[Free Action]]
+**Execution**:: [[Free Action]]\*
 **Stamina**:: 1
 **Range**:: Melee
 **Weapon**:: Piercing
-**Duration**:: 1 Turn
+**Duration**:: 1 [[Turn]]
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
@@ -14,5 +14,5 @@ _\*When your [[Attack]] hits a [[Creature]]._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #control\
 [[Martial Technique]]

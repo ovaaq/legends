@@ -12,7 +12,7 @@ These [[Rune|Runes]] are added to your [[Rune List]].
 - [[Rune of Striking]]
 - [[Rune of Accuracy]]
 - [[Rune of Defence]]
-- [[Rune of Health]]
+- [[Rune of Healing]]
 
 **Runic Knowledge.** Choose two [[1st Level Rune|1st Level Runes]] from your [[Rune List]] and add them to your [[Known Runes List]].
 

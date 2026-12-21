@@ -3,7 +3,7 @@
 
 _More attacks, more hits._
 
-On your [[Turn]], each [[Weapon Attack]] or [[Unarmed Strike]] you make becomes two [[Attack|Attacks]].
+Once per [[Turn]], when you make a [[Weapon Attack]] or [[Unarmed Strike]], you can make one more [[Attack]] with the same [[Weapon]] without spending [[Action|Actions]]. If that [[Weapon|Weapon's]] attacks cost is [[Action]], you can make two [[Attack|Attacks]] instead.
 
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]

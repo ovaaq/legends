@@ -1,16 +1,13 @@
 | Martial Techniques                                                                |
 | --------------------------------------------------------------------------------- |
+| [[Aimed Strike.md\|Aimed Strike]]                              |
 | [[Backstab.md\|Backstab]]                                      |
-| [[Bait and Switch.md\|Bait and Switch]]                        |
 | [[Battle Shout.md\|Battle Shout]]                              |
 | [[Blockade.md\|Blockade]]                                      |
 | [[Brute Strike.md\|Brute Strike]]                              |
 | [[Charging Strike.md\|Charging Strike]]                        |
-| [[Commander’s Strike.md\|Commander’s Strike]]                  |
 | [[Counterbalance.md\|Counterbalance]]                          |
-| [[Crushing Grip.md\|Crushing Grip]]                            |
 | [[Deafening Strike.md\|Deafening Strike]]                      |
-| [[Dirty Hit.md\|Dirty Hit]]                                    |
 | [[Disarming Attack.md\|Disarming Attack]]                      |
 | [[Distracting Strike.md\|Distracting Strike]]                  |
 | [[Drop Down.md\|Drop Down]]                                    |
@@ -19,7 +16,6 @@
 | [[Feinting Attack.md\|Feinting Attack]]                        |
 | [[Glancing Blow.md\|Glancing Blow]]                            |
 | [[Heroic Leap.md\|Heroic Leap]]                                |
-| [[Intimidating Command.md\|Intimidating Command]]              |
 | [[98 - Meta/Templates/Martial Technique Template.md\|Martial Technique Template]] |
 | [[Opportunity Attack.md\|Opportunity Attack]]                  |
 | [[Parry.md\|Parry]]                                            |
@@ -28,16 +24,14 @@
 | [[Quick Coating.md\|Quick Coating]]                            |
 | [[Rally.md\|Rally]]                                            |
 | [[Reposition.md\|Reposition]]                                  |
-| [[Riposte.md\|Riposte]]                                        |
-| [[Silencing Strike.md\|Silencing Strike]]                      |
-| [[Slashing Strike.md\|Slashing Strike]]                        |
 | [[Slowing Strike.md\|Slowing Strike]]                          |
 | [[Spring Up.md\|Spring Up]]                                    |
 | [[Taunting Strike.md\|Taunting Strike]]                        |
 | [[Trick Shot.md\|Trick Shot]]                                  |
 | [[Trip Attack.md\|Trip Attack]]                                |
-| [[Whirlwind.md\|Whirlwind]]                                    |
+| [[Whirlwind Strike.md\|Whirlwind Strike]]                      |
 | [[Withdrawing Strike.md\|Withdrawing Strike]]                  |
+| [[Wounding Strike.md\|Wounding Strike]]                        |
 
 ---
 

@@ -1,7 +1,7 @@
-_[[1st Level Martial Technique]]_
+_[[2nd Level Martial technique]]_
 
 **Execution**:: [[Free Action]]\*
-**Stamina**:: 1
+**Stamina**:: 2
 **Range**:: Melee
 **Weapon**:: Any
 **Duration**:: 1 [[Turn]]
@@ -14,5 +14,5 @@ _\*When your [[Attack]] hits a [[Creature]]._
 
 ---
 
-#martial_technique #1st\
+#martial_technique #2nd #control\
 [[Martial Technique]]

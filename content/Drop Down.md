@@ -1,18 +1,18 @@
 _[[1st Level Martial Technique]]_
 
-![[Work in Progress]]
-
-**Execution**:: [[Reaction]]
+**Execution**:: [[Reaction]]\*
 **Stamina**:: 1
-**Range**:: Melee
+**Range**:: Self
 **Weapon**:: None
 **Duration**:: Instant
 
-_\*Reaction / etc_
+_\*When a [[Ranged Attack]] would hit you._
 
-**Effect**:: When someone hits you you can react to hit back
+**Effect**:: You drop [[Prone]]. Reduce the triggering [[Attack Roll]] by your [[Martial]] [[Rank]], which can turn it into a miss.
+
+**Type**:: [[Defensive Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #defensive\
 [[Martial Technique]]

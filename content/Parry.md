@@ -3,12 +3,12 @@ _[[1st Level Martial Technique]]_
 **Execution**:: [[Reaction]]\*
 **Stamina**:: 1
 **Range**:: Melee
-**Weapon**:: Any
+**Weapon**:: Melee
 **Duration**:: Instant
 
-_\*When someone makes a [[Melee Attack]] towards you._
+_\*When a [[Melee Attack]] would hit you._
 
-**Effect**:: Reduce the incoming [[Attack Roll]] by your [[Martial]] [[Rank]].
+**Effect**:: Reduce the triggering [[Attack Roll]] by your [[Martial]] [[Rank]], which can turn it into a miss.
 
 **Type**:: [[Defensive Technique]]
 

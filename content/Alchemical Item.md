@@ -17,7 +17,7 @@ Alchemical items are divided into three categories: [[Potion|Potions]], [[Poison
 | [[Healing Salve.md\|Healing Salve]]                        | 1 gp  | 0.1 kg | -       |
 | [[Leidenfrost.md\|Leidenfrost]]                            | 1 gp  | 0.1 kg | Instant  |
 | [[Liquid Lightning.md\|Liquid Lightning]]                  | 1 gp  | 0.1 kg | Instant  |
-| [[Magical Ink.md\|Magical Ink]]                            | 1 gp  | 0.1 kg | Instant  |
+| [[Magical Ink.md\|Magical Ink]]                            | 25 gp | 0.1 kg | -       |
 | [[Oil Flask.md\|Oil Flask]]                                | 1 gp  | 0.1 kg | Instant  |
 | [[Skyflare.md\|Skyflare]]                                  | 1 gp  | 0.1 kg | Instant  |
 | [[Smoke Powder.md\|Smoke Powder]]                          | 1 gp  | 0.1 kg | Instant  |

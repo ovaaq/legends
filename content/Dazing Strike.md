@@ -1,29 +1,22 @@
 _[[2nd Level Martial technique]]_
 
-![[Work in Progress]]
-
 **Execution**:: [[Free Action]]\*
 **Stamina**:: 2
-**Range**::
-**Weapon**::
-**Duration**:: Instant
+**Range**:: Any
+**Weapon**:: Any
+**Duration**:: 1 [[Turn]]
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
-**Effect**:: Add 1d8 [[Damage]] to the [[Damage Roll]].
+**Effect**:: The target makes a [[Constitution Saving Throw]] against your [[Martial Save DC]].
+**Critical Success:** No effect.
+**Success:** The target loses 1 [[Reaction]].
+**Failure:** The target is [[Dazed]] until the start of your next [[Turn]].
+**Critical Failure:** The target is [[Dazed]] until the end of its next [[Turn]].
 
-**Type**:: [[Offensive Technique]]
-
----
-
-#martial_technique #2nd\
-[[Martial Technique]]
-
-save or [[Dazed]].
-
-**Daze (Cost: 2d6).** The target must succeed on a Constitution saving throw, or on its next turn, it can do only one of the following: move or take an action or a Bonus Action.
+**Type**:: [[Control Technique]]
 
 ---
 
-#martial_technique #2nd #offensive #control
+#martial_technique #2nd #offensive #control\
 [[Martial Technique]]

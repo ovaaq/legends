@@ -1,18 +1,18 @@
 _[[2nd Level Martial technique]]_
 
-**Execution**:: [[Reaction]]
+**Execution**:: [[Reaction]]\*
 **Stamina**:: 0
 **Range**:: 10 metres
 **Weapon**:: None
 **Duration**:: Instant
 
-_\*When enemy's [[Attack]] hits a [[Creature]]._
+_\*When an enemy's [[Attack]] would hit another [[Creature]] within range that can hear you._
 
-**Effect**:: The target gains [[Martial]] [[Rank]] to its [[Evasion Class]] against the triggering [[Attack]].
+**Effect**:: Reduce the triggering [[Attack Roll]] by your [[Martial]] [[Rank]], which can turn it into a miss.
 
 **Type**:: [[Support Technique]]
 
 ---
 
-#martial_technique #2nd\
+#martial_technique #2nd #support\
 [[Martial Technique]]

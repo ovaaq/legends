@@ -8,7 +8,7 @@ _[[1st Level Martial Technique]]_
 
 _\*When you miss a [[Creature]] with an [[Attack]]._
 
-**Effect**:: Make the same [[Attack]] against a different [[Creature]] within your weapon’s reach.
+**Effect**:: Make a new [[Attack Roll]] with the same [[Weapon]] against a different [[Creature]] within your reach. This Attack can't trigger a Martial Technique.
 
 **Type**:: [[Offensive Technique]]
 

@@ -1,1 +1,1 @@
-Each [[Creature]] can attune to 4 [[Magic Item|Magic Items]]
+Each [[Creature]] has four [[Attunement Slot|Attunement Slots]].

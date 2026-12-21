@@ -8,7 +8,7 @@ _[[1st Level Martial Technique]]_
 
 _\*When you make an [[Attack]] against a [[Creature]]._
 
-**Effect**:: You have [[Advantage]] on the [[Attack]].
+**Effect**:: You have [[Advantage]] on the [[Attack Roll]].
 
 **Type**:: [[Offensive Technique]]
 

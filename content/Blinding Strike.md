@@ -1,4 +1,4 @@
-_[[2nd Level Martial technique]]_
+_[[3rd Level Martial technique]]_
 
 **Execution**:: [[Free Action]]\*
 **Stamina**:: 2
@@ -14,5 +14,5 @@ _\*When your [[Attack]] hits a [[Creature]]._
 
 ---
 
-#martial_technique #2nd #offensive #control\
+#martial_technique #3rd #offensive #control\
 [[Martial Technique]]

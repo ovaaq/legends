@@ -1,18 +1,18 @@
-_[[1st Level Martial Technique]]_
+_[[2nd Level Martial technique]]_
 
-**Execution**:: [[Free Action]]\*
-**Stamina**:: 1
+**Execution**:: [[Reaction]]\*
+**Stamina**:: 2
 **Range**:: Melee
 **Weapon**:: [[Finesse]]
 **Duration**:: Instant
 
-_\*When you miss a [[Creature]] with an [[Attack]]._
+_\*When a [[Melee Attack]] would hit you._
 
-**Effect**:: Make a new [[Attack]] against the target.
+**Effect**:: Reduce the triggering [[Attack Roll]] by your [[Martial]] [[Rank]]. If this turns it into a miss, make one [[Melee Attack]] against the attacker.
 
-**Type**:: [[Offensive Technique]]
+**Type**:: [[Defensive Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #2nd #defensive #offensive\
 [[Martial Technique]]

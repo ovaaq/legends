@@ -6,7 +6,7 @@ _[[2nd Level Martial technique]]_
 **Weapon**:: None
 **Duration**:: Instant
 
-**Effect**:: select three allys, they can use their reaction to move half of their walking speed immediately
+**Effect**:: Choose up to three allies within range who can see or hear you. Each of them can use its [[Reaction]] to move up to half its [[Walking Speed]].
 
 **Type**:: [[Support Technique]]
 

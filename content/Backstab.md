@@ -1,16 +1,14 @@
-_[[2nd Level Martial technique]]_
+_[[1st Level Martial Technique]]_
 
-![[Work in Progress]]
-
-**Execution**:: **▶▶▶⚡〇**
-**Stamina**:: 0
+**Execution**:: [[Free Action]]\*
+**Stamina**:: 1
 **Range**:: Melee
-**Weapon**:: Bludgeoning
+**Weapon**:: [[Light]]
 **Duration**:: Instant
 
-_\*Reaction / etc_
+_\*When your [[Attack]] hits a [[Creature]] that is within 1 metre of one of your allies or that is unaware of you._
 
-**Effect**:: When someone hits you you can react to hit back
+**Effect**:: Add 1d8 [[Damage]] to the [[Damage Roll]]. If the target was unaware of you, add 2d8 instead.
 
 **Type**:: [[Offensive Technique]]
 

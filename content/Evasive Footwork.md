@@ -6,7 +6,7 @@ _[[1st Level Martial Technique]]_
 **Weapon**:: None
 **Duration**:: 1 [[Turn]]
 
-**Effect**:: Your [[Evasion Class]] increases by your [[Martial]] [[Rank]] until the start of your next [[Turn]].
+**Effect**:: You can move up to half your [[Walking Speed]]. [[Attack Roll|Attack Rolls]] against you are reduced by your [[Martial]] [[Rank]] until the start of your next [[Turn]].
 
 **Type**:: [[Defensive Technique]]
 

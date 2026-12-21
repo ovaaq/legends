@@ -1,27 +1,22 @@
 _[[2nd Level Martial technique]]_
 
-![[Work in Progress]]
-
 **Execution**:: [[Free Action]]\*
-**Stamina**:: 1
+**Stamina**:: 2
 **Range**:: Melee
-**Weapon**:: [[Heavy]]
-**Duration**:: Instant
+**Weapon**:: Any
+**Duration**:: 1 [[Turn]]
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
-**Effect**:: Add 1d8 [[Damage]] to the [[Damage Roll]].
+**Effect**:: You throw dirt, sand or debris into the target's eyes. It makes an [[Agility Saving Throw]] against your [[Martial Save DC]].
+**Critical Success:** No effect.
+**Success:** The target has [[Disadvantage]] on its next [[Attack Roll]] before the start of your next [[Turn]].
+**Failure:** The target is [[Blinded]] until the start of your next [[Turn]].
+**Critical Failure:** The target is [[Blinded]] until the end of its next [[Turn]].
 
-**Type**:: [[Offensive Technique]]
-
----
-
-#martial_technique #2nd\
-[[Martial Technique]]
-
-**Obscure (Cost: 3d6).** The target must succeed on a Dexterity saving throw, or it has the Blinded condition until the end of its next turn.
+**Type**:: [[Control Technique]]
 
 ---
 
-#martial_technique #2nd
+#martial_technique #2nd #control\
 [[Martial Technique]]

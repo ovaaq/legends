@@ -1,16 +1,18 @@
 _[[1st Level Martial Technique]]_
 
-**Execution**:: [[Action]]
+**Execution**:: [[Free Action]]\*
 **Stamina**:: 1
-**Range**:: Range
+**Range**:: Any
 **Weapon**:: [[Ranged]] or [[Thrown]]
 **Duration**:: Instant
 
-**Effect**:: Next [[Attack]] you make does not have [[Disadvantage]] nor [[Advantage]], and it ignores [[Cover]], so long as it can ricochet off a single surface and hit a target. On hit, add your [[Martial]] [[Rank]] to the [[Damage Roll]].
+_\*When you make a [[Ranged Attack]]._
+
+**Effect**:: The Attack ignores [[Cover]] as long as it can ricochet off a single surface to reach the target, and it has neither [[Advantage]] nor [[Disadvantage]]. On a hit, add your [[Martial]] [[Rank]] to the [[Damage Roll]].
 
 **Type**:: [[Offensive Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #offensive\
 [[Martial Technique]]

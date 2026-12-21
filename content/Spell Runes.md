@@ -1,4 +1,4 @@
-**Requirements**:: [[Runecraft Initiate]]
+**Requirements**:: [[Runecraft Initiate]] and [[Spellcasting]] [[Rank]] 1+
 **Cost**:: 3 LP
 
 _Flavour text_.

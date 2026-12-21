@@ -1,30 +1,20 @@
 _[[2nd Level Martial technique]]_
 
-![[Work in Progress]]
-
-**Execution**:: [[Free Action]]\*
-**Stamina**:: 1
-**Range**:: Melee
+**Execution**:: [[Double Action]]
+**Stamina**:: 2
+**Range**:: 1 metre
 **Weapon**:: [[Heavy]]
 **Duration**:: Instant
 
-_\*When your [[Attack]] hits a [[Creature]]._
-
-**Effect**:: Add 1d8 [[Damage]] to the [[Damage Roll]].
+**Effect**:: You slam your weapon into the ground. The area within 1 metre of you becomes [[Difficult Terrain]], and each other [[Creature]] in it makes an [[Agility Saving Throw]] against your [[Martial Save DC]].
+**Critical Success:** No effect.
+**Success:** Half damage.
+**Failure:** The Creature takes 2d6 + your [[Strength]] [[Bludgeoning Damage]] and falls [[Prone]].
+**Critical Failure:** Double damage, and the Creature falls [[Prone]].
 
 **Type**:: [[Offensive Technique]]
 
 ---
 
-#martial_technique #2nd\
-[[Martial Technique]]
-
-_Prerequisites: 5th-level, Strength of 13_\
-In place of an attack, you can strike the ground and expend Exploit Dice (up to your Proficiency Bonus), turning the area within 5 feet of you into difficult terrain.
-
-Creatures in that area must make a Strength saving throw. On a failure, creatures take bludgeoning damage equal to the Exploit Dice spent + your Strength modifier and fall Prone. On a success, they take half damage and do not fall Prone.
-
----
-
-#martial_technique #2nd
+#martial_technique #2nd #offensive #control\
 [[Martial Technique]]

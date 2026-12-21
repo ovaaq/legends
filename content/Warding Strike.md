@@ -1,18 +1,18 @@
 _[[2nd Level Martial technique]]_
 
-**Execution**:: [[Reaction]]\*
+**Execution**:: [[Free Action]]\*
 **Stamina**:: 2
 **Range**:: Melee
-**Weapon**:: Any
-**Duration**:: Instant
+**Weapon**:: Melee
+**Duration**:: 1 [[Turn]]
 
-_\*When a [[Creature]] moves in of your [[Melee Range]]._
+_\*When your [[Melee Attack]] hits a [[Creature]]._
 
-**Effect**:: Make one [[Melee Attack]] against that [[Creature]]. The [[Melee Attack]] resolves immediately before the [[Creature]] exits your [[Melee Range]].
+**Effect**:: Until the start of your next [[Turn]], [[Attack Roll|Attack Rolls]] against you are reduced by your [[Martial]] [[Rank]].
 
-**Type**:: [[Offensive Technique]]
+**Type**:: [[Defensive Technique]]
 
 ---
 
-#martial_technique #2nd\
+#martial_technique #2nd #offensive #defensive\
 [[Martial Technique]]

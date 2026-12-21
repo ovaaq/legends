@@ -1,18 +1,18 @@
-_[[2nd Level Martial technique]]_
+_[[1st Level Martial Technique]]_
 
 **Execution**:: [[Free Action]]\*
-**Stamina**:: 2
-**Range**:: Melee
+**Stamina**:: 1
+**Range**:: Any
 **Weapon**:: Slashing or Piercing
 **Duration**:: Instant
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
-**Effect**:: Target gains [[Bleeding]] (1) condition.
+**Effect**:: The target gains the [[Bleeding]] (2) condition.
 
 **Type**:: [[Offensive Technique]]
 
 ---
 
-#martial_technique #2nd\
+#martial_technique #1st #offensive\
 [[Martial Technique]]

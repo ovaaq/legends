@@ -8,11 +8,11 @@ _[[1st Level Martial Technique]]_
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
-**Effect**:: The target's [[Walking Speed]] is halved.
+**Effect**:: The target's [[Walking Speed]] is halved until the start of your next [[Turn]].
 
 **Type**:: [[Control Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #control\
 [[Martial Technique]]

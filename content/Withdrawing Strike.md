@@ -8,11 +8,11 @@ _[[1st Level Martial Technique]]_
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
-**Effect**:: Immediately after the [[Attack]], move up to half your [[Walking Speed]].
+**Effect**:: Immediately after the [[Attack]], move up to half your [[Walking Speed]]. This movement doesn't provoke [[Opportunity Attack|Opportunity Attacks]] from the target.
 
 **Type**:: [[Defensive Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #defensive #mobility\
 [[Martial Technique]]

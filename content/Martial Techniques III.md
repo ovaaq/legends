@@ -3,17 +3,21 @@
 
 _Flavour text_.
 
-The following [[3rd Level Martial technique|3rd Level Martial techniques]] are unlocked. Select two and add them to your [[Learned Martial Techniques]].
+The following [[3rd Level Martial technique|3rd Level Martial techniques]] are unlocked. Select three and add them to your [[Learned Martial Techniques]].
 
-| 3rd Level Martial Techniques                                     | Execution | Stamina | Range | Weapon |
-| ---------------------------------------------------------------- | --------- | ------- | ----- | ------ |
-| [[Adrenaline Rush.md\|Adrenaline Rush]]       | -        | -      | -    | -     |
-| [[Daring Rescue.md\|Daring Rescue]]           | -        | -      | -    | -     |
-| [[Destructive Strike.md\|Destructive Strike]] | -        | -      | -    | -     |
-| [[Knock Out.md\|Knock Out]]                   | -        | -      | -    | -     |
-| [[Meat Shield.md\|Meat Shield]]               | -        | -      | -    | -     |
-| [[Misdirection.md\|Misdirection]]             | -        | -      | -    | -     |
-| [[Vorpal Strike.md\|Vorpal Strike]]           | -        | -      | -    | -     |
+| 3rd Level Martial Techniques                                     | Execution                                          | Stamina | Range | Weapon      |
+| ---------------------------------------------------------------- | -------------------------------------------------- | ------- | ----- | ----------- |
+| [[Adrenaline Rush.md\|Adrenaline Rush]]       | -                                                 | -      | -    | -          |
+| [[Bladestorm.md\|Bladestorm]]                 | [[Free Action]]\*                                   | 3       | Melee | Slashing    |
+| [[Blinding Strike.md\|Blinding Strike]]       | [[Free Action]]\*                                   | 2       | -    | Any         |
+| [[Daring Rescue.md\|Daring Rescue]]           | -                                                 | -      | -    | -          |
+| [[Destructive Strike.md\|Destructive Strike]] | -                                                 | -      | -    | -          |
+| [[Knock Out.md\|Knock Out]]                   | [[Free Action]]\*                                   | 3       | Melee | Bludgeoning |
+| [[Meat Shield.md\|Meat Shield]]               | [[Reaction]]\*                                      | 2       | Self  | None        |
+| [[Misdirection.md\|Misdirection]]             | -                                                 | -      | -    | -          |
+| [[Push the Limit.md\|Push the Limit]]         | [[Free Action.md\|Free Action]] | 0       | Self  | None        |
+| [[Slashing Strike.md\|Slashing Strike]]       | [[Free Action]]\*                                   | 2       | Melee | Slashing    |
+| [[Vorpal Strike.md\|Vorpal Strike]]           | -                                                 | -      | -    | -          |
 
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
@@ -21,6 +25,4 @@ The following [[3rd Level Martial technique|3rd Level Martial techniques]] are u
 
 ---
 
-#talent #martial #offensive
-[[Talent]]
-[[Martial Talent]]
+#talent #martial

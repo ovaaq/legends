@@ -8,7 +8,7 @@ _[[2nd Level Martial technique]]_
 
 _\*When a [[Creature]]'s [[Melee Attack]] misses you._
 
-**Effect**:: Make one [[Melee Attack]] against that [[Creature]]. The [[Melee Attack]] resolves immediately before the [[Creature]] continues its [[Turn]].
+**Effect**:: Make one [[Melee Attack]] against that Creature. The Attack resolves before it continues its [[Turn]]. On a hit, add your [[Martial]] [[Rank]] to the [[Damage Roll]].
 
 **Type**:: [[Offensive Technique]]
 

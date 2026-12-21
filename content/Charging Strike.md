@@ -1,12 +1,14 @@
 _[[1st Level Martial Technique]]_
 
-**Execution**:: [[Free Action]]
+**Execution**:: [[Free Action]]\*
 **Stamina**:: 1
 **Range**:: Melee
-**Weapon**:: Any
+**Weapon**:: Melee
 **Duration**:: Instant
 
-**Effect**:: As part of your [[Attack]], you can move up to 2 additional metres. If you move in a straight line toward the target immediately before making a [[Melee Attack]], add 1d6 to the [[Damage Roll]] on a hit.
+_\*When you make a [[Melee Attack]]._
+
+**Effect**:: Before the Attack, you can move up to 2 metres in any direction. If you moved at least 2 metres in a straight line toward the target this [[Turn]], add 1d6 to the [[Damage Roll]] on a hit.
 
 **Type**:: [[Offensive Technique]]
 

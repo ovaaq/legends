@@ -1,4 +1,4 @@
-**Requirements**:: [[Runic Capacity]]
+**Requirements**:: [[Runic Capacity]] and [[Runecraft]] [[Rank]] 3+
 **Cost**:: 2 LP
 
 _Flavour text_.

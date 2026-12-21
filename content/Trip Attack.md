@@ -8,16 +8,16 @@ _[[1st Level Martial Technique]]_
 
 _\*When your [[Attack]] hits a [[Creature]]._
 
-**Effect**:: The target must make a [[Agility Saving Throw]].
+**Effect**:: The target makes an [[Agility Saving Throw]] against your [[Martial Save DC]]. [[Creature|Creatures]] larger than you have [[Advantage]] on this [[Saving Throw]].
 
 **Critical Success:** No effect.\
-**Success:** The target's [[Walking Speed]] is halved until the end of its next [[Turn]].
+**Success:** The target's [[Walking Speed]] is halved until the start of your next [[Turn]].
 **Failure:** The target falls [[Prone]].
-**Critical Failure:** The target falls [[Prone]], and takes 1d6 [[Bludgeoning Damage]].
+**Critical Failure:** The target falls [[Prone]] and takes 1d6 [[Bludgeoning Damage]].
 
-**Type**:: [[Offensive Technique]]
+**Type**:: [[Control Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #control\
 [[Martial Technique]]

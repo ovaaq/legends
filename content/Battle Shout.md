@@ -2,15 +2,15 @@ _[[1st Level Martial Technique]]_
 
 **Execution**:: [[Action]]
 **Stamina**:: 1
-**Range**:: Melee
-**Weapon**:: Bludgeoning
-**Duration**:: Instant
+**Range**:: 10 metres
+**Weapon**:: None
+**Duration**:: 1 [[Turn]]
 
-_\*Reaction / etc_
+**Effect**:: Each ally within range who can hear you adds 1d4 to its [[Attack Roll|Attack Rolls]] until the end of its next [[Turn]].
 
-**Effect**:: shout some bonus to any ally that can hear you
+**Type**:: [[Support Technique]]
 
 ---
 
-#martial_technique #1st\
+#martial_technique #1st #support\
 [[Martial Technique]]

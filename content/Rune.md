@@ -20,7 +20,7 @@
 | [[Rune of Greater Might.md\|Rune of Greater Might]]           | [[Weapon.md\|Weapon]]                                                       |
 | [[Rune of Greater Protection.md\|Rune of Greater Protection]] | [[Armour.md\|Armour]]                                                       |
 | [[Rune of Greater Thunder.md\|Rune of Greater Thunder]]       | [[Weapon]] or [[Armour]]                                                                       |
-| [[Rune of Health.md\|Rune of Health]]                         | [[Armour.md\|Armour]]                                                       |
+| [[Rune of Healing.md\|Rune of Healing]]                       | [[Armour.md\|Armour]]                                                       |
 | [[Rune of Ice.md\|Rune of Ice]]                               | [[Weapon]] or [[Armour]]                                                                       |
 | [[Rune of Life.md\|Rune of Life]]                             | Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]]                           |
 | [[Rune of Luck.md\|Rune of Luck]]                             | Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]]                           |
