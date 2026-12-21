@@ -7,13 +7,14 @@ Increase your [[Hit Point Maximum]] and current [[Hit Point|Hit Points]] by the 
 
 | Constitution | Hit Points |
 | :----------: | :--------: |
-|  0 or lower  |     2      |
-|      1       |     3      |
-|      2       |     4      |
-|      3       |     5      |
-|      4       |     6      |
-|      5       |     7      |
-| 6 or higher  |     8      |
+| -1 or lower  |     2      |
+|      0       |     3      |
+|      1       |     4      |
+|      2       |     5      |
+|      3       |     6      |
+|      4       |     7      |
+|      5       |     8      |
+| 6 or higher  |     9      |
 
 This increase to your [[Hit Point Maximum]] does not change if your [[Constitution]] later increases or decreases.
 
