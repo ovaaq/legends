@@ -646,6 +646,18 @@ align-self: auto;
 font-size: 0.82rem;
 }
 }
+/* Level Up beside the level select; Unlimited Funds beside the gold left */
+#lcc-app .lcc-levelup {
+margin: 0.3rem 0 0 0.15rem;
+white-space: nowrap;
+}
+#lcc-app .lcc-funds {
+display: inline-flex;
+align-items: center;
+gap: 0.3rem;
+font-size: 0.9rem;
+cursor: pointer;
+}
 /* Sticky progress bar and step menu. */
 #lcc-app .lcc-nav {
 position: static;
@@ -5039,6 +5051,15 @@ if ((m = /Your Carrying Capacity increases by ([\d.]+) kg/i.exec(t))) talent.car
 /* Heavy Armour Master: "While wearing Heavy Armour, the armour's Protective value is increased by 1" */
 if ((m = /While wearing (Light|Medium|Heavy) Armour, the armour\S* Protective value is increased by (\d+)/i.exec(t)))
 talent.protective = { armourType: m[1][0].toUpperCase() + m[1].slice(1).toLowerCase(), amount: +m[2] };
+/* Light Armour Master: "While wearing Light Armour, you ignore the armour's Restricting property";
+Medium Armour Master: "... the armour's Restricting value is decreased by 1" (also spelt
+"degreased" in the rules) */
+if ((m = /While wearing (Light|Medium|Heavy) Armour, you ignore the armour\S* Restricting property/i.exec(t)))
+talent.restricting = { armourType: m[1][0].toUpperCase() + m[1].slice(1).toLowerCase(), ignore: true, amount: 0 };
+else if (
+(m = /While wearing (Light|Medium|Heavy) Armour, the armour\S* Restricting value is (?:decreased|degreased|reduced|lowered) by (\d+)/i.exec(t))
+)
+talent.restricting = { armourType: m[1][0].toUpperCase() + m[1].slice(1).toLowerCase(), ignore: false, amount: +m[2] };
 /* Relentless Endurance: "Each time you take the Increased Stamina talent, gain 1 additional Stamina Point" */
 if ((m = /Each time you take the ([A-Z][A-Za-z' ]+?) talent, gain (\d+|[a-z]+) additional ([A-Z][a-z]+) Points?/i.exec(t)))
 talent.perTake = { talent: m[1], amount: num(m[2]) || 1, name: m[3] };
@@ -5049,10 +5070,15 @@ talent.ac = +m[1];
 /* Granite Skin: "Your base Armour Class is 13" (used when better than the worn armour) */
 if ((m = /Your base Armour Class is (\d+)/i.exec(t))) talent.baseAc = +m[1];
 talent.trains = trainedClasses(t);
-/* Increased Health: "Increase your Hit Point Maximum and current Hit Points by the amount shown in
-the table below" (the table is HEALTH) */
-talent.health = /Increase your Hit Point Maximum and current Hit Points by the amount shown/i.test(t);
-if (talent.health) HEALTH = readHealthTable(t) || HEALTH;
+/* Increased Health: "Increase your Hit Point Maximum and current Hit Points by 3 + your
+Constitution, minimum 2" (healthInc, worked out like a resource increase); before 1.24 "by the
+amount shown in the table below" (the table is HEALTH) */
+var hm = /Increase your Hit Point Maximum and current Hit Points by (?:your )?(?:(\d+) \+ )?(\u00bd |half (?:of )?)?(?:your )?([A-Z][a-z]+)(?: \(minimum (?:increase of )?(\d+)\)|,? (?:to a |with a )?minimum(?: of)? (\d+))?/.exec(t);
+if (hm && properAttr(hm[3]))
+talent.healthInc = { attr: properAttr(hm[3]), base: +(hm[1] || 0), half: !!hm[2], min: +(hm[4] || hm[5] || 0) };
+talent.health =
+!!talent.healthInc || /Increase your Hit Point Maximum and current Hit Points by the amount shown/i.test(t);
+if (talent.health && !talent.healthInc) HEALTH = readHealthTable(t) || HEALTH;
 talent.mana = /Increase your Mana Maximum by your Sorcery/i.test(t);
 }
 /* Whether the words at index are always in effect: not in a sentence that starts "While", "When",
@@ -5595,7 +5621,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.23";
+var APP_VERSION = "1.24";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -5650,6 +5676,7 @@ nextId: 1,
 picks: {},
 prepared: {},
 gear: {},
+unlimitedGold: false,
 packs: {},
 armour: "",
 shield: "",
@@ -8316,17 +8343,104 @@ at least 1) for the character's attributes. */
 function resStartValue(r) {
 return Math.max(r.min || 0, (r.base || 0) + (C.attr[r.attr] || 0));
 }
-function resIncValue(r) {
-var a = C.attr[r.attr] || 0;
+/* An increase for one taken copy (taken may be left out: the current attributes) */
+function resIncValue(r, taken) {
+var a = copyAttr(taken, r.attr);
 return Math.max(r.min || 0, (r.base || 0) + (r.half ? Math.floor(a / 2) : a));
 }
 /* How an increase is worked out, for the Stats box: "2 + ½ Con", "Con", "2 + ½ Con, minimum 1" when
 the minimum applies. */
-function resIncFormula(r) {
-var a = C.attr[r.attr] || 0,
+function resIncFormula(r, taken) {
+var a = copyAttr(taken, r.attr),
 raw = (r.base || 0) + (r.half ? Math.floor(a / 2) : a),
 f = (r.base ? r.base + " + " : "") + (r.half ? "\u00bd " : "") + ABBR[r.attr];
 return raw < (r.min || 0) ? f + ", minimum " + r.min : f;
+}
+/* For a copy from an earlier level, the value it keeps: "Con 3 at level 2"; else "" */
+function copyAtText(attr, taken) {
+return frozenCopy(taken) ? ABBR[attr] + " " + fmtNum(copyAttr(taken, attr)) + " at level " + taken.at.level : "";
+}
+/* Increased Mana: "by your Sorcery (minimum increase of 1)", as an increase */
+var MANA_INC = { attr: "Sorcery", base: 0, half: false, min: 1 };
+/* Each taken copy records when it was taken: taken.at = { level, attrs }, attrs being the attributes
+its amount is worked out from (Increased Health: Constitution; Increased Stamina: Constitution;
+Increased Mana: Sorcery). The rules say such an increase "doesn't change if your Constitution
+later increases or decreases": a copy taken at an earlier level than the character's keeps the
+values it recorded, while a copy of the level being built follows the attributes. enforce()
+stamps every copy, so a save from before 1.24 counts as taken at the level it was saved at. */
+function attrsUsed(t) {
+var out = [];
+if (t.healthInc) out.push(t.healthInc.attr);
+else if (t.health) out.push("Constitution");
+if (t.mana) out.push("Sorcery");
+t.resInc.forEach(function (r) {
+out.push(r.attr);
+});
+return uniq(out);
+}
+function stampCopies() {
+S.talents.forEach(function (taken) {
+var t = T(taken.title);
+if (!t) return;
+var keep = frozenCopy(taken),
+attrs = keep && taken.at.attrs ? taken.at.attrs : {};
+attrsUsed(t).forEach(function (a) {
+if (!keep || attrs[a] == null) attrs[a] = C.attr[a] || 0;
+});
+taken.at = { level: keep ? taken.at.level : lvl(), attrs: attrs };
+});
+}
+/* Whether a copy was taken at an earlier level, so it keeps the attributes it recorded */
+function frozenCopy(taken) {
+return !!(taken && taken.at && taken.at.level < lvl());
+}
+/* The attribute a copy counts: the recorded value for a copy from an earlier level, else the current */
+function copyAttr(taken, attr) {
+return frozenCopy(taken) && taken.at.attrs && taken.at.attrs[attr] != null
+? taken.at.attrs[attr]
+: C.attr[attr] || 0;
+}
+/* The worn armour's Restricting after talents (Light Armour Master ignores it, Medium Armour Master
+lowers it): { base, value, talents, ignored } */
+function restrictingOf(arm) {
+var base = arm ? propN(arm.props, "Restricting") || 0 : 0,
+talents = base
+? uniq(
+S.talents.map(function (taken) {
+return taken.title;
+})
+)
+.map(T)
+.filter(function (t) {
+return t && t.restricting && t.restricting.armourType === arm.armourType;
+})
+: [],
+ignored = talents.some(function (t) {
+return t.restricting.ignore;
+}),
+value = ignored
+? 0
+: Math.max(
+0,
+base -
+sum(
+talents.map(function (t) {
+return t.restricting.amount;
+})
+)
+);
+return { base: base, value: value, talents: talents, ignored: ignored };
+}
+/* How talents changed Restricting: "ignored: Light Armour Master", "3 − 1 Medium Armour Master",
+"" when none does */
+function restrictingNote(r) {
+if (!r.talents.length) return "";
+var names = r.talents
+.map(function (t) {
+return t.title;
+})
+.join(", ");
+return r.ignored ? "ignored: " + names : r.base + " \u2212 " + (r.base - r.value) + " " + names;
 }
 /* A resource maximum ("Metamagic Point", "Stamina") as the talents give it, leaving out the taken
 talent excludeId: fixed amounts, a starting maximum from an attribute, and increases. */
@@ -8351,7 +8465,7 @@ total += resStartValue(r);
 }
 });
 t.resInc.forEach(function (r) {
-if (r.name === name) total += resIncValue(r);
+if (r.name === name) total += resIncValue(r, taken);
 });
 });
 return total;
@@ -8595,6 +8709,7 @@ cleanPrepared();
 cleanChoices();
 cleanWornGear();
 C = compute();
+stampCopies();
 saveState(S);
 return uniq(removed);
 }
@@ -8850,7 +8965,11 @@ return store[k] || 0;
 }
 /* Gold not yet spent, in gp, to two decimals. */
 function goldLeft() {
-return round2(RULES.gold - C.goldSpent);
+return S.unlimitedGold ? RULES.gold : round2(RULES.gold - C.goldSpent);
+}
+/* What the shop may still sell: everything with Unlimited Funds on */
+function buyLimit() {
+return S.unlimitedGold ? Infinity : goldLeft();
 }
 function shortOption(o) {
 var x = String(o || "")
@@ -9201,7 +9320,7 @@ m = e && /Weight\W*([\d.]+)\s*(kg|grams?|g)\b/i.exec(e.text());
 return m ? (/kg/i.test(m[2]) ? +m[1] : +m[1] / 1000) : DEFAULT_COIN_KG;
 }
 function coinSplit() {
-var c = Math.max(0, Math.round((RULES.gold - C.goldSpent) * 100));
+var c = Math.max(0, Math.round(goldLeft() * 100));
 return [
 { title: "Gold Coin", n: Math.floor(c / 100), gp: 1 },
 { title: "Silver Coin", n: Math.floor((c % 100) / 10), gp: 0.1 },
@@ -9394,7 +9513,9 @@ textFieldHtml("name", "Character name") +
 textFieldHtml("player", "Player") +
 '<div><label for="lcc-f-level">Level</label><select id="lcc-f-level" data-set="level">' +
 levelOptionsHtml() +
-'</select></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Reset</button></div></section>' +
+'</select><button type="button" class="lcc-linkbtn lcc-levelup" data-act="levelUp"' +
+(lvl() >= RULES.maxLevel ? " disabled" : "") +
+'>Level Up</button></div></div><button type="button" data-act="reset" class="lcc-reset" title="Clears everything (asks you to click twice)">Reset</button></div></section>' +
 STEPS.map(function (step) {
 return stepCardHtml(step, STEP_BODIES[step.id] && STEP_BODIES[step.id]());
 }).join("");
@@ -11032,16 +11153,22 @@ esc(S.ui.shopQ) +
 '"><div id="lcc-shop"></div></div><div id="lcc-cart"></div>'
 );
 }
+/* Unlimited Funds: everything in the shop can be bought, and the starting gold stays in the pouch */
 function renderGear() {
-var left = goldLeft();
+var left = buyLimit();
 document.getElementById("lcc-gearbar").innerHTML =
 '<div class="lcc-bar"><span class="lcc-pill ' +
 (left < 0 ? "lcc-bad" : "lcc-ok") +
-'"><b>' +
-left +
-"</b> of " +
-RULES.gold +
-" gp left</span></div>";
+'">' +
+(S.unlimitedGold
+? "<b>Unlimited Funds</b>: gear worth " + round2(C.goldSpent) + " gp, " + RULES.gold + " gp kept"
+: "<b>" + left + "</b> of " + RULES.gold + " gp left") +
+'</span><label class="lcc-funds"><input type="checkbox" data-flag="unlimitedGold"' +
+(S.unlimitedGold ? " checked" : "") +
+"> Unlimited Funds</label></div>" +
+(S.unlimitedGold
+? '<p class="lcc-hint">Buy anything the shop sells; prices are not taken from your gold, and the saved character says Unlimited Funds was used.</p>'
+: "");
 document.getElementById("lcc-packs").innerHTML = packsHtml(left);
 document.getElementById("lcc-cart").innerHTML = yourGearHtml(left);
 renderShop(left);
@@ -11321,11 +11448,20 @@ var pill = function (txt, cls) {
 return '<span class="lcc-pill' + (cls ? " " + cls : "") + '">' + esc(txt) + "</span>";
 };
 if (armour) {
-var restricting = propN(armour.props, "Restricting"),
+var restr = restrictingOf(armour),
+restricting = restr.base,
 protective = propN(armour.props, "Protective"),
 need = gearRequirements(armour);
 pills.push(pill("Base AC " + armour.armour));
-if (restricting) pills.push(pill("Restricting " + restricting + " (EC \u2212" + restricting + ")"));
+if (restricting)
+pills.push(
+pill(
+restr.ignored
+? "Restricting " + restricting + " " + restrictingNote(restr)
+: "Restricting " + restr.value + " (EC \u2212" + restr.value + (restr.talents.length ? "; " + restrictingNote(restr) : "") + ")",
+restr.talents.length ? "lcc-ok" : ""
+)
+);
 if (protective) pills.push(pill("Protective " + protective));
 if (need.heavy)
 pills.push(
@@ -11346,7 +11482,7 @@ if (shield) pills.push(pill(shield.title + " AC " + sgn(shield.armour)));
 return '<div class="lcc-bar lcc-worn"><span class="lcc-muted">Worn:</span>' + pills.join("") + "</div>";
 }
 function renderShop(left) {
-if (left == null) left = goldLeft();
+if (left == null) left = buyLimit();
 var q = S.ui.shopQ.toLowerCase().trim(),
 cats = {};
 D.items.forEach(function (it) {
@@ -11515,8 +11651,8 @@ groups.push({ title: source.title, value: source.value, formula: source.formula,
 groups[indexOf[key] ].count++;
 });
 return groups.map(function (g) {
-if (g.count === 1)
-return g.title + " " + g.value + (g.formula ? " (" + g.formula + ")" : g.at ? " (" + g.at + ")" : "");
+var why = [g.formula, g.at].filter(Boolean).join(", ");
+if (g.count === 1) return g.title + " " + g.value + (why ? " (" + why + ")" : "");
 return (
 g.title +
 " \u00d7" +
@@ -11525,7 +11661,7 @@ g.count +
 (g.formula ? g.formula + " = " : "") +
 g.value +
 " each" +
-(g.at ? " " + g.at : "") +
+(g.at ? (g.formula ? ", " : " ") + g.at : "") +
 ")"
 );
 });
@@ -11591,29 +11727,65 @@ return talents.map(function (t) {
 return { title: t.title, value: valueOf(t) };
 });
 }
+/* One source per taken copy of the talents that pass test, with its value and how it is worked out
+(inc gives the increase { attr, base, half, min } for a talent) */
+function copySources(test, inc) {
+return S.talents
+.filter(function (taken) {
+return test(T(taken.title));
+})
+.map(function (taken) {
+var r = inc(T(taken.title));
+return {
+title: taken.title,
+value: resIncValue(r, taken),
+formula: resIncFormula(r, taken),
+at: copyAtText(r.attr, taken)
+};
+});
+}
+/* Hit points of one copy of Increased Health: its formula, or HEALTH's row for its Constitution */
+function healthSource(taken) {
+var t = T(taken.title);
+if (t.healthInc)
+return {
+title: t.title,
+value: resIncValue(t.healthInc, taken),
+formula: resIncFormula(t.healthInc, taken),
+at: copyAtText(t.healthInc.attr, taken)
+};
+var con = copyAttr(taken, "Constitution"),
+row =
+HEALTH.filter(function (r) {
+return con >= r.minCon;
+}).pop() || HEALTH[0];
+return {
+title: t.title,
+value: row.hp,
+at: "at Con " + fmtNum(con) + (frozenCopy(taken) ? " from level " + taken.at.level : "")
+};
+}
 function addHealthStats(st) {
 var A = C.attr,
-health =
-HEALTH.filter(function (row) {
-return A.Constitution >= row.minCon;
-}).pop() || HEALTH[0],
-hpPerTalent = health.hp,
-healthTalents = ownedTalents(function (t) {
-return t.health;
-});
-st.hp = RULES.baseHp + A.Constitution + hpPerTalent * healthTalents.length;
+healthSources = S.talents
+.filter(function (taken) {
+return T(taken.title).health;
+})
+.map(healthSource);
+st.hp =
+RULES.baseHp +
+A.Constitution +
+sum(
+healthSources.map(function (x) {
+return x.value;
+})
+);
 addStat(st, {
 title: "Hit Point Maximum",
 kind: "core",
 value: st.hp,
 calc: joinCalc(
-[String(RULES.baseHp), "Con " + fmtNum(A.Constitution)].concat(
-groupRepeats(
-healthTalents.map(function (t) {
-return { title: t.title, value: hpPerTalent, at: "at Con " + fmtNum(A.Constitution) };
-})
-)
-)
+[String(RULES.baseHp), "Con " + fmtNum(A.Constitution)].concat(groupRepeats(healthSources))
 )
 });
 st.restHp = Math.max(0, Math.floor(st.hp / RULES.restHpDiv) + A.Constitution);
@@ -11656,7 +11828,9 @@ sh ? sh.title + " " + fmtNum(sh.armour) : ""
 ].concat(sourceTexts(talentSources(acTalents, acOf)))
 )
 });
-st.restricting = arm ? propN(arm.props, "Restricting") || 0 : 0;
+var restr = restrictingOf(arm);
+st.restricting = restr.value;
+st.restrictingNote = restrictingNote(restr);
 st.armTitle = arm ? arm.title : "";
 st.ec = RULES.baseEc + A.Agility - st.restricting + sum(ecTalents.map(ecOf));
 addStat(st, {
@@ -11667,9 +11841,11 @@ calc: joinCalc(
 [
 String(RULES.baseEc),
 "Agi " + fmtNum(A.Agility),
-st.restricting ? "− " + arm.title + " Restricting " + st.restricting : ""
+st.restricting
+? "− " + arm.title + " Restricting " + st.restricting + (restr.talents.length ? " (" + st.restrictingNote + ")" : "")
+: ""
 ].concat(sourceTexts(talentSources(ecTalents, ecOf)))
-)
+) + (restr.ignored ? " (" + arm.title + " Restricting " + restr.base + " " + st.restrictingNote + ")" : "")
 });
 /* Heavy Armour Master: +1 to the Protective value of worn Heavy armour that has one */
 var armourProt = arm ? propN(arm.props, "Protective") : null,
@@ -11763,23 +11939,27 @@ return sources;
 function addResourceStats(st) {
 var A = C.attr,
 sorcery = Math.max(0, A.Sorcery),
-perManaTalent = Math.max(1, A.Sorcery),
-manaTalents = ownedTalents(function (t) {
+manaSources = copySources(
+function (t) {
 return t.mana;
-});
-st.mana = sorcery + manaTalents.length * perManaTalent;
+},
+function () {
+return MANA_INC;
+}
+);
+st.mana =
+sorcery +
+sum(
+manaSources.map(function (x) {
+return x.value;
+})
+);
 addStat(st, {
 title: "Mana Maximum",
 kind: "resource",
 value: st.mana,
 calc: joinCalc(
-["Sor " + fmtNum(sorcery)].concat(
-groupRepeats(
-talentSources(manaTalents, function () {
-return perManaTalent;
-})
-)
-)
+["Sor " + fmtNum(sorcery)].concat(groupRepeats(manaSources))
 )
 });
 Object.keys(C.res)
@@ -11801,7 +11981,12 @@ S.talents.forEach(function (taken) {
 var t = T(taken.title);
 t.resInc.forEach(function (inc) {
 if (inc.name !== name) return;
-increases.push({ title: t.title, value: resIncValue(inc), formula: resIncFormula(inc) });
+increases.push({
+title: t.title,
+value: resIncValue(inc, taken),
+formula: resIncFormula(inc, taken),
+at: copyAtText(inc.attr, taken)
+});
 /* Relentless Endurance: each copy of Increased Stamina gives 1 more Stamina Point */
 ownedTalents(function (u) {
 return u.perTake && u.perTake.talent.toLowerCase() === t.title.toLowerCase() && u.perTake.name === name;
@@ -12401,7 +12586,9 @@ cell(
 "Restricting",
 "Restricting",
 restricting,
-restricting
+st.restrictingNote
+? (restricting ? "\u2212" + restricting + " Evasion Class · " : "") + st.restrictingNote
+: restricting
 ? "\u2212" + restricting + " Evasion Class"
 : armourTitle
 ? armourTitle + " has none"
@@ -15477,6 +15664,7 @@ out.push(
 );
 if (st.resourceMax.Stamina != null) out.push("stamina: " + st.resourceMax.Stamina);
 out.push("lp_spent: " + C.lpSpent, "lp_unspent: " + (totalLp() - C.lpSpent), "gold: " + goldLeft());
+if (S.unlimitedGold) out.push("unlimited_funds: true");
 st.list.forEach(function (x) {
 if (x.kind === "formula" || x.title === "Protective")
 out.push(yamlKey(x.title) + ": " + String(x.value).replace("+", ""));
@@ -15891,7 +16079,10 @@ function noteEquipment() {
 var gear = gearGroups(),
 gems = gear.gems,
 coins = gear.coins,
-out = [NOTE_HEADINGS.equipment, "", NOTE_TABLES.items.head, NOTE_TABLES.items.rule];
+out = [NOTE_HEADINGS.equipment, ""].concat(
+S.unlimitedGold ? ["*Bought with Unlimited Funds: gear worth " + gp(C.goldSpent) + ", no gold spent.*", ""] : [],
+[NOTE_TABLES.items.head, NOTE_TABLES.items.rule]
+);
 gear.items.forEach(function (q) {
 out.push(itemRowMd(q));
 });
@@ -16998,6 +17189,7 @@ function commit() {
 var before = lastGoodState;
 enforce();
 renderAll();
+syncLevel();
 lastGoodState = snapshotWithoutPortrait();
 if (!fixLines().length) return;
 var canUndo = before && fixRemoved();
@@ -17544,8 +17736,34 @@ openCheat: openCheat,
 closeToast: hideToast,
 toggleNavMenu: toggleNavMenu,
 goto: goToStep /* data-to, data-focus (optional) */,
-reset: resetCharacter /* data-armed */
+reset: resetCharacter /* data-armed */,
+levelUp: levelUp
 };
+/* The level select and the Level Up button (off at the highest level) as S has them */
+function syncLevel() {
+var sel = document.getElementById("lcc-f-level"),
+up = root.querySelector(".lcc-levelup");
+if (sel && sel.value !== String(lvl())) sel.value = String(lvl());
+if (up) up.disabled = lvl() >= RULES.maxLevel;
+}
+/* Level Up: one level more, with its LP. Talents taken before keep the attribute values they were
+worked out from (see stampCopies); new copies use the current ones. */
+function levelUp() {
+var from = lvl();
+if (from >= RULES.maxLevel) return;
+S.level = from + 1;
+commit();
+toast(
+"Level " +
+lvl() +
+": " +
+(totalLp() - totalLp(from)) +
+" more LP, " +
+(totalLp() - C.lpSpent) +
+" to spend. Talents you already have keep the attribute values they were taken with.",
+TOAST_MS.long
+);
+}
 function onClick(ev) {
 var button = ev.target.closest("[data-act]");
 if (!button || button.disabled) return;
@@ -17590,6 +17808,13 @@ function (el, key) {
 S[key] = el.value;
 if (key === "saName") S.sa = {};
 if (key === "primary" && S.extra === el.value) S.extra = "";
+commit();
+}
+],
+[
+"data-flag",
+function (el, key) {
+S[key] = el.checked;
 commit();
 }
 ],
