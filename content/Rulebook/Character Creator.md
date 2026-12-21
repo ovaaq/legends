@@ -195,6 +195,10 @@ border-color: color-mix(in srgb, var(--lcc-warn) 45%, transparent);
 font-size: 0.72rem;
 vertical-align: 0.1em;
 }
+/* a limit not reached yet ("0 of 2"): information, not a state */
+#lcc-app .lcc-pill.lcc-pill-quiet {
+color: var(--lcc-muted);
+}
 #lcc-app .lcc-pill.lcc-bad {
 color: var(--lcc-bad);
 border-color: var(--lcc-bad);
@@ -1296,6 +1300,12 @@ color: var(--lcc-muted);
 #lcc-app .lcc-why {
 font-size: 0.8rem;
 color: var(--lcc-bad);
+}
+/* taken as often as it can be: not an error */
+#lcc-app .lcc-why.lcc-why-limit,
+#lcc-app .lcc-mtlimit {
+font-size: 0.8rem;
+color: var(--lcc-muted);
 }
 #lcc-app .lcc-group-h {
 display: flex;
@@ -4070,6 +4080,17 @@ box-shadow:
 0 10px 30px rgba(0, 0, 0, 0.2),
 0 2px 6px rgba(0, 0, 0, 0.08);
 }
+/* what the rules check changed: one kind a line, a little apart */
+#lcc-app .lcc-toast .lcc-fixline + .lcc-fixline,
+#lcc-app .lcc-toastmsg > :not(.lcc-fixes) + .lcc-fixes,
+#lcc-app .lcc-toastmsg > .lcc-fixes:not(:first-child) {
+margin-top: 0.35rem;
+}
+/* a long message scrolls on a phone instead of covering most of the screen */
+#lcc-app .lcc-toastmsg {
+max-height: 40vh;
+overflow-y: auto;
+}
 #lcc-app .lcc-toast .lcc-linkbtn {
 font-weight: 700;
 text-decoration: underline;
@@ -4221,7 +4242,8 @@ attrLimit: 5,
 restHpDiv: 3
 };
 /* Increased Health table: from this Constitution up, the hit points each copy of the talent gives
-(0 or lower: 2, ..., 6 or higher: 8). The rules have no Hit Dice. */
+(0 or lower: 2, ..., 6 or higher: 8). The rules have no Hit Dice. Replaced by the table on the
+Increased Health page when it can be read (readHealthTable). */
 var HEALTH = [
 { minCon: -99, hp: 2 },
 { minCon: 1, hp: 3 },
@@ -4230,6 +4252,16 @@ var HEALTH = [
 { minCon: 4, hp: 6 },
 { minCon: 5, hp: 7 },
 { minCon: 6, hp: 8 }
+];
+/* Pages the rules renamed: a saved character with the old name loads under the new one. Only
+pages whose rules stayed the same; a page that became something else is dropped as before. */
+var RENAMED = [
+["Greater Metamagic Options", "Greater Metamagic"],
+["Runic Shield", "Shield Runes"],
+["Runic Mantle", "Runeplate"],
+["Rune of Health", "Rune of Healing"],
+["Rune of Message", "Rune of Communication"],
+["Rune of Warding against Death", "Rune of Life"]
 ];
 var NUMW = {
 one: 1,
@@ -4531,12 +4563,16 @@ if (!it) return;
 D.items.push(it);
 D.itemBySlug[it.slug] = it;
 },
-/* "Starting Stamina": "Your starting Stamina Maximum equals your Constitution" holds for every
-character. Mana has its own rule (Mana Maximum in app/10-step-stats.js). */
+/* "Starting Stamina": "Your starting Stamina Maximum equals 3 + your Constitution, to a minimum
+of 3" (earlier "equals your Constitution") holds for every character. Mana has its own rule
+(Mana Maximum in app/10-step-stats.js). */
 function startingResource(e, D) {
 if (!/^Starting /.test(e.title)) return;
-var m = /Your starting ([A-Z][a-z]+(?: Point)?) Maximum equals your ([A-Z][a-z]+)/i.exec(e.text());
-if (m && !/^Mana/.test(m[1])) D.startRes.push({ name: m[1], attr: m[2], from: e.title });
+var r = parseResourceMax(e.text(), true);
+if (r && !/^Mana/.test(r.name)) {
+r.from = e.title;
+D.startRes.push(r);
+}
 },
 function formula(e, D) {
 if (!/(Save DC|Attack Modifier)$/.test(e.title)) return;
@@ -4629,6 +4665,48 @@ D.experts.some(function (s) {
 return s.title.toLowerCase() === n;
 })
 );
+}
+/* "Your [starting] Stamina Maximum equals [3 + ]your Constitution[, to a minimum of 3]":
+{ name, attr, base, min } (base and min 0 when not given). */
+function parseResourceMax(t, starting) {
+var m = new RegExp(
+"Your " +
+(starting ? "starting " : "") +
+"([A-Z][a-z]+(?: Point)?) Maximum equals (?:(\\d+) \\+ )?your ([A-Z][a-z]+)(?:,? to a minimum of ([+\u2212-]?\\d+))?",
+"i"
+).exec(t);
+return m ? { name: m[1], attr: m[3], base: +(m[2] || 0), min: m[4] ? +m[4].replace("\u2212", "-") : 0 } : null;
+}
+/* The Increased Health table, as the index runs its cells together: "ConstitutionHit Points-1 or
+lower20314253647586 or higher9" (Constitution -1 or lower: 2, 0: 3, ..., 6 or higher: 9). The
+Constitution values count up by one, so the hit points are what lies between them; the shortest
+reading that fits is taken. Returns HEALTH's rows, or null when the text is not such a table. */
+function readHealthTable(t) {
+var m = /Constitution\s*Hit Points?\s*([+\u2212-]?\d+) or lower\s*([\s\S]*?) or higher\s*(\d+)/i.exec(t || "");
+if (!m) return null;
+var low = +m[1].replace("\u2212", "-"),
+body = m[2].replace(/\s+/g, ""),
+last = +m[3];
+/* body = hp(low) con hp(con) ... con(high); fit reads the hit points of con, whose
+Constitution is already read, then the next Constitution */
+function fit(at, con, high, rows) {
+var next = String(con + 1);
+for (var len = 1; len <= 3; len++) {
+var hp = body.slice(at, at + len),
+after = at + len + next.length;
+if (!/^\d+$/.test(hp) || body.slice(at + len, after) !== next) continue;
+var got = rows.concat([{ minCon: con === low ? -99 : con, hp: +hp }]);
+if (con + 1 === high) {
+if (after === body.length) return got;
+} else if ((got = fit(after, con + 1, high, got))) return got;
+}
+return null;
+}
+for (var high = low + 1; high <= low + 15; high++) {
+var rows = fit(0, low, high, []);
+if (rows && rows.length) return rows.concat([{ minCon: high, hp: last }]);
+}
+return null;
 }
 function page(D, title) {
 return D.byTitle[title.toLowerCase()] || null;
@@ -4974,6 +5052,7 @@ talent.trains = trainedClasses(t);
 /* Increased Health: "Increase your Hit Point Maximum and current Hit Points by the amount shown in
 the table below" (the table is HEALTH) */
 talent.health = /Increase your Hit Point Maximum and current Hit Points by the amount shown/i.test(t);
+if (talent.health) HEALTH = readHealthTable(t) || HEALTH;
 talent.mana = /Increase your Mana Maximum by your Sorcery/i.test(t);
 }
 /* Whether the words at index are always in effect: not in a sentence that starts "While", "When",
@@ -5033,11 +5112,15 @@ if (amount > 0) talent.resources.push({ name: resName(m[2], D), amount: amount }
 Point Maximum by 1" */
 re = /(?:Your ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Point) Maximum is|Increase your ([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)* Point) Maximum by) (\d+)\b/g;
 while ((m = re.exec(t))) talent.resources.push({ name: resName(m[1] || m[2], D), amount: +m[3], max: true });
-re = /Your ([A-Z][a-z]+(?: Point)?) Maximum equals your ([A-Z][a-z]+)/g;
-while ((m = re.exec(t))) talent.resMax.push({ name: m[1], attr: m[2] });
+var max = parseResourceMax(t, false);
+if (max) talent.resMax.push(max);
+/* "Increase your Stamina Maximum by your Constitution (minimum 1)", and since 2026-12-21 "by your
+2 + ½ Constitution, minimum of 1" (half the attribute, rounded down): { name, attr, base,
+half, min } */
 re =
-/Increase your (?!Mana )([A-Z][a-z]+(?: Point)?) Maximum by your ([A-Z][a-z]+) \(minimum (?:increase of )?(\d+)\)/g;
-while ((m = re.exec(t))) talent.resInc.push({ name: m[1], attr: m[2], min: +m[3] });
+/Increase your (?!Mana )([A-Z][a-z]+(?: Point)?) Maximum by (?:your )?(?:(\d+) \+ )?(\u00bd |half (?:of )?)?(?:your )?([A-Z][a-z]+)(?: \(minimum (?:increase of )?(\d+)\)|,? (?:to a |with a )?minimum(?: of)? (\d+))/g;
+while ((m = re.exec(t)))
+talent.resInc.push({ name: m[1], attr: m[4], base: +(m[2] || 0), half: !!m[3], min: +(m[5] || m[6]) });
 }
 /* Choices made when taking the talent: an attribute, Skill Practice skills, one lettered option, or
 a creature (Animal Companion). */
@@ -5512,7 +5595,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.22";
+var APP_VERSION = "1.23";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -6549,10 +6632,16 @@ wrap([{ text: title, font: "F3" }], size, width).forEach(function (ln, i) {
 y -= i ? size + 3 : FIRST_LINE;
 text(M.left, y, ln[0].text, "F3", size, PDF.colors.red);
 });
-if (subtitle) {
-y -= 14;
-text(M.left, y, subtitle, "F1", 8.5, PDF.colors.ink);
-}
+/* subtitle: a line or a list of lines (the details, then Hit Points and Stamina); a long one
+wraps */
+var first = true;
+[].concat(subtitle || []).forEach(function (line) {
+wrap([{ text: line, font: "F1" }], 8.5, width).forEach(function (ln) {
+y -= first ? 14 : 11;
+first = false;
+text(M.left, y, ln[0].text, "F1", 8.5, PDF.colors.ink);
+});
+});
 y -= 8;
 rule(y, PDF.colors.red, 1);
 headerOnly = !hasTalents;
@@ -8192,24 +8281,21 @@ var NO_LP = "Not enough LP";
 function isLpShort(why) {
 return !!why && why.indexOf(NO_LP) === 0;
 }
+/* A talent taken as often as it can be: not an error, so shown muted (isLimitWhy) */
+function isLimitWhy(why) {
+return /^(Limit reached|From level|Already taken)/.test(why || "");
+}
 function whyCannotAdd(t) {
-var count = copiesOf(t.title);
-if (count >= maxOf(t))
-return t.perLevel
-? !maxOf(t)
-? "Available from level " + Math.ceil(1 / t.perLevel) + " (limit half your level, rounded down)"
-: "Already taken " +
-plural(maxOf(t), "time") +
-" (limit " +
-(t.perLevelCap && maxOf(t) === t.perLevelCap
-? t.perLevelCap
-: t.perLevel < 1
-? "half your level"
-: (t.perLevel > 1 ? t.perLevel + " × " : "") + "your level") +
-")"
-: maxOf(t) === 1
-? "Already taken (can be taken once)"
-: "Already taken " + plural(maxOf(t), "time");
+var count = copiesOf(t.title),
+max = maxOf(t);
+if (count >= max) {
+if (!t.perLevel) return max === 1 ? "Already taken (can be taken once)" : "Already taken " + plural(max, "time");
+var per = t.perLevel < 1 ? "half your level" : (t.perLevel > 1 ? t.perLevel + " \u00d7 " : "") + "your level";
+if (!max) return "From level " + Math.ceil(1 / t.perLevel) + " \u00b7 up to " + per;
+if (t.perLevelCap && max >= t.perLevelCap) return "Limit reached: " + plural(max, "time") + ", the most it allows";
+var next = Math.ceil((max + 1) / t.perLevel);
+return "Limit reached: " + per + (next <= RULES.maxLevel ? ". Next copy at level " + next : "");
+}
 if (t.exclusivePact) {
 var other = S.talents.filter(function (taken) {
 var u = T(taken.title);
@@ -8224,18 +8310,33 @@ if (!t.isAncestry && C.otherLp + t.cost > totalLp() - RULES.ancestryLp)
 return "Only " + (totalLp() - RULES.ancestryLp) + " LP may go to non-ancestry talents";
 return null;
 }
+/* A starting maximum ({ attr, base, min }, Starting Stamina: 3 + Constitution, at least 3) and an
+increase ({ attr, base, half, min }, Increased Stamina: 2 + half the Constitution rounded down,
+at least 1) for the character's attributes. */
+function resStartValue(r) {
+return Math.max(r.min || 0, (r.base || 0) + (C.attr[r.attr] || 0));
+}
+function resIncValue(r) {
+var a = C.attr[r.attr] || 0;
+return Math.max(r.min || 0, (r.base || 0) + (r.half ? Math.floor(a / 2) : a));
+}
+/* How an increase is worked out, for the Stats box: "2 + ½ Con", "Con", "2 + ½ Con, minimum 1" when
+the minimum applies. */
+function resIncFormula(r) {
+var a = C.attr[r.attr] || 0,
+raw = (r.base || 0) + (r.half ? Math.floor(a / 2) : a),
+f = (r.base ? r.base + " + " : "") + (r.half ? "\u00bd " : "") + ABBR[r.attr];
+return raw < (r.min || 0) ? f + ", minimum " + r.min : f;
+}
 /* A resource maximum ("Metamagic Point", "Stamina") as the talents give it, leaving out the taken
-talent excludeId: fixed amounts, a starting maximum equal to an attribute, and increases. */
+talent excludeId: fixed amounts, a starting maximum from an attribute, and increases. */
 function resourceMaximum(name, excludeId) {
 var total = 0,
-attr = function (a) {
-return C.attr[a] || 0;
-},
 fromAttr = false;
 D.startRes.forEach(function (r) {
 if (r.name !== name) return;
 fromAttr = true;
-total += Math.max(0, attr(r.attr));
+total += resStartValue(r);
 });
 S.talents.forEach(function (taken) {
 if (taken.id === excludeId) return;
@@ -8246,11 +8347,11 @@ if (r.name === name) total += r.amount;
 t.resMax.forEach(function (r) {
 if (r.name === name && !fromAttr) {
 fromAttr = true;
-total += Math.max(0, attr(r.attr));
+total += resStartValue(r);
 }
 });
 t.resInc.forEach(function (r) {
-if (r.name === name) total += Math.max(r.min, attr(r.attr));
+if (r.name === name) total += resIncValue(r);
 });
 });
 return total;
@@ -8497,10 +8598,91 @@ C = compute();
 saveState(S);
 return uniq(removed);
 }
-function removedMessage(removed) {
-return removed.length
-? "Removed because their requirements are no longer met: " + removed.join(", ") + "."
-: "";
+/* What the last enforce() changed, for its message: renamed ("Runic Shield → Shield Runes"), and
+removed talents by reason: gone (no longer in the rules), limit (over how often it can be taken)
+and req (a requirement or a second pact). */
+var lastFixes = { renamed: [], gone: [], limit: [], req: [] };
+/* What enforce() changed, one part per kind: { label, items, tail }. A talent renamed and then
+removed in the same check is told only as removed; copies over a limit are one part, their LP
+added up. */
+function fixParts() {
+var f = lastFixes,
+parts = [],
+removedTitles = f.gone.concat(f.limit, f.req),
+renamed = uniq(f.renamed).filter(function (line) {
+return removedTitles.indexOf(line.split(" \u2192 ").pop()) < 0;
+});
+if (renamed.length) parts.push({ label: "Renamed in the rules:", items: renamed, tail: "" });
+if (f.gone.length) parts.push({ label: "No longer in the rules, removed:", items: uniq(f.gone), tail: "" });
+var counts = {},
+order = [],
+lp = 0;
+f.limit.forEach(function (title) {
+if (!counts[title]) order.push(title);
+counts[title] = (counts[title] || 0) + 1;
+});
+var limited = order.map(function (title) {
+var t = T(title);
+lp += t ? t.cost * counts[title] : 0;
+return { name: title + " \u00d7" + counts[title], note: limitText(t) };
+});
+if (limited.length)
+parts.push({ label: "Over the limit, removed:", items: limited, tail: lp ? lp + " LP back to spend." : "" });
+if (f.req.length) parts.push({ label: "Requirements no longer met, removed:", items: uniq(f.req), tail: "" });
+return parts;
+}
+function fixItemText(it) {
+return typeof it === "string" ? it : it.name + " (" + it.note + ")";
+}
+/* The parts as sentences, for a plain-text message */
+function fixLines() {
+return fixParts().map(function (p) {
+return p.label + " " + p.items.map(fixItemText).join("; ") + "." + (p.tail ? " " + p.tail : "");
+});
+}
+function removedMessage() {
+return fixLines().join(" ");
+}
+/* The parts as HTML for a toast: a bold label each, a name never broken across lines */
+function fixHtml() {
+return fixParts()
+.map(function (p) {
+return (
+'<div class="lcc-fixline"><b>' +
+esc(p.label) +
+"</b> " +
+p.items
+.map(function (it) {
+return typeof it === "string"
+? '<span class="lcc-nw">' + esc(it) + "</span>"
+: '<span class="lcc-nw">' + esc(it.name) + "</span> (" + esc(it.note) + ")";
+})
+.join("; ") +
+"." +
+(p.tail ? " " + esc(p.tail) : "") +
+"</div>"
+);
+})
+.join("");
+}
+/* Whether the last enforce() removed any talent (for Undo) */
+function fixRemoved() {
+return lastFixes.gone.length + lastFixes.limit.length + lastFixes.req.length > 0;
+}
+/* How often a talent can be taken now: "up to half your level: 2 at level 4", "once" */
+function limitText(t) {
+if (!t) return "";
+var max = maxOf(t);
+if (!t.perLevel) return max === 1 ? "once" : "up to " + plural(max, "time");
+if (t.perLevelCap && max === t.perLevelCap) return "up to " + plural(max, "time");
+return (
+"up to " +
+(t.perLevel < 1 ? "half your level" : (t.perLevel > 1 ? t.perLevel + " \u00d7 " : "") + "your level") +
+": " +
+max +
+" at level " +
+lvl()
+);
 }
 /* The first talent that breaks a rule: taken too often, a second exclusive pact, or an unmet
 requirement. Removing one can invalidate another, so this repeats until none is left. */
@@ -8520,18 +8702,67 @@ if (unmetRequirementText(t, taken.id)) return taken;
 }
 return null;
 }
+/* The RENAMED pair for an old name or slug ("Rune of Health", "rune-of-health") when the rules
+have the new name and not the old one: { from, to } with the titles; null otherwise. */
+function renamed(nameOrSlug) {
+var key = String(nameOrSlug || "")
+.toLowerCase()
+.replace(/-/g, " ");
+if (D.byTitle[key] || D.bySlug[nameOrSlug]) return null;
+for (var i = 0; i < RENAMED.length; i++) {
+var e = D.byTitle[RENAMED[i][1].toLowerCase()];
+if (RENAMED[i][0].toLowerCase() === key && e) return { from: RENAMED[i][0], to: e.title, slug: e.slug };
+}
+return null;
+}
+function renamedTitle(name) {
+var r = renamed(name);
+return r ? r.to : null;
+}
+/* Gives renamed talents, picks and prepared spells their new names. Returns "Old is now New" lines. */
+function applyRenames() {
+var done = [];
+S.talents.forEach(function (taken) {
+var r = T(taken.title) ? null : renamed(taken.title);
+if (r && T(r.to)) {
+done.push(r.from + " \u2192 " + r.to);
+taken.title = T(r.to).title;
+}
+});
+var renameList = function (slugs) {
+return (slugs || []).map(function (s) {
+var r = renamed(s);
+if (!r) return s;
+done.push(r.from + " \u2192 " + r.to);
+return r.slug;
+});
+};
+Object.keys(S.picks).forEach(function (k) {
+if (S.picks[k] && S.picks[k].items) S.picks[k].items = renameList(S.picks[k].items);
+});
+Object.keys(S.prepared || {}).forEach(function (k) {
+S.prepared[k] = renameList(S.prepared[k]);
+});
+return uniq(done);
+}
 /* Drops talents the rules no longer have, then talents that break a rule. Returns their titles. */
 function removeInvalidTalents() {
+lastFixes = { renamed: applyRenames(), gone: [], limit: [], req: [] };
 var removed = [];
 S.talents = S.talents.filter(function (taken) {
 if (T(taken.title)) return true;
 removed.push(taken.title);
+lastFixes.gone.push(taken.title);
 return false;
 });
 for (var guard = 0; guard < 200; guard++) {
 var bad = firstInvalidTalent();
 if (!bad) break;
 removed.push(bad.title);
+var count = S.talents.filter(function (taken) {
+return taken.title === bad.title;
+}).length;
+lastFixes[count > maxOf(T(bad.title)) ? "limit" : "req"].push(bad.title);
 S.talents = S.talents.filter(function (taken) {
 return taken !== bad;
 });
@@ -8695,9 +8926,10 @@ note. Part of App(root); shared state in app/01-main.js. */
 function matchKind(slug, k) {
 var e = D.bySlug[slug];
 if (!e || !e.has(k.tag)) return false;
-/* "Greater Metamagic option": one the Greater Metamagic Options page lists (or does not) */
+/* "Greater Metamagic option": one the Greater Metamagic page lists (or does not); the page was
+called Greater Metamagic Options until 2026-12-21 */
 var listed = function (title) {
-var page = D.byTitle[title.toLowerCase()];
+var page = D.byTitle[title.toLowerCase()] || D.byTitle[title.toLowerCase().replace(/ options?$/, "")];
 return !!page && page.links.indexOf(slug) >= 0;
 };
 if (k.within && !listed(k.within)) return false;
@@ -10011,6 +10243,8 @@ esc(t.title) +
 '">Remove' +
 (n > 1 ? " all" : "") +
 "</button></span></div>" +
+/* at its limit the + is disabled; say why where a phone can read it, not only in a tooltip */
+(repeatable && whyNot && isLimitWhy(whyNot) && t.perLevel ? '<div class="lcc-mtlimit">' + esc(whyNot) + "</div>" : "") +
 choiceHtml(card.taken, t) +
 "</div>"
 );
@@ -10346,10 +10580,19 @@ wipPillHtml(t.slug) +
 ? "taken " + copies + " of " + max
 : "taken" + (copies > 1 ? " ×" + copies : "")) +
 "</span>"
+: /* a talent limited by the level shows its limit before the first copy too */
+t.perLevel && max > 0 && max < UNLIMITED_COPIES
+? ' <span class="lcc-pill lcc-pill-quiet" title="Can be taken ' +
+esc(limitText(t)) +
+'">0 of ' +
+max +
+"</span>"
 : "") +
 "</div>" +
 requirement +
-(o.why && !isLpShort(o.why) ? '<div class="lcc-why">' + esc(o.why) + "</div>" : "") +
+(o.why && !isLpShort(o.why)
+? '<div class="lcc-why' + (isLimitWhy(o.why) ? " lcc-why-limit" : "") + '">' + esc(o.why) + "</div>"
+: "") +
 "</div>" +
 '<span class="lcc-pill lcc-cost-pill">' +
 t.cost +
@@ -11258,21 +11501,33 @@ return sources.map(function (source) {
 return source.title + " " + source.value;
 });
 }
+/* A source may say how its amount comes about: formula ("2 + ½ Con", shown as "(2 + ½ Con = 3
+each)") or at ("at Con 3", shown as "(6 each at Con 3)"). */
 function groupRepeats(sources) {
 var groups = [],
 indexOf = {};
 sources.forEach(function (source) {
-var key = source.title + "|" + source.value;
+var key = source.title + "|" + source.value + "|" + (source.formula || "") + "|" + (source.at || "");
 if (indexOf[key] == null) {
 indexOf[key] = groups.length;
-groups.push({ title: source.title, value: source.value, count: 0 });
+groups.push({ title: source.title, value: source.value, formula: source.formula, at: source.at, count: 0 });
 }
 groups[indexOf[key] ].count++;
 });
-return groups.map(function (group) {
-return group.count === 1
-? group.title + " " + group.value
-: group.title + " \u00d7" + group.count + " (" + group.value + " each)";
+return groups.map(function (g) {
+if (g.count === 1)
+return g.title + " " + g.value + (g.formula ? " (" + g.formula + ")" : g.at ? " (" + g.at + ")" : "");
+return (
+g.title +
+" \u00d7" +
+g.count +
+" (" +
+(g.formula ? g.formula + " = " : "") +
+g.value +
+" each" +
+(g.at ? " " + g.at : "") +
+")"
+);
 });
 }
 /* Joins formula parts with "+"; a part that already starts with a minus sign keeps its own. */
@@ -11354,8 +11609,8 @@ value: st.hp,
 calc: joinCalc(
 [String(RULES.baseHp), "Con " + fmtNum(A.Constitution)].concat(
 groupRepeats(
-talentSources(healthTalents, function () {
-return hpPerTalent;
+healthTalents.map(function (t) {
+return { title: t.title, value: hpPerTalent, at: "at Con " + fmtNum(A.Constitution) };
 })
 )
 )
@@ -11546,7 +11801,7 @@ S.talents.forEach(function (taken) {
 var t = T(taken.title);
 t.resInc.forEach(function (inc) {
 if (inc.name !== name) return;
-increases.push({ title: t.title, value: Math.max(inc.min, A[inc.attr] || 0) });
+increases.push({ title: t.title, value: resIncValue(inc), formula: resIncFormula(inc) });
 /* Relentless Endurance: each copy of Increased Stamina gives 1 more Stamina Point */
 ownedTalents(function (u) {
 return u.perTake && u.perTake.talent.toLowerCase() === t.title.toLowerCase() && u.perTake.name === name;
@@ -11555,8 +11810,17 @@ increases.push({ title: u.title, value: u.perTake.amount });
 });
 });
 });
-var total =
-Math.max(0, A[attr] || 0) +
+var start = resStartValue(resource),
+startCalc =
+(resource.base ? resource.base + " + " : "") +
+ABBR[attr] +
+" " +
+fmtNum(A[attr] || 0) +
+(resource.min && start === resource.min && (resource.base || 0) + (A[attr] || 0) < resource.min
+? " (minimum " + resource.min + ")"
+: ""),
+total =
+start +
 sum(
 increases.map(function (source) {
 return source.value;
@@ -11568,7 +11832,7 @@ title: name + " Maximum",
 kind: "resource",
 value: total,
 calc: joinCalc(
-[ABBR[attr] + " " + fmtNum(A[attr] || 0)].concat(groupRepeats(increases))
+[startCalc].concat(groupRepeats(increases))
 )
 });
 });
@@ -12051,14 +12315,41 @@ if (!usesRank || !okRank) return null;
 return { total: total, calc: joinCalc(calc) };
 }
 /* A formula for a narrow stat card: it may wrap at its operators, but a short term (up to 22
-characters, about one phone line) stays in one piece. */
+characters, about one phone line) stays in one piece. Operators inside brackets do not count:
+a longer term with a bracket ("Increased Stamina ×2 (2 + ½ Con = 3 each)") may wrap only before
+its bracket. */
 function calcHtml(c) {
-return String(c || "")
-.split(/( [+\u2212] |, |; | \u00b7 )/)
+var parts = [],
+cur = "",
+depth = 0,
+str = String(c || ""),
+op = /^( [+\u2212] |, |; | \u00b7 )/;
+for (var i = 0; i < str.length; i++) {
+var ch = str.charAt(i),
+m = depth ? null : op.exec(str.slice(i));
+if (m) {
+parts.push(cur, m[1]);
+cur = "";
+i += m[1].length - 1;
+continue;
+}
+if (ch === "(") depth++;
+if (ch === ")" && depth) depth--;
+cur += ch;
+}
+parts.push(cur);
+var nw = function (x) {
+return '<span class="lcc-nw">' + esc(x) + "</span>";
+};
+return parts
+.filter(function (part) {
+return part !== "";
+})
 .map(function (part) {
-return /^( [+\u2212] |, |; | \u00b7 )$/.test(part) || part.length > 22
-? esc(part)
-: '<span class="lcc-nw">' + esc(part) + "</span>";
+if (op.test(part) && op.exec(part)[1] === part) return esc(part);
+if (part.length <= 22) return nw(part);
+var at = part.indexOf(" (");
+return at > 0 ? nw(part.slice(0, at)) + " " + nw(part.slice(at + 1)) : esc(part);
 })
 .join("");
 }
@@ -14607,11 +14898,16 @@ while ((m = LINK_RE.exec(c || ""))) r.push(m[1].trim());
 return r;
 }
 function entryFor(title) {
-return D.byTitle[String(title || "").toLowerCase()] || null;
+var r = renamed(title);
+if (r) renamedOnLoad.push(r.from + " \u2192 " + r.to);
+return D.byTitle[String(r ? r.to : title || "").toLowerCase()] || null;
 }
+/* "Old is now New" lines for the pages loaded under a new name (RENAMED), for the Loaded toast */
+var renamedOnLoad = [];
 function applyLoad() {
 var files = loadBox.files,
 missed = [];
+renamedOnLoad = [];
 stateBeforeLoad = S.name || S.talents.length || Object.keys(S.gear).length ? JSON.stringify(S) : null;
 var data = pickFile(files, noteFilePattern("savedState"));
 if (data) {
@@ -14622,6 +14918,11 @@ S = freshState();
 restoreFromNotes(files, missed);
 }
 clampPb();
+/* the rules may have changed since the zip was made: renames and removals are told with the
+Loaded message (rebuildForm's own check then finds nothing left to change) */
+enforce();
+lastFixes.renamed = uniq(renamedOnLoad.concat(lastFixes.renamed));
+var fixes = fixLines();
 saveState(S);
 undoState = null;
 npcUndo = null;
@@ -14654,8 +14955,9 @@ esc(nm) +
 esc(what) +
 "." +
 (missed.length ? " Please check: " + missed.map(esc).join("; ") + "." : "") +
-(stateBeforeLoad ? ' <button type="button" class="lcc-linkbtn" data-act="undoLoad">Undo</button>' : ""),
-missed.length ? TOAST_MS.long : TOAST_MS.normal
+(stateBeforeLoad ? ' <button type="button" class="lcc-linkbtn" data-act="undoLoad">Undo</button>' : "") +
+(fixes.length ? '<div class="lcc-fixes">' + fixHtml() + "</div>" : ""),
+missed.length || fixes.length ? TOAST_MS.long : TOAST_MS.normal
 );
 var top = document.getElementById("lcc-who");
 if (top && top.scrollIntoView) top.scrollIntoView({ block: "start" });
@@ -14739,7 +15041,8 @@ var extra = entryFor(links[0]);
 if (extra) S.extra = extra.title;
 return;
 }
-var t = T(links[0]);
+var t = T(links[0]) || T(renamedTitle(links[0]) || "");
+if (t && renamed(links[0])) renamedOnLoad.push(renamed(links[0]).from + " \u2192 " + t.title);
 if (!t) {
 missed.push("talent " + links[0] + " (not in the rules any more)");
 return;
@@ -16529,6 +16832,7 @@ return { title: sec.title, entries: sec.entries };
 }),
 title: S.name.trim() || UNNAMED,
 subtitle: [
+[
 "Level " + lvl(),
 primary ? primary.title : "",
 S.extra ? S.extra : "",
@@ -16536,6 +16840,8 @@ S.player.trim() ? "Player: " + S.player.trim() : ""
 ]
 .filter(Boolean)
 .join("  ·  "),
+cheatPools().join("  ·  ")
+],
 footer: S.name.trim(),
 fileName: cheatFileName(),
 talents: cheatTalents()
@@ -16544,6 +16850,12 @@ return card.on;
 })
 .map(cheatTalentEntry)
 };
+}
+/* The pools a player spends from during play, beside the techniques that cost them: "Hit Points
+27", "Stamina 12" */
+function cheatPools() {
+var st = stats();
+return ["Hit Points " + st.hp].concat(st.resourceMax.Stamina != null ? ["Stamina " + st.resourceMax.Stamina] : []);
 }
 function cheatFileName() {
 return zipBase() + "_cheat_sheet.pdf";
@@ -16673,11 +16985,30 @@ Every listener is delegated from root and attached once by attachEvents() (at th
 called from app/99-start.js), so the form's HTML can be rebuilt freely. A button says what it does
 with data-act="<action>"; CLICK_ACTIONS maps each action to a function that receives the button. */
 /* After a rule-relevant change: re-check the rules, recompute and redraw everything. */
+/* S as it stood after the last commit, without the portrait (large, and never changed by the
+rules check): what Undo goes back to when an edit makes the rules check remove talents (a lower
+level drops copies over the limit). */
+var lastGoodState = null;
+function snapshotWithoutPortrait() {
+return JSON.stringify(S, function (k, v) {
+return k === "portrait" ? undefined : v;
+});
+}
 function commit() {
-var removed = enforce();
+var before = lastGoodState;
+enforce();
 renderAll();
-if (removed.length)
-toast('<span class="lcc-toastwarn">' + esc(removedMessage(removed)) + "</span>", TOAST_MS.long);
+lastGoodState = snapshotWithoutPortrait();
+if (!fixLines().length) return;
+var canUndo = before && fixRemoved();
+if (canUndo) undoState = before;
+toast(
+'<div class="lcc-fixes">' +
+fixHtml() +
+"</div>" +
+(canUndo ? '<button type="button" class="lcc-linkbtn" data-act="undoRemoval">Undo</button>' : ""),
+TOAST_MS.long
+);
 }
 function dataNum(el, name) {
 return +el.getAttribute(name);
@@ -16715,7 +17046,9 @@ else removeTalent(button, false);
 }
 function undoTalentRemoval() {
 if (!undoState) return;
+var portrait = S.portrait;
 S = JSON.parse(undoState);
+if (S.portrait === undefined && portrait) S.portrait = portrait; /* a snapshot from commit() leaves it out */
 undoState = null;
 saveState(S);
 commit();
