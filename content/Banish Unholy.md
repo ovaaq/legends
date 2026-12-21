@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 You gain 2 additional [[Faith Point|Faith Points]].
 
 Benefit.

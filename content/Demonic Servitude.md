@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 Increase your [[Invocation]] [[Rank]] by 1.
 
 **Demonic Mark.** Your patron’s influence visibly changes you, giving you horns, sharpened teeth, burning eyes, scaled skin, an unnatural shadow, or another demonic feature.

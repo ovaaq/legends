@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 Select one of the animals to your soul animals.
 
 | Soul Animal     | Benefit                        |

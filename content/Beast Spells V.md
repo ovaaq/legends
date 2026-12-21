@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 These spells are added to your [[Spiritual Spell List]].
 
 ##### 5th Level Spells

@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 You gain 1 additional [[Faith Point]].
 
 **Divine Gift: Endless Mercy.** When evever you heal creature to the max hit points you can choose to give overflow heal to it or you as temporary hit points.

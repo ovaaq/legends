@@ -1,5 +1,7 @@
 _[[1st Level Ki Technique]]_
 
+![[Work in Progress]]
+
 **Execution**:: [[Reaction]]\*
 **Ki**:: 1
 **Range**:: 20 metres

@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 You gain 1 additional [[Spirit Point]].
 
 **Summon Beast.** You can summon a nature spirit that assumes an animal form to aid you. As an [[Triple Action]], you can spend 1 [[Spirit Point]] to cast the [[Summon Familiar]] spell without [[Spell Parts]].

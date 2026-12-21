@@ -1,3 +1,5 @@
+![[Work in Progress]]
+
 When you hit a non-magical object with a melee weapon attack, you can expend an Exploit Die, add it to the damage, and that attack deals maximum damage in place of rolling.
 
 _Prerequisites: 9th-level, Strength of 15_\

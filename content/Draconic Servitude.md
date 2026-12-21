@@ -3,6 +3,8 @@
 
 _You pledge yourself to a mighty dragon, receiving a fragment of its power in exchange for tribute and service._
 
+![[Work in Progress]]
+
 Increase your [[Invocation]] [[Rank]] by 1.
 
 **Draconic Patron.** Choose one of the following dragons as your patron. Your chosen patron determines your associated [[Damage Type]] and which patron-specific spells are added to your [[Pact Spell List]].

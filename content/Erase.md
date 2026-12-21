@@ -1,5 +1,7 @@
 _[[X Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 0

@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 You find animal companion, taking the form and statistics of a [[Natural Beast]] with [[Threat Level]] 2 or lower. Its creature type is [[Fey]] [[Spirit]], and its [[Intelligence]] is -1.
 
 While within 20 metres, you can communicate telepathically, and it can deliver your touch abilities using its [[Reaction]].

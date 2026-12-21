@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 These spells are added to your [[Innate Spell List]]:
 
 ##### Cantrips

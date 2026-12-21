@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 You gain 1 additional [[Spirit Point]].
 
 Benefit.

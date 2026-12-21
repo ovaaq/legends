@@ -1,5 +1,7 @@
 _[[2nd Level Martial technique]]_
 
+![[Work in Progress]]
+
 **Execution**:: **▶▶▶⚡〇**
 **Stamina**:: 0
 **Range**:: Melee

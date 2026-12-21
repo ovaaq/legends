@@ -22,7 +22,7 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | Type                                                           | Spell Count |
 | -------------------------------------------------------------- | ----------- |
 | [[Conjuration Magic.md\|Conjuration Magic]] | 52          |
-| [[Enchantment Magic.md\|Enchantment Magic]] | 38          |
+| [[Enchantment Magic.md\|Enchantment Magic]] | 39          |
 | [[Evocation Magic.md\|Evocation Magic]]     | 32          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 25          |
 | [[Warding Magic.md\|Warding Magic]]         | 25          |
@@ -205,7 +205,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Living Flame.md\|Living Flame]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres           | Instant                                                            |
 | [[Locate Object.md\|Locate Object]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
 | [[Locate Wildlife.md\|Locate Wildlife]]                                                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres           | Instant                                                            |
-| [[Longstrider.md\|Longstrider]]                                                                 | [[Action.md\|Action]]               | F, V, S     | 1    | Touch               | 1 hour                                                             |
+| [[Longstrider.md\|Longstrider]]                                                                 | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Touch               | 1 hour                                                             |
 | [[Maelstrom.md\|Maelstrom]]                                                                     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 5    | 20 metres           | Instant                                                            |
 | [[Mage Armour.md\|Mage Armour]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Touch               | 8 hours                                                            |
 | [[Mage Hand.md\|Mage Hand]]                                                                     | [[Double Action.md\|Double Action]] | V, S        | 0    | 10 metres           | 1 minute                                                           |
@@ -341,7 +341,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Water Breathing.md\|Water Breathing]]                                                         | **▶▶▶⚡〇**                                              | F, V, S, M\* | 3    | 20 metres           | Instant                                                            |
 | [[Web.md\|Web]]                                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
 | [[Wind Slash.md\|Wind Slash]]                                                                   | [[Double Action.md\|Double Action]] | V, S        | 0    | 40 metres           | Instant                                                            |
-| [[Wind Step.md\|Wind Step]]                                                                     | [[Reaction.md\|Reaction]]           | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
+| [[Wind Step.md\|Wind Step]]                                                                     | [[Action.md\|Action]]               | V, S        | 1    | Self                | 1 [[Turn]]                                                         |
 | [[Wind Wall.md\|Wind Wall]]                                                                     | **▶▶▶⚡〇**                                              | F, V, S, M\* | 3    | 20 metres           | Instant                                                            |
 | [[Wither and Bloom.md\|Wither and Bloom]]                                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 10 metres           | Instant                                                            |
 | [[Withering Touch.md\|Withering Touch]]                                                         | [[Triple Action.md\|Triple Action]] | F, S        | 0    | Melee               | Instant                                                            |

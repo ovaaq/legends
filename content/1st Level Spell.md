@@ -49,7 +49,7 @@
 | [[Hunter's Mark.md\|Hunter's Mark]]                     | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
 | [[Inflict Wounds.md\|Inflict Wounds]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Touch     | Instant                                                            |
 | [[Influence Emotion.md\|Influence Emotion]]             | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 20 metres | 1 hour                                                             |
-| [[Longstrider.md\|Longstrider]]                         | [[Action.md\|Action]]               | F, V, S     | 1    | Touch     | 1 hour                                                             |
+| [[Longstrider.md\|Longstrider]]                         | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Touch     | 1 hour                                                             |
 | [[Mage Armour.md\|Mage Armour]]                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Touch     | 8 hours                                                            |
 | [[Magic Missile.md\|Magic Missile]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres | Instant                                                            |
 | [[Magnify Gravity.md\|Magnify Gravity]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 turn                                                             |
@@ -82,7 +82,7 @@
 | [[Thunderwave.md\|Thunderwave]]                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | Instant                                                            |
 | [[Unearthly Chorus.md\|Unearthly Chorus]]               | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Unseen Servant.md\|Unseen Servant]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 hour                                                             |
-| [[Wind Step.md\|Wind Step]]                             | [[Reaction.md\|Reaction]]           | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
+| [[Wind Step.md\|Wind Step]]                             | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 [[Turn]]                                                         |
 
 ---
 

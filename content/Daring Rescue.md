@@ -1,3 +1,5 @@
+![[Work in Progress]]
+
 _Prerequisite: 9th-level_\
 When a Friendly creature that you can see within 30 feet is reduced to 0 hit points, you can use your reaction to expend an Exploit Die, gaining temporary hit points equal to twice your Exploit Die, then move up to twice your speed.
 

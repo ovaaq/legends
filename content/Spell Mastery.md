@@ -3,6 +3,8 @@
 
 _Flavour text_.
 
+![[Work in Progress]]
+
 Benefit.
 
 **Tree**:: [[Arcane Talent Tree]]

@@ -3,6 +3,8 @@
 
 _A sentient substance has merged with your body, granting you power in exchange for body and nourishment._
 
+![[Work in Progress]]
+
 Increase your [[Invocation]] [[Rank]] by 1.
 
 **Symbiotic Manifestation.** Part of your body is visibly merged with your symbiote. Choose one arm, leg, side of your face, or another similarly sized area. The affected area might be covered in black living matter, bark, fungal growth, or another substance. It subtly shifts or reacts even while you remain still.

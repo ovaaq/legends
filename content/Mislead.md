@@ -1,5 +1,7 @@
 _[[4th Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Triple Action]]
 **Components**:: F
 **Mana**:: 4

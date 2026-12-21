@@ -1,5 +1,7 @@
 _[[Cantrip]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Double Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 0

@@ -3,6 +3,8 @@
 
 _You no longer just reshape a spell. You change what it can do._
 
+![[Work in Progress]]
+
 You unlock the Greater Metamagic options below and learn one of them. Add it to your [[Learned Metamagic Options]].
 
 ##### Greater Metamagic Options
@@ -10,9 +12,6 @@ You unlock the Greater Metamagic options below and learn one of them. Add it to 
 - [[Heightened Spell]]
 - [[Quickened Spell]]
 - [[Twinned Spell]]
-
-![[Work in Progress]]
-
 - [[Blood Spell]]
 - [[Bursting Spell]]
 - [[Chained Spell]]

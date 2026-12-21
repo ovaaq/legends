@@ -1,5 +1,7 @@
 _[[6th Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: 1 minute
 **Components**:: F, V, S, M\*
 **Mana**:: 6

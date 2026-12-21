@@ -1,5 +1,7 @@
 _[[2nd Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Reaction]]\*
 **Components**:: F, V, S, M\*
 **Mana**:: 2
