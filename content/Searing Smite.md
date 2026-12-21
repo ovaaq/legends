@@ -10,7 +10,7 @@ _\*When someone makes an [[Attack]] towards you._
 
 **Effect**:: A magical barrier surrounds you, protecting you from harm. Reduce the incoming [[Attack Roll]] by an amount equal to your [[Sorcery]] Score.
 
-**Upcasting**:: For each additional mana spent, the [[Attack Roll]] reduction increases by 1.
+**Upcasting**:: For each additional 1 mana spent, the [[Attack Roll]] reduction increases by 1.
 
 **Type**:: [[Warding Magic]]
 

@@ -25,7 +25,8 @@ _Strand of magic that x._
 | [[Elemental Protection.md\|Elemental Protection]]       | [[Double Action.md\|Double Action]] | V, S        | 3    | Touch     | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Negate Strike.md\|Negate Strike]]                     | [[Reaction]]\*                                          | F, V, S     | 3    | Self      | Instant                                                            |
 | [[Stasis.md\|Stasis]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | Touch     | 1 Hour                                                             |
-| [[Death Ward.md\|Death Ward]]                           | **▶▶▶⚡〇**                                              | F, V, S, M\* | 4    | 20 metres | Instant                                                            |
+| [[Death Ward.md\|Death Ward]]                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | Touch     | 8 hours                                                            |
+| [[Freedom of Movement.md\|Freedom of Movement]]         | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | Touch     | 1 hour                                                             |
 | [[Containment.md\|Containment]]                         | **▶▶▶⚡〇**                                              | F, V, S, M\* | 5    | 20 metres | Instant                                                            |
 
 ---

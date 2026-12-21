@@ -3,9 +3,9 @@
 
 _Flavour text_.
 
-**Rune Prism.** You create a rune prism. Whenever you finish a [[Long Rest]], you can choose one [[1st Level Spell]] you can cast and imbue it into the prism. The spell remains stored in the prism until you finish your next [[Long Rest]]. While imbued, you can cast the spell once through the prism without expending [[Mana]].
+**Rune Prism.** You create a rune prism. When you finish a [[Long Rest]], you can imbue one [[1st Level Spell]] you can cast into the prism. The [[Spell]] stays stored until you finish your next [[Long Rest]], and while it is stored you can cast it once through the prism without expending [[Mana]].
 
-**Rune Binding.** You can imbue a [[Spell]] into a [[Gemstone]] weighing at least 1 [[Karat]] per [[Spell]] level, provided the [[Spell|Spell’s]] [[Strand of Magic]] matches the [[Gemstone]] as shown in the table below. Engraving the rune into the gemstone takes 1 hour per spell level, during which you must expend the spell’s required [[Mana]] and material components. Once imbued, the spell remains stored within the gemstone indefinitely. Any [[Creature]] holding the gemstone can activate it using the spell's normal action cost. Upon use, the [[Gemstone]] loses its colour and vibrancy, turning into a dull, glass-like shard. [[Runecraft]] [[Rank]] must equal level of [[Spell]].
+**Spell Rune.** You can bind a [[Spell]] you can cast into a [[Gemstone]] whose type matches the spell's [[Strand of Magic]], as shown in the table below. The spell's level can't exceed your [[Runecraft]] [[Rank]]. The [[Gemstone]] must weigh at least 1 [[Karat]] per spell level, and you need 1 vial of [[Magical Ink]] per spell level. Engraving the rune takes 1 hour per spell level, during which you expend the spell's [[Mana]] cost and any material components it requires. The spell then stays stored in the [[Gemstone]] indefinitely. Any [[Creature]] holding the [[Gemstone]] can cast the stored spell by taking the spell's normal casting time. The [[Gemstone]] then loses its colour and becomes a dull, glass-like shard.
 
 | Strand of Magic       | Gemstone       |
 | --------------------- | -------------- |

@@ -11,7 +11,7 @@ _[[Cantrip]]_
 **Success:** Target takes no damage.
 **Failure:** Target takes 1d12 [[Radiant Damage]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

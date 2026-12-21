@@ -1,20 +1,16 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 4
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a willing [[Creature]]. Until the spell ends, the target ignores [[Difficult Terrain]], and spells and other magical effects can't reduce its [[Walking Speed]] or make it [[Stuck]], [[Restrained]] or [[Paralyzed]]. As an [[Action]], the target can automatically [[Escape]] from nonmagical restraints, such as manacles or a [[Grapple]]. Being underwater imposes no penalties on its movement or [[Attack|Attacks]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
-
-**Type**:: [[Decay Magic]]
+**Type**:: [[Warding Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -22,4 +18,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #utility

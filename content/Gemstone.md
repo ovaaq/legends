@@ -1,4 +1,4 @@
-_[[Treasure]]_
+_[[Treasure]] & [[Spell Component]]_
 
 Each gemstone has associated [[Strand of Magic]].
 

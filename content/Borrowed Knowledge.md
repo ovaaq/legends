@@ -6,9 +6,9 @@ _[[2nd Level Spell]]_
 **Range**:: Self
 **Duration**:: 24 hours
 
-**Effect**:: You draw upon the knowledge of spirits from ages past. Choose one [[General Skill]] or [[Expertise]]. For the duration, your [[Rank]] in the chosen [[Skill]] becomes 2. The spell ends early if you cast it again.
+**Effect**:: You draw upon the knowledge of spirits from ages past. Choose one [[General Skill]] or [[Expertise]]. For the duration, your [[Rank]] in the chosen [[Skill]] becomes 2. If your [[Rank]] is already 2 or higher, it increases by 1 instead. The spell ends early if you cast it again.
 
-**Upcasting**:: For each 2 additional mana spent, your [[Rank]] in the chosen [[Skill]] increases by 1.
+**Upcasting**:: For each additional 2 mana spent, your [[Rank]] in the chosen [[Skill]] increases by 1.
 
 **Type**:: [[Revelation Magic]]
 

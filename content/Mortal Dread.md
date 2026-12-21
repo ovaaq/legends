@@ -10,9 +10,9 @@ _[[Cantrip]]_
 
 **Success:** Target takes no damage.
 **Failure:** Target takes 1d12 [[Psychic Damage]].
-**Critical Failure:** Target takes 1d12 [[Psychic Damage]] and gains [[Frightened]] condition.
+**Critical Failure:** Target takes 1d12 [[Psychic Damage]] and gains the [[Frightened]] condition until the start of your next [[Turn]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Enchantment Magic]]
 

@@ -19,7 +19,7 @@ Having a giant ancestry you unlock multiple [[Ancestry Talent|Ancestry Talents]]
 | [[Granite Skin.md\|Granite Skin]]         | 2 LP | [[Dwarven Ancestry]] or [[Giant Ancestry]]                   | -                                                           |
 | [[Powerful Build.md\|Powerful Build]]     | 1 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                           |
 | [[Stormcaller.md\|Stormcaller]]           | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                           |
-| [[Warmblood.md\|Warmblood]]               | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]     | -                                                           |
+| [[Warmblood.md\|Warmblood]]               | 2 LP | [[Giant Ancestry]] or [[Human Ancestry]]                     | -                                                           |
 
 ---
 

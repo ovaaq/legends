@@ -13,7 +13,7 @@ _[[2nd Level Spell]]_
 - **Restoration.** Remove one level of [[Exhausted]].
 - **Neutralize.** Neutralize one [[Common Poison|Common]] or [[Uncommon Poison]].
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Restoration Magic]]
 

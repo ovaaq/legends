@@ -12,7 +12,7 @@ _[[1st Level Spell]]_
 
 In addition, unsecured objects that are completely within the area of effect are automatically pushed 10 feet away from you by the spell’s effect, and the spell emits a thunderous boom audible out to 300 feet.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

@@ -1,18 +1,14 @@
 _[[3rd Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]]. Until the spell ends, the target gains a [[Flying Speed]] of 12 metres. When the spell ends, a target still aloft falls unless it can stop the fall.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Distortion Magic]]
 
@@ -25,4 +21,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #3rd #mobility
+#spell #3rd #mobility #support

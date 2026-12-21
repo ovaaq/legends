@@ -14,7 +14,7 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 The spell ends if you attack any other creature, if you cast a spell that targets a hostile creature other than the target, if a creature friendly to you damages the target or casts a harmful spell on it, or if you end your turn more than 30 feet away from the target.
 
-**Upcasting**:: For each additional mana spent, you can target one additional [[Humanoid]]. You can upcast the spell with a maximum of 3 extra mana.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Humanoid]]. You can upcast the spell with a maximum of 3 extra mana.
 
 **Type**:: [[Enchantment Magic]]
 

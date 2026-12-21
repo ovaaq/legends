@@ -10,7 +10,7 @@ _\*Small Object_
 
 **Effect**:: You seize a loose [[Object]] and hurl it at a [[Creature]] within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d6 [[Bludgeoning Damage]], [[Slashing Damage]] or [[Piercing Damage]] depending on the [[Object]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Distortion Magic]]
 

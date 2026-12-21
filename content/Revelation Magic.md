@@ -16,6 +16,8 @@ _Strand of magic that x._
 | [[See Invisibility.md\|See Invisibility]]         | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self      | 1 hour                                                             |
 | [[Trace.md\|Trace]]                               | **▶▶▶⚡〇**                                              | F, V, S, M\* | 2    | 20 metres | Instant                                                            |
 | [[Speak with Dead.md\|Speak with Dead]]           | [[Triple Action.md\|Triple Action]] | V, S        | 3    | 2 metres  | Instant                                                            |
+| [[Arcane Eye.md\|Arcane Eye]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 10 metres | [[Concentration.md\|Concentration]], 1 hour     |
+| [[Divination.md\|Divination]]                     | 10 minutes                                             | F, V, S, M\* | 4    | Self      | Instant                                                            |
 
 ---
 

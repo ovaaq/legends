@@ -4,8 +4,6 @@
 [[1.4 Encounters]]
 [[1.5 Downtime]]
 
-Always round down.
-
 ### Making Checks
 
 [[Check]]

@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: You bless up to two [[Creature|Creatures]] of your choice within range. Whenever a target makes an [[Attack Roll]] or a [[Saving Throw]] before the spell ends, the target can add 1d4 to the [[Attack Roll]] or [[Saving Throw]].
 
-**Upcasting**:: For each additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Warding Magic]]
 

@@ -9,7 +9,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: You touch a willing [[Creature]] who isn’t wearing [[Armour]], and a protective magical force surrounds it until the spell ends. The [[Creature|Creature’s]] [[Armour Class]] becomes 14. The spell ends if the target dons [[Armour]].
 
-**Upcasting**:: For each additional mana spent, [[Armour Class]] increases by 1.
+**Upcasting**:: For each additional 1 mana spent, [[Armour Class]] increases by 1.
 
 **Type**:: [[Warding Magic]]
 

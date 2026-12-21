@@ -12,7 +12,7 @@ The corpse knows only what it knew in life and speaks only languages it knew. It
 
 This [[Spell]] doesn't return the [[Corpse|Corpse's]] [[Soul]]. It can't learn new information, know what has happened since its death, or speculate about future events.
 
-**Upcasting**:: For each 1 additional mana spent, one additional question is answered.
+**Upcasting**:: For each additional 1 mana spent, one additional question is answered.
 
 **Type**:: [[Revelation Magic]]
 

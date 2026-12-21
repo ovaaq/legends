@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: Wind gathers at your heels. Until the spell ends, your [[Walking Speed]] is doubled, you ignore [[Difficult Terrain]], and you have [[Advantage]] on [[Athletics]] [[Check|Checks]] made to [[Jump]].
 
-**Upcasting**:: For each 1 additional mana spent, the duration increases by 1 [[Turn]].
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 [[Turn]].
 
 **Type**:: [[Enchantment Magic]]
 

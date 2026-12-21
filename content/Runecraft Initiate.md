@@ -24,7 +24,7 @@ These [[Rune|Runes]] are added to your [[Rune List]].
 
 **Tree**:: [[Runecraft Talent Tree]]
 **Group**:: [[Crafting Talent]]
-**Following**:: [[Runecraft Practice]], [[Learn Runes]], [[Runic Capacity]], [[Runic Shield]], [[Spell Runes]], [[Runes I]]
+**Following**:: [[Runecraft Practice]], [[Learn Runes]], [[Runic Capacity]], [[Shield Runes]], [[Spell Runes]], [[Runes I]]
 
 ---
 

@@ -8,7 +8,7 @@ _[[3rd Level Spell]]_
 
 **Effect**:: You touch a [[Willing]] [[Creature]] and choose one [[Elemental Damage]] type. For the duration, the target has [[Resistance]] to that damage type.
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Willing]] [[Creature]]. All targets gain [[Resistance]] to the same damage type.
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Willing]] [[Creature]]. All targets gain [[Resistance]] to the same damage type.
 
 **Type**:: [[Warding Magic]]
 

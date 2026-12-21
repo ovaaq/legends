@@ -6,11 +6,11 @@ _[[4th Level Spell]]_
 **Range**:: 40 metres
 **Duration**:: Instant
 
-**Effect**:: You teleport yourself from your current location to any other spot within range. You arrive at exactly the spot desired. It can be a place you can see, one you can visualize, or one you can describe by stating distance and direction, such as “40 metres straight downward” or “upward to the northwest at a 45-degree angle, 120 metres.”
+**Effect**:: You teleport to an unoccupied space within range. You can choose a space you can see, one you can picture, or one you describe by distance and direction, such as "40 metres straight down" or "30 metres up to the northwest at a 45-degree angle".
 
-You can bring along objects as long as their weight doesn’t exceed what you can carry. You can also bring one willing creature of your size or smaller who is carrying gear up to its [[Carrying Capacity]]. The creature must be within 1 metre of you when you cast this spell. If you would arrive in a place already occupied by an object or a creature, you and any creature traveling with you each take 4d6 [[Bludgeoning Damage]], and the spell fails to teleport you.
+You can bring objects whose total weight doesn't exceed your [[Carrying Capacity]]. You can also bring one willing [[Creature]] of your size or smaller within 1 metre of you, along with gear up to its [[Carrying Capacity]]. If you would arrive in a space occupied by an object or a [[Creature]], you and each [[Creature]] travelling with you take 4d6 [[Bludgeoning Damage]], and the spell fails to teleport you.
 
-**Upcasting**:: For each additional mana spent, you can bring along one extra willing creature, up to a maximum of 5 additional mana.
+**Upcasting**:: For each additional 1 mana spent, you can bring one more willing [[Creature]].
 
 **Type**:: [[Distortion Magic]]
 

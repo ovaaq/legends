@@ -9,7 +9,7 @@ You have 2 additional [[Shield Rune|Shield Runes]].
 
 **Tree**:: [[Runecraft Talent Tree]]
 **Group**:: [[Crafting Talent]]
-**Following**:: [[Runic Mantle]]
+**Following**:: [[Runeplate]]
 
 ---
 

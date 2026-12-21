@@ -12,7 +12,7 @@ _[[Cantrip]]_
 **Failure:** Target takes 1d6 [[Acid Damage]].
 **Critical Failure:** Target takes 1d6 [[Acid Damage]] and is [[Blinded]] until the start of your next turn.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Conjuration Magic]]
 

@@ -12,7 +12,7 @@ The steed uses the statistics of a [[Horse]], except its [[Walking Speed]] is 20
 
 The [[Spell]] ends if the steed takes damage or you dismiss it as an [[Action]]. When the [[Spell]] ends, the steed fades over 1 minute, allowing its riders to safely dismount.
 
-**Upcasting**:: For each 1 additional mana spent, increase the duration by 1 hour.
+**Upcasting**:: For each additional 1 mana spent, increase the duration by 1 hour.
 
 **Type**:: [[Summon Magic]]
 

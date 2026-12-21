@@ -11,7 +11,7 @@ _[[1st Level Spell]]_
 
 The spell is blocked by 30 centimetres of stone, dirt, or wood; 2 centimetres of metal; or a thin sheet of lead.
 
-**Upcasting**:: For each additional mana spent, the range of sensing increases by 6 meters and you pierce higher level of conceal magic.
+**Upcasting**:: For each additional 1 mana spent, the range of sensing increases by 6 meters and you pierce higher level of conceal magic.
 
 ---
 

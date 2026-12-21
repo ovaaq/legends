@@ -18,7 +18,7 @@ You do one of the following:
 
 For each additional mana spent, you create or destroy 40 additional liters of water, or the size of the [[Cube]] increases by 2 meters.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Removal Magic]]
 

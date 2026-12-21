@@ -12,7 +12,7 @@ _[[Cantrip]]_
 **Failure:** Target takes 1d12 [[Cold Damage]].
 **Critical Failure:** Target takes 1d12 [[Cold Damage]] and subtract 1d4 from the next [[Agility Saving Throw]] it makes before the end of your next [[Turn]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

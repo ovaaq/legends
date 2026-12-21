@@ -14,7 +14,7 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 If the target drops to 0 hit points before this spell ends, you can use a bonus action on a subsequent turn of yours to mark a new creature.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Conjuration Magic]]
 

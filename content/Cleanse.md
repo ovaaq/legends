@@ -11,7 +11,7 @@ _[[2nd Level Spell]]_
 **Success:** No effect.\
 **Failure:** The target ceases to be [[Undead]], typically becoming a corpse.
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Undead]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Undead]].
 
 **Type**:: [[Restoration Magic]]
 

@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: A [[Creature]] you touch regains [[Hit Point|Hit Points]] equal to 2d8 + [[Sorcery]].
 
-**Upcasting**:: For each 1 additional mana spent, the healing increases by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d6.
 
 **Type**:: [[Restoration Magic]]
 

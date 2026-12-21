@@ -15,7 +15,7 @@ _[[2nd Level Spell]]_
 
 In addition, one [[Creature]] of your choice in that area regains [[Hit Point|Hit Points]] equalling half the total damage dealt.
 
-**Upcasting**:: For each 1 additional mana spent the radius increases by 1 metre.
+**Upcasting**:: For each additional 1 mana spent, the radius increases by 1 metre.
 
 **Type**:: [[Distortion Magic]]
 

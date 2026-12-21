@@ -18,7 +18,7 @@ _\*[[Divination Tools]]._
 
 The omen reveals the most prominent outcome. Each casting after the first before your next [[Long Rest]] has a cumulative 25% chance to produce a random omen.
 
-**Upcasting**:: For each 2 additional mana spent, you receive one additional omen. The [[Game Master|GM]] reveals them in order of prominence.
+**Upcasting**:: For each additional 2 mana spent, you receive one additional omen. The [[Game Master|GM]] reveals them in order of prominence.
 
 **Type**:: [[Revelation Magic]]
 

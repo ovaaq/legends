@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: Choose a [[Creature]] within range that you can hear you. The target regains [[Hit Point|Hit Points]] equal to 1d4 + [[Sorcery]].
 
-**Upcasting**:: For each additional mana spent, the healing increases by 1d4.
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d4.
 
 **Type**:: [[Restoration Magic]]
 

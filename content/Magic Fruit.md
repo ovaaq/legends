@@ -17,7 +17,7 @@ _[[2nd Level Spell]]_
 | 5   |                                                                                  |
 | 6   |                                                                                  |
 
-**Upcasting**:: For each additional Mana spent, you conjure one additional fruit, rolling separately for each. You can upcast the spell with a maximum of 3 additional Mana.
+**Upcasting**:: For each additional 1 mana spent, you conjure one additional fruit, rolling separately for each. You can upcast the spell with a maximum of 3 additional Mana.
 
 **Type**:: [[Conjuration Magic]]
 

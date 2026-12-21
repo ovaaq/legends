@@ -15,8 +15,10 @@ On [[Failure]] the target becomes [[Cursed]]. Choose one [[Minor Curse]].
 - **Clumsiness.** Target has −1 penalty to [[Attack Roll|Attack Rolls]].
 - **Lethargy.** Target gains 1 level of [[Exhausted]] at [[Dawn]].
 - **Marked.** You always know the target's location.
-- **Nightmares.** Target's cannot have [[Good Rest]].
+- **Nightmares.** Target cannot have a [[Good Rest]].
 - **Weakness.** Target has −1 penalty to [[Saving Throw|Saving Throws]].
+
+A target can't have the same [[Minor Curse]] more than once.
 
 **Type**:: [[Decay Magic]]
 

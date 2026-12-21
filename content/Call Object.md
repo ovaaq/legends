@@ -12,7 +12,7 @@ If the object is being held or carried by a creature, that creature must make a 
 
 The object must weigh no more than 5 kg, must be able to fit in one hand, and cannot be [[Magical]]. If multiple valid objects are within range, the closest one is affected.
 
-**Upcasting**:: For each additional mana spent, the range increases by 20 metres. You can upcast the spell with a maximum of 3 extra mana.
+**Upcasting**:: For each additional 1 mana spent, the range increases by 20 metres. You can upcast the spell with a maximum of 3 extra mana.
 
 **Type**:: [[Distortion Magic]]
 

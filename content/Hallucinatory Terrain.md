@@ -1,20 +1,18 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: 10 minutes
+**Components**:: F, V, S
 **Mana**:: 4
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 100 metres
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You make natural terrain in a 40-metre [[Cube]] within range look, sound and smell like another kind of natural terrain. Open fields or a road can be made to resemble a swamp, hill, crevasse or other rough or impassable terrain. A pond can be made to look like a grassy meadow, a cliff like a gentle slope, or a rocky gully like a wide, smooth road. Buildings, equipment and [[Creature|Creatures]] in the area are not changed.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The illusion doesn't change how the terrain feels, so [[Creature|Creatures]] entering the area are likely to notice it. If the difference isn't obvious by touch, a [[Creature]] that takes the [[Inspect]] action to examine the illusion can reveal it with a successful [[Investigation]] Check against your [[Spell Save DC]]. Once revealed, the illusion appears as a faint image over the real terrain to that [[Creature]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the cube's size increases by 10 metres.
 
-**Type**:: [[Decay Magic]]
+**Type**:: [[Projection Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -22,4 +20,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #control #utility

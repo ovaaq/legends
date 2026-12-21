@@ -8,7 +8,7 @@ _[[Cantrip]]_
 
 **Effect**:: You hurl conjured thorns at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 3d4 [[Piercing Damage]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

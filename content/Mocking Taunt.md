@@ -12,7 +12,7 @@ _[[Cantrip]]_
 **Failure:** The target takes 1d6 [[Psychic Damage]] and has [[Disadvantage]] on [[Attack|Attacks]] against [[Creature|Creatures]] other than you until the end of its next [[Turn]].
 **Critical Failure:** The target takes 1d6 [[Psychic Damage]] and must [[Attack]] you on its next [[Turn]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Enchantment Magic]]
 

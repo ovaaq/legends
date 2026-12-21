@@ -1,4 +1,4 @@
-_[[Gemstone]]_
+_[[Gemstone]] & [[Spell Component]]_
 
 | Type                     | Weight | Cost   |
 | ------------------------ | ------ | ------ |
@@ -9,4 +9,7 @@ _[[Gemstone]]_
 | 4 [[Karat]] [[Sapphire]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Sapphire]] | 10 g   | 200 gp |
 
-![[Pasted image 20260818071423.png]]
+| Spell | Casting Time | Components | Mana | Range | Duration |
+| ----- | ------------ | ---------- | ---- | ----- | -------- |
+
+![[99 - Files/Pasted image 20260818071423.png]]

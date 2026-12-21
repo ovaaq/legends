@@ -12,7 +12,7 @@ _[[Cantrip]]_
 **Failure:** Target takes 1d8 [[Bludgeoning Damage]].
 **Critical Failure:** Target takes 1d8 [[Bludgeoning Damage]] and drops [[Prone]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Distortion Magic]]
 

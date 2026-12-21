@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: You bolster yourself with temporal life force. For the duration you gain 1d4 + 4 [[Temporary Hit Point|Temporary Hit Points]].
 
-**Upcasting**:: For each additional mana spent, the amount of [[Temporary Hit Point|Temporary Hit Points]] increases by 1d4.
+**Upcasting**:: For each additional 1 mana spent, the amount of [[Temporary Hit Point|Temporary Hit Points]] increases by 1d4.
 
 **Type**:: [[Warding Magic]]
 

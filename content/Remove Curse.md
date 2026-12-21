@@ -1,9 +1,9 @@
 _[[3rd Level Spell]]_
 
-**Casting**:: 10 Minutes
+**Casting**:: 10 minutes
 **Components**:: F, V, S, M\*
 **Mana**:: 3
-**Range**:: touch
+**Range**:: Touch
 **Duration**:: Instant
 
 _\*A 2-[[Karat]] [[Onyx]], consumed by the [[Spell]]._

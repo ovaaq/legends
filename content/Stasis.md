@@ -12,7 +12,7 @@ The target is [[Blinded]] and [[Incapacitated]], its [[Walking Speed]] becomes 0
 
 As an [[Action]], you can touch the target to end the [[Spell]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the duration by 1 hour.
+**Upcasting**:: For each additional 1 mana spent, increase the duration by 1 hour.
 
 **Type**:: [[Warding Magic]]
 

@@ -12,7 +12,7 @@ On a failed save, the target gains the [[Charmed]] condition for the duration. T
 
 While [[Charmed]] by this spell, the target is [[Friendly]] toward you. When the spell ends, the target knows it was [[Charmed]] by you.
 
-**Upcasting**:: For each 1 additional mana spent, you can target one additional [[Humanoid]].
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Humanoid]].
 
 **Type**:: [[Enchantment Magic]]
 

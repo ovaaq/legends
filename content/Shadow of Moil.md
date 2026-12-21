@@ -1,18 +1,16 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 4
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Flame-like shadows wreathe your body until the spell ends. [[Attack|Attacks]] against you have [[Disadvantage]] unless the attacker has [[Truesight]]. Light within 2 metres of you dims by one step: bright light becomes [[Dim Light]], and [[Dim Light]] becomes [[Darkness]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+You have [[Resistance]] to [[Radiant Damage]]. When a [[Creature]] within 2 metres of you hits you with an [[Attack]], the shadows lash out and deal 2d8 [[Shadow Damage]] to it.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Decay Magic]]
 
@@ -22,4 +20,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #defensive #offensive

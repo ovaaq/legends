@@ -6,7 +6,7 @@ _[[2nd Level Spell]]_
 **Range**:: 10 metres
 **Duration**:: 8 hours
 
-**Effect**:: Choose a [[Creature]] within range that understand you, and suggest a reasonable, non-harmful course of activity. The target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if you or your allies are fighting it.
+**Effect**:: Choose a [[Creature]] within range that understands you, and suggest a reasonable, non-harmful course of activity. The target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if you or your allies are fighting it.
 
 **Success:** No effect.\
 **Failure:** The target is [[Charmed]] and realizes it was magically manipulated when the [[Spell]] ends.\
@@ -14,7 +14,7 @@ _[[2nd Level Spell]]_
 
 The [[Spell]] ends when the suggestion is completed or if you or your allies damage the target.
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Enchantment Magic]]
 
@@ -24,4 +24,4 @@ The [[Spell]] ends when the suggestion is completed or if you or your allies dam
 
 ---
 
-#spell #2nd #utility
+#spell #2nd #control #utility

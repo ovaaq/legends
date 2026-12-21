@@ -15,7 +15,7 @@ _[[1st Level Spell]]_
 
 At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on a [[Success]].
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Natural Beast]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Natural Beast]].
 
 **Type**:: [[Enchantment Magic]]
 

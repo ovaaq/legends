@@ -15,7 +15,7 @@ _[[3rd Level Spell]]_
 
 At the end of each of its [[Turn|Turns]], the target can repeat the [[Constitution Saving Throw]]. On a success, [[Feeble]] ends.
 
-**Upcasting**:: For 3 additional mana spent you can target one additional [[Creature]].
+**Upcasting**:: For each additional 3 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Decay Magic]]
 

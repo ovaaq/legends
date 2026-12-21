@@ -10,7 +10,7 @@ _[[3rd Level Spell]]_
 
 You have [[Advantage]] against [[Creature|Creatures]] wearing [[Metallic]] [[Armour]] or carrying a significant amount of [[Metal]].
 
-**Upcasting**:: For each 1 additional mana spent, the damage increases by 1d4.
+**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d4.
 
 **Type**:: [[Evocation Magic]]
 

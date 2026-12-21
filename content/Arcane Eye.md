@@ -1,20 +1,16 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 4
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You create an [[Invisible]] magical eye that hovers in the air at a point within range until the spell ends. You see everything the eye sees. It has normal vision and [[Darkvision]] out to 10 metres, and it can look in every direction. As an [[Action]], you can move the eye up to 10 metres in any direction. There is no limit to how far it can move from you, but it can't pass through solid barriers or leave your plane. It can squeeze through an opening as small as 2 centimetres across.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the eye can move 5 more metres each time you move it.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
-
-**Type**:: [[Decay Magic]]
+**Type**:: [[Revelation Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -23,4 +19,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #utility

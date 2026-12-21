@@ -10,7 +10,7 @@ _\*A 5-[[Karat]] [[Amethyst]], consumed by the [[Spell]]._
 
 **Effect**:: Travel back 10 minutes. You stay as is, but everything else changes back.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Distortion Magic]]
 

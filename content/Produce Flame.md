@@ -6,11 +6,11 @@ _[[Cantrip]]_
 **Range**:: Self
 **Duration**:: 10 minutes
 
-**Effect**:: A flickering flame appears in your hand. The flame remains there for the duration and harms neither you nor your equipment. The flame sheds [[Bright Light]] in a 2-meter radius and [[Dim Light]] for an additional 2 metres.
+**Effect**:: A flickering flame appears in your hand. The flame remains there for the duration and harms neither you nor your equipment. It sheds [[Bright Light]] in a 2-metre radius and [[Dim Light]] for an additional 2 metres.
 
-You can also [[Attack]] with the flame, although doing so ends the spell. When you cast this spell, or as an [[Double Action]] on a later turn, you can hurl the flame at a creature within 10 meters of you. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d4 [[Fire Damage]]. A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or carried.
+When you cast this spell, and as a [[Double Action]] on a later [[Turn]] before the spell ends, you can hurl fire from the flame at a [[Creature]] within 10 metres of you. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d4 [[Fire Damage]]. A [[Flammable]] [[Object]] hit by this spell ignites if it isn't being worn or carried. The flame stays in your hand until the spell ends.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Conjuration Magic]]
 
@@ -20,4 +20,4 @@ You can also [[Attack]] with the flame, although doing so ends the spell. When y
 
 ---
 
-#spell #template
+#spell #cantrip #offensive #utility

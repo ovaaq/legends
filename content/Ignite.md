@@ -10,7 +10,7 @@ _[[Cantrip]]_
 
 **Effect**:: You conjure a slashing wind at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d4 [[Slashing Damage]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Distortion Magic]]
 

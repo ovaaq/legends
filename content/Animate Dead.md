@@ -4,7 +4,7 @@ _[[3rd Level Spell]]_
 **Components**:: F, V, S, M\*
 **Mana**:: 3
 **Range**:: 10 metres
-**Duration**:: 7 days
+**Duration**:: Permanent
 
 _\*A 2-[[Karat]] [[Tourmaline]], consumed by the [[Spell]]._
 
@@ -12,7 +12,7 @@ _\*A 2-[[Karat]] [[Tourmaline]], consumed by the [[Spell]]._
 
 On each of your [[Turn|Turns]], you can use a [[Double Action]] to mentally issue one command to all [[Undead]] you created with this [[Spell]] within 20 metres. Once given a command, the [[Undead]] continues to follow it until the task is complete. If given no command, it only defends itself against hostile [[Creature|Creatures]].
 
-**Upcasting**:: For each 1 additional mana spent, the animated [[Undead]] gains 5 [[Hit Point Maximum|maximum Hit Points]] and a +1 bonus to [[Attack Roll|Attack Rolls]] and [[Damage Roll|Damage Rolls]].
+**Upcasting**:: For each additional 1 mana spent, the animated [[Undead]] gains 5 [[Hit Point Maximum|maximum Hit Points]] and a +1 bonus to [[Attack Roll|Attack Rolls]] and [[Damage Roll|Damage Rolls]].
 
 **Type**:: [[Summon Magic]]
 

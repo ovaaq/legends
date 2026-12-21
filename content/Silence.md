@@ -8,7 +8,7 @@ _[[2nd Level Spell]]_
 
 **Effect**:: Choose a point within range. A 4-metre-radius [[Sphere]] forms around that point. No sound can be created within or pass through the [[Sphere]]. [[Creature|Creatures]] inside are [[Deafened]] and cannot cast spells with a [[Verbal Component]].
 
-**Upcasting**:: For each 2 additional mana spent, increase the radius by 1 metre.
+**Upcasting**:: For each additional 2 mana spent, increase the radius by 1 metre.
 
 **Type**:: [[Removal Magic]]
 

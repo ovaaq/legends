@@ -10,7 +10,7 @@ _[[1st Level Spell]]_
 
 The [[Creature]] shares your [[Turn]], and you can mentally command it to act. If you don’t issue any commands, it takes the [[Dodge]] action and uses its movement to avoid danger.
 
-**Upcasting**:: For each 1 additional mana spentitional spirit.
+**Upcasting**:: For each additional 1 mana spent, you summon one additional spirit.
 
 **Type**:: [[Summon Magic]]
 

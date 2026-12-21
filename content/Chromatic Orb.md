@@ -14,7 +14,7 @@ _\*[[Crystal Ball]]_
 
 If you roll the same number on the d8s, the orb leaps to a different target of your choice within 30 feet of the target. Make an [[Ranged Spell Attack]] against the new target, and make a new damage roll.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

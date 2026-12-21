@@ -10,7 +10,7 @@ _[[Cantrip]]_
 
 If you score a [[Critical Hit]], the target’s [[Walking Speed]] is reduced by 4 metres until the start of your next [[Turn]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

@@ -12,10 +12,10 @@ Choose any visible [[Creature|Creatures]] to be unaffected by the [[Spell]]. Oth
 
 **Critical Success:** No effect.
 **Success:** The target takes half damage.\
-**Failure:** The target takes 2d6 chosen damage.\
+**Failure:** The target takes 2d8 chosen damage.\
 **Critical Failure:** The target takes double damage.
 
-**Upcasting**:: For each 2 additional mana spent, increase the damage by 1d4.
+**Upcasting**:: For each additional 2 mana spent, increase the damage by 1d4.
 
 **Type**:: [[Summon Magic]]
 

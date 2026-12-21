@@ -14,7 +14,7 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 communication between two fires.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 ---
 

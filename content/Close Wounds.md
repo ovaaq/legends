@@ -7,9 +7,9 @@ _[[Cantrip]]_
 **Range**:: 10 metres
 **Duration**:: Instant
 
-**Effect**:: You select one [Creature](Creature.md) within range and remove the [Bleeding](Bleeding.md) or [Dying](Dying.md) condition from it.
+**Effect**:: You select one [[Creature]] within range and remove the [[Bleeding]] or [[Dying]] condition from it.
 
-**Upcasting**:: For one additional mana spent you can remove both conditions.
+**Upcasting**:: For an additional 1 mana spent, you can remove both conditions.
 
 **Type**:: [[Restoration Magic]]
 

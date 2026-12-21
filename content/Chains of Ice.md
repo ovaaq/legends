@@ -17,7 +17,7 @@ A [[Stuck]] or [[Restrained]] [[Creature]] can use a [[Double Action]] to make a
 
 As an [[Action]] you can pull [[Restrained]] [[Creature]] 2 metres towards you.
 
-**Upcasting**:: For each 2 additional two mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Conjuration Magic]]
 

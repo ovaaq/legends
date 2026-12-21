@@ -8,7 +8,7 @@ _[[3rd Level Spell]]_
 
 **Effect**:: when you take damage teleport 10 metres and turn [[Invisible]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Distortion Magic]]
 

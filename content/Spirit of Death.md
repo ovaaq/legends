@@ -4,15 +4,22 @@ _[[4th Level Spell]]_
 **Components**:: F, V, S, M\*
 **Mana**:: 4
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 3-Karat [[Tourmaline]], consumed by the Spell._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You call forth a reaper spirit that embodies death and set it to haunt a [[Creature]] you can see within range. The reaper appears next to the target and follows it until the spell ends. It always knows where the target is, and it can't be targeted or damaged. The target must make a [[Charisma Saving Throw]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+Critical Success: No effect.
+Success: No effect.
+Failure: The target is [[Frightened]] (Flight) of the reaper until the spell ends.
+Critical Failure: The target is [[Frightened]] (Freeze) of the reaper until the spell ends.
 
-**Type**:: [[Decay Magic]]
+At the start of each of your [[Turn|Turns]], the reaper swings its scythe. Make a [[Melee Spell Attack]] against the haunted [[Creature]]. On a hit, it takes 2d8 [[Necrotic Damage]]. If the haunted [[Creature]] drops to 0 [[Hit Point|Hit Points]], you can use an [[Action]] to set the reaper on a new [[Creature]] within 20 metres of it. The new target doesn't make the [[Saving Throw]].
+
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+
+**Type**:: [[Summon Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -20,4 +27,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #offensive #control

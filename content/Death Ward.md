@@ -1,18 +1,14 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 4
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 8 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]] and grant it protection from death. The first time the target would drop to 0 [[Hit Point|Hit Points]] from [[Damage]], it drops to 1 [[Hit Point]] instead, and the spell ends. If the target is subjected to an effect that would kill it outright without dealing [[Damage]] while the spell lasts, that effect is negated against it, and the spell ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the target drops to 5 more [[Hit Point|Hit Points]] instead of 1.
 
 **Type**:: [[Warding Magic]]
 
@@ -23,4 +19,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #support
+#spell #4th #support #defensive

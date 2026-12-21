@@ -12,7 +12,7 @@ On a hit, the target takes 10d6 + 20 [[Necrotic Damage]]. If this damage reduces
 
 If the target is a [[Non-magical]] [[Object]] or a creation of magical force, it is disintegrated on a hit. If it is too large to be entirely disintegrated, only a 3-metre [[Cube]] of it is destroyed. [[Magical]] [[Object]] are unaffected.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Decay Magic]]
 

@@ -8,7 +8,7 @@ _[[Cantrip]]_
 
 **Effect:** You unleash a piercing, commanding call that draws the attention of nearby creatures. All [[Natural Beast|Natural Beasts]] within range that can hear you must succeed on a [[Charisma Saving Throw]] or move toward you, remaining alert and attentive for the duration of the spell or until they take damage. A creature has [[Advantage]] on this [[Saving Throw]] if it is [[Hostile]] toward you.
 
-**Upcasting**:: For each 1 additional mana spent, increase spell radius increases by 10 metres.
+**Upcasting**:: For each additional 1 mana spent, increase spell radius increases by 10 metres.
 
 **Type**:: [[Enchantment Magic]]
 

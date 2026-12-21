@@ -12,7 +12,7 @@ _[[2nd Level Spell]]_
 
 The dome is transparent like glass. It is immune to [[Necrotic Damage|Necrotic]], [[Poison Damage|Poison]], and [[Psychic Damage]] and provides shelter from weather and other environmental conditions. The dome is destroyed when reduced to 0 [[Hit Point|Hit Points]] or when you leave it.
 
-**Upcasting**:: For each 1 additional mana spent, increase the dome's [[Hit Point|Hit Points]] by 10.
+**Upcasting**:: For each additional 1 mana spent, increase the dome's [[Hit Point|Hit Points]] by 10.
 
 **Type**:: [[Warding Magic]]
 

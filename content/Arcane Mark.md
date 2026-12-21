@@ -15,7 +15,7 @@ _[[Cantrip]]_
 
 If you cast this [[Spell]] multiple times, you can have up to three of its effects active at a time.
 
-**Upcasting**:: For each 1 additional mana spent, the duration increases by 7 days.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 7 days.
 
 **Type**:: [[Alteration Magic]]
 

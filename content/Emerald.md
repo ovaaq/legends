@@ -1,4 +1,4 @@
-_[[Gemstone]]_
+_[[Gemstone]] & [[Spell Component]]_
 
 | Type                    | Weight | Cost   |
 | ----------------------- | ------ | ------ |
@@ -9,4 +9,8 @@ _[[Gemstone]]_
 | 4 [[Karat]] [[Emerald]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Emerald]] | 10 g   | 200 gp |
 
-![[Pasted image 20260818071349.png]]
+| Spell                                          | Casting Time | Components  | Mana | Range | Duration |
+| ---------------------------------------------- | ------------ | ----------- | ---- | ----- | -------- |
+| [[Duplicate.md\|Duplicate]] | 10 minutes   | F, V, S, M\* | 3    | Touch | Instant  |
+
+![[99 - Files/Pasted image 20260818071349.png]]

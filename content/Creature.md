@@ -89,7 +89,6 @@
 | [[Commoner.md\|Commoner]]               | 1      | 12 | 8      | 10      | 7 metres            |
 | [[Horse.md\|Horse]]                     | 1      | 24 | 8      | 11      | 15 metres           |
 | [[Skeleton.md\|Skeleton]]               | 1      | 15 | 10     | 12      | 6 metres            |
-| [[Will-o'-Wisp.md\|Will-o'-Wisp]]       | 1      | 10 | 8      | 16      | 15 [[Flying Speed]] |
 | [[Will-o’-Wisp.md\|Will-o’-Wisp]]       | 1      | 8  | 8      | 16      | 10 [[Flying Speed]] |
 | [[Wolf.md\|Wolf]]                       | 1      | 10 | 8      | 13      | 7 metres            |
 | [[Zombie.md\|Zombie]]                   | 1      | 27 | 8      | 8       | 4 metres            |

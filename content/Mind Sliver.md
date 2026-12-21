@@ -6,13 +6,13 @@ _[[Cantrip]]_
 **Range**:: 20 metres
 **Duration**:: Instant
 
-**Effect**:: You fill targets mind with overstimulating force. Choose one [[Creature]] you can see within range. Each target must make an [[Intelligence Saving Throw]].
+**Effect**:: You fill the target's mind with overstimulating force. Choose one [[Creature]] you can see within range. The target must make an [[Intelligence Saving Throw]].
 
 **Success:** No effect.
-**Failure:**  A target takes takes 1d6 [[Psychic Damage]] and subtracts 1d4 from the next [[Saving Throw]] it makes before the end of your next [[Turn]].
-**Critical Failure:** A target takes takes 1d6 [[Psychic Damage]] and is [[Confused]] until the start of your next turn.
+**Failure:** The target takes 1d6 [[Psychic Damage]] and subtracts 1d4 from the next [[Saving Throw]] it makes before the end of your next [[Turn]].
+**Critical Failure:** The target takes 1d6 [[Psychic Damage]] and is [[Confused]] until the start of your next turn.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Enchantment Magic]]
 

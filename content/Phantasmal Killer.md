@@ -1,20 +1,23 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 4
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You reach into the mind of a [[Creature]] you can see within range and conjure an illusion of its deepest fears, visible only to it. The target must make a [[Charisma Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect, and the spell ends.
+**Success:** The target takes half damage, and the spell ends.
+**Failure:** The target takes 4d10 [[Psychic Damage]] and has [[Disadvantage]] on [[Check|Checks]] and [[Attack|Attacks]] until the spell ends.
+**Critical Failure:** As Failure, but the target takes double damage.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+At the end of each of the target's [[Turn|Turns]], it repeats the [[Saving Throw]]. On a Failure, it takes 4d10 [[Psychic Damage]]. On a Success, the spell ends.
 
-**Type**:: [[Decay Magic]]
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+
+**Type**:: [[Projection Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -22,4 +25,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #offensive #control

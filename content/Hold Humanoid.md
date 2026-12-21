@@ -9,13 +9,13 @@ _[[2nd Level Spell]]_
 **Effect**:: Choose a [[Humanoid]] that you can see within range. The target must make a [[Charisma Saving Throw]].
 
 **Critical Success:** No effect.
-**Success:** The target is [[Restrained]] until the start of your [[Turn]].
+**Success:** The target is [[Dazed]] until the start of your [[Turn]].
 **Failure:** The target is [[Immobilized]].
 **Critical Failure:** The target is [[Immobilized]] and has [[Disadvantage]] on its first [[Saving Throw]] to end the [[Spell]].
 
 At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on a [[Success]].
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Humanoid]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Humanoid]].
 
 **Type**:: [[Enchantment Magic]]
 

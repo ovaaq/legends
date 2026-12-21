@@ -8,7 +8,7 @@ _[[2nd Level Spell]]_
 
 **Effect**:: [[Cylinder]], stuck on their position if crit fail
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 ---
 

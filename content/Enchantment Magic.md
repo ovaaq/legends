@@ -6,7 +6,7 @@ _Strand of magic that x._
 | [[Call to Duel.md\|Call to Duel]]                   | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
 | [[Charming Smile.md\|Charming Smile]]               | [[Double Action.md\|Double Action]] | V           | 0    | 4 metres  | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Empathetic Connection.md\|Empathetic Connection]] | [[Double Action.md\|Double Action]] | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
-| [[Guiding Strike.md\|Guiding Strike]]               | [[Action.md\|Action]]               | V, S, M\*    | 0    | 4 metres  | 1 minute                                                           |
+| [[Guiding Strike.md\|Guiding Strike]]               | [[Action.md\|Action]]               | V, S, M     | 0    | 4 metres  | 1 minute                                                           |
 | [[Mind Sliver.md\|Mind Sliver]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres | Instant                                                            |
 | [[Mocking Taunt.md\|Mocking Taunt]]                 | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 10 metres | Instant                                                            |
 | [[Mortal Dread.md\|Mortal Dread]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 4 metres  | Instant                                                            |

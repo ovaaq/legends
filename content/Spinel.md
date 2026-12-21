@@ -1,4 +1,4 @@
-_[[Gemstone]]_
+_[[Gemstone]] & [[Spell Component]]_
 
 | Type                     | Weight | Cost   |
 | ------------------------ | ------ | ------ |
@@ -8,4 +8,8 @@ _[[Gemstone]]_
 | 3 [[Karat]] [[Spinel]] | 6 g    | 50 gp  |
 | 4 [[Karat]] [[Spinel]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Spinel]] | 10 g   | 200 gp |
+
+| Spell | Casting Time | Components | Mana | Range | Duration |
+| ----- | ------------ | ---------- | ---- | ----- | -------- |
+
 ![[99 - Files/Pasted image 20260821174127.png]]

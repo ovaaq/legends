@@ -8,7 +8,7 @@ _[[5th Level Spell]]_
 
 **Effect**:: 10d4, funny shape
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

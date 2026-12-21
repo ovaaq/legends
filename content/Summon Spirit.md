@@ -10,7 +10,7 @@ _[[3rd Level Spell]]_
 
 The [[Spirit]] shares your [[Turn]], and you can mentally command it to act. If you don’t issue any commands, it takes the [[Dodge]] action and uses its movement to avoid danger.
 
-**Upcasting**:: For each 3 additional mana spent, summon additional [[Spirit]].
+**Upcasting**:: For each additional 3 mana spent, summon additional [[Spirit]].
 
 **Type**:: [[Summon Magic]]
 

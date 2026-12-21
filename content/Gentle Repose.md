@@ -10,7 +10,7 @@ _\*1 gram of [[Topaz Dust]], consumed by the spell._
 
 **Effect**:: You touch a corpse or other remains. For the duration, the target is protected from decay and can't become [[Undead]].
 
-**Upcasting**:: For each additional mana spent, you can target one additional corpse.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional corpse.
 
 **Type**:: [[Warding Magic]]
 

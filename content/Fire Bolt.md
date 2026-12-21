@@ -10,7 +10,7 @@ _[[Cantrip]]_
 
 A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or carried.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

@@ -89,11 +89,11 @@ You can view all Ancestry [[Talent|Talents]] in the list. Note that each Talent 
 | [[Stormcaller.md\|Stormcaller]]                         | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]             | -                                                                   |
 | [[Stubborn.md\|Stubborn]]                               | 1 LP | [[Dwarven Ancestry.md\|Dwarven Ancestry]]         | -                                                                   |
 | [[Sturdy Structure.md\|Sturdy Structure]]               | 1 LP | [[Dwarven Ancestry.md\|Dwarven Ancestry]]         | -                                                                   |
+| [[Sunborn.md\|Sunborn]]                                 | 2 LP | [[Human Ancestry.md\|Human Ancestry]]             | -                                                                   |
 | [[Tranceborn.md\|Tranceborn]]                           | 1 LP | [[Elven Ancestry.md\|Elven Ancestry]]             | -                                                                   |
 | [[Turn to Stone.md\|Turn to Stone]]                     | 1 LP | [[Dwarven Ancestry.md\|Dwarven Ancestry]]         | -                                                                   |
 | [[Verdant Synthesis.md\|Verdant Synthesis]]             | 1 LP | [[Elven Ancestry.md\|Elven Ancestry]]             | -                                                                   |
-| [[Versatile Heritage.md\|Versatile Heritage]]           | 2 LP | [[Human Ancestry.md\|Human Ancestry]]             | -                                                                   |
-| [[Warmblood.md\|Warmblood]]                             | 2 LP | [[Giant Ancestry.md\|Giant Ancestry]]             | -                                                                   |
+| [[Warmblood.md\|Warmblood]]                             | 2 LP | [[Giant Ancestry]] or [[Human Ancestry]]                             | -                                                                   |
 | [[Wayfinder.md\|Wayfinder]]                             | 1 LP | [[Human Ancestry.md\|Human Ancestry]]             | -                                                                   |
 
 ---

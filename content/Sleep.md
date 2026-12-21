@@ -14,7 +14,7 @@ _[[1st Level Spell]]_
 
 A [[Creature]] affected by this spell wakes up if it takes damage, or if another [[Creature]] uses an [[Action]] to shake or slap it awake.
 
-**Upcasting**:: For each additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Enchantment Magic]]
 

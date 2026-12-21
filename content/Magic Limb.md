@@ -10,7 +10,7 @@ _\*A 2-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
 **Effect**:: Makes spectral limb that works like normal with some twist.
 
-**Upcasting**:: For each additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Restoration Magic]]
 

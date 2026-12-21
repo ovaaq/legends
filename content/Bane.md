@@ -6,16 +6,14 @@ _[[1st Level Spell]]_
 **Range**:: 20 metres
 **Duration**:: [[Concentration]], 1 minute
 
-**Effect**:: Up to three [Creatures](Creature.md) of your choice that you can see within range make a [[Charisma Saving Throw]].
+**Effect**:: Up to three [[Creature|Creatures]] of your choice that you can see within range make a [[Charisma Saving Throw]].
 
 **Critical Success:** No effect.
-**Success:** The target's next [[Attack Roll]] or [[Saving Throw]] takes a 1d4 penalty.
-**Failure:** The target gains 1d4 Bane Dice.
-**Critical Failure:** The target gains 1d6 Bane Dice.
+**Success:** The target subtracts 1d4 from its next [[Attack Roll]] or [[Saving Throw]].
+**Failure:** Until the spell ends, the target subtracts 1d4 from its [[Attack Roll|Attack Rolls]] and [[Saving Throw|Saving Throws]].
+**Critical Failure:** Until the spell ends, the target subtracts 1d6 from its [[Attack Roll|Attack Rolls]] and [[Saving Throw|Saving Throws]].
 
-Whenever a target with Bane Die must make an [[Attack Roll]] or [[Saving Throw]], the target must subtract the Bane Dice from the [[Attack Roll]] or [[Saving Throw]].
-
-**Upcasting**:: For each 1 additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Enchantment Magic]]
 

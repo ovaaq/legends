@@ -8,7 +8,7 @@ _[[Cantrip]]_
 
 **Effect**:: You shoot a bolt of acid at a target within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d6 [[Acid Damage]]. An [[Object]] hit by this starts to dissolve if it isn’t being worn or carried.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Conjuration Magic]]
 

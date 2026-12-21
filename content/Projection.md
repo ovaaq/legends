@@ -12,7 +12,7 @@ _\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
 
 **Effect**:: project illusion of yourself to in some radius
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Conjuration Magic]]
 

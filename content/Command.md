@@ -18,7 +18,7 @@ _[[1st Level Spell]]_
 
 **Halt.** On its turn, the target doesn’t move and takes no [[Action|Actions]].
 
-**Upcasting**:: For each 2 additional mana spent, you can affect one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can affect one additional [[Creature]].
 
 **Type**:: [[Enchantment Magic]]
 

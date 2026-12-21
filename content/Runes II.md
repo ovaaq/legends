@@ -11,7 +11,6 @@ These [[Rune|Runes]] are added to your [[Rune List]]. Additionally, choose one [
 | [[Rune of Fire.md\|Rune of Fire]]             | [[Weapon]] or [[Armour]]                                                                       |
 | [[Rune of Focus.md\|Rune of Focus]]           | [[Spellcasting Focus]] or Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]] |
 | [[Rune of Ice.md\|Rune of Ice]]               | [[Weapon]] or [[Armour]]                                                                       |
-| [[Rune of Lightning.md\|Rune of Lightning]]   | [[Weapon]] or [[Armour]]                                                                       |
 | [[Rune of Luck.md\|Rune of Luck]]             | Accessories like [[Ring]], [[Necklace]], [[Bracelet]] or [[Earring]]                           |
 | [[Rune of Might.md\|Rune of Might]]           | [[Weapon.md\|Weapon]]                                                       |
 | [[Rune of Protection.md\|Rune of Protection]] | [[Armour.md\|Armour]]                                                       |

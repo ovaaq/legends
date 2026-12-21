@@ -10,7 +10,7 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Effect**:: You launch a dazzling array of flashing, colorful light. Each [[Creature]] in a 6-meter [[Cone]] originating from you must succeed on a [[Constitution Saving Throw]] or have the [[Blinded]] condition until the start of your next turn.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Evocation Magic]]
 

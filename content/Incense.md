@@ -1,3 +1,18 @@
-#equipment #adventuring_item
+_[[Spell Component]]_
 
-[[Equipment]]
+_Good smell._
+
+**Cost**:: 2 gp
+**Weight**:: 0.1 kg
+
+can be burned
+
+| Spell                                                                      | Casting Time                                           | Components  | Mana | Range    | Duration |
+| -------------------------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | -------- | -------- |
+| [[Divination.md\|Divination]]                           | 10 minutes                                             | F, V, S, M\* | 4    | Self     | Instant  |
+| [[Summon Familiar.md\|Summon Familiar]]                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 2 metres | Instant  |
+| [[Summon Greater Familiar.md\|Summon Greater Familiar]] | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 2 metres | Instant  |
+
+---
+
+#spell_component

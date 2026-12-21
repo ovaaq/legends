@@ -1,20 +1,22 @@
 _[[4th Level Spell]]_
 
-![[Work in Progress]]
-
-**Casting**:: [[Triple Action]]
+**Casting**:: 10 minutes
 **Components**:: F, V, S, M\*
 **Mana**:: 4
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*5 grams of [[Incense]], consumed by the spell_
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: Your magic and an offering of incense put you in contact with a spirit of the dead or a higher power. You ask a single question about a specific goal, event or activity that will happen within 7 days. The [[Game Master]] gives a truthful reply, which might be a short phrase, a cryptic rhyme or an omen.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+The spell doesn't account for circumstances that could change the outcome, such as other spells being cast or a companion being lost or gained.
 
-**Type**:: [[Decay Magic]]
+If you cast this spell two or more times before finishing a [[Long Rest]], each casting after the first has a cumulative 25% chance of giving a random reading. The [[Game Master]] makes this roll in secret.
+
+**Upcasting**:: For each additional 4 mana spent, you can ask one more question.
+
+**Type**:: [[Revelation Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -22,4 +24,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #4th #offensive #utility
+#spell #4th #utility

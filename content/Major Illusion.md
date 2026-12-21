@@ -12,7 +12,7 @@ As an [[Action]], you can move the illusion to another point within range and al
 
 Physical interaction reveals the illusion, as [[Object|Objects]] and [[Creature|Creatures]] pass through it. A [[Creature]] can also reveal it with a successful [[Investigation]] [[Check]] against your [[Spell Save DC]]. Once revealed, the illusion appears faint to that [[Creature]].
 
-**Upcasting**:: For each 1 additional mana spent, increase the cube by 1 metre.
+**Upcasting**:: For each additional 1 mana spent, increase the cube by 1 metre.
 
 **Type**:: [[Projection Magic]]
 

@@ -8,7 +8,7 @@ _[[3rd Level Spell]]_
 
 **Effect**:: makes one [[Non-magical]] [[Object]] not being moved
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Distortion Magic]]
 

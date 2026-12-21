@@ -13,7 +13,7 @@ _[[1st Level Spell]]_
 
 While the target is [[Charmed]], you have [[Advantage]] on [[Animal Handling]] [[Check|Checks]] made to interact with it. The spell ends early if you or your allies damage the target.
 
-**Upcasting**:: For each 1 additional mana spent, you can target one additional [[Natural Beast]].
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Natural Beast]].
 
 **Type**:: [[Enchantment Magic]]
 

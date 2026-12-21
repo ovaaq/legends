@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: You stream acid for 1 minute, as an [[Double Action]] you can try to hit target. if not it just flows.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Conjuration Magic]]
 

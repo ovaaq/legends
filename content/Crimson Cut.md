@@ -12,7 +12,7 @@ _[[Cantrip]]_
 **Failure:** Target takes 1d12 [[Necrotic Damage]].
 **Critical Failure:** Target takes 1d12 [[Necrotic Damage]] and gains [[Bleeding]]\(1) condition.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
 **Type**:: [[Decay Magic]]
 

@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 **Effect**:: You touch a [[Creature]]. The target’s [[Walking Speed]] increases by 2 metres until the spell ends.
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Enchantment Magic]]
 

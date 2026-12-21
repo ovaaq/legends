@@ -8,7 +8,7 @@ _[[2nd Level Spell]]_
 
 **Effect**:: A [[Creature]] you touch becomes [[Invisible]] until the [[Spell]] ends. Anything the target is wearing or carrying is [[Invisible]] as long as it is on the target’s person. The [[Spell]] ends for a target that [[Attack|Attacks]] or casts a [[Spell]].
 
-**Upcasting**:: For each 2 additional mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Projection Magic]]
 

@@ -10,10 +10,10 @@ _\*One vial of [[Holy Water]]._
 
 **Effect**:: Until the spell ends, one willing [[Creature]] you touch is protected against [[Spirit|Spirits]]. The protection grants several benefits. Spirits have [[Disadvantage]] on [[Attack Roll|Attack Rolls]] against the target. The target also can’t be [[Charmed]], [[Frightened]], or [[Possessed]] by them. If the target is already [[Charmed]], [[Frightened]], or [[Possessed]] by such a creature, the target has [[Advantage]] on any new [[Saving Throw]] against the relevant effect.
 
-**Upcasting**:: For each 2 additional two mana spent, you can target one additional [[Creature]].
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Warding Magic]]
 
 ---
 
-#spell #1st #defensive #sup
+#spell #1st #defensive #support

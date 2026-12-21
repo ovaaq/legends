@@ -1,4 +1,4 @@
-**Requirements**:: [[Giant Ancestry]]
+**Requirements**:: [[Giant Ancestry]] or [[Human Ancestry]]
 **Cost**:: 2 LP
 
 _Flavour text_.
@@ -10,5 +10,5 @@ You can survive in [[Cold Weather]] without additional clothing. You gain [[Resi
 
 ---
 
-#talent #giant #ancestry
+#talent #giant #human #ancestry
 [[Talent]][[Ancestry Talent]]
