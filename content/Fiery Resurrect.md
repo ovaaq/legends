@@ -1,24 +1,29 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
+**Mana**:: 5
+**Range**:: Touch
+**Duration**:: 8 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You plant a spark of the phoenix in a [[Willing]] [[Creature]] you touch. The first time it would drop to 0 [[Hit Point|Hit Points]] from damage before the spell ends, it drops to 1 [[Hit Point]] instead and bursts into flames, and the spell ends. The target then regains 2d8 [[Hit Point|Hit Points]], and each [[Creature]] of its choice within 4 metres must make an [[Agility Saving Throw]] against your [[Spell Save DC]].
 
-**Effect**:: Death ward + explosion
+**Critical Success:** No effect.
+**Success:** The [[Creature]] takes half damage.
+**Failure:** The [[Creature]] takes 6d6 [[Fire Damage]].
+**Critical Failure:** The [[Creature]] takes double damage, and gains [[Burning]] (2).
+
+The target isn't harmed by its own flames.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Warding Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #defensive #offensive
+#spell #5th #defensive #offensive

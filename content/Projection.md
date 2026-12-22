@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
+**Effect**:: You create an illusion of yourself in an unoccupied space within range. It looks, sounds and moves like you. As an [[Action]], you can move it up to 10 metres, and it can speak with your voice. It must stay within 40 metres of you.
 
-**Effect**:: project illusion of yourself to in some radius
+The image can't touch or carry anything, and [[Object|Objects]] and [[Creature|Creatures]] pass through it. A [[Creature]] that takes the [[Inspect]] action sees through it with an [[Investigation]] [[Check]] against your [[Spell Save DC]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you create one additional image.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Projection Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #2nd #utility

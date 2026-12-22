@@ -3,16 +3,21 @@ _[[3rd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 40 metres
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A flickering, colourless ray breaks down whatever it touches. Make a [[Ranged Spell Attack]] against a [[Creature]] or [[Object]] within range. On a hit, the target takes 5d8 [[Necrotic Damage]], and its [[Armour Class]] and [[Evasion Class]] are reduced by 2 until the spell ends. This reduction doesn't stack with itself.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Non-magical]] [[Object]] that nobody is wearing or carrying takes double damage.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+
+**Type**:: [[Decay Magic]]
+
+| Related Talents |
+| --------------- |
 
 ---
 

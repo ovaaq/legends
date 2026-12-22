@@ -2,17 +2,19 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You turn a [[Creature]] or [[Object]] you can see within range into a powerful magnet. An unwilling [[Creature]] must succeed on a [[Strength Saving Throw]] to avoid the spell.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+Until the spell ends, loose [[Metal]] [[Object|Objects]] weighing up to 5 kg within 4 metres fly to the target and stick to it. [[Attack|Attacks]] made with [[Metal]] weapons and ammunition against the target have [[Advantage]]. A [[Creature]] in [[Metallic]] [[Armour]] that starts its [[Turn]] within 4 metres of the target must succeed on a [[Strength Saving Throw]] or be pulled 2 metres towards it.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Pulling an [[Object]] free takes an [[Action]] and a [[Strength]] [[Check]] against your [[Spell Save DC]].
+
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 2 metres.
 
 **Type**:: [[Distortion Magic]]
 

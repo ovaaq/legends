@@ -1,18 +1,23 @@
-_[[X Level Spell]]_
+_[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 1
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: The ground shakes around you. Each other [[Creature]] standing on the ground within 2 metres of you must make an [[Agility Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 3d4 [[Bludgeoning Damage]] and falls [[Prone]].
+**Critical Failure:** The target takes double damage and falls [[Prone]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+If the ground in the area is loose earth or stone, it becomes [[Difficult Terrain]] until someone clears it.
+
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d4.
 
 **Type**:: [[Evocation Magic]]
 
@@ -24,4 +29,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template #control #offensive
+#spell #1st #control #offensive

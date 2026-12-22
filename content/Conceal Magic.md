@@ -3,16 +3,16 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch an [[Object]] or a [[Willing]] [[Creature]] and hide its magic. Until the spell ends, the target's magical aura can't be sensed, and spells such as [[Detect Magic]] show it as [[Non-magical]]. You can instead give it a false aura of a [[Strand of Magic]] you choose.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Creature]] that examines the target with the [[Identify Magic]] action discovers the deception with an [[Arcana]] [[Check]] against your [[Spell Save DC]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Object]] or [[Creature]].
 
 **Type**:: [[Projection Magic]]
 

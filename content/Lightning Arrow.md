@@ -2,17 +2,22 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
-**Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Action]]
+**Components**:: V, S
+**Mana**:: 2
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Your next shot becomes a bolt of lightning. The next time you make an [[Attack]] with a [[Ranged Weapon]] or a [[Thrown]] weapon before the spell ends, it deals 3d8 [[Lightning Damage]] instead of its normal damage on a hit, or half as much on a miss.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+Hit or miss, each other [[Creature]] within 2 metres of the target must then make an [[Agility Saving Throw]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 2d6 [[Lightning Damage]].
+**Critical Failure:** The target takes double damage.
+
+**Upcasting**:: For each additional 1 mana spent, increase both damage rolls by 1d4.
 
 **Type**:: [[Enchantment Magic]]
 

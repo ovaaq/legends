@@ -5,14 +5,16 @@ _[[1st Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: Permanent
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*50 grams of [[Ruby Dust]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: A flame springs up on an [[Object]] you touch. It looks like an ordinary torch flame, shedding [[Bright Light]] in a 4-metre radius and [[Dim Light]] for another 4 metres. It gives off no heat, uses no air and can't be put out by wind or water.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The flame can be covered or hidden, but not smothered. You can dismiss it by touching it.
+
+**Upcasting**:: For each additional 1 mana spent, both radiuses increase by 2 metres.
 
 **Type**:: [[Conjuration Magic]]
 
@@ -22,4 +24,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #2nd #utility
+#spell #1st #utility

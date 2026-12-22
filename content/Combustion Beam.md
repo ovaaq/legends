@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: 40 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You focus heat into a single thin beam. Make a [[Ranged Spell Attack]] against a [[Creature]] or [[Object]] within range. On a hit, the target takes 6d8 [[Fire Damage]] and gains [[Burning]] (2). If the target drops to 0 [[Hit Point|Hit Points]], it bursts into flames, and each [[Creature]] within 1 metre of it takes 2d6 [[Fire Damage]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Flammable]] [[Object]] hit by the beam ignites if it isn't being worn or carried.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Evocation Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #offensive
+#spell #3rd #offensive

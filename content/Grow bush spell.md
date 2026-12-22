@@ -2,17 +2,23 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: F, S
 **Mana**:: 1
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: Permanent
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A dense, leafy bush springs from soil, sand or mud within range. It fills a 2-metre [[Cube]] and matches the local plants, or it can be another ordinary kind you know.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The bush blocks sight, and its space is [[Difficult Terrain]]. A [[Creature]] fully inside it can [[Hide]] even while being watched. The bush has 10 [[Hit Point|Hit Points]], burns easily, and needs normal care to survive after its first week.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you grow one additional bush within range.
+
+**Type**:: [[Conjuration Magic]]
+
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Nature Spells I.md\|Nature Spells I]] |
 
 ---
 

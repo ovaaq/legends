@@ -3,16 +3,18 @@ _[[1st Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: V, S
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You reshape your own body. Choose one of the following effects. While the spell lasts, you can use a [[Double Action]] to swap it for another.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+- **Aquatic Adaptation.** You grow gills and webbed fingers. You can breathe underwater, and you gain a [[Swimming Speed]] equal to your [[Walking Speed]].
+- **Changed Appearance.** You change your height, weight, face, voice, hair and skin. You stay the same [[Creature Size]] and keep the same number of limbs. The change is physical, so touch doesn't reveal it.
+- **Natural Weapons.** You grow claws, fangs, horns or spines. They deal 1d6 [[Bludgeoning Damage]], [[Piercing Damage]] or [[Slashing Damage]], and you use your [[Spell Attack Modifier]] for [[Attack Roll|Attack Rolls]] with them.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can have one additional effect active at the same time.
 
 **Type**:: [[Alteration Magic]]
 

@@ -1,24 +1,29 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 6
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A beam of brilliant sunlight bursts from your hand in a [[Line]] 20 metres long and 2 metres wide. Each [[Creature]] in the [[Line]] must make a [[Constitution Saving Throw]]. [[Undead]] have [[Disadvantage]] on it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 5d8 [[Radiant Damage]] and is [[Blinded]] until the start of your next [[Turn]].
+**Critical Failure:** The target takes double damage and is [[Blinded]] until the end of your next [[Turn]].
+
+As a [[Triple Action]] on each of your later [[Turn|Turns]], you can create a new [[Line]]. Until the spell ends, you also shed sunlight as [[Bright Light]] in a 10-metre radius.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Evocation Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #6th #offensive

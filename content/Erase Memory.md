@@ -2,17 +2,22 @@ _[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: 1 minute
+**Components**:: F, V, S
+**Mana**:: 5
+**Range**:: 4 metres
+**Duration**:: Permanent
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You remove one memory from a [[Humanoid]] that is [[Charmed]] by you, [[Willing]] or [[Unconscious]]. Describe the memory, such as an event, a person or a secret. The target must make an [[Intelligence Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect, and the target realises that someone touched its mind.
+**Success:** No effect.
+**Failure:** The target forgets up to 1 hour of its past that fits your description. Its mind fills the gap with vague, ordinary moments.
+**Critical Failure:** As Failure, but you can remove up to 24 hours or every memory of one person.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The memory must be less than 28 days old. [[Greater Restoration]] or [[Remove Curse]] brings it back.
+
+**Upcasting**:: For each additional 1 mana spent, the memory can be 1 year older.
 
 **Type**:: [[Removal Magic]]
 

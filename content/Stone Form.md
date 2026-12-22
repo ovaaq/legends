@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: S
+**Mana**:: 2
+**Range**:: Self
+**Duration**:: 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You and everything you carry turn to stone. You look exactly like a statue. Until the spell ends, your [[Armour Class]] becomes 18, you have [[Resistance]] to [[Physical Damage]], and you don't need to breathe, eat or drink. You can see and hear, but you can't move, speak, or use [[Action|Actions]] or [[Reaction|Reactions]], and your [[Evasion Class]] becomes 5.
 
-**Effect**:: Become statue like immobile high def
+You can end the spell at the start of any of your [[Turn|Turns]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, your [[Armour Class]] increases by 1.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Alteration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #2nd #defensive

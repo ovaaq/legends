@@ -5,14 +5,21 @@ _[[2nd Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A pouch, chest or other container._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You open a small space outside the world and tie it to a container you touch. Until the spell ends, only you see the vault when you open the container. Everyone else sees the container's normal inside.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The vault holds up to 50 kg of [[Object|Objects]] that fit inside a 1-metre [[Cube]]. It holds no living [[Creature|Creatures]], and its contents add no weight. If the spell ends or the container is destroyed, everything in the vault appears in the nearest unoccupied space.
+
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 24 hours and the vault holds 50 kg more.
+
+**Type**:: [[Distortion Magic]]
+
+| Related Talents |
+| --------------- |
 
 ---
 

@@ -5,14 +5,16 @@ _[[5th Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 5
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 3-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You touch a [[Creature]] and fill it with a steady stream of life. The target regains [[Hit Point|Hit Points]] equal to 4d8 + your [[Sorcery]]. Until the spell ends, it regains 2 [[Hit Point|Hit Points]] at the start of each of its [[Turn|Turns]] if it has at least 1 [[Hit Point]], and its [[Bleeding]] condition ends.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+If the target has a severed finger, limb or other body part, it grows back after 10 minutes. If the severed part is held in place, it joins the body at the start of the target's next [[Turn]].
+
+**Upcasting**:: For each additional 1 mana spent, the first healing increases by 1d6.
 
 **Type**:: [[Restoration Magic]]
 
@@ -21,4 +23,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #5th
+#spell #5th #support

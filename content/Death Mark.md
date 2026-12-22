@@ -1,24 +1,27 @@
-_[[X Level Spell]]_
+_[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Action]]
+**Components**:: V, S
+**Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You brand a [[Creature]] you can see within range with a deadly sigil. The target must make a [[Charisma Saving Throw]].
 
-**Effect**:: Next attack is critical hit
+**Critical Success:** No effect.
+**Success:** The next [[Attack Roll]] against the target before the end of your next [[Turn]] has [[Advantage]].
+**Failure:** The next [[Attack]] that hits the target before the spell ends is a [[Critical Hit]], and the spell ends.
+**Critical Failure:** As Failure, and that [[Attack Roll]] also has [[Advantage]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 3 mana spent, you can target one additional [[Creature]].
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Decay Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #offensive
+#spell #2nd #offensive

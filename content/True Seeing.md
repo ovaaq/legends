@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 6
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*10 grams of [[Moonstone Dust]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You touch a [[Willing]] [[Creature]] and open its eyes to the truth. Until the spell ends, the target has [[Truesight]] out to 40 metres. It sees [[Invisible]] [[Creature|Creatures]] and [[Object|Objects]], sees through illusions and magical darkness, notices secret doors hidden by magic, recognises the true form of shapechanged [[Creature|Creatures]] and sees into the [[Ethereal Plane]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]].
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Revelation Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #6th #utility

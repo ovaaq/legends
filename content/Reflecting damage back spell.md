@@ -2,17 +2,26 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Reaction]]\*
+**Components**:: V, S
+**Mana**:: 3
 **Range**:: 20 metres
 **Duration**:: Instant
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+_\*When a [[Creature]] within range that you can see damages you._
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Effect**:: Pain flows back to the one who caused it. The attacker must make a [[Constitution Saving Throw]].
 
-**Type**:: [[Conjuration Magic]]
+**Critical Success:** No effect.
+**Success:** The attacker takes half as much damage as you took.
+**Failure:** The attacker takes as much damage as you took, and it is of the same [[Damage Type]].
+**Critical Failure:** As Failure, and the damage you take is halved.
+
+You still take the triggering damage. This spell can't deal more than 30 damage.
+
+**Upcasting**:: For each additional 1 mana spent, the highest damage it can deal increases by 7.
+
+**Type**:: [[Warding Magic]]
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |

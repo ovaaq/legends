@@ -5,14 +5,16 @@ _[[2nd Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 10 metres
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A piece of food the animal likes, consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: Choose a [[Tiny]] [[Natural Beast]] you can see within range. You name a place you have visited and describe a recipient, such as "the red-haired innkeeper", then speak a message of up to 25 words.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The beast travels towards that place for the duration, covering about 80 kilometres if it flies or 40 kilometres otherwise. When it finds a [[Creature]] matching your description, it delivers the message in your voice and returns to where you cast the spell. If it doesn't arrive before the spell ends, the message is lost.
+
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 24 hours.
 
 **Type**:: [[Enchantment Magic]]
 

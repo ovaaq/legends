@@ -2,18 +2,17 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: 10 minutes
+**Components**:: F, V, S
+**Mana**:: 2
+**Range**:: 10 metres
+**Duration**:: Permanent
 
-**Range**:: 20 metres
-**Duration**:: Instant
+**Effect**:: You call a loyal [[Spirit]] that takes the form of a mount, such as a [[Horse]], an elk or a large wolf. It uses the statistics of a [[Horse]], understands one [[Language]] you speak, and shares a telepathic bond with you while you are within 1 kilometre of each other. While you ride it, any spell you cast that targets only you can also affect the steed.
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+The steed disappears when it drops to 0 [[Hit Point|Hit Points]] or when you dismiss it as an [[Action]]. Casting the spell again brings back the same steed with all its [[Hit Point|Hit Points]]. You can have only one steed at a time.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the steed gains 5 [[Hit Point|Hit Points]] and its [[Walking Speed]] increases by 1 metre.
 
 **Type**:: [[Summon Magic]]
 

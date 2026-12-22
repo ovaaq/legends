@@ -2,19 +2,19 @@ _[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 4
+**Range**:: 40 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Gravity flips in a 6-metre radius [[Cylinder]] that is 20 metres high, centred on a point on the ground within range. [[Creature|Creatures]] and loose [[Object|Objects]] in the area fall upwards. A [[Creature]] that can reach something fixed can make an [[Agility Saving Throw]] to grab it and hold on.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Creature]] that hits a ceiling or another solid surface takes [[Falling Damage]] as if it had landed on the ground. If nothing stops it, it hovers at the top of the area. A flying [[Creature]] can move normally, but its movement costs double. When the spell ends, everything falls back down.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the radius increases by 1 metre.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |

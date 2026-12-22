@@ -2,19 +2,22 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 1
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A burst of clashing colours springs from your hand. Each [[Creature]] in a 4-metre [[Cone]] that can see must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target has [[Disadvantage]] on its next [[Attack Roll]] before the end of its next [[Turn]].
+**Failure:** The target is [[Blinded]] until the end of your next [[Turn]].
+**Critical Failure:** The target is [[Blinded]] and [[Dazed]] until the end of your next [[Turn]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the length of the [[Cone]] increases by 1 metre.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Projection Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |

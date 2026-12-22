@@ -3,18 +3,20 @@ _[[4th Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, S, M\*
 **Mana**:: 4
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A [[Melee Weapon]] you are holding._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You swing your weapon, and ghostly copies of it strike everywhere at once. Make a separate [[Melee Spell Attack]] against each [[Creature]] of your choice within 3 metres of you. On a hit, the target takes 5d8 damage of the weapon's [[Damage Type]].
+
+You then teleport to an unoccupied space within 1 metre of one of the [[Creature|Creatures]] you hit, or you stay where you are.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Conjuration Magic]]
 
 | Related Talents |
 | --------------- |

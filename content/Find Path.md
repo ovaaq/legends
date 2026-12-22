@@ -1,43 +1,26 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 1 minute
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 6
+**Range**:: Self
+**Duration**:: [[Concentration]], 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A set of [[Divination Tools]] and an [[Object]] from the place you want to find._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You learn the shortest safe route to a fixed place you know by name or description, as long as it is on the same plane as you. Until the spell ends, you know how far away it is and in which direction, and at each crossing you sense which way to go.
 
-**Upcasting**:: For each 1 additional mana spent, increase the damage by 1d6.RE contains(file.outlinks, this.file.link)
-SORT file.name ASC
+The spell also warns you when the path leads past a lock, a trap or a guardian that is part of the place, though not what kind. It fails if the place moves, or if your description fits more than one place.
 
-```
+**Upcasting**:: For each additional 1 mana spent, up to four more [[Creature|Creatures]] sense the route with you.
 
-___
-#spell #template  Spell]]*
-
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
-
-*\*100 grams of [[Gold Dust]], consumed by the spell*
-
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional mana spent, the damage increases by 1d6.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Revelation Magic]]
 
 | Related Talents |
 | --------------- |
 
+---
 
-___
-#spell #template #utility 
-```
+#spell #6th #utility

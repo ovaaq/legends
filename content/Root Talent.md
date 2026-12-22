@@ -22,9 +22,8 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 ### General Talent
 
-|Root Talent8|Tree|Cost|Unlocks|
+|Root Talent7|Tree|Cost|Unlocks|
 |---|---|---|---|
-|[[Hasted Actions\|Hasted Actions]]|[[Haste Talent Tree\|Haste Talent Tree]]|2 LP|• [[Swift Initiative\|Swift Initiative]]  <br>• [[Always Prepared\|Always Prepared]]  <br>• [[Quick Hands\|Quick Hands]]|
 |[[Healer\|Healer]]|[[Healer Talent Tree\|Healer Talent Tree]]|2 LP|• [[Combat Stabilization\|Combat Stabilization]]  <br>• [[Tend the Wounded\|Tend the Wounded]]|
 |[[Increased Attribute\|Increased Attribute]]|[[Capability Talent Tree\|Capability Talent Tree]]|3 LP|—|
 |[[Increased Health\|Increased Health]]|[[Vitality Talent Tree\|Vitality Talent Tree]]|1 LP|• [[Second Wind\|Second Wind]]  <br>• [[Survival Instinct\|Survival Instinct]]  <br>• [[Healthy Body\|Healthy Body]]|
@@ -45,8 +44,9 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 ### Martial Talent
 
-|Root Talent5|Tree|Cost|Unlocks|
+|Root Talent6|Tree|Cost|Unlocks|
 |---|---|---|---|
+|[[Hasted Actions\|Hasted Actions]]|[[Haste Talent Tree\|Haste Talent Tree]]|2 LP|• [[Swift Initiative\|Swift Initiative]]  <br>• [[Always Prepared\|Always Prepared]]  <br>• [[Quick Hands\|Quick Hands]]|
 |[[Increased Evasion\|Increased Evasion]]|[[Evasion Talent Tree\|Evasion Talent Tree]]|1 LP|• [[Uncanny Dodge\|Uncanny Dodge]]  <br>• [[Escape Artist\|Escape Artist]]|
 |[[Increased Stamina\|Increased Stamina]]|[[Martial Talent Tree\|Martial Talent Tree]]|2 LP|—|
 |[[Light Armour Training\|Light Armour Training]]|[[Armour Talent Tree\|Armour Talent Tree]]|1 LP|• [[Medium Armour Training\|Medium Armour Training]]  <br>• [[Light Armour Master\|Light Armour Master]]|

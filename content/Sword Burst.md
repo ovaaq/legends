@@ -1,12 +1,26 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[Cantrip]]
-**DURATION**: Instant
+_[[Cantrip]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Triple Action]]
+**Components**:: V
+**Mana**:: 0
+**Range**:: 1 metre
+**Duration**:: Instant
 
-_[[Summon Magic]]_
+**Effect**:: A ring of ghostly blades sweeps around you. Each other [[Creature]] within range must make an [[Agility Saving Throw]].
+
+**Success:** The target takes no damage.
+**Failure:** The target takes 2d4 [[Slashing Damage]].
+**Critical Failure:** The target takes double damage.
+
+**Upcasting**:: For each additional 2 mana spent, increase the damage by 1d4.
+
+**Type**:: [[Summon Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #cantrip #offensive

@@ -1,20 +1,25 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 5
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You reach into the mind of a [[Creature]] you can see within range and rewrite it. The target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if you are fighting it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect, and the target knows what you tried.
+**Success:** No effect.
+**Failure:** The target is [[Charmed]], [[Incapacitated]] and unaware of its surroundings for the duration. During that time, you can change its memory of one event from the last 24 hours that lasted no more than 10 minutes. You can remove it, make it perfectly clear, change its details or replace it with another event.
+**Critical Failure:** As Failure, but the event can be from the last 7 days.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+You must describe the change aloud in a [[Language]] the target understands. If the spell ends early, nothing changes. A memory that makes no sense is dismissed as a dream. [[Greater Restoration]] or [[Remove Curse]] brings back the true memory.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the event can be 28 days older.
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                              |
 | ------------------------------------------------------------ |
@@ -22,4 +27,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #5th #utility

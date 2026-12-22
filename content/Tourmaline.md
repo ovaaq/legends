@@ -12,6 +12,7 @@ _[[Gemstone]] & [[Spell Component]]_
 | Spell                                                      | Casting Time                                           | Components  | Mana | Range     | Duration                                                         |
 | ---------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | --------- | ---------------------------------------------------------------- |
 | [[Animate Dead.md\|Animate Dead]]       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 10 metres | Permanent                                                        |
+| [[Create Undead.md\|Create Undead]]     | 1 minute                                               | F, V, S, M\* | 6    | 10 metres | Permanent                                                        |
 | [[Raise Undead.md\|Raise Undead]]       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 20 metres | Permanent                                                        |
 | [[Spirit of Death.md\|Spirit of Death]] | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres | [[Concentration.md\|Concentration]], 1 minute |
 

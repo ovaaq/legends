@@ -1,24 +1,22 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 5
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A flood of healing light pours into one [[Creature]] you can see within range. It regains [[Hit Point|Hit Points]] equal to 7d8 + your [[Sorcery]], and its [[Blinded]], [[Deafened]], [[Bleeding]] and [[Poisoned]] conditions end. The spell has no effect on [[Undead]] or [[Construct|Constructs]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d6.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Restoration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #5th #support

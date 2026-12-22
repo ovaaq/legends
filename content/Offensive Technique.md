@@ -13,7 +13,7 @@
 | [[Feinting Attack.md\|Feinting Attack]]   | [[Free Action]]\*                                       | 1       | Any     | Any                                    | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Glancing Blow.md\|Glancing Blow]]       | [[Free Action]]\*                                       | 1       | Melee   | Any                                    | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Heroic Leap.md\|Heroic Leap]]           | [[Free Action]]\*                                       | 1       | Self    | Any                                    | [[Offensive Technique.md\|Offensive Technique]] |
-| [[Mighty Blow.md\|Mighty Blow]]           | [[Free Action]]\*                                       | 2       | Melee   | Melee                                  | [[Offensive Technique.md\|Offensive Technique]] |
+| [[Mighty Blow.md\|Mighty Blow]]           | [[Free Action]]\*                                       | 2       | Melee   | [[Heavy.md\|Heavy]] | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Power Shot.md\|Power Shot]]             | [[Free Action]]\*                                       | 2       | Any     | [[Bow.md\|Bow]]     | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Push the Limit.md\|Push the Limit]]     | [[Free Action.md\|Free Action]]     | 0       | Self    | None                                   | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Quick Coating.md\|Quick Coating]]       | [[Action.md\|Action]]               | 0       | Self    | Piercing or Slashing                   | [[Offensive Technique.md\|Offensive Technique]] |

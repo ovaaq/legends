@@ -1,20 +1,27 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 10 minutes
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 5
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A [[Crystal Ball]], mirror or basin of [[Holy Water]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You try to watch a [[Creature]] on the same plane as you. The target must make a [[Charisma Saving Throw]]. It has [[Disadvantage]] if you know it well or hold a part of its body, and [[Advantage]] if you know it only by name.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Critical Success:** You see nothing, the target senses that it is being watched, and you can't try again for 7 days.
+**Success:** You see nothing, and you can't try again for 24 hours.
+**Failure:** An [[Invisible]] sensor appears within 4 metres of the target and follows it. You see and hear through the sensor as if you were there.
+**Critical Failure:** As Failure, and you can also see 40 metres around the target.
 
-**Type**:: [[Evocation Magic]]
+You can instead name a place you have seen before. The sensor then appears there and doesn't move. A [[Creature]] that can see [[Invisible]] things sees a glowing orb the size of a fist.
+
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 10 minutes.
+
+**Type**:: [[Revelation Magic]]
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
@@ -22,4 +29,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #5th #utility

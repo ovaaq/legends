@@ -3,17 +3,22 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Name a kind of [[Natural Beast]] or ordinary plant. You learn the direction and distance to the nearest one within 8 kilometres, if there is any. You also learn roughly how many of them live in that area.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 8 kilometres.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Type**:: [[Revelation Magic]]
+
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Beast Spells II.md\|Beast Spells II]]         |
+| [[Knowledge Spells II.md\|Knowledge Spells II]] |
 
 ---
 
-#spell #2nd #offensive
+#spell #2nd #utility #offensive

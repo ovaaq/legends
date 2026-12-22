@@ -1,12 +1,22 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[1st Level Spell]]
-**DURATION**: Instant
+_[[1st Level Spell]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
+**Mana**:: 1
+**Range**:: 10 metres
+**Duration**:: Instant
 
-_[[Restoration Magic]]_
+**Effect**:: One [[Creature]] you can see within range regains [[Hit Point|Hit Points]] equal to 1d8 + your [[Sorcery]].
+
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d6.
+
+**Type**:: [[Restoration Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #1st #support

@@ -1,24 +1,29 @@
-_[[X Level Spell]]_
+_[[Cantrip]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Action]]
+**Components**:: S
 **Mana**:: 0
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Choose a [[Non-magical]] flame you can see within range that fits inside a 1-metre [[Cube]]. You affect it in one of the following ways:
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+- You spread it 1 metre in one direction, if there is fuel in the new space.
+- You put it out.
+- You double or halve the area of its light and change its colour. This lasts for 1 hour.
+- You make simple shapes move in the flames. This lasts for 1 hour.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+You can have up to three lasting effects active at a time.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the [[Cube]] increases by 1 metre.
+
+**Type**:: [[Alteration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #utility
+#spell #cantrip #utility

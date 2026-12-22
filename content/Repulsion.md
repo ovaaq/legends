@@ -1,21 +1,30 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You push everything away from you. Each [[Creature]] and loose [[Object]] within 4 metres of you is hurled back. Each [[Creature]] must make a [[Strength Saving Throw]].
 
-**Effect**:: Push everything away from you
+**Critical Success:** No effect.
+**Success:** The target is pushed 2 metres away from you.
+**Failure:** The target is pushed until it is 6 metres away from you. If it hits a solid surface, it takes 3d6 [[Bludgeoning Damage]].
+**Critical Failure:** As Failure, and the target falls [[Prone]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Until the spell ends, a 2-metre [[Aura]] around you keeps pushing. A [[Hostile]] [[Creature]] must succeed on a [[Strength Saving Throw]] each time it tries to enter the [[Aura]], or it can't come closer this [[Turn]].
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the first area increases by 1 metre.
+
+**Type**:: [[Distortion Magic]]
+
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Warding Spells I.md\|Warding Spells I]] |
 
 ---
 
-#spell #template
+#spell #3rd #defensive #control

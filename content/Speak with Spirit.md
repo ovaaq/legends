@@ -1,20 +1,20 @@
-_[[X Level Spell]]_
+_[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 2
+**Range**:: 10 metres
+**Duration**:: 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You open a line of speech to one [[Spirit]] within range, even if you can't see it or don't share a [[Language]]. If the [[Spirit]] isn't [[Hostile]], it answers up to three questions truthfully, as far as it knows. A [[Hostile]] [[Spirit]] must fail a [[Charisma Saving Throw]] to be made to answer, and it can speak in riddles.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Spirit]] usually remembers the place it haunts, how it came to be there and who has passed by. It can't tell the future.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the [[Spirit]] answers one additional question.
 
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Revelation Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
@@ -22,4 +22,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #2nd #utility

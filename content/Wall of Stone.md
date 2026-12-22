@@ -1,18 +1,18 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 5
+**Range**:: 40 metres
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A wall of solid stone rises at a point within range. It is made of ten panels, each 4 metres long, 2 metres high and 15 centimetres thick. Each panel must touch another one. The wall can have any shape, as long as it is joined to existing stone. You can shape it with arrow slits, stairs or a bridge.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+If the wall would enclose a [[Creature]], that [[Creature]] can make an [[Agility Saving Throw]] to move out of the way. Each panel has an [[Armour Class]] of 15 and 50 [[Hit Point|Hit Points]]. If you keep [[Concentration]] for the full duration, the wall becomes Permanent and can't be dispelled.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you create two additional panels.
 
 **Type**:: [[Conjuration Magic]]
 
@@ -22,4 +22,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #5th #control #defensive

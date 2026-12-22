@@ -3,18 +3,18 @@ _[[1st Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You change how the sky looks within 1 kilometre of you. You can alter its colour, add or hide clouds, stars, a moon or an aurora, or make it look like a different time of day.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The change is only an illusion. It creates no weather, and the amount of light doesn't change. A [[Creature]] that studies the sky sees through the illusion with a successful [[Investigation]] [[Check]] against your [[Spell Save DC]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 hour.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Projection Magic]]
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |

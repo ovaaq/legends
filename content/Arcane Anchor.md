@@ -2,17 +2,19 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You place an invisible anchor on a solid surface or on an [[Object]] that nobody is wearing or carrying. Until the spell ends, you can use an [[Action]] to teleport to an unoccupied space within 1 metre of the anchor, as long as you are within 40 metres of it. The spell then ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+You sense the direction and distance to the anchor. [[Detect Magic]] reveals it, and [[Dispel Magic]] destroys it. You can have only one anchor at a time.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can teleport to the anchor one additional time before the spell ends.
+
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |

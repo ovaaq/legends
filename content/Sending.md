@@ -5,12 +5,14 @@ _[[3rd Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: V, S
 **Mana**:: 3
-**Range**:: 20 metres
+**Range**:: Unlimited
 **Duration**:: Instant
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You send a message of up to 25 words to a [[Creature]] you know. The target hears it in its mind, recognises you as the sender if it knows you, and can answer at once with up to 25 words. Even a [[Creature]] that shares no [[Language]] with you understands the meaning.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+You can reach any distance and even other planes. If the target is on another plane, there is a 5% chance that the message doesn't arrive.
+
+**Upcasting**:: For each additional 1 mana spent, you can add 25 words to the message and to the answer.
 
 **Type**:: [[Enchantment Magic]]
 

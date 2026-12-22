@@ -10,7 +10,7 @@ You have [[Advantage]] on [[Attack Roll|Attack Rolls]] against [[Flat-Footed]] [
 **First Movement.** When an [[Encounter]] begins, before anyone takes a [[Turn]], you can spend 1 [[Haste Point]] to move up to your [[Walking Speed]].
 
 **Tree**:: [[Haste Talent Tree]]
-**Group**:: [[General Talent]]
+**Group**:: [[Martial Talent]]
 **Following**:: [[Opening Strike]]
 
 ---

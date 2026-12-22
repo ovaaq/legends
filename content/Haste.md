@@ -1,20 +1,24 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Choose a [[Willing]] [[Creature]] you can see within range. Until the spell ends, the target gains the following benefits:
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+- Its [[Walking Speed]] increases by 4 metres.
+- Its [[Evasion Class]] increases by 2, and it has [[Advantage]] on [[Agility Saving Throw|Agility Saving Throws]].
+- It has 1 additional [[Action]] on each of its [[Turn|Turns]]. It can use this [[Action]] only for a weapon [[Attack]], movement, [[Hide]] or [[Object Interaction]], alone or as part of a [[Double Action]] or [[Triple Action]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+When the spell ends, weariness catches up with the target. It has 1 fewer [[Action]] on its next [[Turn]] and can't use [[Reaction|Reactions]] until the end of that [[Turn]].
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 3 mana spent, you can target one additional [[Willing]] [[Creature]].
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
@@ -23,4 +27,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #3rd #support #mobility

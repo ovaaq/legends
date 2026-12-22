@@ -1,24 +1,29 @@
-_[[X Level Spell]]_
+_[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 4
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You speak in the tongue of the lower planes and try to bend a [[Fiend]] you can see within range to your will. The target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if it serves a more powerful master.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect, and the target knows who tried to control it.
+**Success:** The target can't [[Attack]] you until the end of your next [[Turn]].
+**Failure:** The target obeys you. As an [[Action]], you can give it a command, which it follows as literally as it can. It won't destroy itself.
+**Critical Failure:** As Failure, and it also protects you from harm.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The target repeats the [[Saving Throw]] each time it takes damage from you or your allies. When the spell ends, it is [[Hostile]] towards you.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 hour.
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #control
+#spell #4th #control

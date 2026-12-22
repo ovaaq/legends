@@ -2,17 +2,15 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]] and its skin takes on the texture of oak bark. Until the spell ends, the target's [[Armour Class]] can't be lower than 16, whatever [[Armour]] it wears.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 2 mana spent, the minimum [[Armour Class]] increases by 1.
 
 **Type**:: [[Warding Magic]]
 

@@ -1,16 +1,25 @@
 _[[2nd Level Spell]]_
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+![[Work in Progress]]
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Casting**:: [[Triple Action]]
+**Components**:: F, S, M\*
+**Mana**:: 2
+**Range**:: Touch
+**Duration**:: 24 hours
 
-**Effect**:: Object that let you hear things with certain range
+_\*A small [[Object]] shaped like an ear._
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Effect**:: You enchant the [[Object]] you touch so that it listens for you. Until the spell ends, you can use an [[Action]] to hear everything within 4 metres of the [[Object]] as if you were there, as long as you are within 1 kilometre of it. While you listen, you are [[Deafened]] to your own surroundings. You can stop as a [[Free Action]].
+
+A [[Creature]] that examines the [[Object]] notices its magic with an [[Investigation]] or [[Arcana]] [[Check]] against your [[Spell Save DC]]. You can have only one ear at a time.
+
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 1 kilometre.
+
+**Type**:: [[Revelation Magic]]
+
+| Related Talents |
+| --------------- |
 
 ---
 

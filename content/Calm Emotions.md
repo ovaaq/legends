@@ -3,16 +3,21 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You press calm onto a group of people. Each [[Humanoid]] in a 4-metre radius [[Sphere]] centred on a point within range must make a [[Charisma Saving Throw]]. A [[Creature]] can choose to fail.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target can't take hostile [[Action|Actions]] until the start of your next [[Turn]].
+**Failure:** Choose one effect for the target: it can't be [[Charmed]] or [[Frightened]], and any such condition on it is suppressed, or it becomes indifferent to [[Creature|Creatures]] it is [[Hostile]] towards.
+**Critical Failure:** Both effects apply.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Indifference ends if the target is attacked, or if it sees one of its friends being harmed.
+
+**Upcasting**:: For each additional 1 mana spent, the radius increases by 1 metre.
 
 **Type**:: [[Enchantment Magic]]
 

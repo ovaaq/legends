@@ -2,17 +2,15 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: F, V
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]]. Until the spell ends, it understands every spoken [[Language]] it hears, and any [[Creature]] that knows at least one [[Language]] understands what it says. The spell doesn't help with written text.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]].
 
 **Type**:: [[Enchantment Magic]]
 

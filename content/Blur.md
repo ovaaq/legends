@@ -2,17 +2,17 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Your outline shifts and wavers. Until the spell ends, [[Creature|Creatures]] have [[Disadvantage]] on [[Attack Roll|Attack Rolls]] against you. A [[Creature]] is unaffected if it doesn't rely on sight or if it has [[Blindsight]] or [[Truesight]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 2 mana spent, you can also affect one [[Willing]] [[Creature]] within 4 metres of you.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Type**:: [[Projection Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |

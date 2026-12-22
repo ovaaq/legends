@@ -8,7 +8,7 @@ _[[2nd Level Martial technique]]_
 
 _\*When your [[Ranged Attack]] hits a [[Creature]]._
 
-**Effect**:: Add 2d10 to the [[Damage Roll]].
+**Effect**:: Add +10 to the [[Damage Roll]].
 
 **Type**:: [[Offensive Technique]]
 

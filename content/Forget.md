@@ -2,17 +2,22 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 3
+**Range**:: 10 metres
 **Duration**:: Instant
 
-_\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
+**Effect**:: You blur the last moments in the mind of a [[Creature]] you can see within range. The target must make an [[Intelligence Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect, and the target knows you cast a spell on it.
+**Success:** No effect.
+**Failure:** The target forgets the last minute and is [[Dazed]] until the end of its next [[Turn]].
+**Critical Failure:** The target forgets the last 10 minutes and is [[Dazed]] until the end of its next [[Turn]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The target doesn't notice the gap unless something points it out. Its wounds and surroundings can still make it suspicious.
+
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Removal Magic]]
 
@@ -21,4 +26,4 @@ _\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
 
 ---
 
-#spell #template #utility
+#spell #3rd #utility

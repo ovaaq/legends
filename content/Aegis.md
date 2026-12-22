@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 3
+**Range**:: 10 metres
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A bright shield closes around a [[Creature]] within range. The target gains 20 [[Temporary Hit Point|Temporary Hit Points]]. While it has any of them, it can't be pushed, pulled or knocked [[Prone]], and it has [[Advantage]] on [[Saving Throw|Saving Throws]] to keep [[Concentration]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+When the last of these [[Temporary Hit Point|Temporary Hit Points]] are lost, the shield bursts. Each [[Creature]] of your choice within 2 metres of the target must succeed on a [[Strength Saving Throw]] or be pushed 2 metres away from it. The [[Temporary Hit Point|Temporary Hit Points]] vanish when the spell ends.
 
-**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d6. You can upcast the spell with a maximum of 3 extra mana.
+**Upcasting**:: For each additional 1 mana spent, the target gains 5 additional [[Temporary Hit Point|Temporary Hit Points]].
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Warding Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #defensive
+#spell #3rd #defensive

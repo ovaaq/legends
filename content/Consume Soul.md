@@ -3,18 +3,23 @@ _[[5th Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 5
-**Range**:: 20 metres
+**Range**:: 10 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You tear at the [[Soul]] of a living [[Creature]] you can see within range. The target must make a [[Charisma Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 8d8 [[Necrotic Damage]], and you regain [[Hit Point|Hit Points]] equal to half the damage dealt.
+**Critical Failure:** The target takes double damage, and you regain [[Hit Point|Hit Points]] equal to half the damage dealt.
+
+If this damage kills the target, you devour its [[Soul]]. You regain 2 [[Mana]], and the target can't be returned to life for 7 days except by a [[6th Level Spell]].
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Alteration Magic]]
+**Type**:: [[Decay Magic]]
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |

@@ -2,17 +2,29 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Reaction]]\*
+**Components**:: V, S
 **Mana**:: 1
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*When a [[Creature]] within range that you can see damages you._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You point at your attacker and wrap it in hellfire. The target must make an [[Agility Saving Throw]].
+
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 3d6 [[Fire Damage]].
+**Critical Failure:** The target takes double damage, and gains [[Burning]] (1).
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+
+**Type**:: [[Evocation Magic]]
+
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[War Spells I.md\|War Spells I]]         |
+| [[Warding Spells I.md\|Warding Spells I]] |
 
 ---
 

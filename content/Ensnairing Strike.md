@@ -2,15 +2,18 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Action]]
+**Components**:: V, S
+**Mana**:: 1
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Thorny vines wait inside your next strike. The next time you hit a [[Creature]] with a weapon [[Attack]] before the spell ends, vines burst from the wound and the target must make a [[Strength Saving Throw]]. A [[Large]] or bigger target has [[Advantage]] on it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Success:** The vines wither and the spell ends.
+**Failure:** The target is [[Restrained]] until the spell ends, and it takes 1d6 [[Piercing Damage]] at the start of each of its [[Turn|Turns]].
+
+The target, or a [[Creature]] that can reach it, can use a [[Double Action]] to make a [[Strength]] [[Check]] against your [[Spell Save DC]]. On a Success, the target is freed and the spell ends.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 

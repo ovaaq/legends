@@ -3,16 +3,19 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: V
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A strong wind circles you in a 2-metre [[Aura]] that moves with you. Until the spell ends:
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+- The [[Aura]] is [[Difficult Terrain]] for [[Creature|Creatures]] other than you.
+- [[Ranged Attack|Ranged Attacks]] have [[Disadvantage]] if they pass in or out of the [[Aura]].
+- Gas, fog and open flames in the [[Aura]] are blown away.
+- [[Creature|Creatures]] in the [[Aura]], including you, are [[Deafened]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the radius of the [[Aura]] increases by 1 metre.
 
 **Type**:: [[Warding Magic]]
 
@@ -25,4 +28,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #2nd
+#spell #2nd #defensive #control

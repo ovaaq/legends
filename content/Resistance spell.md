@@ -2,17 +2,24 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]] and choose a [[Damage Type]]. Until the spell ends, the first time each [[Round]] that the target takes damage of that type, the damage is reduced by 1d6.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the reduction increases by 1d4.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Type**:: [[Warding Magic]]
+
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Dwarven Spells I.md\|Dwarven Spells I]]       |
+| [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[War Spells I.md\|War Spells I]]               |
+| [[Warding Spells I.md\|Warding Spells I]]       |
 
 ---
 

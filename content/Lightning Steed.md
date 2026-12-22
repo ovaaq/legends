@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: 1 minute
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: 10 metres
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A [[Large]] steed made of storm cloud and lightning appears in an unoccupied space within range. It uses the statistics of a [[Horse]], except that its [[Walking Speed]] is 24 metres, it can run across water, and it is immune to [[Lightning Damage]]. Only you can ride it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+When the steed moves through the space of another [[Creature]] or passes within 1 metre of it, that [[Creature]] must succeed on an [[Agility Saving Throw]] or take 1d8 [[Lightning Damage]]. A [[Creature]] can take this damage only once each [[Turn]]. The steed vanishes when it drops to 0 [[Hit Point|Hit Points]] or when you dismiss it as an [[Action]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 hour.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Summon Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #mobility #offensive

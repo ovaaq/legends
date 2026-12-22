@@ -1,24 +1,22 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: 4 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Choose up to three [[Willing]] [[Creature|Creatures]] within range, which can include you. Until the spell ends, each target's [[Walking Speed]] increases by 5 metres, it can [[Dash]] with a single [[Action]] once per [[Turn]], and it has [[Advantage]] on [[Agility Saving Throw|Agility Saving Throws]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]].
 
-**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d6. You can upcast the spell with a maximum of 3 extra mana.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #mobility
+#spell #3rd #mobility

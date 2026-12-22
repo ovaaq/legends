@@ -1,14 +1,22 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[Cantrip]]
-**DURATION**: Instant
+_[[Cantrip]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6. You can upcast the spell with a maximum of 3 extra mana.
+**Casting**:: [[Action]]
+**Components**:: V, S
+**Mana**:: 0
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_[[Warding Magic]]_
+**Effect**:: You trace a warding sign in the air. Until the spell ends, whenever a [[Creature]] makes an [[Attack Roll]] against you, it subtracts 1d4 from the roll.
 
-#defensive
+**Upcasting**:: For each additional 2 mana spent, you can also affect one [[Willing]] [[Creature]] within 2 metres of you.
+
+**Type**:: [[Warding Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #cantrip #defensive

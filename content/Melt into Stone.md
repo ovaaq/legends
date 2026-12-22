@@ -2,17 +2,17 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 8 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You step into a stone surface or [[Object]] large enough to hold your body, and you and everything you carry merge with it. Nothing about the stone shows that you are there. While inside, you can't see out, and you have [[Disadvantage]] on [[Check|Checks]] to hear sounds outside. You can cast spells on yourself.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+You can use movement to leave where you entered, or to travel through connected stone at a speed of 1 metre per [[Turn]]. Minor damage to the stone doesn't hurt you. If it is destroyed or changes shape so that you no longer fit, you are thrown out [[Prone]] and take 6d6 [[Bludgeoning Damage]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can bring one [[Willing]] [[Creature]] you are touching.
 
 **Type**:: [[Distortion Magic]]
 

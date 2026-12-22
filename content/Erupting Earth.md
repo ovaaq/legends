@@ -2,19 +2,24 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
 **Mana**:: 3
-**Range**:: 20 metres
+**Range**:: 40 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A fountain of earth and stone bursts from a point on the ground within range. Each [[Creature]] in a 4-metre radius around that point must make an [[Agility Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 5d6 [[Bludgeoning Damage]].
+**Critical Failure:** The target takes double damage and falls [[Prone]].
+
+The area becomes [[Difficult Terrain]] until someone clears it. Clearing a 1-metre square takes 1 minute.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Evocation Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |

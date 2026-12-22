@@ -1,24 +1,22 @@
-_[[X Level Spell]]_
+_[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 1
+**Range**:: 40 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
-
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You launch a jagged bolt of frost at a [[Creature]] within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 3d6 [[Cold Damage]] and its [[Walking Speed]] is reduced by 4 metres until the end of its next [[Turn]]. On a [[Critical Hit]], the target is also [[Stuck]] until the end of its next [[Turn]].
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Evocation Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #offensive
+#spell #1st #offensive #control

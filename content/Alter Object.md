@@ -2,17 +2,17 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Non-magical]] [[Object]] that fits inside a 1-metre [[Cube]] and isn't being worn or carried by another [[Creature]]. You change its colour, texture, shape and apparent material. It must keep roughly the same volume and weight, and it gains no moving parts.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The altered [[Object]] is no harder or sharper than it was before, and it can't be used as a [[Material Component]]. A [[Creature]] that takes the [[Inspect]] action notices the change with a successful [[Investigation]] [[Check]] against your [[Spell Save DC]]. The [[Object]] returns to its original form when the spell ends.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the [[Cube]] increases by 1 metre.
 
 **Type**:: [[Alteration Magic]]
 

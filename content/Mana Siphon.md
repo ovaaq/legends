@@ -1,24 +1,29 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You tear loose the magic a [[Creature]] holds. Choose a [[Creature]] you can see within range. The target must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target loses 1 [[Mana]].
+**Failure:** The target loses 1d4 + 1 [[Mana]], and you regain half as much.
+**Critical Failure:** The target loses 2d4 + 2 [[Mana]], and you regain half as much.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+For each point of [[Mana]] that the target can't pay, it takes 1d8 [[Psychic Damage]] instead. You can't regain more than 3 [[Mana]] from one casting.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, the target loses 1 additional [[Mana]] on a Failure. This doesn't increase the [[Mana]] you regain.
+
+**Type**:: [[Decay Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #offensive #control

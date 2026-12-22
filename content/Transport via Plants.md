@@ -1,24 +1,22 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 6
+**Range**:: 4 metres
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You link a [[Large]] or bigger plant within range to another plant of similar size, at any distance on the same plane. You must have seen or touched the other plant at least once. Until the spell ends, any [[Creature]] can step into one plant and out of the other by using 2 metres of movement.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 minute.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Distortion Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #6th #mobility

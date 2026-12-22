@@ -2,20 +2,25 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: 1 minute
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You paint a huge moving image across the sky above you. It can be up to 200 metres wide and can show your own face and gestures, a symbol, a scene you remember or anything you can picture. Everyone within 10 kilometres who can see the sky can see it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The image speaks with your voice if you wish, and it can be heard clearly within 2 kilometres. It gives off faint light but causes no harm. As an [[Action]], you can change what it shows.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, both distances double.
+
+**Type**:: [[Projection Magic]]
+
+| Related Talents |
+| --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #utility
 
 ![[99 - Files/Pasted image 20260628220109.png]]

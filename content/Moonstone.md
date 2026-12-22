@@ -9,6 +9,7 @@ _[[Gemstone]] & [[Spell Component]]_
 | 4 [[Karat]] [[Moonstone]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Moonstone]] | 10 g   | 200 gp |
 
-| Spell                                              | Casting Time | Components  | Mana | Range     | Duration |
-| -------------------------------------------------- | ------------ | ----------- | ---- | --------- | -------- |
-| [[Legend Lore.md\|Legend Lore]] | **▶▶▶⚡〇**    | F, V, S, M\* | 0    | 20 metres | Instant  |
+| Spell                                              | Casting Time                                           | Components  | Mana | Range | Duration |
+| -------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | ----- | -------- |
+| [[Legend Lore.md\|Legend Lore]] | 10 minutes                                             | F, V, S, M\* | 5    | Self  | Instant  |
+| [[True Seeing.md\|True Seeing]] | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 6    | Touch | 1 hour   |

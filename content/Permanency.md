@@ -1,24 +1,26 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 10 minutes
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 6
+**Range**:: Touch
+**Duration**:: Permanent
 
-_\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
+_\*A 5-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You weave a spell into the world for good. Choose an active spell of 3rd level or lower that you cast and that affects a [[Creature]], [[Object]] or place you touch. Its duration becomes Permanent, and it no longer needs your [[Concentration]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+You can't choose a spell that creates or controls a [[Creature]], that deals damage, or that restores [[Hit Point|Hit Points]] or [[Mana]]. A [[Creature]], [[Object]] or place can hold only one permanent spell, and you can maintain a number of them equal to half your [[Spellcasting]] [[Rank]]. [[Dispel Magic]] treats the spell as a [[6th Level Spell]], and you can end it at any time.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 2 mana spent, the highest level of spell you can choose increases by 1.
+
+**Type**:: [[Alteration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #6th #utility

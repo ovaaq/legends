@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[Cantrip]]_
 
 ![[Work in Progress]]
 
 **Casting**:: [[Action]]
-**Components**:: F, V, S, M\*
+**Components**:: V, S
 **Mana**:: 0
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
+**Effect**:: You wipe away the writing on one [[Non-magical]] [[Object]] within range, such as a page, a sign or a carved tablet no larger than 1 metre on a side. You choose whether all of it or only a part disappears. If a [[Creature]] is holding the [[Object]], it can make an [[Agility Saving Throw]] to prevent this.
 
-**Effect**:: delete all writing from non magical object
+[[Magical]] writing isn't affected.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can affect one additional [[Object]] or 10 additional pages of a book.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Removal Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #utility
+#spell #cantrip #utility

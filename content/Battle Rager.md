@@ -5,7 +5,7 @@ _You stop holding back, and rage against the world._
 
 **Rage Points.** You have 2 [[Rage Point|Rage Points]], which fuel your rage abilities. You regain all expended [[Rage Point|Rage Points]] when you finish a [[Long Rest]].
 
-**Rage.** As an [[Action]], you can expend 1 [[Rage Point]] to enter a rage. While raging:
+**Rage.** As an [[Action]], you can expend 1 [[Rage Point]] to enter a rage if you aren't wearing [[Armour]]. You can still wield a [[Shield]]. While raging:
 
 - You have [[Advantage]] on [[Strength]] [[Check|Checks]] and [[Strength Saving Throw|Strength Saving Throws]].
 - Your [[Strength]] is temporarily increased by 1.

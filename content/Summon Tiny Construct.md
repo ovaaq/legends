@@ -4,16 +4,17 @@ _[[1st Level Spell]]_
 
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
-**Mana**:: 0
+**Mana**:: 1
+**Range**:: 4 metres
+**Duration**:: 1 hour
 
-**Range**:: 20 metres
-**Duration**:: Instant
+_\*A handful of scrap metal, wood or stone._
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You assemble a [[Tiny]] [[Construct]] from the materials you provide. It has an [[Armour Class]] of 14, an [[Evasion Class]] of 12, 8 [[Hit Point|Hit Points]], a [[Walking Speed]] of 5 metres and a [[Strength]] of -2. It is immune to [[Poison Damage]] and [[Psychic Damage]]. It falls apart when it drops to 0 [[Hit Point|Hit Points]] or when the spell ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The construct shares your [[Turn]], and you can use an [[Action]] to command it. It can use simple tools, carry up to 5 kg, or strike a [[Creature]] within 1 metre. Use your [[Spell Attack Modifier]] for the [[Attack]], which deals 1d6 [[Bludgeoning Damage]] on a hit.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the construct gains 4 [[Hit Point|Hit Points]] and its damage increases by 1.
 
 **Type**:: [[Summon Magic]]
 

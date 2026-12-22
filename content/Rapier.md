@@ -5,9 +5,9 @@ _Piercing through._
 **Weight**:: 1 kg
 **Cost**:: 1 gp
 **Attack**:: [[Action]]
-**Damage**:: 1d4 + ½ [[Strength]]
+**Damage**:: 1d4 + ½ [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Finesse]], [[Accurate]]
+**Properties**:: [[Intricate]], [[Accurate]]
 
 ---
 

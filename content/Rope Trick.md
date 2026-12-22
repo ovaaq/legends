@@ -1,20 +1,22 @@
-_[[X Level Spell]]_
+_[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: V, S, M\*
+**Mana**:: 2
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A [[Rope]] up to 20 metres long._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: One end of the rope you touch rises into the air until the rope hangs straight up. At the top, an invisible entrance opens to a space outside the world. Up to eight [[Medium]] or smaller [[Creature|Creatures]] can climb the rope and fit inside, and the rope can be pulled up after them.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+[[Attack|Attacks]] and spells can't pass through the entrance in either direction. Those inside can see out through a 1-metre window. When the spell ends, everything inside drops out.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 hour.
+
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -22,4 +24,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #2nd #utility

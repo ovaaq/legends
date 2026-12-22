@@ -2,19 +2,17 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 2
+**Range**:: Touch
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]]. Until the spell ends, the target gains a [[Climbing Speed]] equal to its [[Walking Speed]]. It can move up, down and across walls and hang upside down from ceilings while keeping its hands free.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Alteration Magic]]
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
@@ -23,4 +21,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #1st #mobility
+#spell #2nd #mobility

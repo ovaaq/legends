@@ -2,19 +2,22 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 2
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Force tears weapons from your enemies' hands. Choose up to three [[Creature|Creatures]] you can see within range. Each target must make a [[Strength Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target has [[Disadvantage]] on its next [[Attack Roll]] before the end of its next [[Turn]].
+**Failure:** The target drops one weapon or other held [[Object]] of your choice, which lands 2 metres away in a direction you choose.
+**Critical Failure:** The target drops everything it is holding, and each [[Object]] lands 4 metres away.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                        |
 | ------------------------------------------------------ |

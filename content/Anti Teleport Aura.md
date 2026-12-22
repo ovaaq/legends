@@ -1,20 +1,23 @@
-_[[X Level Spell]]_
+_[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
+**Mana**:: 1
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You anchor the space around you. Whenever another [[Creature]] tries to teleport into, out of or within a 4-metre [[Aura]] around you, it must make a [[Charisma Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Success:** The teleportation works as normal.
+**Failure:** The teleportation fails, and any [[Mana]] spent on it is lost.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+You can choose [[Creature|Creatures]] that the [[Aura]] doesn't affect. The spell doesn't stop [[Creature|Creatures]] that are travelling through a permanent portal.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the radius of the [[Aura]] increases by 1 metre.
+
+**Type**:: [[Warding Magic]]
 
 | Related Talents |
 | --------------- |

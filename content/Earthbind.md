@@ -2,19 +2,24 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 40 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Ribbons of heavy force wrap around a [[Creature]] you can see within range. The target must make a [[Strength Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target's [[Flying Speed]] is halved until the start of your next [[Turn]].
+**Failure:** The target's [[Flying Speed]] becomes 0. If it is in the air, it descends 20 metres each [[Round]] and lands without taking [[Falling Damage]].
+**Critical Failure:** As Failure, but the target falls at once, takes [[Falling Damage]] and lands [[Prone]].
 
-**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d6.
+At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on a Success.
 
-**Type**::
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
+
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |

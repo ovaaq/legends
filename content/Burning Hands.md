@@ -3,16 +3,21 @@ _[[1st Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: V, S
 **Mana**:: 1
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A sheet of flame shoots from your outstretched fingers. Each [[Creature]] in a 4-metre [[Cone]] must make an [[Agility Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 4d4 [[Fire Damage]].
+**Critical Failure:** The target takes double damage, and gains [[Burning]] (1).
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+A [[Flammable]] [[Object]] hit by this spell ignites if it isn't being worn or carried.
+
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d4.
 
 **Type**:: [[Evocation Magic]]
 

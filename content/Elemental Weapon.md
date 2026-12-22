@@ -2,19 +2,17 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Non-magical]] weapon and choose an [[Elemental Damage]] type. Until the spell ends, the weapon counts as [[Magical]], has a +1 bonus to [[Attack Roll|Attack Rolls]], and deals an additional 1d6 damage of the chosen type on a hit.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 2 mana spent, the bonus to [[Attack Roll|Attack Rolls]] increases by 1 and the additional damage by 1d4.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |

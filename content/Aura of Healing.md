@@ -1,22 +1,22 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V
+**Mana**:: 3
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Healing energy fills a 4-metre [[Aura]] around you and moves with you. When you cast the spell, and as an [[Action]] on each of your later [[Turn|Turns]], one [[Creature]] of your choice in the [[Aura]], which can be you, regains 2d6 [[Hit Point|Hit Points]]. A [[Creature]] can't lose its [[Bleeding]] or [[Dying]] condition this way unless you target it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d4.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Type**:: [[Restoration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #support
+#spell #3rd #support

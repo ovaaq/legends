@@ -3,16 +3,26 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Choose a [[Metal]] [[Object]] you can see within range, such as a weapon or a suit of [[Armour]], and make it glow red-hot. A [[Creature]] touching the [[Object]] takes 2d8 [[Fire Damage]] when you cast the spell. As a [[Double Action]] on each of your later [[Turn|Turns]], you can deal this damage again.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Creature]] holding or wearing the [[Object]] must make a [[Constitution Saving Throw]] each time it takes this damage.
+
+**Success:** No further effect.
+**Failure:** The [[Creature]] drops the [[Object]] if it can. If it can't, it has [[Disadvantage]] on [[Attack Roll|Attack Rolls]] and [[Check|Checks]] until the start of your next [[Turn]].
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+
+**Type**:: [[Alteration Magic]]
+
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Dwarven Spells II.md\|Dwarven Spells II]]     |
+| [[Elemental Spells II.md\|Elemental Spells II]] |
 
 ---
 

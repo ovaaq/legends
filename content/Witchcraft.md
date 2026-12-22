@@ -1,12 +1,30 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[Cantrip]]
-**DURATION**: Instant
+_[[Cantrip]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 0
+**Range**:: 10 metres
+**Duration**:: 10 minutes
 
-_[[Evocation Magic]]_
+**Effect**:: You work a small piece of hedge magic. Choose one of the following effects within range:
+
+- An animal the size of a cat or smaller stares, follows or flees from a person you point at.
+- Milk sours, bread goes stale or a small plant wilts.
+- A door, shutter or cupboard creaks, rattles or swings open if it isn't locked.
+- A [[Creature]] that can see you feels a chill or a prickle on its neck.
+- A mixture you stir changes its colour, smell or smoke.
+
+You can have up to three effects active at a time.
+
+**Upcasting**:: For each additional 1 mana spent, you can create one additional effect with the same casting.
+
+**Type**:: [[Alteration Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #cantrip #utility

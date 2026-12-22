@@ -1,20 +1,25 @@
-_[[X Level Spell]]_
+_[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 1
+**Range**:: 4 metres
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You call a [[Tiny]] elemental of air, earth, fire or water. It has an [[Evasion Class]] of 14, 6 [[Hit Point|Hit Points]] and a [[Walking Speed]] of 5 metres. It disappears when it drops to 0 [[Hit Point|Hit Points]] or when the spell ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+- **Air.** Gains a [[Flying Speed]] of 8 metres and deals [[Lightning Damage]].
+- **Earth.** Gains 4 more [[Hit Point|Hit Points]] and deals [[Bludgeoning Damage]].
+- **Fire.** Sheds [[Bright Light]] in a 2-metre radius, ignites [[Flammable]] [[Object|Objects]] and deals [[Fire Damage]].
+- **Water.** Gains a [[Swimming Speed]] of 8 metres and deals [[Cold Damage]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The elemental shares your [[Turn]], and you can use an [[Action]] to command it. Use your [[Spell Attack Modifier]] for its [[Attack]] against a [[Creature]] within 1 metre, which deals 1d6 damage on a hit.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, you summon one additional elemental.
+
+**Type**:: [[Summon Magic]]
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
@@ -24,4 +29,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #1st #offensive #utility

@@ -1,24 +1,26 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 1 hour
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 5
+**Range**:: Touch
+**Duration**:: Permanent
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 5-[[Karat]] [[Emerald]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You touch a [[Natural Beast]] or a plant with little or no mind of its own. Its [[Intelligence]] becomes 0, it learns one [[Language]] you know, and it can think and speak like a person. A plant can also move its roots, branches and vines like limbs, and it gains human-like senses and a [[Walking Speed]] of 4 metres.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The target is [[Friendly]] towards you for 28 days, or until you or your allies harm it. After that, it decides for itself how it feels about you, based on how you have treated it.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the target's [[Intelligence]] increases by 1.
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #utility
+#spell #5th #utility

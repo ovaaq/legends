@@ -3,18 +3,23 @@ _[[3rd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Your heartbeat becomes a wave of force. When you cast the spell, and as an [[Action]] on each of your later [[Turn|Turns]], you release a pulse. Each other [[Creature]] within 4 metres of you must make a [[Strength Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 2d8 [[Bludgeoning Damage]] and is pushed 2 metres away from you.
+**Critical Failure:** The target takes double damage, is pushed 4 metres away from you and falls [[Prone]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+You can release only one pulse each [[Turn]].
 
-**Type**:: [[Enchantment Magic]]
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d4.
+
+**Type**:: [[Evocation Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |

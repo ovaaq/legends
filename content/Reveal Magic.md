@@ -1,18 +1,24 @@
 _[[3rd Level Spell]]_
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+![[Work in Progress]]
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-**Effect**:: See through [[Illusion]], [[Invisibility]], etc.
+**Effect**:: Your sight cuts through deception. Until the spell ends, within 20 metres you see [[Invisible]] [[Creature|Creatures]] and [[Object|Objects]], you recognise illusions for what they are, and you notice disguises and shape changes made by magic, though not what lies beneath them. You also see the aura of each [[Magical]] effect and know which [[Strand of Magic]] it belongs to.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+As an [[Action]], you can point at one illusion or [[Invisible]] [[Creature]] you can see. Until the end of your next [[Turn]], everyone else sees it as you do.
+
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 10 metres.
 
 **Type**:: [[Revelation Magic]]
+
+| Related Talents                                                      |
+| -------------------------------------------------------------------- |
+| [[Knowledge Spells III.md\|Knowledge Spells III]] |
 
 ---
 

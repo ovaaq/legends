@@ -3,18 +3,22 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You speak into an open flame at least as large as a candle, and it links to another fire you know of. The second fire must be one you have seen before, or one burning near a [[Creature]] you know well, and it must be within 100 kilometres.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+Until the spell ends, sounds near one fire can be heard at the other, and faces close to one flame appear in the other. [[Creature|Creatures]] on both sides can talk freely. The spell ends if either fire goes out.
 
-communication between two fires.
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 100 kilometres.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Type**:: [[Revelation Magic]]
+
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Elemental Spells II.md\|Elemental Spells II]] |
 
 ---
 

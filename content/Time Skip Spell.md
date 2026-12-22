@@ -1,20 +1,25 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
+**Mana**:: 3
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You throw a [[Creature]] you can see within range a short way into the future. The target must make a [[Charisma Saving Throw]]. A [[Willing]] [[Creature]] can choose to fail.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target flickers and can't use [[Reaction|Reactions]] until the start of its next [[Turn]].
+**Failure:** The target vanishes and reappears in the same space at the end of its next [[Turn]]. It misses that [[Turn]], and no time passes for it.
+**Critical Failure:** The target vanishes and misses its next two [[Turn|Turns]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Nothing can affect the target while it is gone. Its [[Condition|Conditions]] and spell durations are paused. If its space is occupied when it returns, it appears in the nearest unoccupied space.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
+
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -22,4 +27,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #3rd #control

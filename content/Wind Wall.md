@@ -2,17 +2,22 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 40 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A wall of strong wind rises from the ground at a point within range. It is up to 15 metres long, 4 metres high and 30 centimetres thick, and it can follow any path along the ground. Each [[Creature]] in its area when it appears must make a [[Strength Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 4d6 [[Bludgeoning Damage]].
+**Critical Failure:** The target takes double damage and is pushed 4 metres.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The wind keeps out fog, smoke, gas and loose materials. [[Small]] flying [[Creature|Creatures]] and [[Object|Objects]] can't pass through it. Arrows, bolts and similar ammunition fly off course and miss automatically, but boulders and siege ammunition aren't affected.
+
+**Upcasting**:: For each additional 1 mana spent, the length increases by 5 metres.
 
 **Type**:: [[Conjuration Magic]]
 

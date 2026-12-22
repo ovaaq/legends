@@ -2,19 +2,21 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
+**Casting**:: 1 minute
 **Components**:: F, V, S, M\*
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*10 grams of [[Incense]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You pour power into your familiar. Until the spell ends, it can take the form of a [[Natural Beast]] or [[Magical Beast]] with [[Threat Level]] 1 or lower, it gains 15 additional [[Hit Point|Hit Points]], and its [[Intelligence]] becomes 0.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The familiar shares your [[Turn]] and can [[Attack]]. It can speak one [[Language]] you know, and your telepathic link reaches 1 kilometre. Once before the spell ends, you can cast one spell of 1st level or lower as if you stood in the familiar's space.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the familiar gains 5 additional [[Hit Point|Hit Points]] and can deliver one additional spell.
+
+**Type**:: [[Summon Magic]]
 
 | Related Talents                                              |
 | ------------------------------------------------------------ |

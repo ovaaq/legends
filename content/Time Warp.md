@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 5
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You speed up time for your allies. Choose up to four [[Willing]] [[Creature|Creatures]] within range, which can include you. Until the spell ends, each target has 1 additional [[Action]] on each of its [[Turn|Turns]], which it can't use to cast a spell. Each target also has a +2 bonus to [[Initiative]] and to its [[Evasion Class]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+When the spell ends, each target gains [[Exhausted]] (1). A [[Creature]] can't gain an additional [[Action]] from both this spell and [[Haste]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]].
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Distortion Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #5th #support #mobility

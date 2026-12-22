@@ -1,20 +1,18 @@
-_[[X Level Spell]]_
+_[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: S
+**Mana**:: 1
+**Range**:: Self
+**Duration**:: 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Until the spell ends, you can speak telepathically with any [[Creature]] you can see within 10 metres of you. Once you have spoken to a [[Creature]] this way, it can answer you in the same manner. You need a shared [[Language]] to exchange words, but simple images and feelings pass between any two minds.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 10 metres.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents |
 | --------------- |

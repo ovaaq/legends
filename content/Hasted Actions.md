@@ -8,7 +8,7 @@ _Flavour._
 **Hasted Actions.** Once per [[Turn]], you can spend 1 [[Haste Point]] to reduce the cost of any [[Action]] other than casting a [[Spell]] or [[Attack|Attacking]] by 1, to a minimum of 1 [[Action]]. An Action's cost can be reduced only once.
 
 **Tree**:: [[Haste Talent Tree]]
-**Group**:: [[General Talent]]
+**Group**:: [[Martial Talent]]
 **Following**:: [[Swift Initiative]], [[Always Prepared]], [[Quick Hands]]
 
 ---

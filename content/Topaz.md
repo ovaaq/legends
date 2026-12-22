@@ -11,5 +11,6 @@ _[[Gemstone]] & [[Spell Component]]_
 
 | Spell                                                  | Casting Time                                           | Components  | Mana | Range     | Duration  |
 | ------------------------------------------------------ | ------------------------------------------------------ | ----------- | ---- | --------- | --------- |
+| [[Arcane Lock.md\|Arcane Lock]]     | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | Touch     | Permanent |
 | [[Gentle Repose.md\|Gentle Repose]] | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | Touch     | Permanent |
 | [[Mindward.md\|Mindward]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 10 metres | 1 hour    |

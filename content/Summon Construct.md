@@ -4,16 +4,21 @@ _[[3rd Level Spell]]_
 
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
-**Mana**:: 0
+**Mana**:: 3
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 hour
 
-**Range**:: 20 metres
-**Duration**:: Instant
+_\*Scrap metal, clay or stone weighing at least 10 kg._
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You bring together a [[Medium]] construct in an unoccupied space within range. It has an [[Armour Class]] of 15, an [[Evasion Class]] of 8, 30 [[Hit Point|Hit Points]], a [[Walking Speed]] of 6 metres and a [[Strength]] of +4. It is immune to [[Poison Damage]] and [[Psychic Damage]] and can't be [[Charmed]], [[Frightened]] or [[Poisoned]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+It shares your [[Turn]], and you can use an [[Action]] to command it. Use your [[Spell Attack Modifier]] for its [[Attack]] against a [[Creature]] within 1 metre, which deals 2d8 [[Bludgeoning Damage]] on a hit. The construct falls apart when it drops to 0 [[Hit Point|Hit Points]] or when the spell ends.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+- **Clay.** Regains 1d6 [[Hit Point|Hit Points]] at the start of your [[Turn]].
+- **Metal.** Has [[Resistance]] to [[Fire Damage]], and its [[Armour Class]] is 17.
+- **Stone.** A [[Creature]] it hits can't use [[Reaction|Reactions]] until the start of its next [[Turn]].
+
+**Upcasting**:: For each additional 1 mana spent, the construct gains 5 [[Hit Point|Hit Points]] and its damage increases by 1.
 
 **Type**:: [[Summon Magic]]
 

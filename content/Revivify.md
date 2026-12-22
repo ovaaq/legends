@@ -5,14 +5,14 @@ _[[4th Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 4
-**Range**:: 20 metres
+**Range**:: Touch
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 3-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You touch a [[Creature]] that has died within the last 10 minutes. If its [[Soul]] is [[Willing]], it returns to life with [[Hit Point|Hit Points]] equal to 1d8 + your [[Sorcery]] and gains [[Exhausted]] (2). The spell doesn't restore missing body parts, and it can't revive a [[Creature]] that died of old age or is missing a vital part of its body.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the target regains 1d8 additional [[Hit Point|Hit Points]].
 
 **Type**:: [[Restoration Magic]]
 

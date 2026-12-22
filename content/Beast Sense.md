@@ -3,16 +3,16 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Natural Beast]]. While the spell lasts, you can use an [[Action]] to see through its eyes, hear through its ears and smell what it smells, and you gain any special senses it has. You can use an [[Action]] to return to your own senses.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+While you use the beast's senses, you are [[Blinded]] and [[Deafened]] to your own surroundings. The link holds as long as you and the beast are within 2 kilometres of each other.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 hour.
 
 **Type**:: [[Alteration Magic]]
 

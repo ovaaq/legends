@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 3
+**Range**:: Touch
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Your touch makes living flesh die. Make a [[Touch Spell Attack]] against a [[Creature]] within reach. On a hit, the target takes 4d8 [[Necrotic Damage]], and dead tissue spreads from the wound. At the start of each of its [[Turn|Turns]], it takes 1d8 [[Necrotic Damage]] and its [[Hit Point Maximum]] is reduced by the same amount until its next [[Long Rest]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+At the end of each of its [[Turn|Turns]], the target can make a [[Constitution Saving Throw]], ending the spell on a Success. The spell has no effect on [[Undead]] or [[Construct|Constructs]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the first damage roll increases by 1d6.
 
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Decay Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #offensive

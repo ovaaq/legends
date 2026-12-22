@@ -1,14 +1,18 @@
 _[[3rd Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Reaction]]\*
-**Components**:: F, V, S
+**Components**:: V
 **Mana**:: 3
 **Range**:: Self
-**Duration**:: [[Concentration]], 1 Minute
+**Duration**:: 1 minute
 
-**Effect**:: when you take damage teleport 10 metres and turn [[Invisible]].
+_\*When you take damage._
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Effect**:: You vanish from the blow and teleport up to 10 metres to an unoccupied space you can see. You are [[Invisible]] until the spell ends, or until you [[Attack]], deal damage or cast a spell. You still take the triggering damage.
+
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 4 metres.
 
 **Type**:: [[Distortion Magic]]
 
@@ -18,4 +22,4 @@ _[[3rd Level Spell]]_
 
 ---
 
-#spell #template
+#spell #3rd #defensive #mobility

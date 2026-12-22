@@ -1,20 +1,25 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 6
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You suggest a reasonable, non-harmful course of activity to up to ten [[Creature|Creatures]] within range that can hear and understand you. Each target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if you or your allies are fighting it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** No effect.
+**Failure:** The target is [[Charmed]] and follows the suggestion. It realises that it was magically manipulated when the spell ends.
+**Critical Failure:** As Failure, but it never realises that it was magically manipulated.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The spell ends for a target when it completes the suggestion, or if you or your allies damage it.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, you can target two additional [[Creature|Creatures]].
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
@@ -22,4 +27,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #6th #control

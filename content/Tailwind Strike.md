@@ -1,20 +1,18 @@
-_[[X Level Spell]]_
+_[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Casting**:: [[Action]]
+**Components**:: S
+**Mana**:: 1
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A gust carries you forward. You move up to 6 metres in a straight line, and this movement doesn't trigger [[Reaction|Reactions]]. If you end it within reach of a [[Creature]], you can make one [[Attack]] with a [[Melee Weapon]] against it as part of the spell. On a hit, the [[Attack]] deals an additional 1d6 [[Slashing Damage]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 2 metres and the additional damage by 1d4.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
@@ -25,4 +23,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #1st #mobility #offensive

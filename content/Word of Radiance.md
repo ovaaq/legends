@@ -1,12 +1,26 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[Cantrip]]
-**DURATION**: Instant
+_[[Cantrip]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Triple Action]]
+**Components**:: F, V
+**Mana**:: 0
+**Range**:: 1 metre
+**Duration**:: Instant
 
-_[[Evocation Magic]]_
+**Effect**:: You speak a holy word, and burning light flares from you. Each [[Creature]] of your choice that you can see within range must make a [[Constitution Saving Throw]].
+
+**Success:** The target takes no damage.
+**Failure:** The target takes 1d6 [[Radiant Damage]].
+**Critical Failure:** The target takes double damage.
+
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d4.
+
+**Type**:: [[Evocation Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #cantrip #offensive

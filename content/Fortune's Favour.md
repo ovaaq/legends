@@ -2,17 +2,22 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: 1 minute
+**Components**:: V, S, M\*
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 10 metres
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*5 grams of Pearl Dust, consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You bend the odds towards a [[Willing]] [[Creature]] you can see within range, which can be you. Once before the spell ends, when the target makes an [[Attack Roll]], a [[Check]] or a [[Saving Throw]], or when a [[Creature]] makes an [[Attack Roll]] against it, the target can roll an additional d20 and choose which of the two results is used.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]].
+
+**Type**:: [[Revelation Magic]]
+
+| Related Talents |
+| --------------- |
 
 ---
 

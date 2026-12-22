@@ -2,17 +2,17 @@ _[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 6
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A 2-metre [[Aura]] of dead magic surrounds you and moves with you. Within the [[Aura]], spells can't be cast, [[Magical Action|Magical Actions]] can't be used, and [[Magic Item|Magic Items]] count as [[Non-magical]]. Nobody can teleport into or out of the [[Aura]] or travel through it to another plane.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+Spells and other magical effects are suppressed while they are inside the [[Aura]], but their duration keeps running. Summoned [[Creature|Creatures]] vanish while they are in the [[Aura]] and return to the same space once it is clear. Effects created by a deity or an artifact aren't affected.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the radius of the [[Aura]] increases by 1 metre.
 
 **Type**:: [[Removal Magic]]
 

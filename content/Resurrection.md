@@ -2,17 +2,19 @@ _[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
+**Casting**:: 1 hour
 **Components**:: F, V, S, M\*
 **Mana**:: 6
-**Range**:: 20 metres
+**Range**:: Touch
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 5-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You touch a [[Creature]] that has been dead for no more than one year, or any part of its body. If its [[Soul]] is free and [[Willing]] to return, it comes back to life with half of its [[Hit Point Maximum]]. The spell closes mortal wounds, restores missing body parts and ends all poisons, and any disease or curse that isn't [[Magical]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The spell can't bring back [[Undead]] or a [[Creature]] that died of old age. The return is hard on the body. The target gains [[Exhausted]] (4), which is reduced by 1 each time it completes a [[Long Rest]]. You gain [[Exhausted]] (2) and can't cast this spell again for 7 days.
+
+**Upcasting**:: For each additional 1 mana spent, the target can have been dead for 10 more years.
 
 **Type**:: [[Restoration Magic]]
 
@@ -21,4 +23,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #6th
+#spell #6th #support

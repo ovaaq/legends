@@ -3,17 +3,31 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-
+**Components**:: F, V, S
+**Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Thick, sticky webs fill a 4-metre [[Cube]] within range. They need two solid surfaces to hang between, or they collapse at the start of your next [[Turn]]. The webs are [[Difficult Terrain]] and block clear sight.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A [[Creature]] that starts its [[Turn]] in the webs or enters them must make an [[Agility Saving Throw]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Critical Success:** No effect.
+**Success:** The target isn't caught, but its [[Walking Speed]] is halved until the end of the [[Turn]].
+**Failure:** The target is [[Restrained]].
+**Critical Failure:** The target is [[Restrained]] and [[Prone]].
+
+A [[Restrained]] [[Creature]] can use a [[Double Action]] to make a [[Strength]] [[Check]] against your [[Spell Save DC]] to break free. The webs are [[Flammable]]. Fire burns away a 1-metre [[Cube]] in one [[Round]], and a [[Creature]] inside it takes 2d4 [[Fire Damage]].
+
+**Upcasting**:: For each additional 1 mana spent, the [[Cube]] increases by 1 metre.
+
+**Type**:: [[Conjuration Magic]]
+
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Beast Spells II.md\|Beast Spells II]]       |
+| [[Nature Spells II.md\|Nature Spells II]]     |
+| [[Symbiote Spells II.md\|Symbiote Spells II]] |
 
 ---
 

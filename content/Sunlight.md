@@ -3,16 +3,16 @@ _[[3rd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 40 metres
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A small sun rises at a point within range or on an [[Object]] you touch. It sheds [[Bright Light]] in a 20-metre radius and [[Dim Light]] for another 20 metres. This light counts as sunlight, so it helps plants grow and harms [[Creature|Creatures]] that can't bear the sun.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+Any darkness created by a spell of 3rd level or lower that overlaps the light ends. If the light comes from an [[Object]], covering the [[Object]] blocks it.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, both distances increase by 5 metres.
 
 **Type**:: [[Conjuration Magic]]
 

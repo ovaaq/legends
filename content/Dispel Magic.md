@@ -3,16 +3,14 @@ _[[3rd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
+**Range**:: 40 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Choose one [[Creature]], [[Object]] or magical effect within range. Every spell of 3rd level or lower on the target ends. For each higher-level spell on it, make a [[Spellcasting]] [[Check]] against a DC of 12 + the spell's level. On a Success, that spell ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the highest level of spell that ends automatically increases by 1.
 
 **Type**:: [[Removal Magic]]
 

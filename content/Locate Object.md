@@ -3,17 +3,23 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Describe or name an [[Object]] you know. You sense the direction to it, and whether it is moving, while it is within 400 metres of you. You can search for one specific [[Object]] that you have seen from close by, or for the nearest [[Object]] of a kind, such as a key or a sword.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+A thin sheet of lead between you and the [[Object]] blocks the spell.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the distance increases by 400 metres.
+
+**Type**:: [[Revelation Magic]]
+
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Knowledge Spells II.md\|Knowledge Spells II]] |
 
 ---
 
-#spell #2nd #offensive
+#spell #2nd #utility #offensive

@@ -2,19 +2,24 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
+**Range**:: 40 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You thicken time around up to six [[Creature|Creatures]] of your choice in a 10-metre [[Cube]] within range. Each target must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target's [[Walking Speed]] is halved until the end of its next [[Turn]].
+**Failure:** The target's [[Walking Speed]] is halved, its [[Evasion Class]] is reduced by 2, it can't use [[Reaction|Reactions]], and it has 1 fewer [[Action]] on each of its [[Turn|Turns]].
+**Critical Failure:** As Failure, and the target has [[Disadvantage]] on [[Agility Saving Throw|Agility Saving Throws]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on itself on a Success.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
+
+**Type**:: [[Distortion Magic]]
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |

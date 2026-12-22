@@ -2,17 +2,15 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 1
+**Range**:: Self
+**Duration**:: 10 minutes
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You can understand [[Natural Beast|Natural Beasts]] and speak with them until the spell ends. Most beasts have little to say about anything beyond food, danger and company, but they can describe nearby places, [[Creature|Creatures]] and events from the last day. The spell doesn't make a beast friendly, and you can use [[Charisma]] skills on it as you would on a person.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 10 minutes.
 
 **Type**:: [[Enchantment Magic]]
 

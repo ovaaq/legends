@@ -1,12 +1,23 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[1st Level Spell]]
-**DURATION**: Instant
+_[[1st Level Spell]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 1
+**Range**:: Self
+**Duration**:: 1 hour
 
-_[[Decay Magic]]_
+**Effect**:: You draw the stillness of the grave over yourself. Until the spell ends, mindless [[Undead]] ignore you unless you [[Attack]] them or harm them with a spell, and other [[Undead]] have [[Disadvantage]] on [[Check|Checks]] to notice you. You give off no body heat, scent or heartbeat.
+
+**Upcasting**:: For each additional 1 mana spent, you can also affect one [[Willing]] [[Creature]] within 2 metres of you.
+
+**Type**:: [[Decay Magic]]
+
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Vampire Spells I.md\|Vampire Spells I]] |
+
+---
+
+#spell #1st #utility #defensive

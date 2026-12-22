@@ -2,17 +2,28 @@ _[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Reaction]]\*
+**Components**:: F, V, S
 **Mana**:: 4
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*When a spell of 4th level or lower targets only you._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You catch the spell on a mirror of force. Make a [[Spellcasting]] [[Check]] against a DC of 12 + the spell's level.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Critical Success:** The spell has no effect on you. It targets its caster instead, using the caster's own [[Spell Attack Modifier]] and [[Spell Save DC]].
+**Success:** The spell has no effect on you.
+**Failure:** You have [[Resistance]] to the spell's damage and [[Advantage]] on [[Saving Throw|Saving Throws]] against it.
+**Critical Failure:** No effect.
+
+**Upcasting**:: For each additional 1 mana spent, the highest level of spell you can reflect increases by 1.
+
+**Type**:: [[Warding Magic]]
+
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Harmony Spells IV.md\|Harmony Spells IV]] |
 
 ---
 

@@ -3,18 +3,23 @@ _[[3rd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: V
 **Mana**:: 3
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You speak warmly to one [[Humanoid]] within range that can hear and understand you. The target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if you or your allies are fighting it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect, and the target knows you tried to charm it.
+**Success:** No effect.
+**Failure:** The target is [[Charmed]] and treats you as a dear friend. It gladly does favours that aren't harmful or against its nature.
+**Critical Failure:** As Failure, and when the spell ends it doesn't realise that it was [[Charmed]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Each time you ask for something risky, the target repeats the [[Saving Throw]], ending the spell on a Success. The spell also ends if you or your allies damage it.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Humanoid]].
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |

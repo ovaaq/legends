@@ -2,17 +2,23 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: 1 minute
+**Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You call three temporary familiars. Each takes the form and statistics of a [[Natural Beast]] with [[Threat Level]] 0, chosen by you, and counts as a [[Spirit]]. They appear in unoccupied spaces within range. If you already have a familiar, it can count as one of the three.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+While they are within 1 kilometre, you can speak to them telepathically and use an [[Action]] to see and hear through one of them. As an [[Action]], you can give all of them the same command or one of them a separate one. They can't [[Attack]]. A familiar vanishes when it drops to 0 [[Hit Point|Hit Points]] or when the spell ends.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you call one additional familiar.
+
+**Type**:: [[Summon Magic]]
+
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Beast Spells II.md\|Beast Spells II]] |
 
 ---
 

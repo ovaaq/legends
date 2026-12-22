@@ -2,17 +2,22 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Action]]
+**Components**:: V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Non-magical]] weapon. Until the spell ends, it counts as [[Magical]] and has a +1 bonus to [[Attack Roll|Attack Rolls]] and [[Damage Roll|Damage Rolls]]. The spell ends early if you cast it again.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 2 mana spent, the bonus increases by 1.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Type**:: [[Enchantment Magic]]
+
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[War Spells II.md\|War Spells II]]             |
 
 ---
 

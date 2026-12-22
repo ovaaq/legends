@@ -9,6 +9,8 @@ _[[Gemstone]] & [[Spell Component]]_
 | 4 [[Karat]] [[Onyx]] | 8 g    | 100 gp |
 | 5 [[Karat]] [[Onyx]] | 10 g   | 200 gp |
 
-| Spell                                                | Casting Time | Components  | Mana | Range | Duration |
-| ---------------------------------------------------- | ------------ | ----------- | ---- | ----- | -------- |
-| [[Remove Curse.md\|Remove Curse]] | 10 minutes   | F, V, S, M\* | 3    | Touch | Instant  |
+| Spell                                                          | Casting Time | Components  | Mana | Range | Duration   |
+| -------------------------------------------------------------- | ------------ | ----------- | ---- | ----- | ---------- |
+| [[Commune with Dead.md\|Commune with Dead]] | 1 minute     | F, V, S, M\* | 5    | Self  | 10 minutes |
+| [[Desecrate.md\|Desecrate]]                 | 1 hour       | F, V, S, M\* | 5    | Touch | Permanent  |
+| [[Remove Curse.md\|Remove Curse]]           | 10 minutes   | F, V, S, M\* | 3    | Touch | Instant    |

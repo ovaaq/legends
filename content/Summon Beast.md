@@ -3,17 +3,16 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Components**:: F, V, S
+**Mana**:: 2
+**Range**:: 10 metres
+**Duration**:: [[Concentration]], 1 hour
 
-**Range**:: 20 metres
-**Duration**:: Instant
+**Effect**:: You call a [[Spirit]] in the shape of an animal. Choose a [[Natural Beast]] with [[Threat Level]] 1 or lower. It appears in an unoccupied space within range and uses that beast's statistics. It disappears when it drops to 0 [[Hit Point|Hit Points]] or when the spell ends.
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+The [[Creature]] shares your [[Turn]], and you can mentally command it to act. If you don't issue any commands, it takes the [[Dodge]] action and uses its movement to avoid danger.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 2 mana spent, the highest [[Threat Level]] you can choose increases by 1.
 
 **Type**:: [[Summon Magic]]
 

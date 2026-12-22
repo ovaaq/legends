@@ -8,7 +8,7 @@ You gain 1 additional [[Haste Point]].
 You can't become [[Flat-Footed]].
 
 **Tree**:: [[Haste Talent Tree]]
-**Group**:: [[General Talent]]
+**Group**:: [[Martial Talent]]
 **Following**:: [[Tempo Shift]]
 
 ---

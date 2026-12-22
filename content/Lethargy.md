@@ -1,16 +1,23 @@
 _[[3rd Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A crushing tiredness falls on a [[Creature]] you can see within range. The target must make a [[Constitution Saving Throw]].
 
-**Effect**:: Gain Exhausted
+**Critical Success:** No effect.
+**Success:** The target gains [[Exhausted]] (1).
+**Failure:** The target gains [[Exhausted]] (2) and can't use [[Reaction|Reactions]].
+**Critical Failure:** The target gains [[Exhausted]] (3), can't use [[Reaction|Reactions]] and has 1 fewer [[Action]] on each of its [[Turn|Turns]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on a Success. [[Exhausted]] gained from this spell lasts until the target completes a [[Short Rest]] or [[Long Rest]].
+
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Decay Magic]]
 

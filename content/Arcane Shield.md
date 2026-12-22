@@ -3,16 +3,16 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Reaction]]\*
-**Components**:: F, V, S, M\*
+**Components**:: V, S
 **Mana**:: 2
-**Range**:: 20 metres
+**Range**:: Self
 **Duration**:: Instant
 
-_\*Which you take when you are hit by an [[Attack]] or [[Area of Effect]] that causes damage_
+_\*When you are hit by an [[Attack]] or caught in an area effect that causes damage._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: A shield of force snaps into place around you. Reduce the triggering damage by 3d8. If this reduces the damage to 0, you also ignore any other effect of the [[Attack]] or area.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the damage is reduced by another 1d8.
 
 **Type**:: [[Warding Magic]]
 

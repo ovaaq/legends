@@ -1,8 +1,23 @@
-| Cantrip                                                    | Casting                                                | Components  | Mana | Range     | Duration |
-| ---------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | --------- | -------- |
-| [[Antimagic Field.md\|Antimagic Field]] | **▶▶▶⚡〇**                                              | F, V, S, M\* | 6    | 20 metres | Instant  |
-| [[Disintegrate.md\|Disintegrate]]       | [[Triple Action.md\|Triple Action]] | F, V, S     | 6    | 10 metres | Instant  |
-| [[Resurrection.md\|Resurrection]]       | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 6    | 20 metres | Instant  |
-| [[Rewind.md\|Rewind]]                   | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant  |
+| Cantrip                                                              | Casting                                                | Components  | Mana | Range      | Duration                                                                                     |
+| -------------------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | ---------- | -------------------------------------------------------------------------------------------- |
+| [[Antimagic Field.md\|Antimagic Field]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 6    | Self       | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
+| [[Control Weather.md\|Control Weather]]           | 10 minutes                                             | F, V, S     | 6    | Self       | <ul><li>[[Concentration.md\|Concentration]]</li><li>8 hours</li></ul>    |
+| [[Create Undead.md\|Create Undead]]               | 1 minute                                               | F, V, S, M\* | 6    | 10 metres  | Permanent                                                                                    |
+| [[Disintegrate.md\|Disintegrate]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 6    | 10 metres  | Instant                                                                                      |
+| [[Earthquake.md\|Earthquake]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 6    | 120 metres | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Erase Mind.md\|Erase Mind]]                     | [[Triple Action.md\|Triple Action]] | V, S        | 6    | 20 metres  | Permanent                                                                                    |
+| [[Find Path.md\|Find Path]]                       | 1 minute                                               | F, V, S, M\* | 6    | Self       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 day</li></ul>      |
+| [[Finger of Death.md\|Finger of Death]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 6    | 20 metres  | Instant                                                                                      |
+| [[Heroes’ Feast.md\|Heroes’ Feast]]               | 10 minutes                                             | F, V, S, M\* | 6    | 10 metres  | 1 day                                                                                        |
+| [[Mass Suggestion.md\|Mass Suggestion]]           | [[Triple Action.md\|Triple Action]] | V, S        | 6    | 20 metres  | 1 day                                                                                        |
+| [[Permanency.md\|Permanency]]                     | 10 minutes                                             | F, V, S, M\* | 6    | Touch      | Permanent                                                                                    |
+| [[Portal.md\|Portal]]                             | 1 minute                                               | F, V, S, M\* | 6    | 20 metres  | 10 minutes                                                                                   |
+| [[Prismatic Wall.md\|Prismatic Wall]]             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 6    | 20 metres  | 10 minutes                                                                                   |
+| [[Resurrection.md\|Resurrection]]                 | 1 hour                                                 | F, V, S, M\* | 6    | Touch      | Instant                                                                                      |
+| [[Rewind.md\|Rewind]]                             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 6    | Self       | Instant                                                                                      |
+| [[Sunbeam.md\|Sunbeam]]                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 6    | Self       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Time Stuff.md\|Time Stuff]]                     | [[Triple Action.md\|Triple Action]] | V           | 6    | Self       | Instant                                                                                      |
+| [[Transport via Plants.md\|Transport via Plants]] | [[Triple Action.md\|Triple Action]] | V, S        | 6    | 4 metres   | 1 minute                                                                                     |
+| [[True Seeing.md\|True Seeing]]                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 6    | Touch      | 1 hour                                                                                       |
 
 ---

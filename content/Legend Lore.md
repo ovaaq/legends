@@ -2,17 +2,19 @@ _[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 10 minutes
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Mana**:: 5
+**Range**:: Self
 **Duration**:: Instant
 
 _\*A 4-[[Karat]] [[Moonstone]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: Name or describe a famous person, place or [[Object]]. The spell brings you a short summary of the most important lore about it, such as forgotten tales, true names, hidden powers or secrets that were never widely known. If the subject isn't known in any legend, the spell fails, but the [[Moonstone]] isn't consumed.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The more you already know, the more precise the answer is. What you learn is true, but it can be worded as a riddle, a rhyme or a prophecy.
+
+**Upcasting**:: For each additional 1 mana spent, you can ask one follow-up question about the lore, which the [[Game Master|GM]] answers briefly and truthfully.
 
 **Type**:: [[Revelation Magic]]
 
@@ -23,4 +25,4 @@ _\*A 4-[[Karat]] [[Moonstone]], consumed by the [[Spell]]._
 
 ---
 
-#spell #5th
+#spell #5th #utility

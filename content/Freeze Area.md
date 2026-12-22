@@ -3,14 +3,19 @@ _[[3rd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 3
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Frost spreads across the ground in a 4-metre radius around a point within range. Each [[Creature]] in the area must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 4d6 [[Cold Damage]] and is [[Stuck]] until the end of its next [[Turn]].
+**Critical Failure:** The target takes double damage and is [[Stuck]] until it breaks free with a [[Double Action]] and a [[Strength]] [[Check]] against your [[Spell Save DC]].
+
+The ground is slippery [[Difficult Terrain]] until the spell ends, and water in the area freezes 30 centimetres deep.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 

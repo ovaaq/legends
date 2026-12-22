@@ -1,24 +1,22 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A warm, glowing rain falls in a 4-metre radius [[Cylinder]] that is 10 metres high, centred on a point within range. Each [[Creature]] of your choice that starts its [[Turn]] in the rain regains 1d6 [[Hit Point|Hit Points]], and its [[Burning]] condition ends. A [[Creature]] can regain [[Hit Point|Hit Points]] from the rain up to four times before the spell ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d4.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
-
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Restoration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #support

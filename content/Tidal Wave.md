@@ -2,15 +2,18 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 3
-**Range**:: 20 metres
+**Range**:: 40 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A wall of water crashes down in an area within range that is up to 10 metres long, 4 metres wide and 4 metres high. Each [[Creature]] in the area must make an [[Agility Saving Throw]]. The water then flows away and puts out open flames within 10 metres.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage and is [[Wet]].
+**Failure:** The target takes 4d8 [[Bludgeoning Damage]], falls [[Prone]] and is [[Wet]].
+**Critical Failure:** The target takes double damage, is swept 4 metres in the direction of the wave, falls [[Prone]] and is [[Wet]].
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 

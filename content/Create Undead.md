@@ -1,24 +1,26 @@
-_[[X Level Spell]]_
+_[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 1 minute
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 6
+**Range**:: 10 metres
+**Duration**:: Permanent
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 4-[[Karat]] [[Tourmaline]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You bind dark power into up to two corpses of [[Medium]] or [[Small]] [[Humanoid|Humanoids]] within range. Choose for each whether it rises as a [[Ghoul]] or as a [[Wraith]]. The [[Undead]] obey you, and they count against the number of [[Undead]] you can control, which equals your [[Spellcasting]] [[Rank]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+As an [[Action]], you can mentally command any of them within 40 metres. Without orders, they only defend themselves. After 24 hours, you lose control of them unless you cast this spell on them again. This renews your control over up to three of them and doesn't create new ones.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, you can target one additional corpse.
+
+**Type**:: [[Summon Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #offensive
+#spell #6th #offensive

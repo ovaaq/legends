@@ -3,16 +3,21 @@ _[[1st Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: F, V, S
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: 40 metres
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: Grasping weeds and roots sprout from the ground in a 6-metre square within range. The area is [[Difficult Terrain]] until the spell ends. Each [[Creature]] in the area when you cast the spell must make a [[Strength Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target's [[Walking Speed]] is halved until the end of its next [[Turn]].
+**Failure:** The target is [[Restrained]].
+**Critical Failure:** The target is [[Restrained]] and has [[Disadvantage]] on its first [[Check]] to break free.
 
-**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d6.
+A [[Restrained]] [[Creature]] can use a [[Double Action]] to make a [[Strength]] [[Check]] against your [[Spell Save DC]], freeing itself on a Success. The plants wilt when the spell ends.
+
+**Upcasting**:: For each additional 1 mana spent, the sides of the square increase by 1 metre.
 
 **Type**:: [[Conjuration Magic]]
 

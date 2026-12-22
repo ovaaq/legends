@@ -2,17 +2,22 @@ _[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 4
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You turn a [[Creature]]'s bones brittle and its muscles weak. The target must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The next [[Attack]] that hits the target before the end of your next [[Turn]] deals an additional 2d8 damage.
+**Failure:** The target has [[Vulnerability]] to one type of [[Physical Damage]] of your choice, and it has [[Disadvantage]] on [[Strength]] [[Check|Checks]] and [[Strength Saving Throw|Strength Saving Throws]].
+**Critical Failure:** As Failure, but the [[Vulnerability]] applies to all [[Physical Damage]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on a Success.
+
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Decay Magic]]
 

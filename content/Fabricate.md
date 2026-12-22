@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
+**Casting**:: 10 minutes
+**Components**:: V, S
+**Mana**:: 4
+**Range**:: 40 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You turn raw materials within range into finished products made of the same material, such as a bridge from trees, a rope from hemp or clothes from wool. The product fits inside a 4-metre [[Cube]], or a 1-metre [[Cube]] if you work with [[Metal]], stone or glass. Its quality matches the materials.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+You need the matching tool skill to make things that take real craftsmanship, such as weapons, glasswork or [[Jewellery]]. The spell can't create or change [[Creature|Creatures]] or [[Magic Item|Magic Items]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, both Cubes increase by 1 metre.
 
-**Type**:: [[Evocation Magic]]
+**Type**:: [[Alteration Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template #utility
+#spell #4th #utility

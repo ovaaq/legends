@@ -1,18 +1,22 @@
 _[[1st Level Spell]]_
 
+![[Work in Progress]]
+
 **Casting**:: [[Double Action]]
 **Components**:: F, V, S
 **Mana**:: 1
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You wrap yourself in shadow and muffle your steps. Until the spell ends, you have a +5 bonus to [[Stealth]] [[Check|Checks]], you leave no tracks, and you can't be tracked except by magical means.
 
-**Effect**:: solo passwithout trace fun
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the bonus increases by 1.
 
 **Type**:: [[Projection Magic]]
+
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Symbiote Spells I.md\|Symbiote Spells I]] |
 
 ---
 

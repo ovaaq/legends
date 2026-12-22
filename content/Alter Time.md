@@ -1,24 +1,24 @@
-_[[X Level Spell]]_
+_[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Action]]
+**Components**:: V, S
+**Mana**:: 4
+**Range**:: Self
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You fix this moment in your memory, noting your position, your current [[Hit Point|Hit Points]] and your [[Condition|Conditions]]. Once before the spell ends, you can use a [[Reaction]] or an [[Action]] to return to it. You teleport to that position, your [[Hit Point|Hit Points]] become what they were, and any [[Condition]] you have gained since then ends.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+If the space is occupied, you appear in the nearest unoccupied space. Spent [[Mana]] and used items don't return. The spell ends without effect if you drop to 0 [[Hit Point|Hit Points]] first.
 
-**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d6. You can upcast the spell with a maximum of 3 extra mana.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 minute.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Distortion Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #4th #defensive #mobility

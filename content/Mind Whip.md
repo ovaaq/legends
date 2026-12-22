@@ -3,18 +3,21 @@ _[[2nd Level Spell]]_
 ![[Work in Progress]]
 
 **Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Components**:: V
 **Mana**:: 2
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You lash the mind of a [[Creature]] you can see within range. The target must make an [[Intelligence Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 4d6 [[Psychic Damage]]. It can't use [[Reaction|Reactions]] until the end of its next [[Turn]], and it has 1 fewer [[Action]] on that [[Turn]].
+**Critical Failure:** The target takes double damage. It can't use [[Reaction|Reactions]] until the end of its next [[Turn]], and it has 2 fewer [[Action|Actions]] on that [[Turn]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 2 mana spent, you can target one additional [[Creature]].
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents |
 | --------------- |

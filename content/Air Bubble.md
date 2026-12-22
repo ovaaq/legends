@@ -2,17 +2,15 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Reaction]]
+**Components**:: V, S
 **Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A bubble of clean air forms around the target's head. Until the spell ends, the target can breathe normally and is immune to inhaled poisons, smoke and other harmful gases. The bubble moves with the target and doesn't hinder speech or spellcasting.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
 
 **Type**:: [[Distortion Magic]]
 

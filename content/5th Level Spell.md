@@ -1,12 +1,33 @@
-| Cantrip                                                        | Casting                                                | Components  | Mana | Range           | Duration |
-| -------------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | --------------- | -------- |
-| [[Commune with Dead.md\|Commune with Dead]] | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres       | Instant  |
-| [[Consume Soul.md\|Consume Soul]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 5    | 20 metres       | Instant  |
-| [[Containment.md\|Containment]]             | **▶▶▶⚡〇**                                              | F, V, S, M\* | 5    | 20 metres       | Instant  |
-| [[Erase Memory.md\|Erase Memory]]           | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres       | Instant  |
-| [[Legend Lore.md\|Legend Lore]]             | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres       | Instant  |
-| [[Maelstrom.md\|Maelstrom]]                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 5    | 20 metres       | Instant  |
-| [[Regeneration.md\|Regeneration]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 5    | 20 metres       | Instant  |
-| [[Teleport.md\|Teleport]]                   | 1 minute                                               | F, V, S, M\* | 5    | 1000 kilometres | Instant  |
+| Cantrip                                                        | Casting                                                | Components  | Mana | Range           | Duration                                                                                     |
+| -------------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | --------------- | -------------------------------------------------------------------------------------------- |
+| [[Animate Objects.md\|Animate Objects]]     | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Awaken.md\|Awaken]]                       | 1 hour                                                 | F, V, S, M\* | 5    | Touch           | Permanent                                                                                    |
+| [[Cloudkill.md\|Cloudkill]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
+| [[Commune with Dead.md\|Commune with Dead]] | 1 minute                                               | F, V, S, M\* | 5    | Self            | 10 minutes                                                                                   |
+| [[Cone of Cold.md\|Cone of Cold]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | Self            | Instant                                                                                      |
+| [[Conjure Big Hand.md\|Conjure Big Hand]]   | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Consume Soul.md\|Consume Soul]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 10 metres       | Instant                                                                                      |
+| [[Containment.md\|Containment]]             | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 5    | 10 metres       | Permanent                                                                                    |
+| [[Desecrate.md\|Desecrate]]                 | 1 hour                                                 | F, V, S, M\* | 5    | Touch           | Permanent                                                                                    |
+| [[Dominate Humanoid.md\|Dominate Humanoid]] | [[Triple Action.md\|Triple Action]] | V, S        | 5    | 20 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Dream.md\|Dream]]                         | 1 minute                                               | F, V, S     | 5    | Unlimited       | 8 hours                                                                                      |
+| [[Erase Memory.md\|Erase Memory]]           | 1 minute                                               | F, V, S     | 5    | 4 metres        | Permanent                                                                                    |
+| [[Fiery Resurrect.md\|Fiery Resurrect]]     | [[Double Action.md\|Double Action]] | F, V, S     | 5    | Touch           | 8 hours                                                                                      |
+| [[Flamestrike.md\|Flamestrike]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | Instant                                                                                      |
+| [[Greater Heal.md\|Greater Heal]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 20 metres       | Instant                                                                                      |
+| [[Hallow.md\|Hallow]]                       | 1 hour                                                 | F, V, S, M\* | 5    | Touch           | Permanent                                                                                    |
+| [[Legend Lore.md\|Legend Lore]]             | 10 minutes                                             | F, V, S, M\* | 5    | Self            | Instant                                                                                      |
+| [[Maelstrom.md\|Maelstrom]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Modify Memory.md\|Modify Memory]]         | [[Triple Action.md\|Triple Action]] | V, S        | 5    | 10 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Regeneration.md\|Regeneration]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 5    | Touch           | 1 hour                                                                                       |
+| [[Restore Life.md\|Restore Life]]           | 1 hour                                                 | F, V, S, M\* | 5    | Touch           | Instant                                                                                      |
+| [[Scrying.md\|Scrying]]                     | 10 minutes                                             | F, V, S, M\* | 5    | Self            | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
+| [[Telekinesis.md\|Telekinesis]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 20 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
+| [[Telepathic Bond.md\|Telepathic Bond]]     | 1 minute                                               | F, V, S     | 5    | 10 metres       | 1 hour                                                                                       |
+| [[Teleport.md\|Teleport]]                   | 1 minute                                               | F, V, S, M\* | 5    | 1000 kilometres | Instant                                                                                      |
+| [[Time Warp.md\|Time Warp]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 10 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Tornado.md\|Tornado]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 120 metres      | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Wall of Force.md\|Wall of Force]]         | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
+| [[Wall of Stone.md\|Wall of Stone]]         | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
 
 ---

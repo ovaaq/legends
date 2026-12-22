@@ -5,12 +5,12 @@ _[[2nd Level Spell]]_
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: [[Concentration]], 1 hour
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You touch a [[Willing]] [[Creature]] and sharpen one of its attributes. Choose [[Strength]], [[Agility]], [[Precision]], [[Constitution]], [[Intelligence]], [[Charisma]] or [[Sorcery]]. Until the spell ends, the target has [[Advantage]] on [[Check|Checks]] that use the chosen attribute.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Willing]] [[Creature]]. You can choose a different attribute for each target.
 
 **Type**:: [[Enchantment Magic]]
 

@@ -1,17 +1,18 @@
 _[[2nd Level Spell]]_
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+![[Work in Progress]]
 
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 2
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: A floating weapon of light, shaped as you like, appears within range. When it appears, you can make a [[Melee Spell Attack]] against a [[Creature]] within 1 metre of it. On a hit, the target takes 1d8 + [[Sorcery]] [[Radiant Damage]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+As an [[Action]] on each of your later [[Turn|Turns]], you can move the weapon up to 6 metres and repeat the [[Attack]]. The weapon can [[Attack]] only once each [[Turn]]. The spell ends if you cast it again.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 2 mana spent, increase the damage by 1d8.
 
 **Type**:: [[Conjuration Magic]]
 

@@ -2,15 +2,18 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You touch a [[Willing]] [[Creature]] and fill its lungs with flame. Until the spell ends, the target can use a [[Double Action]] to breathe fire in a 4-metre [[Cone]]. Each [[Creature]] in the area must make an [[Agility Saving Throw]] against your [[Spell Save DC]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage.
+**Failure:** The target takes 3d6 [[Fire Damage]].
+**Critical Failure:** The target takes double damage, and gains [[Burning]] (1).
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 

@@ -2,20 +2,25 @@ _[[1st Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: 10 minutes
 **Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Mana**:: 1
+**Range**:: Touch
+**Duration**:: Permanent
 
-_\*100 grams of [[Emeral Dust]], consumed by the spell_
+_\*100 grams of [[Emerald Dust]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You kindle a magical fire on a surface or in a container no larger than a campfire. It burns without fuel and gives off heat, [[Bright Light]] in a 4-metre radius and [[Dim Light]] for another 4 metres. It can cook food, warm a room and ignite [[Flammable]] [[Object|Objects]].
 
-**Upcasting**:: For each additional 1 mana spent, the damage increases by 1d6.
+A [[Creature]] that enters the fire or starts its [[Turn]] in it gains [[Burning]] (1). Rain and wind don't affect the fire, but burying it or pouring at least 10 litres of water on it puts it out for good.
+
+**Upcasting**:: For each additional 1 mana spent, the fire can be 1 metre wider.
 
 **Type**:: [[Conjuration Magic]]
 
+| Related Talents |
+| --------------- |
+
 ---
 
-#spell #template #utility
+#spell #1st #utility

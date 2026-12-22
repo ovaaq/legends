@@ -1,24 +1,26 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Reaction]]\*
+**Components**:: V, S
+**Mana**:: 3
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*When a [[Willing]] [[Creature]] within range takes damage._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: You push the wound into the future. The target ignores the triggering damage, and the spell holds that amount as a debt.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Whenever the target regains [[Hit Point|Hit Points]] before the spell ends, the healing first pays off the debt. When the spell ends, the target takes the remaining debt as damage, which can't be reduced or prevented. You can end the spell as a [[Free Action]] on your [[Turn]].
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, the debt is reduced by 1d6 at once.
+
+**Type**:: [[Distortion Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #defensive #support

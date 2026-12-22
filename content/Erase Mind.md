@@ -2,15 +2,20 @@ _[[6th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 6
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: Permanent
 
-_\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
+**Effect**:: You strike at everything that makes a [[Creature]] itself. The target must make an [[Intelligence Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target takes half damage and is [[Dazed]] until the end of its next [[Turn]].
+**Failure:** The target takes 6d8 [[Psychic Damage]]. Its [[Intelligence]], [[Charisma]] and [[Sorcery]] become -5, and it can't cast spells, use [[Magic Item|Magic Items]] or understand [[Language]]. It still recognises its friends and can defend them.
+**Critical Failure:** As Failure, but the target takes double damage and no longer recognises its friends.
+
+At the end of every 7 days, the target repeats the [[Saving Throw]], ending the effect on a Success. [[Greater Restoration]] also ends it.
 
 **Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
@@ -21,4 +26,4 @@ _\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
 
 ---
 
-#spell #template #control
+#spell #6th #control

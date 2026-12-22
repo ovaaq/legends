@@ -8,7 +8,7 @@ You gain 1 additional [[Haste Point]].
 **Tempo Shift.** At the start of each [[Round]], you can spend 1 [[Haste Point]] to swap places in the [[Initiative Order]] with the [[Creature]] directly ahead of you. The new order lasts for the rest of the Encounter.
 
 **Tree**:: [[Haste Talent Tree]]
-**Group**:: [[General Talent]]
+**Group**:: [[Martial Talent]]
 **Following**:: [[Expanded Reactions]]
 
 ---

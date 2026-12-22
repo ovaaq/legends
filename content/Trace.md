@@ -2,17 +2,17 @@ _[[2nd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: V, S
 **Mana**:: 2
-**Range**:: 20 metres
-**Duration**:: Instant
+**Range**:: Touch
+**Duration**:: 24 hours
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You leave an invisible mark on a [[Creature]] or [[Object]] you touch. An unwilling [[Creature]] that notices you must make a [[Charisma Saving Throw]], and the spell fails on a Success.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+Until the spell ends, you know the direction and distance to the mark while it is on the same plane as you. [[Detect Magic]] reveals the mark, and [[Dispel Magic]] removes it. You can have only one mark at a time.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 24 hours.
 
 **Type**:: [[Revelation Magic]]
 
@@ -24,4 +24,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #2nd  #utility
+#spell #2nd #utility

@@ -2,19 +2,24 @@ _[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
 **Mana**:: 4
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You poison a [[Creature]]'s ability to mend. The target must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The next time the target regains [[Hit Point|Hit Points]] before the spell ends, it regains half as many, and the spell ends.
+**Failure:** The target can't regain [[Hit Point|Hit Points]] or gain [[Temporary Hit Point|Temporary Hit Points]].
+**Critical Failure:** As Failure, and whenever another [[Creature]] tries to heal the target, the target takes 2d6 [[Necrotic Damage]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]], ending the spell on a Success.
 
-**Type**:: [[Conjuration Magic]]
+**Upcasting**:: For each additional 1 mana spent, you can target one additional [[Creature]].
+
+**Type**:: [[Decay Magic]]
 
 | Related Talents |
 | --------------- |

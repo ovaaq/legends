@@ -1,12 +1,27 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[Cantrip]]
-**DURATION**: Instant
+_[[Cantrip]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Double Action]]
+**Components**:: V, S
+**Mana**:: 0
+**Range**:: 20 metres
+**Duration**:: Instant
 
-_[[Elemental Magic]]_
+**Effect**:: You shape a small gust of wind within range. Choose one of the following effects:
+
+- You push one [[Medium]] or smaller [[Creature]] 1 metre in a direction you choose. It resists with a [[Strength Saving Throw]].
+- You push a loose [[Object]] weighing up to 5 kg up to 2 metres.
+- You put out small flames, scatter light smoke or fill a sail for a moment.
+- You carry a sound or a scent up to 20 metres downwind.
+
+**Upcasting**:: For each additional 1 mana spent, the push increases by 1 metre.
+
+**Type**:: [[Conjuration Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #cantrip #utility

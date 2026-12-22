@@ -8,7 +8,7 @@ You gain 1 additional [[Haste Point]].
 **Action Surge.** Once per [[Encounter]], you can spend 3 [[Haste Point|Haste Points]] to take an extra [[Turn]] immediately after your current one.
 
 **Tree**:: [[Haste Talent Tree]]
-**Group**:: [[General Talent]]
+**Group**:: [[Martial Talent]]
 **Following**::
 
 ---

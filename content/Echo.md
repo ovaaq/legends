@@ -1,26 +1,26 @@
-_[[X Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: [[Action]]
+**Components**:: V, S
+**Mana**:: 3
+**Range**:: Self
+**Duration**:: [[Concentration]], 1 minute
 
-_\*A 2-[[Karat]] [[Ruby]], consumed by the [[Spell]]._
+**Effect**:: A blurred echo of you lingers one heartbeat behind. Until the spell ends, when you cast a [[Cantrip]] or a [[1st Level Spell]] with an Instant duration, the echo repeats it at the start of your next [[Turn]] for no [[Mana]]. The echo casts from the space where you stood, and it can choose new targets. It can't repeat a spell that uses up a [[Material Component]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+The echo can repeat only one spell each [[Turn]]. It can't be harmed, and it fades if you teleport.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 minute.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Projection Magic]]
 
 | Related Talents |
 | --------------- |
 
 ---
 
-#spell #template
+#spell #3rd #offensive
 
 ![[99 - Files/Pasted image 20261117113050.png]]

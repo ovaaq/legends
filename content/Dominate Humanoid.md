@@ -1,20 +1,25 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: V, S
+**Mana**:: 5
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You seize the mind of a [[Humanoid]] you can see within range. The target must make a [[Charisma Saving Throw]]. It makes it with [[Advantage]] if you or your allies are fighting it.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target is [[Dazed]] until the start of your next [[Turn]].
+**Failure:** The target is [[Charmed]], and you share a telepathic link while you are on the same plane. As an [[Action]], you can give it a command, which it does its best to follow on its [[Turn]]. With a [[Triple Action]], you control its movement and [[Action|Actions]] completely until the end of your next [[Turn]].
+**Critical Failure:** As Failure, and it has [[Disadvantage]] on its first [[Saving Throw]] to end the spell.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+Each time the target takes damage, it repeats the [[Saving Throw]], ending the spell on a Success. It refuses commands that would directly kill it.
 
-**Type**:: [[Evocation Magic]]
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 10 minutes.
+
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                              |
 | ------------------------------------------------------------ |
@@ -22,4 +27,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template #control
+#spell #5th #control

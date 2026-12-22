@@ -2,17 +2,15 @@ _[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: [[Triple Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Action]]
+**Components**:: V
 **Mana**:: 4
 **Range**:: 20 metres
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You call out words of comfort. Up to six [[Creature|Creatures]] of your choice within range that can hear you each regain [[Hit Point|Hit Points]] equal to 2d4 + your [[Sorcery]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
-
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the healing increases by 1d4.
 
 **Type**:: [[Restoration Magic]]
 

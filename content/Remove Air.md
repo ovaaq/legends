@@ -2,17 +2,22 @@ _[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
+**Mana**:: 3
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You empty the air from a 4-metre radius [[Sphere]] centred on a point within range. No sound passes through the [[Sphere]], flames in it go out, and [[Creature|Creatures]] in it are [[Muted]] and must hold their breath. A [[Creature]] that needs to breathe and starts its [[Turn]] in the area must make a [[Constitution Saving Throw]].
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Critical Success:** No effect.
+**Success:** The target holds its breath but can't use [[Reaction|Reactions]] until the start of its next [[Turn]].
+**Failure:** The target takes 2d8 [[Bludgeoning Damage]] and has 1 fewer [[Action]] on this [[Turn]].
+**Critical Failure:** The target takes double damage and has 2 fewer [[Action|Actions]] on this [[Turn]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+The air rushes back when the spell ends.
+
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d4.
 
 **Type**:: [[Removal Magic]]
 

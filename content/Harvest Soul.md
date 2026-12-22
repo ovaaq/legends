@@ -1,12 +1,22 @@
-**CAST TIME**: ▶▶▶
-**MANA**: 0
-**RANGE**: 20 meters
-**SPELL PARTS**: F, V, S, M\*
-**LEVEL**: [[1st Level Spell]]
-**DURATION**: Instant
+_[[1st Level Spell]]_
 
-**EFFECT**: You unleash a bolt of pure arcane energy at a target within range. Make a ranged spell attack against the target. On a hit, the target takes 1d6 piercing damage plus your Arcana modifier.
+![[Work in Progress]]
 
-**UPCASTING**: For each additional mana spent, the damage increases by 1d6.
+**Casting**:: [[Double Action]]
+**Components**:: F, V, S
+**Mana**:: 1
+**Range**:: 10 metres
+**Duration**:: 1 minute
 
-_[[Decay Magic]]_
+**Effect**:: You hook a [[Creature]]'s fading life. Make a [[Ranged Spell Attack]] against a [[Creature]] you can see within range. On a hit, the target takes 2d6 [[Necrotic Damage]]. If the target dies before the spell ends, you draw in a wisp of its [[Soul]] and regain [[Hit Point|Hit Points]] equal to 1d8 + your [[Sorcery]]. [[Construct|Constructs]] and [[Undead]] give no healing.
+
+**Upcasting**:: For each additional 1 mana spent, increase both the damage and the healing by 1d4.
+
+**Type**:: [[Decay Magic]]
+
+| Related Talents |
+| --------------- |
+
+---
+
+#spell #1st #offensive #support

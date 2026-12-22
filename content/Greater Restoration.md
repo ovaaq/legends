@@ -2,17 +2,23 @@ _[[4th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
+**Casting**:: [[Triple Action]]
 **Components**:: F, V, S, M\*
 **Mana**:: 4
-**Range**:: 20 metres
+**Range**:: Touch
 **Duration**:: Instant
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+_\*A 3-[[Karat]] [[Diamond]], consumed by the [[Spell]]._
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+**Effect**:: Powerful healing magic undoes lasting harm. Touch one [[Creature]] and choose one of the following effects.
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+- **Cleanse.** End one [[Charmed]], [[Confused]], [[Possessed]] or [[Petrified]] condition.
+- **Cure.** End one disease or neutralize one poison of any kind.
+- **Invigorate.** Remove all levels of [[Exhausted]].
+- **Lift Curse.** End one curse on the target, including the bond to a [[Cursed]] [[Object]].
+- **Restore.** End one effect that reduces an attribute or the [[Hit Point Maximum]], or that has erased memories.
+
+**Upcasting**:: For each additional 1 mana spent, you can choose one additional effect.
 
 **Type**:: [[Restoration Magic]]
 

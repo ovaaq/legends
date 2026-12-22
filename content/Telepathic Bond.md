@@ -1,20 +1,20 @@
-_[[X Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
-**Casting**:: **▶▶▶⚡〇**
-**Components**:: F, V, S, M\*
-**Mana**:: 0
-**Range**:: 20 metres
-**Duration**:: Instant
+**Casting**:: 1 minute
+**Components**:: F, V, S
+**Mana**:: 5
+**Range**:: 10 metres
+**Duration**:: 1 hour
 
-_\*100 grams of [[Gold Dust]], consumed by the spell_
+**Effect**:: You link the minds of up to eight [[Willing]] [[Creature|Creatures]] within range. Until the spell ends, they can talk to each other telepathically over any distance on the same plane, whether or not they share a [[Language]]. [[Creature|Creatures]] with an [[Intelligence]] of -4 or lower aren't affected.
 
-**Effect**:: You hurl a crackling bolt of lightning at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d8 [[Lightning Damage]] and cannot take [[Reaction|Reactions]] until the start of your next turn.
+As an [[Action]], a linked [[Creature]] can share what it currently sees or hears with the others until the start of its next [[Turn]].
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+**Upcasting**:: For each additional 1 mana spent, the duration increases by 1 hour.
 
-**Type**:: [[Conjuration Magic]]
+**Type**:: [[Enchantment Magic]]
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
@@ -22,4 +22,4 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 ---
 
-#spell #template
+#spell #5th #utility
