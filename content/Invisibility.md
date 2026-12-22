@@ -14,6 +14,7 @@ _[[2nd Level Spell]]_
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Archfey Spells II.md\|Archfey Spells II]]     |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 | [[Symbiote Spells II.md\|Symbiote Spells II]]   |
 

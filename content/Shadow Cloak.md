@@ -16,6 +16,7 @@ _[[1st Level Spell]]_
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
+| [[Archfey Spells I.md\|Archfey Spells I]]   |
 | [[Symbiote Spells I.md\|Symbiote Spells I]] |
 
 ---

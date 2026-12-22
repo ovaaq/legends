@@ -1,4 +1,4 @@
-**Requirements**:: [[Pact Spell List]] must not be empty
+**Requirements**:: Any Pact
 **Cost**:: 3 LP
 
 _Your patron has given you magical strength to cast spells._

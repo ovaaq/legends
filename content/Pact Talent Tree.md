@@ -6,8 +6,8 @@
   - [[Greater Invocations]]
 - [[Pact Boon]]
   - [[Forbidden Knowledge]]
-- [[Bargain]]
-  - [[Improved bargain]]
+- [[Bargain Power]]
+  - [[Improved Bargain]]
 
 **Theme**:: General pact talents.
 **Group**:: [[Pact Talent]]

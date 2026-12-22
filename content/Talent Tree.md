@@ -59,10 +59,10 @@ A [[Talent Tree]] is a structured group of [[Talent|Talents]] arranged in a prog
 
 ### Pact Talent Trees
 
-- [[Angelic Pact Talent Tree|Angelic Pact Talent Tree]] - Servant of and celestial being.
-- [[Demonic Talent Tree|Demonic Talent Tree]] - Gained powers through dealing with devil.
-- [[Draconic Talent Tree|Draconic Talent Tree]] - Serving a dragon of great power.
-- [[Fey Talent Tree|Fey Talent Tree]] - Gained powers through dealing with Fey.
+- [[Angel Talent Tree|Angel Talent Tree]] - Servant of and celestial being.
+- [[Archfey Talent Tree|Archfey Talent Tree]] - Gained powers through dealing with Archfey.
+- [[Demon Talent Tree|Demon Talent Tree]] - Gained powers through dealing with devil.
+- [[Dragon Talent Tree|Dragon Talent Tree]] - Serving a dragon of great power.
 - [[Pact Talent Tree|Pact Talent Tree]] - General pact talents.
 - [[Symbiote Talent Tree|Symbiote Talent Tree]] - Living with symbiote, a substance in you granting powers.
 

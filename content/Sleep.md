@@ -22,6 +22,7 @@ A [[Creature]] affected by this spell wakes up if it takes damage, or if another
 | ------------------------------------------------------------------ |
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Arcane Spells I.md\|Arcane Spells I]]         |
+| [[Archfey Spells I.md\|Archfey Spells I]]       |
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Elven Spells I.md\|Elven Spells I]]           |

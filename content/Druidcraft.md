@@ -17,10 +17,11 @@ _[[Cantrip]]_
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Elven Spells I.md\|Elven Spells I]]   |
-| [[Nature Spells I.md\|Nature Spells I]] |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Archfey Spells I.md\|Archfey Spells I]] |
+| [[Elven Spells I.md\|Elven Spells I]]     |
+| [[Nature Spells I.md\|Nature Spells I]]   |
 
 ---
 

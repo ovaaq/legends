@@ -18,6 +18,7 @@ _[[Cantrip]]_
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
+| [[Archfey Spells I.md\|Archfey Spells I]]     |
 | [[Elven Spells I.md\|Elven Spells I]]         |
 | [[Innate Spells I.md\|Innate Spells I]]       |
 | [[Knowledge Spells I.md\|Knowledge Spells I]] |

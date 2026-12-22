@@ -1,4 +1,4 @@
-**Requirements**:: [[Demonic Servitude]]
+**Requirements**:: [[Pact of the Demon]]
 **Cost**:: 1 LP
 
 _Flavour text_.
@@ -7,7 +7,7 @@ _Flavour text_.
 
 x
 
-**Tree**:: [[Demonic Talent Tree]]
+**Tree**:: [[Demon Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**:: [[Demonic Spells II]]
 

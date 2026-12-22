@@ -21,6 +21,7 @@ A [[Creature]] that examines the sound or image can determine that it is an illu
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
+| [[Archfey Spells I.md\|Archfey Spells I]]       |
 | [[Harmony Spells I.md\|Harmony Spells I]]       |
 | [[Life Spells I.md\|Life Spells I]]             |
 

@@ -101,7 +101,9 @@ ideas
 | [[Arcane Blast.md\|Arcane Blast]]                     |
 | [[Arcane Mark.md\|Arcane Mark]]                       |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]]       |
+| [[Archfey Spells I.md\|Archfey Spells I]]             |
 | [[Blade Ward.md\|Blade Ward]]                         |
+| [[Boon of the Tome.md\|Boon of the Tome]]             |
 | [[Celestial Spells I.md\|Celestial Spells I]]         |
 | [[Chaos Burst.md\|Chaos Burst]]                       |
 | [[Charged Cantrips.md\|Charged Cantrips]]             |

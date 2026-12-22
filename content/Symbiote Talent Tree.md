@@ -1,4 +1,4 @@
-- [[Symbiotic Servitude]]
+- [[Pact of the Symbiote]]
   - [[Living Armour]]
     - [[Symbiotic Physique]]
       - [[Evolved Armour]]

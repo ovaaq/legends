@@ -1,4 +1,4 @@
-**Requirements**:: [[Symbiotic Servitude]]
+**Requirements**:: [[Pact of the Symbiote]]
 **Cost**:: 3 LP
 
 _Flavour text_.

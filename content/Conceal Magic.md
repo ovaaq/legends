@@ -16,8 +16,9 @@ A [[Creature]] that examines the target with the [[Identify Magic]] action disco
 
 **Type**:: [[Projection Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Archfey Spells II.md\|Archfey Spells II]] |
 
 ---
 

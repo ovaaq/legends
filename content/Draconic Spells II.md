@@ -7,7 +7,7 @@ _Flavour text_.
 
 x
 
-**Tree**:: [[Draconic Talent Tree]]
+**Tree**:: [[Dragon Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**:: [[Draconic Spells III]]
 

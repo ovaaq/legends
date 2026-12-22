@@ -1,4 +1,4 @@
-**Requirements**:: Patron
+**Requirements**:: Any Pact
 **Cost**:: 2 LP
 
 _Flavour text_.

@@ -18,6 +18,7 @@ You can also use a [[Double Action]] to detect thinking creatures within range, 
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Archfey Spells II.md\|Archfey Spells II]]     |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 

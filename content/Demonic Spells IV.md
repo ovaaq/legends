@@ -7,7 +7,7 @@ _Flavour text_.
 
 x
 
-**Tree**:: [[Demonic Talent Tree]]
+**Tree**:: [[Demon Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**:: [[Demonic Spells V]]
 

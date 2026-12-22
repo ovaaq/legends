@@ -57,10 +57,10 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 |Root Talent4|Tree|Cost|Unlocks|
 |---|---|---|---|
-|[[Demonic Servitude\|Demonic Servitude]]|[[Demonic Talent Tree\|Demonic Talent Tree]]|1 LP|• [[dem1\|dem1]]  <br>• [[Demonic Spells I\|Demonic Spells I]]|
-|[[Draconic Servitude\|Draconic Servitude]]|[[Draconic Talent Tree\|Draconic Talent Tree]]|1 LP|• [[dr1\|dr1]]  <br>• [[Draconic Spells I\|Draconic Spells I]]|
-|[[Fey Servitude\|Fey Servitude]]|[[Fey Talent Tree\|Fey Talent Tree]]|1 LP|• [[fey1\|fey1]]  <br>• [[Fey Spells I\|Fey Spells I]]|
-|[[Symbiotic Servitude\|Symbiotic Servitude]]|[[Symbiote Talent Tree\|Symbiote Talent Tree]]|1 LP|• [[Living Armour\|Living Armour]]  <br>• [[Symbiote Spells I\|Symbiote Spells I]]|
+|[[Pact of the Archfey\|Pact of the Archfey]]|[[Archfey Talent Tree\|Archfey Talent Tree]]|1 LP|• [[Fey Step\|Fey Step]]  <br>• [[Archfey Spells I\|Archfey Spells I]]|
+|[[Pact of the Demon\|Pact of the Demon]]|[[Demon Talent Tree\|Demon Talent Tree]]|1 LP|• [[dem1\|dem1]]  <br>• [[Demonic Spells I\|Demonic Spells I]]|
+|[[Pact of the Dragon\|Pact of the Dragon]]|[[Dragon Talent Tree\|Dragon Talent Tree]]|1 LP|• [[dr1\|dr1]]  <br>• [[Draconic Spells I\|Draconic Spells I]]|
+|[[Pact of the Symbiote\|Pact of the Symbiote]]|[[Symbiote Talent Tree\|Symbiote Talent Tree]]|1 LP|• [[Living Armour\|Living Armour]]  <br>• [[Symbiote Spells I\|Symbiote Spells I]]|
 
 ### Spiritual Talent
 

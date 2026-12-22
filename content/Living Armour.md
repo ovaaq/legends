@@ -1,9 +1,9 @@
-**Requirements**:: [[Symbiotic Servitude]]
+**Requirements**:: [[Pact of the Symbiote]]
 **Cost**:: 3 LP
 
 _Flavour text_.
 
-**Living Suit.** As an [[Action]], activate your symbiote for 10 minutes. It covers your body and carried items. While transformed, your [[Armour Class]] and [[Evasion Class]] each become 16 if lower, and you gain [[Protective]] (2). You cannot benefit from worn [[Armour]] while transformed, but you can still benefit from a [[Shield]]. You can use this ability twice per [[Long Rest]]. You can dissmiss living armour with [[Action]].
+**Living Suit.** As an [[Action]], you can have your symbiote cover your body for 10 minutes. While it is active, your [[Armour Class]] and [[Evasion Class]] each become 16 if lower, and you gain [[Protective]] (2). It counts as worn [[Armour]] that needs no training, so you can't combine it with other [[Armour]], but you can still use a [[Shield]]. You can use this ability twice, and you regain all uses when you finish a [[Long Rest]]. You can end it early as an [[Action]].
 
 **Tree**:: [[Symbiote Talent Tree]]
 **Group**:: [[Pact Talent]]
@@ -11,5 +11,5 @@ _Flavour text_.
 
 ---
 
-#talent
+#talent #pact #symbiote #defensive
 [[Talent]]

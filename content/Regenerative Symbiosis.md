@@ -1,9 +1,9 @@
-**Requirements**:: [[Evolved Armour]]
+**Requirements**:: [[Evolved Armour]] and [[Invocation]] [[Rank]] 4+
 **Cost**:: 3 LP
 
 _Flavour text_.
 
-**Regenerative Symbiosis.** At the start of each of your turns while your [[Living Armour]] is active and you are [[Bloodied]], you regain 1 [[Hit Point]]. This regeneration cannot raise you above your [[Bloodied]] threshold and does not function while you are [[Dying]].
+**Regenerative Symbiosis.** While your [[Living Armour]] is active, you can use an [[Action]] to start regenerating for 1 minute. During this time, if you start your [[Turn]] [[Bloodied]], you regain [[Hit Point|Hit Points]] equal to your [[Invocation]] [[Rank]]. This doesn't work while you are [[Dying]], and it ends early if your [[Living Armour]] ends. Once you use this ability, you can't use it again until you finish a [[Long Rest]].
 
 **Tree**:: [[Symbiote Talent Tree]]
 **Group**:: [[Pact Talent]]

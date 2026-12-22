@@ -1,4 +1,4 @@
-**Requirements**:: [[Draconic Servitude]]
+**Requirements**:: [[Pact of the Dragon]]
 **Cost**:: 1 LP
 
 _Flavour text_.
@@ -29,7 +29,7 @@ These spells are added to your [[Pact Spell List]]:
 - [[Tailwind Strike]]
 -
 
-**Tree**:: [[Draconic Talent Tree]]
+**Tree**:: [[Dragon Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**:: [[Pact Spellcasting]], [[Draconic Spells II]]
 

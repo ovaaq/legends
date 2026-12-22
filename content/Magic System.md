@@ -99,7 +99,7 @@ Types of Magic
 
 [[Pact Talent]]
 
-- [[Draconic Talent Tree]]
+- [[Dragon Talent Tree]]
 - [[Hexcore Talent Tree]]
 
 [[Resonant Talent]]

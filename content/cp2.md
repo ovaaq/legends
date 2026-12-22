@@ -7,7 +7,7 @@ _Flavour text_.
 
 x
 
-**Tree**:: [[Angelic Pact Talent Tree]]
+**Tree**:: [[Angel Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**::
 

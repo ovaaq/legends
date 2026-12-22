@@ -1,4 +1,4 @@
-**Requirements**:: [[Celestial Servitude]]
+**Requirements**:: [[Pact of the Angel]]
 **Cost**:: 1 LP
 
 _Flavour text_.
@@ -58,7 +58,7 @@ Based on your chosen archangel aspect, the following spells are added to your [[
 - [[Burning Hands]]
 -
 
-**Tree**:: [[Angelic Pact Talent Tree]]
+**Tree**:: [[Angel Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**:: [[Angelic Spells II]]
 

@@ -1,4 +1,4 @@
-**Requirements**:: [[Draconic Servitude]]
+**Requirements**:: [[Pact of the Dragon]]
 **Cost**:: 1 LP
 
 _Flavour text_.
@@ -7,7 +7,7 @@ _Flavour text_.
 
 x
 
-**Tree**:: [[Draconic Talent Tree]]
+**Tree**:: [[Dragon Talent Tree]]
 **Group**:: [[Pact Talent]]
 **Following**::
 

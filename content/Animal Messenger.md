@@ -18,9 +18,10 @@ The beast travels towards that place for the duration, covering about 80 kilomet
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Beast Spells II.md\|Beast Spells II]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Archfey Spells II.md\|Archfey Spells II]] |
+| [[Beast Spells II.md\|Beast Spells II]]     |
 
 ---
 
