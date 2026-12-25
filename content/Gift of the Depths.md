@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ You can breathe underwater, and you gain a [[Swimming Speed]] equal to your [[Wa
 
 ---
 
-#greater_invocation
+#invocation

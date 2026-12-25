@@ -1,7 +1,7 @@
 **Requirements**:: [[Defensive Brace]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 You gain 1 additional [[Resistance Die]].
 

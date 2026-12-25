@@ -1,7 +1,7 @@
 **Requirements**:: [[Light Armour Training]]
 **Cost**:: 1 LP
 
-_Lore._
+_Flavour text._
 
 While wearing [[Light Armour]], you ignore the armour's [[Restricting]] property.
 

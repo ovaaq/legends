@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Boon of the Chain]] and [[Invocation]] [[Rank]] 7+
 
@@ -8,4 +8,4 @@ You can cast [[Hold Humanoid]] at will, but it can target only a [[Celestial]], 
 
 ---
 
-#greater_invocation
+#invocation

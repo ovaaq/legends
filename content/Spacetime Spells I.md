@@ -1,15 +1,26 @@
 **Requirements**:: [[Study of Spacetime]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
-#### Cantrips
+##### Cantrips
 
 -
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
-#### 1st Level Spells
+##### 1st Level Spells
 
 - [[Misty Step]]
 - [[Gentle Repose]]
@@ -22,6 +33,20 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Thunderwave]]
 - [[Wind Step]]
 -
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Spacetime Talent Tree]]
 **Group**:: [[Arcane Talent]]
@@ -29,5 +54,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spacetime #spellcasting #mobility #utility
-[[Talent]] [[Arcane Talent]]
+#talent #arcane #spacetime #spellcasting
+[[Talent]] [[Talent]] [[Arcane Talent]]

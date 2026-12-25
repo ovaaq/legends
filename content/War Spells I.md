@@ -1,7 +1,7 @@
 **Requirements**:: [[Follower of War]] and [[Divine Spellcasting]]
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Divine Spell List]].
 
@@ -34,5 +34,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #war
+#talent #divine #war #spellcasting
 [[Talent]] [[Talent]] [[Divine Talent]]

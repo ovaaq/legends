@@ -1,22 +1,21 @@
-_[[Adventuring Item]], [[Equipment]]_
+_[[Common]] [[Ingested Poison]]_
 
-_Lore._
+_Flavour text._
 
-**Weight**:: 0.1 kg
 **Cost**:: 2 gp
+**Weight**:: 0.1 kg
+**Execution**::
+**Duration**::
 
-If a Creature eats or drinks this poison, it must make a _DC 15 Constitution Saving Throw_.
+**Effect**:: If a [[Creature]] eats or drinks this poison, it must make a [[Constitution Saving Throw]] DC 15.
 
-_Critical Success:_ No effect.
+**Critical Success:** No effect.
+**Success:** The target is [[Poisoned]] for 1 hour.
+**Failure:** The target is [[Poisoned]] for 2d12 hours.
+**Critical Failure:** The target is [[Poisoned]] for double the failure duration.
 
-_Success:_ The target is _Poisoned_ for 1 hour.
-
-_Failure:_ The target is _Poisoned_ for 2d12 hours.
-
-_Critical Failure:_ The target is _Poisoned_ for double the failure duration.
-
-While _Poisoned_ by this substance, the Creature takes 1d4 Poison Damage each hour, beginning immediately.
+While [[Poisoned]] by this substance, the [[Creature]] takes 1d4 [[Poison Damage]] each hour, beginning immediately.
 
 ---
 
-#adventuring_item  #equipment
+#poison

@@ -1,7 +1,7 @@
 **Requirements**:: [[Cure Sickness]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 You gain 2 additional [[Faith Point|Faith Points]].
 

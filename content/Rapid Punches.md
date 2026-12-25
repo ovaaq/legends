@@ -1,7 +1,7 @@
 **Requirements**:: [[Ki Unlocked]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Rapid Strikes.** You can make an [[Unarmed Strike]] as an [[Action]] instead of a [[Double Action]].
 

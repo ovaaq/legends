@@ -1,7 +1,7 @@
 **Requirements**:: [[Chemical Tolerance]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you drink a [[Potion]], its duration is doubled for you, and if it restores [[Hit Point|Hit Points]], it restores additional [[Hit Point|Hit Points]] equal to your [[Alchemy]] [[Rank]].
 

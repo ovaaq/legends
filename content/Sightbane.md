@@ -1,12 +1,13 @@
-_[[Contact Poison]]_
+_[[Common]] [[Contact Poison]]_
 
-_Is it green?_
+_Flavour text._
 
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Double Action]]
 **Duration**:: Instant
 
-As a [[Double Action]], you can smear Sightbane on a [[Creature]]'s face, forcing it to make a DC 15 [[Constitution Saving Throw]].
+**Effect**:: As a [[Double Action]], you can smear Sightbane on a [[Creature]]'s face, forcing it to make a [[Constitution Saving Throw]] DC 15.
 
 **Critical Success:** No effect.
 **Success:** The target has [[Disadvantage]] on [[Perception]] [[Check|Checks]] with sight for 10 minutes.

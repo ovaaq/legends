@@ -1,12 +1,13 @@
-_[[Wound Poison]]_
+_[[Common]] [[Wound Poison]]_
 
-_Is it green?_
+_Flavour text._
 
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Double Action]]
 **Duration**:: 1 minute
 
-You can use the [[Coat Weapon]] action to apply [[Venomous Oil]] to one [[Weapon]] that deals [[Piercing Damage|Piercing]] or [[Slashing Damage]], or up to five pieces of [[Ammunition]]. Once applied, the [[Poison]] retains its potency for 1 minute before drying.
+**Effect**:: You can use the [[Coat Weapon]] action to apply [[Venomous Oil]] to one [[Weapon]] that deals [[Piercing Damage|Piercing]] or [[Slashing Damage]], or up to five pieces of [[Ammunition]]. Once applied, the [[Poison]] retains its potency for 1 minute before drying.
 
 A [[Creature]] hit by the coated [[Weapon]] or [[Ammunition]] takes 1d4 [[Poison Damage]].
 

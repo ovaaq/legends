@@ -1,7 +1,7 @@
 **Requirements**:: [[Elven Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Once per day, when you take 10 minutes meditation in an area rich with natural plant life, you draw vitality from your surroundings and gain 2d4 [[Temporary Hit Point|Temporary Hit Points]] that last until your next [[Long Rest]].
 

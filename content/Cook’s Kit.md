@@ -1,6 +1,8 @@
-_Lore_
+_[[Tool]]_
 
-**Price**:: 1gp
+_Flavour text._
+
+**Cost**:: 1 gp
 **Weight**:: 4 kg
 
 ## This kit contains:
@@ -10,5 +12,4 @@ _Lore_
 #equipment #adventuring #kit
 
 [[Equipment]]
-[[Adventuring Item]]
 [[Kit]]

@@ -1,9 +1,24 @@
 **Requirements**:: [[Study of Warding]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
+
+##### Cantrips
+
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 ##### 1st Level Spells
 
@@ -40,5 +55,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #warding #spellcasting #defensive #control
-[[Talent]] [[Arcane Talent]]
+#talent #arcane #warding #spellcasting
+[[Talent]] [[Talent]] [[Arcane Talent]]

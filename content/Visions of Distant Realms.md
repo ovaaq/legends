@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 5+
 
@@ -8,4 +8,4 @@ You can cast [[Arcane Eye]] at will.
 
 ---
 
-#greater_invocation
+#invocation

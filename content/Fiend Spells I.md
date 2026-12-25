@@ -1,7 +1,7 @@
 **Requirements**:: [[Fiendish Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -21,4 +21,4 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #fiend #ancestry #spellcasting #offensive
+#talent #fiend #ancestry #spellcasting

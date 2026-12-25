@@ -1,7 +1,7 @@
 **Requirements**:: [[Angelic Spells II]] and [[Invocation]] [[Rank]] 3+
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

@@ -1,1 +1,7 @@
-[[Equipment]], [[Adventuring Item]]
+_[[Container]]_
+
+**Cost**:: 1 gp
+
+---
+
+#equipment

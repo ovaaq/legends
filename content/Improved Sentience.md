@@ -1,7 +1,7 @@
 **Requirements**:: [[Sentient Spellbook]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Spell Reference.** When you cast a [[Spell]] of 1st level or higher that deals damage, you can replace its [[Damage Type]] with a [[Damage Type]] dealt by another [[Spell]] in your [[Spellbook]]. The referenced [[Spell]] must be the same level as the [[Spell]] you cast.
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Shield Runes]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 You have 2 additional [[Shield Rune|Shield Runes]].
 

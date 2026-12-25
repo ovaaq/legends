@@ -1,7 +1,7 @@
 **Requirements**:: [[Vampiric Gift]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Scent of Blood.** You perfectly remember any scent of blood you’ve tasted or smelled. You gain [[Advantage]] on [[Awareness]] [[Perception]] [[Check]] to find blood.
 

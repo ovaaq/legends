@@ -1,7 +1,7 @@
 **Requirements**:: [[Heavy Armour Training]]
 **Cost**:: 3 LP
 
-_You have mastered the basics of weaponry. Now, your path to martial excellence begins._
+_Flavour text._
 
 While wearing [[Heavy Armour]], the armour's [[Protective]] value is increased by 1.
 

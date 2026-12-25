@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: ([[Hex]] or another [[Curse Magic]] spell) and [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ Once per [[Turn]], as an [[Action]], you can twist a curse you placed on a [[Cre
 
 ---
 
-#greater_invocation
+#invocation

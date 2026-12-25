@@ -1,7 +1,7 @@
 **Requirements**:: [[Nature Spells I]] and [[Channelling]] [[Rank]] 2+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Spiritual Spell List]].
 
@@ -26,5 +26,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #nature #spellcasting #control #utility
+#talent #spiritual #nature #spellcasting
 [[Talent]] [[Spiritual Talent]]

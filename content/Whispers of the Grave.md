@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 4+
 
@@ -8,4 +8,4 @@ You can cast [[Speak with Dead]] at will.
 
 ---
 
-#greater_invocation
+#invocation

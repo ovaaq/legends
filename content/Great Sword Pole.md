@@ -1,6 +1,6 @@
 _[[Common]] [[Polearm]]_
 
-_bonk with spikes._
+_Flavour text._
 
 **Weight**:: 3 kg
 **Cost**:: 30 gp

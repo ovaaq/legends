@@ -1,7 +1,7 @@
 **Requirements**:: [[Divine Acolyte]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -19,7 +19,7 @@ Benefit.
 **Requirement**: [[Follower of Light]]
 **Cost**: 1 Hero Point
 
-_Flavour text_.
+_Flavour text._
 
 impose fear / stun if critically fail someone you can see within range
 

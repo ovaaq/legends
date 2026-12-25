@@ -1,7 +1,7 @@
 **Requirements**:: [[Metamagic]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Metamagic Point Maximum]] by 2.
 

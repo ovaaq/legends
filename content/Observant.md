@@ -1,7 +1,7 @@
 **Requirements**:: e
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you spend at least 1 hour engaged in continuous conversation with a [[Creature]] or closely observing them in a social setting, you automatically discern one of their core psychological traits (determined by the Game Master):
 

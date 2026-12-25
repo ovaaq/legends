@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: ([[Boon of the Blade]] or [[Boon of the Bow]]) and [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ Once per [[Turn]], when you hit a [[Creature]] with the weapon from your boon, y
 
 ---
 
-#greater_invocation
+#invocation

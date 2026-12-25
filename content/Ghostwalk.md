@@ -1,7 +1,7 @@
 **Requirements**:: [[Ghost Form]] and [[Channelling]] [[Rank]] 2+
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 You gain 2 additional [[Spirit Point|Spirit Points]].
 

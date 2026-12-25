@@ -1,6 +1,6 @@
-[[Tourmaline]]_[[Adventuring Item]], [[Equipment]]_
+_[[Spell Component]]_ [[Tourmaline]]
 
-_Lore._
+_Flavour text._
 
 **Weight**:: 0.1 kg
 **Cost**:: 2 gp

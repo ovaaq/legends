@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 7+
 
@@ -8,4 +8,4 @@ You see the true form of every [[Creature]] and [[Object]] within 10 metres that
 
 ---
 
-#greater_invocation
+#invocation

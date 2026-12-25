@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spellcasting]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Magical Quill.** As an [[Action]], you summon a [[Tiny]] magical quill that floats within 1 metre of you. It requires no ink and writes in any colour you choose. It obeys your spoken writing instructions and can transcribe speech it can hear, including conversations, as you direct. When used for [[Copying an Arcane Spell]] or [[Creating a Spell Scroll]], the required time and [[Magical Ink]] are halved.
 

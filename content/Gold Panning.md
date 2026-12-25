@@ -1,1 +1,7 @@
-[[Equipment]], [[Adventuring Item]]
+_[[Adventuring Gear]]_
+
+**Cost**:: 1 gp
+
+---
+
+#equipment

@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ You can cast [[Levitate]] on yourself at will.
 
 ---
 
-#greater_invocation
+#invocation

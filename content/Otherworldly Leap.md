@@ -1,6 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**::
+**Requirements**:: [[Invocation]] [[Rank]] 1+
 
 ![[Work in Progress]]
 

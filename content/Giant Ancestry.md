@@ -1,4 +1,4 @@
-_Giant lore._
+_Flavour text._
 
 **Additional**:: 3 LP
 

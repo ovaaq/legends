@@ -1,7 +1,7 @@
 **Requirements**:: [[Knowledge Spells III]] and [[Prayer]] [[Rank]] 4+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -13,5 +13,5 @@ Benefit.
 
 ---
 
-#talent #divine #knowledge #spellcasting #utility
+#talent #divine #knowledge #spellcasting
 [[Talent]] [[Talent]] [[Divine Talent]]

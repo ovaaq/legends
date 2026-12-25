@@ -1,16 +1,24 @@
 **Requirements**:: [[Spacetime Spells III]] and [[Spellcraft]] [[Rank]] 4+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
-#### 4th Level Spells
+##### 4th Level Spells
 
 - [[Dimension Door]]
 - [[Time Skip Spell]]
 - [[Reverse Gravity]]
 - [[Vanish]]
+-
+-
+-
+-
+-
+-
+-
+-
 -
 -
 -
@@ -31,5 +39,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spacetime #spellcasting #mobility #control
-[[Talent]] [[Arcane Talent]]
+#talent #arcane #spacetime #spellcasting
+[[Talent]] [[Talent]] [[Arcane Talent]]

@@ -1,7 +1,7 @@
 **Requirements**:: [[Artificer Initiate]]
 **Cost**:: 1 LP
 
-_Work, work, work._
+_Flavour text._
 
 Select three [[Schema|Schemas]] from the [[Schema List]] and add them to your [[Research Journal]].
 

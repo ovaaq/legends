@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Hit Point Maximum]] and current [[Hit Point|Hit Points]] by 3 + your [[Constitution]], minimum 2. This increase doesn't change if your [[Constitution]] later increases or decreases.
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Safety Measures]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you get a [[Success]] or [[Critical Success]] on a [[Crafting]] ([[Alchemy]]) [[Check]] for an [[Alchemical Formula]] whose level is lower than your [[Alchemy]] [[Rank]], you create one additional item.
 

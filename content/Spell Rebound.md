@@ -1,7 +1,7 @@
 **Requirements**:: [[Unstable Resistance]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 - Your body warps magically; when targeted by a spell, you can choose a new target within range (randomly if multiple are valid).
 - once per [[Night's Rest]]

@@ -1,7 +1,7 @@
-**Description**:: Kits and implements for crafting, repairing, or specialized tasks (e.g., lockpicking, artisan tools).
+_[[Equipment]]_
 
-[[Equipment]]
+**Description**:: Kits and implements for crafting, repairing, or specialized tasks (e.g., lockpicking, artisan tools).
 
 ---
 
-#keyword #equipment #item_group
+#keyword #equipment #item_group #group

@@ -1,7 +1,7 @@
 **Requirements**:: [[Battle Rager]] and [[Spellcasting]] [[Rank]] 1+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Rage Spellcasting.** You can cast [[Spell|Spells]] while raging, but you cannot cast [[Spell|Spells]] that require [[Concentration]].
 

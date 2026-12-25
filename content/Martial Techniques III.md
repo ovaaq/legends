@@ -1,7 +1,7 @@
 **Requirements**:: [[Martial Techniques II]] and [[Martial]] [[Rank]] 3+
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 The following [[3rd Level Martial technique|3rd Level Martial techniques]] are unlocked. Select three and add them to your [[Learned Martial Techniques]].
 

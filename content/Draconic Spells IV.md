@@ -1,7 +1,7 @@
 **Requirements**:: [[Draconic Spells III]] and [[Invocation]] [[Rank]] 4+
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -13,5 +13,5 @@ x
 
 ---
 
-#talent #pact #draconic #spellcasting #offensive
+#talent #pact #draconic #spellcasting
 [[Talent]] [[Pact Talent]]

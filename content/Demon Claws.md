@@ -1,7 +1,7 @@
 **Requirements**:: [[Fiendish Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Once per [[Turn]], your [[Unarmed Strike|Unarmed Strikes]] deal additional 1d4 [[Shadow Damage]].
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Medium Armour Training]]
 **Cost**:: 2 LP
 
-_lore_
+_Flavour text._
 
 Wearing [[Heavy Armour]] will not impose [[Untrained Armour Penalty]].
 

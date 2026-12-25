@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 4+
 
@@ -8,4 +8,4 @@ You can cast [[Polymorph]] once, and you regain this use when you finish a [[Lon
 
 ---
 
-#greater_invocation
+#invocation

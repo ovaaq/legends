@@ -1,7 +1,7 @@
 **Requirements**:: [[Twisted Body]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Magic Awareness.** You have always [[Detect Magic]] on active.
 

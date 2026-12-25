@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 1 LP
 
-_Lore._
+_Flavour text._
 
 Wearing [[Light Armour]] will not impose [[Untrained Armour Penalty]].
 

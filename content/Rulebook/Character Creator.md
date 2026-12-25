@@ -4272,7 +4272,8 @@ var ITEM_CATEGORIES = [
 ["pack", CAT.PACKS],
 ["kit", CAT.KITS],
 ["potion", CAT.POTIONS],
-["alchemical_item", CAT.ALCHEMY]
+["alchemical_item", CAT.ALCHEMY],
+["poison", CAT.ALCHEMY]
 ];
 /* Shown wherever the character has no name yet. */
 var UNNAMED = "Unnamed Character";
@@ -4332,7 +4333,8 @@ baseHp: 12,
 baseAc: 8,
 baseEc: 10,
 attrLimit: 5,
-restHpDiv: 3
+restHpDiv: 3,
+accurate: 1 /* Accurate weapons: bonus to attack rolls */
 };
 /* Increased Health table: from this Constitution up, the hit points each copy of the talent gives
 (0 or lower: 2, ..., 6 or higher: 8). The rules have no Hit Dice. Replaced by the table on the
@@ -4350,6 +4352,11 @@ var HEALTH = [
 pages whose rules stayed the same; a page that became something else is dropped as before. */
 var RENAMED = [
 ["Greater Metamagic Options", "Greater Metamagic"],
+["Demonic Servitude", "Pact of the Demon"],
+["Draconic Servitude", "Pact of the Dragon"],
+["Celestial Servitude", "Pact of the Angel"],
+["Fey Servitude", "Pact of the Archfey"],
+["Symbiotic Servitude", "Pact of the Symbiote"],
 ["Runic Shield", "Shield Runes"],
 ["Runic Mantle", "Runeplate"],
 ["Rune of Health", "Rune of Healing"],
@@ -4866,6 +4873,13 @@ RULES.extraAncestryLp = +m[1];
 }
 ],
 [
+"Accurate",
+/\+(\d+) bonus to Attack Rolls you make with this Weapon/i,
+function (m) {
+RULES.accurate = +m[1];
+}
+],
+[
 "Untrained Armour Penalty",
 /take a [−-](\d+) penalty to Attack Rolls/i,
 function (m) {
@@ -5015,7 +5029,15 @@ extraLp: (function (m) {
 return m ? +m[1] : null;
 })(/Additional:{2}\s*(\d+)\s*LP/i.exec(t)),
 sizeStep: 0,
-speedBonus: 0
+speedBonus: 0,
+penalty: null /* Giant Ancestry's Clumsy: { name, amount, skills } */
+};
+var clumsy = /([A-Z][A-Za-z ]*)\. You take a [−-](\d+) penalty to Attack Rolls(?: and ([^.\n]+?) Checks)?/.exec(t);
+if (clumsy)
+a.penalty = {
+name: clumsy[1],
+amount: +clumsy[2],
+skills: (clumsy[3] || "").split(/\s*,\s*|\s+and\s+/).filter(Boolean)
 };
 if (/Creature Size increases by one category/i.test(t)) a.sizeStep = 1;
 var m = /Walking Speed increases by (\d+) metre/i.exec(t);
@@ -5102,6 +5124,13 @@ talent.maxCopies = UNLIMITED_COPIES;
 /* "..., up to 7 times": the per-level count stops there (Martial and the other Practice talents) */
 var cap = /your Level,? up to (\d+|[a-z]+) times/i.exec(t);
 if (cap) talent.perLevelCap = num(cap[1]) || undefined;
+return;
+}
+/* "... equal to half of your Runecraft Rank" (Runic Capacity), "... your Invocation Rank, up to 6 times" */
+m = /(?:can take|may take|can be taken)[^.]*?a number of times equal to (half of )?your ([A-Z][a-z]+) Rank(?:,? up to (\d+|[a-z]+) times)?/.exec(t);
+if (m) {
+talent.perRank = { name: m[2], half: !!m[1], cap: m[3] ? num(m[3]) : 0 };
+talent.maxCopies = UNLIMITED_COPIES;
 return;
 }
 if (
@@ -5250,6 +5279,8 @@ intelligence: int ? int[1].replace("\u2212", "-") : ""
 if ((m = /companion\S* Hit Point Maximum gains (?:a )?bonus of (\d+) \u00d7 your ([A-Z][a-z]+) Rank/i.exec(t)))
 talent.companionHp = { per: +m[1], rank: m[2] };
 if ((m = /Increase one of your Attributes by (\d+)/i.exec(t))) talent.attrChoice = +m[1];
+/* Increased Resilience: one more rank to put in a saving throw */
+if ((m = /Increase one of your Saving Throw Ranks by (\d+)/i.exec(t))) talent.saveRanks = +m[1];
 var one = /Increase the Rank of one of your General Skills or Expertises by (\d+)/i.exec(t);
 if (one) {
 var many = /Increase the Rank of (\w+) different General Skills or Expertises by (\d+)/i.exec(t);
@@ -5437,8 +5468,21 @@ function weaponCategoryLine(t) {
 var m = /^\s*(?:[A-Z][a-z]+ )?([A-Z][a-z]+)\s*(?:\n|$)/.exec(t);
 return m && !/^(Weapon|Equipment)$/.test(m[1]) ? m[1] : "";
 }
+/* A price in gp, all its coins added up: "1 gp 2 sp" is 1.2, "5 sp" 0.5; null when it names no coin.
+Counted in copper, so 3 sp is 0.3 gp and not 0.30000000000000004. */
+function priceInGp(text) {
+var coin = /(\d+(?:\.\d+)?)\s*(gp|sp|cp)\b/gi,
+copper = 0,
+found = false,
+m;
+while ((m = coin.exec(text || ""))) {
+copper += +m[1] * { gp: 100, sp: 10, cp: 1 }[m[2].toLowerCase()];
+found = true;
+}
+return found ? Math.round(copper) / 100 : null;
+}
 function parseItem(e) {
-var groups = ["equipment", "alchemical_item", "potion", "adventuring_item", "kit", "pack"];
+var groups = ["equipment", "alchemical_item", "potion", "poison", "adventuring_item", "kit", "pack"];
 if (
 !groups.some(function (g) {
 return e.has(g);
@@ -5448,11 +5492,8 @@ return null;
 if (e.has("keyword") || e.has("group") || e.has("item_group") || e.has("talent")) return null;
 var t = e.text();
 var priceS = field(t, "Cost") || field(t, "Price");
-var price = null,
+var price = priceInGp(priceS),
 m;
-if (priceS && (m = /(\d+(?:\.\d+)?)\s*(gp|sp|cp)/i.exec(priceS)))
-/* in gp, to the copper: 3 sp is 0.3 gp, not 0.30000000000000004 */
-price = Math.round(+m[1] * { gp: 100, sp: 10, cp: 1 }[m[2].toLowerCase()]) / 100;
 var cat = ITEM_CATEGORIES.filter(function (c) {
 return e.has(c[0]);
 })[0];
@@ -5466,10 +5507,13 @@ armour: null,
 props: field(t, "Properties") || "",
 damage: field(t, "Damage") || "",
 category: field(t, "Category") || (e.has("weapon") ? weaponCategoryLine(t) : ""),
-rare: e.has("rare")
+/* the tag, or the first line ("Rare Potion") */
+rare: e.has("rare") || /^\s*Rare [A-Z]/.test(t)
 };
 var a = field(t, "Armour");
 if (a && (m = /([+\-]?\d+)/.exec(a))) it.armour = +m[1];
+/* Arm Guard: "You can add this piece to any Light or Medium Armour": worn on top of other armour */
+if ((m = /add this piece to any ([A-Z][a-z]+(?: or [A-Z][a-z]+)*) Armour/.exec(t))) it.addsTo = m[1].split(" or ");
 it.weight = field(t, "Weight") || "";
 it.attackAct = field(t, "Attack") || "";
 it.dtype = field(t, "Type") || "";
@@ -5597,7 +5641,7 @@ return { type: "rank", name: m[1], n: +m[2] };
 }
 },
 {
-pattern: /^(?:Has )?Patron\b/i,
+pattern: /^(?:Any Pact|(?:Has )?Patron)\b/i,
 item: function () {
 return { type: "patron" };
 }
@@ -5692,7 +5736,7 @@ return { groups: groups };
 }
 function itemLabel(x) {
 if (x.type === "rank") return x.name + " Rank " + x.n + "+";
-if (x.type === "patron") return "a patron (a Servitude talent)";
+if (x.type === "patron") return "a pact (a Pact of the \u2026 talent)";
 if (x.type === "list") return "something on your " + x.name;
 if (x.type === "learned") return "spells on your " + x.name;
 if (x.type === "anyCasting") return "a Spellcasting talent";
@@ -5702,7 +5746,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.25";
+var APP_VERSION = "1.26";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -8190,6 +8234,11 @@ return g.label.replace(/ Spells$/, "") + ": " + g.items.map(itemFn).join(", ");
 .join(" \u00b7 ");
 }
 function maxOf(t) {
+if (t.perRank) {
+var rank = rankTotals(null).ranks[t.perRank.name] || 0,
+most = t.perRank.half ? Math.floor(rank / 2) : rank;
+return t.perRank.cap ? Math.min(most, t.perRank.cap) : most;
+}
 if (!t.perLevel) return t.maxCopies;
 /* "half of your Level" is rounded down, so none at level 1; a whole multiple allows at least one */
 var n = t.perLevel < 1 ? Math.floor(t.perLevel * lvl()) : Math.max(1, t.perLevel * lvl());
@@ -8348,7 +8397,7 @@ return / spellcasting$/.test(title);
 });
 if (item.type === "patron")
 return otherTalentsSome(function (other) {
-return other.exclusivePact || / Servitude$/.test(other.title);
+return other.exclusivePact || /^Pact of the | Servitude$/.test(other.title);
 });
 if (item.type === "list") {
 lists = lists || namedLists(excludeId).lists;
@@ -8397,6 +8446,7 @@ function whyCannotAdd(t) {
 var count = copiesOf(t.title),
 max = maxOf(t);
 if (count >= max) {
+if (t.perRank) return "Limit reached: " + perRankText(t);
 if (!t.perLevel) return max === 1 ? "Already taken (can be taken once)" : "Already taken " + plural(max, "time");
 var per = t.perLevel < 1 ? "half your level" : (t.perLevel > 1 ? t.perLevel + " \u00d7 " : "") + "your level";
 if (!max) return "From level " + Math.ceil(1 / t.perLevel) + " \u00b7 up to " + per;
@@ -8567,7 +8617,8 @@ return old && T(old) ? old : null;
 /* What a worn armour or shield asks of the character: Strength for Heavy gear, and a training
 talent (when that talent exists in the rules). Used by Starting Equipment and the stat warnings. */
 function gearRequirements(it) {
-var heavy = propN(it.props, "Heavy") || 0,
+/* an Arm Guard on the worn armour raises its Heavy by 1 */
+var heavy = (propN(it.props, "Heavy") || 0) + (it === wornArmour() && armourPiece() ? 1 : 0),
 isShield = it.shopCategory === CAT.SHIELDS,
 cls = isShield ? (it.shieldClass ? it.shieldClass + " Shield" : null) : it.armourType ? it.armourType + " Armour" : null,
 training = trainingFor(cls, isShield, it.armourType);
@@ -8579,6 +8630,17 @@ trained: !training || copiesOf(training) > 0,
 isShield: isShield
 };
 }
+/* Saving throw ranks to give out: the background's, and one more per Increased Resilience. */
+function saveRankBudget() {
+return (
+RULES.saveRanks +
+sum(
+S.talents.map(function (taken) {
+return T(taken.title).saveRanks || 0;
+})
+)
+);
+}
 function isExpertise(name) {
 return D.experts.some(function (q) {
 return q.title === name;
@@ -8588,9 +8650,41 @@ return q.title === name;
 function rankTotal(kind, title) {
 return (S[kind][title] || 0) + (C.skillBonus[title] || 0);
 }
+/* The penalties the character's ancestries give (Giant Ancestry: Clumsy). */
+function ancestryPenalties() {
+return [anc(S.primary), anc(S.extra)]
+.filter(function (a) {
+return a && a.penalty;
+})
+.map(function (a) {
+return a.penalty;
+});
+}
+/* What those penalties take off a general skill: Clumsy lowers Crafting, Sleight of Hand and Stealth. */
+function skillPenalty(title) {
+return sum(
+ancestryPenalties().map(function (p) {
+return p.skills.indexOf(title) >= 0 ? p.amount : 0;
+})
+);
+}
+/* What lowers every attack roll: armour or a shield worn untrained, and Clumsy. { total, calc } */
+function attackPenalty() {
+var untrained = untrainedGear(),
+out = { total: 0, calc: "" };
+if (untrained) {
+out.total += RULES.untrainedAttack;
+out.calc += " \u2212 untrained " + untrained.title + " " + Math.abs(RULES.untrainedAttack);
+}
+ancestryPenalties().forEach(function (p) {
+out.total -= p.amount;
+out.calc += " \u2212 " + p.name + " " + p.amount;
+});
+return out;
+}
 /* A general skill's bonus: its attribute plus its rank. */
 function skillBonusTotal(sk) {
-return (sk.attr ? C.attr[sk.attr] : 0) + rankTotal("skills", sk.title);
+return (sk.attr ? C.attr[sk.attr] : 0) + rankTotal("skills", sk.title) - skillPenalty(sk.title);
 }
 /* "Arcane Spell Save DC" -> "Arcane": the tradition a formula belongs to. */
 function traditionOf(formulaTitle) {
@@ -8639,6 +8733,21 @@ return S.armour && D.itemBySlug[S.armour];
 }
 function wornShield() {
 return S.shield && D.itemBySlug[S.shield];
+}
+/* The owned piece that goes on top of the worn armour (Arm Guard on Light or Medium Armour), or null. */
+function armourPiece() {
+var arm = wornArmour();
+return (
+(arm &&
+ownedItemSlugs()
+.map(function (slug) {
+return D.itemBySlug[slug];
+})
+.filter(function (it) {
+return it.addsTo && it.addsTo.indexOf(arm.armourType) >= 0;
+})[0]) ||
+null
+);
 }
 function ancOf(t) {
 var mine = [S.primary, S.extra].filter(Boolean);
@@ -8866,9 +8975,13 @@ function fixRemoved() {
 return lastFixes.gone.length + lastFixes.limit.length + lastFixes.req.length > 0;
 }
 /* How often a talent can be taken now: "up to half your level: 2 at level 4", "once" */
+function perRankText(t) {
+return (t.perRank.half ? "half your " : "your ") + t.perRank.name + " Rank";
+}
 function limitText(t) {
 if (!t) return "";
 var max = maxOf(t);
+if (t.perRank) return "up to " + perRankText(t) + ": " + max + " now";
 if (!t.perLevel) return max === 1 ? "once" : "up to " + plural(max, "time");
 if (t.perLevelCap && max === t.perLevelCap) return "up to " + plural(max, "time");
 return (
@@ -9027,7 +9140,7 @@ var owns = function (slug) {
 return S.gear[slug] > 0 && D.itemBySlug[slug];
 },
 armour = S.armour && owns(S.armour);
-if (S.armour && !(armour && armour.shopCategory === CAT.ARMOUR && armour.armour != null)) S.armour = "";
+if (S.armour && !(armour && armour.shopCategory === CAT.ARMOUR && armour.armour != null && !armour.addsTo)) S.armour = "";
 if (S.shield && !(owns(S.shield) && D.itemBySlug[S.shield].shopCategory === CAT.SHIELDS)) S.shield = "";
 }
 function takenById(id) {
@@ -10194,6 +10307,7 @@ cap = table.cap,
 bought = S[kind][entry.title] || 0,
 bonus = kind === "saves" ? C.ranks[entry.title] || 0 : C.skillBonus[entry.title] || 0,
 attribute = kind !== "expertise" && entry.attr ? C.attr[entry.attr] : 0,
+penalty = kind === "skills" ? skillPenalty(entry.title) : 0,
 /* At level 1 the cap includes ranks from talents. */
 atCap = cap && (bought >= cap || (lvl() <= 1 && bought + bonus >= cap));
 return (
@@ -10202,6 +10316,7 @@ return (
 '"><span class="lcc-rname">' +
 linkHtml(entry.title, table.labelFn ? table.labelFn(entry) : entry.title) +
 (entry.attr && kind !== "saves" ? ' <span class="lcc-abbr">' + ABBR[entry.attr] + "</span>" : "") +
+(penalty ? ' <span class="lcc-abbr">\u2212' + penalty + "</span>" : "") +
 "</span>" +
 stepperHtml({
 act: "rank",
@@ -10214,7 +10329,7 @@ whyUp: atCap ? "maximum rank " + cap : "no ranks left"
 }) +
 rankIncreaseHtml(entry.title, bonus) +
 '<b class="lcc-rtotal">' +
-sgn(attribute + bought + bonus) +
+sgn(attribute + bought + bonus - penalty) +
 "</b></div>"
 );
 }
@@ -10277,7 +10392,7 @@ var h =
 "<h4>Saving Throws " +
 linkHtml("Saving Throw", "rules", "lcc-rules") +
 "</h4>" +
-rankTableHtml("saves", D.saves, 0, RULES.saveRanks, function (x) {
+rankTableHtml("saves", D.saves, 0, saveRankBudget(), function (x) {
 return x.attr;
 });
 h +=
@@ -11507,7 +11622,7 @@ weight(n) +
 function wornGearHtml(owned) {
 var armours = owned.filter(function (s) {
 var it = D.itemBySlug[s];
-return it.shopCategory === CAT.ARMOUR && it.armour != null;
+return it.shopCategory === CAT.ARMOUR && it.armour != null && !it.addsTo;
 }),
 shields = owned.filter(function (s) {
 return D.itemBySlug[s].shopCategory === CAT.SHIELDS;
@@ -11571,7 +11686,13 @@ pills.push(
 pill(need.trained ? "Trained" : "Untrained: no " + need.training, need.trained ? "lcc-ok" : "lcc-bad")
 );
 }
-if (shield) pills.push(pill(shield.title + " AC " + sgn(shield.armour)));
+var piece = armourPiece();
+if (piece) pills.push(pill(piece.title + " AC " + sgn(piece.armour)));
+if (shield) {
+pills.push(pill(shield.title + " AC " + sgn(shield.armour)));
+var shieldRestr = propN(shield.props, "Restricting") || 0;
+if (shieldRestr) pills.push(pill(shield.title + " Restricting " + shieldRestr + " (EC \u2212" + shieldRestr + ")"));
+}
 return '<div class="lcc-bar lcc-worn"><span class="lcc-muted">Worn:</span>' + pills.join("") + "</div>";
 }
 function renderShop(left) {
@@ -11629,7 +11750,7 @@ On a phone the AC and the weight go on a small line under the name, so the name 
 of the row and only the cost stands at the right. */
 function shopRowHtml(it, left) {
 var kg = itemKg(it),
-info = it.armour == null ? "" : "AC\u00a0" + (it.shopCategory === CAT.SHIELDS ? sgn(it.armour) : it.armour),
+info = it.armour == null ? "" : "AC\u00a0" + (it.shopCategory === CAT.SHIELDS || it.addsTo ? sgn(it.armour) : it.armour),
 small = (info ? [info] : []).concat(kg != null ? [weightTxt(it, 1).replace(" ", "\u00a0")] : []);
 return (
 "<tr" +
@@ -11895,6 +12016,7 @@ function addDefenceStats(st) {
 var A = C.attr,
 arm = wornArmour(),
 sh = wornShield(),
+piece = armourPiece(),
 acTalents = ownedTalents(function (t) {
 return t.ac;
 }),
@@ -11909,7 +12031,7 @@ return t.ec;
 };
 /* a talent's base Armour Class (Granite Skin 13) counts when it is better than the armour's */
 var talentBase = C.baseAc && C.baseAc.value > (arm ? arm.armour : RULES.baseAc) ? C.baseAc : null;
-st.ac = (talentBase ? talentBase.value : arm ? arm.armour : RULES.baseAc) + (sh ? sh.armour : 0) + sum(acTalents.map(acOf));
+st.ac = (talentBase ? talentBase.value : arm ? arm.armour : RULES.baseAc) + (piece ? piece.armour : 0) + (sh ? sh.armour : 0) + sum(acTalents.map(acOf));
 addStat(st, {
 title: "Armour Class",
 kind: "core",
@@ -11917,12 +12039,14 @@ value: st.ac,
 calc: joinCalc(
 [
 talentBase ? talentBase.title + " " + talentBase.value : arm ? arm.title + " " + arm.armour : "unarmoured " + RULES.baseAc,
+piece ? piece.title + " " + fmtNum(piece.armour) : "",
 sh ? sh.title + " " + fmtNum(sh.armour) : ""
 ].concat(sourceTexts(talentSources(acTalents, acOf)))
 )
 });
 var restr = restrictingOf(arm);
-st.restricting = restr.value;
+var shieldRestr = sh ? propN(sh.props, "Restricting") || 0 : 0; /* Tower Shield */
+st.restricting = restr.value + shieldRestr;
 st.restrictingNote = restrictingNote(restr);
 st.armTitle = arm ? arm.title : "";
 st.ec = RULES.baseEc + A.Agility - st.restricting + sum(ecTalents.map(ecOf));
@@ -11934,9 +12058,10 @@ calc: joinCalc(
 [
 String(RULES.baseEc),
 "Agi " + fmtNum(A.Agility),
-st.restricting
-? "− " + arm.title + " Restricting " + st.restricting + (restr.talents.length ? " (" + st.restrictingNote + ")" : "")
-: ""
+restr.value
+? "− " + arm.title + " Restricting " + restr.value + (restr.talents.length ? " (" + st.restrictingNote + ")" : "")
+: "",
+shieldRestr ? "− " + sh.title + " Restricting " + shieldRestr : ""
 ].concat(sourceTexts(talentSources(ecTalents, ecOf)))
 ) + (restr.ignored ? " (" + arm.title + " Restricting " + restr.base + " " + st.restrictingNote + ")" : "")
 });
@@ -12176,17 +12301,13 @@ var t = T(taken.title);
 return t.title + " " + (t.tree || "") + " " + t.entry.text();
 })
 .join(" ");
-/* Untrained Armour Penalty: "−5 penalty to Attack Rolls", so every attack modifier (Ki, spells) */
-var untrained = untrainedGear();
+/* Untrained Armour Penalty and Clumsy: a "penalty to Attack Rolls", so every attack modifier (Ki, spells) */
+var penalty = attackPenalty();
 D.formulas.forEach(function (f) {
 var result = evalFormula(f.expr);
 if (!result) return;
 var isAttack = /Modifier$/.test(f.title);
-if (isAttack && untrained)
-result = {
-total: result.total + RULES.untrainedAttack,
-calc: result.calc + " − untrained " + untrained.title + " " + Math.abs(RULES.untrainedAttack)
-};
+if (isAttack) result = { total: result.total + penalty.total, calc: result.calc + penalty.calc };
 var value = isAttack ? sgn(result.total) : result.total,
 base = traditionOf(f.title),
 isSpell = / Spell (Save DC|Attack Modifier)$/.test(f.title),
@@ -12247,26 +12368,26 @@ function addMartialAttack(martial) {
 if (!martial || C.ranks.Martial == null || martial.hasAttack) return;
 var A = C.attr,
 attr = (A.Precision || 0) > (A.Strength || 0) ? "Precision" : "Strength";
-var untrained = untrainedGear(),
-penalty = untrained ? RULES.untrainedAttack : 0;
+var penalty = attackPenalty();
 martial.hasAttack = true;
 martial.cells.push({
 title: "Weapon Attack Modifier",
-val: sgn((A[attr] || 0) + C.ranks.Martial + penalty),
+val: sgn((A[attr] || 0) + C.ranks.Martial + penalty.total),
 calc:
 ABBR[attr] +
 " " +
 fmtNum(A[attr] || 0) +
 " + Martial " +
 C.ranks.Martial +
-(untrained ? " − untrained " + untrained.title + " " + Math.abs(penalty) : ""),
+penalty.calc,
 atk: true,
 spell: false
 });
 }
-/* Finesse weapons use the better of Strength and Precision; ranged weapons use Precision. */
+/* Intricate and ranged weapons use Precision; Finesse weapons the better of Strength and Precision. */
 function weaponAttribute(it) {
 var A = C.attr;
+if (/\bIntricate\b/.test(it.props)) return "Precision";
 if (/Finesse/.test(it.props)) return A.Strength >= A.Precision ? "Strength" : "Precision";
 return /Ranged|Ammunition/.test(it.props) || /Bow|Crossbow|Sling/i.test(it.category)
 ? "Precision"
@@ -12293,13 +12414,12 @@ return it && !gearRequirements(it).trained;
 }
 function addWeaponStats(st) {
 var martial = C.ranks.Martial || 0,
-untrained = untrainedGear(),
-penalty = untrained ? RULES.untrainedAttack : 0,
-penaltyCalc = untrained ? " − untrained " + untrained.title + " " + Math.abs(penalty) : "";
+penalty = attackPenalty();
 ownedWeapons().forEach(function (it) {
 var attr = weaponAttribute(it),
 w = weaponInfo(it),
-heavy = propN(it.props, "Heavy") || 0;
+heavy = propN(it.props, "Heavy") || 0,
+accurate = /\bAccurate\b/.test(it.props) ? RULES.accurate : 0;
 /* too weak for a Heavy weapon: its attacks have Disadvantage (also in Warnings) */
 w.disadvantage =
 heavy && C.attr.Strength < heavy ? "Disadvantage: Heavy (" + heavy + "), Str " + sgn(C.attr.Strength) : "";
@@ -12307,8 +12427,8 @@ addStat(st, {
 title: it.title,
 label: "Attack with " + it.title,
 kind: "weapon",
-value: sgn(C.attr[attr] + martial + penalty),
-calc: ABBR[attr] + " " + fmtNum(C.attr[attr]) + " + Martial Rank " + martial + penaltyCalc,
+value: sgn(C.attr[attr] + martial + accurate + penalty.total),
+calc: ABBR[attr] + " " + fmtNum(C.attr[attr]) + " + Martial Rank " + martial + (accurate ? " + Accurate " + accurate : "") + penalty.calc,
 after: w.dice ? w.dice + (w.types.length ? " " + w.types.join(" or ") + " Damage" : "") : "",
 pre: "Attack",
 weapon: w
@@ -12437,8 +12557,7 @@ sources = unarmedSources();
 if (!page || !sources.length) return;
 var A = C.attr,
 martial = C.ranks.Martial || 0,
-untrained = untrainedGear(),
-penalty = untrained ? RULES.untrainedAttack : 0,
+penalty = attackPenalty(),
 act = field(page.text(), "Execution") || "",
 str = A.Strength || 0,
 dice = String(Math.max(1, str)),
@@ -12492,13 +12611,13 @@ addStat(st, {
 title: page.title,
 label: "Attack with " + page.title,
 kind: "weapon",
-value: sgn(str + martial + penalty),
+value: sgn(str + martial + penalty.total),
 calc:
 "Str " +
 fmtNum(str) +
 " + Martial Rank " +
 martial +
-(untrained ? " − untrained " + untrained.title + " " + Math.abs(penalty) : ""),
+penalty.calc,
 after: dice + " Bludgeoning Damage",
 pre: "Attack",
 weapon: { act: act, dice: dice, dcalc: dcalc, types: ["Bludgeoning"], props: [], extras: extras }
@@ -12517,14 +12636,21 @@ it.title +
 heavy +
 "): your Strength is " +
 sgn(C.attr.Strength) +
-", so its attacks have Disadvantage."
+", so you have Disadvantage on attack rolls and on Strength and Agility saving throws, and your Walking Speed is halved."
 );
 });
 [wornArmour(), wornShield()].forEach(function (it) {
 if (!it) return;
 var need = gearRequirements(it);
 if (!need.strongEnough)
-warn.push(it.title + " is Heavy (" + need.heavy + "): your Strength is " + sgn(C.attr.Strength) + ".");
+warn.push(
+it.title +
+" is Heavy (" +
+need.heavy +
+"): your Strength is " +
+sgn(C.attr.Strength) +
+", so you have Disadvantage on attack rolls and on Strength and Agility saving throws, and your Walking Speed is halved."
+);
 if (!need.trained)
 warn.push(
 "No " +
@@ -14706,7 +14832,7 @@ function backgroundProblems() {
 var out = [],
 left = 0;
 [
-["saves", RULES.saveRanks, "saving throw"],
+["saves", saveRankBudget(), "saving throw"],
 ["skills", RULES.skillRanks, "general skill"],
 ["expertise", RULES.expRanks, "expertise"]
 ].forEach(function (r) {

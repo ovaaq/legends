@@ -1,7 +1,7 @@
 **Requirements**:: [[Shield Training]]
 **Cost**:: 1 LP
 
-_Mastery turns a shield into a formidable asset on the battlefield._
+_Flavour text._
 
 You use shields not just for protection, but also for offense. While wielding a [[Light Shield|Light]] or [[Medium Shield]], you gain the following benefits.
 

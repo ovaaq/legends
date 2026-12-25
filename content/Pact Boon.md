@@ -1,4 +1,4 @@
-**Requirements**:: Any Pact
+**Requirements**::
 **Cost**:: 2 LP
 
 _Flavour text._
@@ -19,7 +19,7 @@ Your patron gives you an [[Object]] that carries part of its power. Choose one b
 
 **Tree**:: [[Pact Talent Tree]]
 **Group**:: [[Pact Talent]]
-**Following**:: [[Forbidden Knowledge]]
+**Following**::
 
 ---
 

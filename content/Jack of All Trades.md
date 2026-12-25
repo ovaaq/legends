@@ -1,7 +1,7 @@
 **Requirements**:: [[Skill Practice]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Gain a +1 bonus to all [[Skill]] [[Check|Checks]] for Skills in which you have [[Rank]] 0.
 

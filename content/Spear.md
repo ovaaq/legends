@@ -1,6 +1,6 @@
 _[[Common]] [[Polearm]]_
 
-_Hammer for war._
+_Flavour text._
 
 **Weight**:: 1.5 kg
 **Cost**:: 20 gp

@@ -1,7 +1,7 @@
 **Requirements**:: [[Follower of Harmony]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Aura of Mercy.** When a [[Creature]] other than you within 2 metres takes [[Damage]] dealt by another [[Creature]], you can choose that  the [[Damage]] to become [[Non-lethal Damage]].
 

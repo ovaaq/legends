@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ As an [[Action]], you gain the ability to see through solid [[Object|Objects]] o
 
 ---
 
-#greater_invocation
+#invocation

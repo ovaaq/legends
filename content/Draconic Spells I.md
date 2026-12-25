@@ -1,7 +1,7 @@
 **Requirements**:: [[Pact of the Dragon]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Pact Spell List]]:
 
@@ -35,5 +35,5 @@ These spells are added to your [[Pact Spell List]]:
 
 ---
 
-#talent #pact #draconic #spellcasting #offensive
+#talent #pact #draconic #spellcasting
 [[Talent]] [[Pact Talent]]

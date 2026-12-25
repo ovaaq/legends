@@ -1,7 +1,7 @@
 **Requirements**:: [[Runecraft Initiate]] and [[Runecraft]] [[Rank]] 2+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 The maximum number of active [[Rune|Runes]] you can have increases by 1.
 

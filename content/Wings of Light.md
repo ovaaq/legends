@@ -1,7 +1,7 @@
 **Requirements**:: [[Aura of Light]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -19,7 +19,7 @@ Benefit.
 **Requirement**: [[Aura of Light]]
 **Cost**: 1 Hero Point
 
-_Flavour text_.
+_Flavour text._
 
 fly speed for duration.
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Beast Spells IV]] and [[Channelling]] [[Rank]] 5+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Blazing Eyes]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -19,7 +19,7 @@ Benefit.
 **Requirement**: [[Blazing Eyes]]
 **Cost**: 1 Hero Point
 
-_Flavour text_.
+_Flavour text._
 
 Teleport wihing short distance quickly given that location you teleport has at least some light
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Animal Companion]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Your animal companion's [[Hit Point Maximum]] gains bonus of 5 × your [[Channelling]] [[Rank]].
 

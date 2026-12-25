@@ -1,7 +1,7 @@
 **Requirements**:: [[Martial Initiate]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Select four unlocked [[Martial Technique|Martial Techniques]] and add them to your [[Learned Martial Techniques]].
 

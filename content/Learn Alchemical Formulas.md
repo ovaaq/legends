@@ -1,7 +1,7 @@
 **Requirements**:: [[Alchemy Initiate]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Select three [[Alchemical Formula|Alchemical Formulas]] from the [[Alchemical Formula List]] and add them to your [[Alchemy Book]].
 

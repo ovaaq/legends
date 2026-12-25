@@ -1,7 +1,7 @@
 **Requirements**:: [[Increased Health]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 You have advantage on [[Saving Throw|Saving Throws]] against [[Poison|Poisons]] and [[Minor Disease|Diseases]].
 

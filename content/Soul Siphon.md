@@ -1,7 +1,7 @@
 **Requirements**:: [[x]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 When a living [[Humanoid]] within 4 metres of you dies, you can use your [[Reaction]] to regain 1d6 [[Hit Point|Hit Points]].
 

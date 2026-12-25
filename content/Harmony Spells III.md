@@ -1,7 +1,7 @@
 **Requirements**:: [[Harmony Spells II]] and [[Prayer]] [[Rank]] 3+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Divine Spell List]].
 
@@ -25,5 +25,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #harmony #spellcasting #defensive #support
+#talent #divine #harmony #spellcasting
 [[Talent]] [[Talent]] [[Divine Talent]]

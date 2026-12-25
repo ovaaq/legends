@@ -1,7 +1,7 @@
-_Lore_
+_Flavour text._
 
 **Description**:: common gear
-**Price**:: 1gp
+**Cost**:: 1 gp
 **Weight**:: 20 kg
 
 Explorer's Premium Pack includes:

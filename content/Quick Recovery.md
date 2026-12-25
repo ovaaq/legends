@@ -1,7 +1,7 @@
 **Requirements**:: [[Healthy Body]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Quick Recovery.** When you finish a [[Short Rest]], gain additional [[Hit Point]] equal to your [[Constitution]].
 

@@ -1,6 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**:: [[Boon of the Tome]]
+**Requirements**:: [[Boon of the Tome]] and [[Invocation]] [[Rank]] 1+
 
 ![[Work in Progress]]
 

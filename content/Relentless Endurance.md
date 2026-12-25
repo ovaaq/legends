@@ -1,7 +1,7 @@
 **Requirements**:: [[Human Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Each time you take the [[Increased Stamina]] talent, gain 1 additional [[Stamina Point]].
 

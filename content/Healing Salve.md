@@ -1,11 +1,13 @@
-_[[Alchemical Item]]_
+_[[Common]] [[Alchemical Item]]_
 
-_Is it green?_
+_Flavour text._
 
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**::
+**Duration**::
 
-during long rest extra hit points
+**Effect**:: during long rest extra hit points
 
 ---
 

@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 4+
 
@@ -8,4 +8,4 @@ You can cast [[Summon Elemental]] once, and you regain this use when you finish 
 
 ---
 
-#greater_invocation
+#invocation

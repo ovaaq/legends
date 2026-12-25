@@ -1,7 +1,7 @@
 **Requirements**:: [[Improved Yield]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 You can study one [[Alchemical Item]] to learn how it was made. This takes 1 hour per level of its [[Alchemical Formula]], requires [[Alchemist’s Supplies]], and expends two [[Common Reagent|Common Reagents]]. Make a [[Crafting]] ([[Alchemy]]) [[Check]] against the formula's DC + 5.
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Pact of the Symbiote]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Pact Spell List]]. Additionally, choose two [[Cantrip|Cantrips]] and two [[1st Level Spell]] from this list and add them to your [[Learned Pact Spells]].
 
@@ -32,5 +32,5 @@ These spells are added to your [[Pact Spell List]]. Additionally, choose two [[C
 
 ---
 
-#talent #pact #symbiote #spellcasting #offensive #defensive
+#talent #pact #symbiote #spellcasting
 [[Talent]] [[Pact Talent]]

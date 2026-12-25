@@ -1,8 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**::
-
-![[Work in Progress]]
+**Requirements**:: [[Invocation]] [[Rank]] 1+
 
 You can cast [[Mage Armour]] on yourself at will.
 

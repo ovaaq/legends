@@ -1,7 +1,7 @@
 **Requirements**:: [[Pact Spellcasting]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Choose one [[Spell]] from the [[Pact Spell List]] and add it to your [[Learned Spell List]].
 

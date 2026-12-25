@@ -1,11 +1,11 @@
 **Requirements**:: [[Study of Spellblade]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
-#### Cantrips
+##### Cantrips
 
 - [[Chill Touch]]
 - [[Crimson Cut]]
@@ -20,7 +20,7 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Venom Fang]]
 - [[Withering Touch]]
 
-#### 1st Level Spells
+##### 1st Level Spells
 
 - [[Searing Smite]]
 - [[Wrathful Smite]]
@@ -48,11 +48,9 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Deflect]]
 - [[Snare]]
 - [[Summon Weapon]]
-- [[Thunderous Smite]]
 - [[Lightning Arc]]
 - [[Tailwind Strike]]
 - [[Thunderwave]]
-- [[Grease]]
 - [[Magic Missile]]
 - [[Resistance spell]]
 
@@ -62,5 +60,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spellblade #spellcasting #offensive #defensive
-[[Talent]] [[Arcane Talent]]
+#talent #arcane #spellblade #spellcasting
+[[Talent]] [[Talent]] [[Arcane Talent]]

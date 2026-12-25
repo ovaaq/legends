@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spellcasting]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
@@ -30,6 +30,8 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Summon Weapon]]
 - [[Floating Disk]]
 - [[Thunderwave]]
+-
+-
 
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]

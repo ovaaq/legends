@@ -1,7 +1,7 @@
 **Requirements**:: [[Elven Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Once per [[Turn]], when you have an [[Advantage]] on a [[Precision]]-based [[Check]], you may reroll additional d20 die.
 

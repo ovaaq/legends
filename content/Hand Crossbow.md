@@ -1,6 +1,6 @@
 _[[Common]] [[Crossbow]]_
 
-_Thief's basic need._
+_Flavour text._
 
 **Weight**:: 1.5 kg
 **Cost**:: 75 gp

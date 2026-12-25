@@ -1,6 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**:: [[Boon of the Talisman]]
+**Requirements**:: [[Boon of the Talisman]] and [[Invocation]] [[Rank]] 1+
 
 ![[Work in Progress]]
 

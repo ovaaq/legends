@@ -1,6 +1,6 @@
 _[[Pack]], [[Equipment]]_
 
-_Lore._
+_Flavour text._
 
 **Description**:: common gear
 **Weight**:: 10 kg

@@ -1,7 +1,7 @@
 **Requirements**:: [[Light Armour Training]]
 **Cost**:: 2 LP
 
-_Lore._
+_Flavour text._
 
 Wearing [[Medium Armour]] will not impose [[Untrained Armour Penalty]].
 

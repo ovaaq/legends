@@ -1,6 +1,6 @@
-_[[Adventuring Item]], [[Equipment]]_
+_[[Adventuring Gear]]_
 
-_Lore._
+_Flavour text._
 
 **Weight**:: 0.5 kg
 **Cost**:: 5 sp

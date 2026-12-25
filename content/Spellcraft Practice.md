@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spellcasting]]
 **Cost**:: 2 LP
 
-_Flavour._
+_Flavour text._
 
 Increase your [[Spellcraft]] [[Rank]] by 1.
 

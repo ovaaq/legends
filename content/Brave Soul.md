@@ -1,7 +1,7 @@
 **Requirements**:: [[Halfling Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 You have advantage on [[Saving Throw|Saving Throws]] against [[Frightened]] Condition.
 

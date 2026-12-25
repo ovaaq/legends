@@ -1,13 +1,13 @@
 _[[Uncommon]] [[Inhaled Poison]]_
 
-_Is it green?_
+_Flavour text._
 
-**Execution**:: [[Double Action]]
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Double Action]]
 **Duration**:: 2 Hours
 
-As a [[Double Action]], you can pour the drops onto a cloth and press it over the nose and mouth of an adjacent [[Creature]], forcing it to make a DC 15 [[Constitution Saving Throw]].
+**Effect**:: As a [[Double Action]], you can pour the drops onto a cloth and press it over the nose and mouth of an adjacent [[Creature]], forcing it to make a [[Constitution Saving Throw]] DC 15.
 
 **Critical Success:** No effect.
 **Success:** The target becomes [[Dazed]] for 1 [[Turn]].
@@ -18,4 +18,4 @@ An [[Unconscious]] [[Creature]] wakes up if it takes more than 10 damage. Once a
 
 ---
 
-#poison #uncommon
+#poison

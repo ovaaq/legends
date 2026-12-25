@@ -1,12 +1,13 @@
-_[[Alchemical Item]]_
+_[[Common]] [[Alchemical Item]]_
 
-_Is it green?_
+_Flavour text._
 
 **Cost**:: 15 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Double Action]]
 **Duration**:: Instant
 
-As a [[Double Action]], you throw the Alchemist's Fire, which shatters on impact and erupts into a 3-metre-diameter sphere. Each [[Creature]] in the area must make a DC 10 [[Agility Saving Throw]].
+**Effect**:: As a [[Double Action]], you throw the Alchemist's Fire, which shatters on impact and erupts into a 3-metre-diameter sphere. Each [[Creature]] in the area must make an [[Agility Saving Throw]] DC 10.
 
 **Critical Success:** No effect.
 **Success:** A target takes half damage.

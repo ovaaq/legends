@@ -1,7 +1,7 @@
 **Requirements**:: [[Wall Runner]]
 **Cost**:: 1 LP
 
-_You have mastered the basics of weaponry. Now, your path to martial excellence begins._
+_Flavour text._
 
 ![[Work in Progress]]
 

@@ -1,7 +1,7 @@
 **Requirements**:: Any Pact
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Invocation]] [[Rank]] by 1.
 

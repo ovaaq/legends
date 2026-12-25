@@ -1,7 +1,7 @@
 **Requirements**:: [[Martial Initiate]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Fighting Stance.** You can have one [[Fighting Stance]] active at a time. Once per [[Turn]], you can switch your active stance as a [[Free Action]].
 
@@ -22,6 +22,6 @@ Learn two [[Fighting Stance|Fighting Stances]] from the list below. You can alwa
 
 ---
 
-#talent #martial #offensive #defensive
+#talent #martial
 [[Talent]]
 [[Martial Talent]]

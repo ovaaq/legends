@@ -1,7 +1,7 @@
 **Requirements**:: [[Skirmisher]]
 **Cost**:: 3 LP
 
-_Lore_
+_Flavour text._
 
 Once per [[Round]], you can use [[Reaction]] to immediately move up to half of your [[Walking Speed]].
 

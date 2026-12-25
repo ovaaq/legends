@@ -1,6 +1,6 @@
-_[[Adventuring Item]], [[Equipment]]_
+_[[Camping Gear]]_
 
-_Lore._
+_Flavour text._
 
 **Weight**:: 20 g
 **Cost**:: 1 sp

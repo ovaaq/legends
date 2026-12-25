@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ While you are in [[Dim Light]] or darkness, you can use an [[Action]] to become 
 
 ---
 
-#greater_invocation
+#invocation

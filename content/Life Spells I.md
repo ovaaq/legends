@@ -1,7 +1,7 @@
 **Requirements**:: [[Follower of Life]], [[Divine Spellcasting]]
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Divine Spell List]].
 

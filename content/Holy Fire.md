@@ -1,4 +1,4 @@
-_[[Material]]_
+_[[03 - Game Master/Material]]_
 
 As a [[Double Action]] you can throw a flask of [[Holy Fire]]. Target one [[Undead]] or [[Fiend]] [[Creature]] you can see within 4 metres of yourself. The target must make a [[Agility Saving Throw]] against DC 15.
 

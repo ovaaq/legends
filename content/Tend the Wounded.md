@@ -1,7 +1,7 @@
 **Requirements**:: [[Healer]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Tend the Wounded.** Over the course of 1 hour, expend one use of a [[Healer's Kit]] to treat a [[Creature]]. The target regains 2d4 + your [[Medicine]] [[Rank]] [[Hit Point|Hit Points]].
 

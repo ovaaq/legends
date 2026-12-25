@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Runecraft]] [[Rank]] by 1.
 

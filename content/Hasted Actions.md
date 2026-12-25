@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 2 LP
 
-_Flavour._
+_Flavour text._
 
 **Haste Points.** You have 2 [[Haste Point|Haste Points]]. You regain all expended [[Haste Point|Haste Points]] when you finish a [[Long Rest]]. You can spend [[Haste Point|Haste Points]] to gain the following benefits.
 

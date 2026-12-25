@@ -1,7 +1,7 @@
 **Requirements**:: [[Increased Health]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Survival Instinct.** You have [[Advantage]] on [[Death Saving Throw|Death Saving Throws]].
 

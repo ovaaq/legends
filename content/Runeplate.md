@@ -1,7 +1,7 @@
 **Requirements**:: [[Shared Runes]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Runic Mantle.** As an [[Action]], you can expend 4 [[Shield Rune|Shield Runes]] to form glowing runic armour around yourself for 10 minutes or until you become [[Unconscious]]. The mantle sheds [[Bright Light]] in a 4-metre radius.
 

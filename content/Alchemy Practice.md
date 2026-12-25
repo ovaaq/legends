@@ -1,7 +1,7 @@
 **Requirements**:: [[Alchemy Initiate]]
 **Cost**:: 1 LP
 
-_Work, work, work._
+_Flavour text._
 
 Increase your [[Alchemy]] [[Rank]] by 1.
 

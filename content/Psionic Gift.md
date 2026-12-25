@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 1 LP
 
-_Your abnormal powers have started to manifest._
+_Flavour text._
 
 When you cast spells you do not ever need [[Somatic Component]] as its fulfilled.
 

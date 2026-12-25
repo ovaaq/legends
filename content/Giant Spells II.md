@@ -1,7 +1,7 @@
 **Requirements**:: [[Giant Spells I]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

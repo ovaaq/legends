@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase one of your [[Saving Throw]] [[Rank|Ranks]] by 1.
 

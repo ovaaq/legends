@@ -1,7 +1,7 @@
 **Requirements**:: [[Ki Techniques II]] and [[Martial]] [[Rank]] 3+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 The following [[3rd Level Ki Technique|3rd Level Ki techniques]] are unlocked. Select two and add them to your [[Learned Ki Techniques]].
 

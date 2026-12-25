@@ -1,10 +1,13 @@
-_[[Inhaled Poison]]_
+_[[Common]] [[Inhaled Poison]]_
+
+_Flavour text._
 
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Double Action]]
 **Duration**:: 2d4 hours
 
-As a [[Double Action]], you throw [[Dreamdust]], which releases misty cloud into a 3-metre-diameter sphere. Each [[Creature]] in the area must make a DC 12 [[Constitution Saving Throw]]. The target has [[Advantage]] on this [[Saving Throw]] if it is fighting you or your allies.
+**Effect**:: As a [[Double Action]], you throw [[Dreamdust]], which releases misty cloud into a 3-metre-diameter sphere. Each [[Creature]] in the area must make a [[Constitution Saving Throw]] DC 12. The target has [[Advantage]] on this [[Saving Throw]] if it is fighting you or your allies.
 
 **Critical Success:** No effect.
 **Success:** The target is [[Drowsy]] for 1 hour.

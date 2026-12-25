@@ -1,7 +1,7 @@
 **Requirements**:: [[Metamagic]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Select two unlocked [[Metamagic|Metamagic options]], or one unlocked [[Greater Metamagic|Greater Metamagic option]], and add them to your [[Learned Metamagic Options]].
 

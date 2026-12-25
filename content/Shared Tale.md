@@ -1,7 +1,7 @@
 **Requirements**:: [[Tales of the Afterlife]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you recount a Tale, you can recount it to two willing creatures instead of one. Each creature can invoke the Tale once.
 

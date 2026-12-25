@@ -1,3 +1,7 @@
+_[[Material]]_
+
+**Description**::
+
 [[Poisonous Reagent]]
 [[Reactive Reagent]]
 [[Curative Reagent]]
@@ -14,4 +18,4 @@
 
 ---
 
-#keyword
+#keyword #material

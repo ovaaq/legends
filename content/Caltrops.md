@@ -1,4 +1,4 @@
-_[[Common]] [[Adventuring Item]]_
+_[[Common]] [[Adventuring Gear]]_
 
 **Execution**:: [[Action]]
 **Weight**:: 0.1 kg
@@ -14,7 +14,7 @@ As an [[Action]], you can spill Caltrops from their pouch. They spread to cover
 
 **Recovery.** Recovering the scattered Caltrops takes 5 minutes.
 
-_Have you ever counted how many balls once pouch contains?_
+_Flavour text._
 
 ---
 

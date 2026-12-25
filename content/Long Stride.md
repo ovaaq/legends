@@ -1,7 +1,7 @@
 **Requirements**:: [[Elven Ancestry]] or [[Human Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Walking Speed]] by 2 metres.
 

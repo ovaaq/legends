@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Eldritch Blast]] and [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ When you hit a [[Creature]] with [[Eldritch Blast]], you can expend a [[Spell Sl
 
 ---
 
-#greater_invocation
+#invocation

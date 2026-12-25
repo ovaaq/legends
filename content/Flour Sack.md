@@ -1,6 +1,6 @@
-_[[Adventuring Item]], [[Equipment]]_
+_[[Food]]_
 
-_Lore._
+_Flavour text._
 
 **Weight**:: 5 kg
 **Cost**:: 2 gp

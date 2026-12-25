@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Parry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Summon one extra pair of weapons that levitate near you and strike as you do.
 WIP

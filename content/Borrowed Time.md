@@ -1,7 +1,7 @@
 **Requirements**:: [[Survival Instinct]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Borrowed Time.** When you take damage, you may divide it in half, taking half immediately and the remaining half at the start of your next [[Turn]]. Once you use this [[Talent]], you must finish a [[Long Rest]] before using it again.
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Human Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase [[Survival]] [[Rank]] by 3.
 

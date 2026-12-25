@@ -1,7 +1,7 @@
 **Requirements**:: [[Spiritual Connection]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 You gain 1 additional [[Spirit Point]].
 

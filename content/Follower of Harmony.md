@@ -1,7 +1,7 @@
 **Requirements**:: [[Divine Acolyte]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 You gain 1 additional [[Faith Point]].
 
@@ -19,5 +19,5 @@ You gain 1 additional [[Faith Point]].
 
 ---
 
-#talent #divine #harmony #magical #utility #support
+#talent #divine #harmony #magical #utility
 [[Talent]] [[Talent]] [[Divine Talent]]

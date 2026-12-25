@@ -1,7 +1,7 @@
 **Requirement**:
 **Cost**: 1 Hero Point
 
-_Flavour text_.
+_Flavour text._
 
 You gain [[Light Armour Proficiency]].
 

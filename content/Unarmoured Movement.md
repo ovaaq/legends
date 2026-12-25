@@ -1,7 +1,7 @@
 **Requirements**:: [[Increased Evasion]]
 **Cost**:: 1 LP
 
-_Lore_
+_Flavour text._
 
 While you are not wearing any [[Armour]], you [[Walking Speed]] is increased by 2 meters.
 

@@ -1,11 +1,11 @@
 **Requirements**:: [[Spacetime Spells II]] and [[Spellcraft]] [[Rank]] 3+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
-#### 3rd Level Spells
+##### 3rd Level Spells
 
 - [[Blazing Step]]
 - [[Fly]]
@@ -22,11 +22,16 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Stasis]]
 - [[Unseen Step]]
 -
-- x
-- x
-- x
-- x
-- x
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Spacetime Talent Tree]]
 **Group**:: [[Arcane Talent]]
@@ -34,5 +39,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #spacetime #spellcasting #mobility #control
-[[Talent]] [[Arcane Talent]]
+#talent #arcane #spacetime #spellcasting
+[[Talent]] [[Talent]] [[Arcane Talent]]

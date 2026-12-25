@@ -1,7 +1,7 @@
 **Requirements**:: [[ca1]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

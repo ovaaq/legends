@@ -1,8 +1,10 @@
-**Cost**: 1 Gold
-**Weight**: 15 kg
+_[[Adventuring Gear]]_
+
+**Cost**:: 1 gp
+**Weight**:: 15 kg
 
 x
 
 ---
 
-[[Equipment]], [[Adventuring Item]]
+#equipment

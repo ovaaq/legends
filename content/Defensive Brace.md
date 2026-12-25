@@ -1,7 +1,7 @@
 **Requirements**:: [[Increased Resilience]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 You have 3 Resistance Dice, which are 1d4s. You regain all expended Resistance Dice when you finish a [[Long Rest]].
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Elven Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you take a [[Long Rest]], you may remain awake for up to 4 of the 8 resting hours. To gain the benefits of a [[Long Rest]], all remaining rest time must be spent in a deep meditative trance.
 

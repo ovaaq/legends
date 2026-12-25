@@ -1,7 +1,7 @@
 **Requirements**:: [[Danger Sense]]
 **Cost**:: 3 LP
 
-_You have mastered the basics of weaponry. Now, your path to martial excellence begins._
+_Flavour text._
 
 When you make an [[Agility Saving Throw]], your result counts as one tier better than rolled:
 

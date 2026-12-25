@@ -1,7 +1,7 @@
 **Requirements**:: [[Innate Spellcasting]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Choose either two [[Cantrip|Cantrips]] or one [[Spell]] from the [[Innate Spell List]] and add them to your [[Learned Spell List]].
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Alchemy Initiate]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Whenever you drink a [[Potion]], you gain [[Temporary Hit Point|Temporary Hit Points]] equal to your [[Alchemy]] [[Rank]].
 

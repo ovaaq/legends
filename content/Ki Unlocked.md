@@ -1,7 +1,7 @@
 **Requirements**:: [[Martial Initiate]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 To not mess with balance you can use only non metallic materials in your weapons or [[Unarmed Strike]]s.
 

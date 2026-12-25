@@ -1,7 +1,7 @@
 **Requirements**:: [[Celestial Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Once per [[Turn]] when you hit with [[Melee Weapon Attack]] you can add 1d4 [[Radiant Damage]]. to damage.
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Study of Wildlore]]
 **Cost**:: 2 LP
 
-_Lore._
+_Flavour text._
 
 ![[Work in Progress]]
 

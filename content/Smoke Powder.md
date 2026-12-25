@@ -1,12 +1,13 @@
-_[[Alchemical Item]]_
+_[[Common]] [[Alchemical Item]]_
 
-_Is it green?_
+_Flavour text._
 
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**::
 **Duration**:: Instant
 
-effect
+**Effect**:: effect
 
 ---
 

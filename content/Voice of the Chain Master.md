@@ -1,6 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**:: [[Boon of the Chain]]
+**Requirements**:: [[Boon of the Chain]] and [[Invocation]] [[Rank]] 1+
 
 ![[Work in Progress]]
 

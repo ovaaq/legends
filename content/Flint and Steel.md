@@ -1,8 +1,10 @@
-**Cost**:
-**Weight**:
+_[[Camping Gear]]_
+
+**Cost**:: 1 gp
+**Weight**::
 
 x
 
 ---
 
-[[Equipment]], [[Adventuring Item]]
+#equipment

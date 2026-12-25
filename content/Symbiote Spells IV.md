@@ -1,7 +1,7 @@
 **Requirements**:: [[Symbiote Spells III]] and [[Invocation]] [[Rank]] 4+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Pact Spell List]]. Additionally, choose one [[Spell]] from this list and add it to your [[Learned Pact Spells]].
 
@@ -15,5 +15,5 @@ These spells are added to your [[Pact Spell List]]. Additionally, choose one [[S
 
 ---
 
-#talent #pact #symbiote
+#talent #pact #symbiote #spellcasting
 [[Talent]] [[Pact Talent]]

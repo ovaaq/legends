@@ -1,7 +1,7 @@
 **Requirements**:: [[Experimental Elixir]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Whenever you create an experimental elixir, roll twice and choose which result it has.
 

@@ -1,6 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**:: [[Eldritch Blast]]
+**Requirements**:: [[Eldritch Blast]] and [[Invocation]] [[Rank]] 1+
 
 ![[Work in Progress]]
 

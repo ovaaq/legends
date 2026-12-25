@@ -1,8 +1,8 @@
-![[Pasted image 20260706215443.png|250]]
+![[99 - Files/Pasted image 20260706215443.png|250]]
 
 _[[Light Armour]], [[Equipment]]_
 
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Flavour text._
 
 **Weight**:: 6 kg
 **Cost**:: 45 gp

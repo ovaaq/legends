@@ -1,6 +1,6 @@
 _[[Common]] [[Polearm]]_
 
-_Piercing through._
+_Flavour text._
 
 **Weight**:: 2 kg
 **Cost**:: 20 gp

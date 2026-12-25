@@ -1,7 +1,7 @@
 **Requirements**:: [[Bestial Fury]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 when you cast a spell targeting yourself, you can also affect your beast companion with the spell if the beast is within 10 metres of you.
 

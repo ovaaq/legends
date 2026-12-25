@@ -1,7 +1,7 @@
 **Requirements**:: [[Pact of the Angel]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Based on your chosen archangel aspect, the following spells are added to your [[Pact Spell List]].
 

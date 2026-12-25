@@ -1,7 +1,7 @@
 **Requirements**:: [[Halfling Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 You can attempt to [[Hide]] even when you are only obscured by a [[Creature]] that is at least one [[Creature Size]] larger than you.
 

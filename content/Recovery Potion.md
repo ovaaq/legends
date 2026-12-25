@@ -1,9 +1,14 @@
-**Type**:: [[Potion]]
+_[[Common]] [[Potion]]_
+
+_Flavour text._
+
+**Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Action]]
 **Duration**:: Instant
 
-**Effect**:: You regain 1 [[Hit Die]] and remove 1 level of the [[Exhausted]] condition.
+**Effect**:: You remove 1 level of the [[Exhausted]] condition.
 
 ---
 
-#potion #common
+#potion

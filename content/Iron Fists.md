@@ -1,7 +1,7 @@
 **Requirements**:: [[Rapid Punches]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Your [[Unarmed Strike]] deal 1d4 + [[Strength]] damage.
 

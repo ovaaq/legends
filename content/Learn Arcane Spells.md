@@ -13,5 +13,5 @@ You can take this [[Talent]] multiple times.
 
 ---
 
-#talent #arcane #spellcasting #utility
+#talent #arcane #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

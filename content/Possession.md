@@ -1,7 +1,7 @@
 **Requirements**:: [[Wraithform]] and [[Channelling]] [[Rank]] 4+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 You gain 2 additional [[Spirit Point|Spirit Points]].
 

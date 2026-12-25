@@ -1,7 +1,7 @@
 **Requirements**:: [[Divine Acolyte]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Divine Gift: Luminous Light.** As an [[Action]], you can produce light at will. Your [[Holy Symbol]] starts shining a [[Bright Light]] for an 8-meter radius and [[Dim Light]] for an extra 8 meters. The light can be coloured as you like. You can continue the light indefinitely until you stop or become unconscious. It is not possible to dispel this light. This light penetrates any [[Magical Darkness]].
 

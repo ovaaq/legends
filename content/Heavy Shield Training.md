@@ -1,7 +1,7 @@
 **Requirements**:: [[Shield Training]]
 **Cost**:: 1 LP
 
-_Mastery turns a shield into a formidable asset on the battlefield._
+_Flavour text._
 
 Using [[Heavy Shield]] will not impose [[Untrained Armour Penalty]].
 

@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Thirsting Blade]] and [[Invocation]] [[Rank]] 7+
 
@@ -8,4 +8,4 @@ When you use [[Thirsting Blade]], you make two more [[Attack|Attacks]] instead o
 
 ---
 
-#greater_invocation
+#invocation

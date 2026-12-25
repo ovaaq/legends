@@ -1,7 +1,7 @@
 **Requirements**:: Any [[Spellcasting]] [[Rank]] 1+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Mana Maximum]] by your [[Sorcery]] (minimum increase of 1).
 

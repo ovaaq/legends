@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ As an [[Action]], you can surround yourself with a buzzing [[Aura]] that reaches
 
 ---
 
-#greater_invocation
+#invocation

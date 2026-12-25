@@ -1,5 +1,10 @@
-_[[Potion]], [[Alchemical Item]], [[Equipment]]_
+_[[Potion]]_
 
+_Flavour text._
+
+**Cost**:: 1 gp
+**Weight**:: 0.1 kg
+**Execution**:: [[Action]]
 **Duration**:: 7 days
 
 **Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 20
@@ -11,4 +16,4 @@ _[[Potion]], [[Alchemical Item]], [[Equipment]]_
 
 ---
 
-#rare #potion #alchemical_item
+#potion

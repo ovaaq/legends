@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spellcasting]]
 **Cost**:: 2 LP
 
-_Lore._
+_Flavour text._
 
 you learn [[Summon Familiar]] and it can be any [[Magical Beast]] with [[Threat Level]] of 0.
 

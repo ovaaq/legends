@@ -1,7 +1,7 @@
 **Requirements**:: [[Extra understanding]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 Roll three d20s for your Foresight talent rather than two.
 

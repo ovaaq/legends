@@ -1,7 +1,7 @@
 **Requirements**:: [[Runecraft Initiate]] and [[Spellcasting]] [[Rank]] 1+
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Rune Prism.** You create a rune prism. When you finish a [[Long Rest]], you can imbue one [[1st Level Spell]] you can cast into the prism. The [[Spell]] stays stored until you finish your next [[Long Rest]], and while it is stored you can cast it once through the prism without expending [[Mana]].
 

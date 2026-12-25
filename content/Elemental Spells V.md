@@ -1,7 +1,7 @@
 **Requirements**:: [[Elemental Spells IV]] and [[Channelling]] [[Rank]] 5+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Spiritual Spell List]].
 
@@ -16,5 +16,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spiritual #elemental #spellcasting #control
+#talent #spiritual #elemental #spellcasting
 [[Talent]] [[Spiritual Talent]]

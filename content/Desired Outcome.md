@@ -1,7 +1,7 @@
 **Requirements**:: [[Catalytic Infusion]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you produce an experimental elixir at the end of a [[Long Rest]], you choose its result from the table without rolling.
 

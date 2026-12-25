@@ -1,6 +1,6 @@
 _[[Shield]]_
 
-_Extra protection._
+_Flavour text._
 
 **Weight**:: 4 kg
 **Cost**:: 25 gp

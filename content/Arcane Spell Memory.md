@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spellcasting]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 You can prepare two additional [[Prepared Arcane Spells]].
 

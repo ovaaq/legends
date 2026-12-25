@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Choose one of the following options.
 

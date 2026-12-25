@@ -1,7 +1,7 @@
 **Requirements**:: [[Innate Spellcasting]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Innate Spell List]]:
 
@@ -58,5 +58,5 @@ These spells are added to your [[Innate Spell List]]:
 
 ---
 
-#talent #innate #spellcasting #offensive
+#talent #innate #spellcasting
 [[Talent]] [[Talent]] [[Innate Talent]]

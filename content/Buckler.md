@@ -1,6 +1,6 @@
 _[[Light Shield]]_
 
-_Extra protection._
+_Flavour text._
 
 **Weight**:: 2 kg
 **Cost**:: 10 gp

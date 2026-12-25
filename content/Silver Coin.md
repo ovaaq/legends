@@ -1,4 +1,4 @@
 _[[Coin]]_
 
-**Weight**:: 30 grams
+**Weight**:: 30 g
 **Cost**:: 1 sp

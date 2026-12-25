@@ -1,7 +1,7 @@
 **Requirements**:: [[Vampire Spells II]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -15,4 +15,4 @@ Benefit.
 
 ---
 
-#talent #innate #vampire #spellcasting #offensive #support
+#talent #innate #vampire #spellcasting

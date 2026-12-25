@@ -1,6 +1,8 @@
-_A sturdy set of tools for digging, prying, and panning, ready to uncover hidden ore and the glint of gold beneath the earth._
+_[[Tool]]_
 
-**Price**:: 1gp
+_Flavour text._
+
+**Cost**:: 1 gp
 **Weight**:: 4 kg
 
 ## This kit contains:
@@ -10,5 +12,4 @@ _A sturdy set of tools for digging, prying, and panning, ready to uncover hidden
 #equipment #adventuring #kit
 
 [[Equipment]]
-[[Adventuring Item]]
 [[Kit]]

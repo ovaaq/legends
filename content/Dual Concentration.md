@@ -1,7 +1,7 @@
 **Requirements**:: [[Steady Concentration]] and [[Spellcasting]] [[Rank]] 3+
 **Cost**:: 4 LP
 
-_You have practised the basics of weaponry. Now, your path to martial excellence begins._
+_Flavour text._
 
 You can keep [[Concentration]] on two different [[Spell|Spells]] at once.
 

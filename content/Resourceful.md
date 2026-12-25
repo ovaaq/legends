@@ -1,7 +1,7 @@
 **Requirements**:: [[Human Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Once per day, you can choose to gain [[Advantage]] on a roll before you roll [[Skill Check]].
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Archfey Spells III]] and [[Invocation]] [[Rank]] 4+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

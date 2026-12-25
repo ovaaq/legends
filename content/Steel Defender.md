@@ -1,7 +1,7 @@
 **Requirements**:: [[Artificer Initiate]]
 **Cost**:: 1 LP
 
-_Work, work, work._
+_Flavour text._
 
 ![[Work in Progress]]
 

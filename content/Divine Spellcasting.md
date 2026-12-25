@@ -1,7 +1,7 @@
 **Requirements**:: [[Divine Acolyte]]
 **Cost**:: 5 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Divine Spell List]].
 
@@ -38,5 +38,5 @@ These spells are added to your [[Divine Spell List]].
 
 ---
 
-#talent #divine #spellcasting #support #offensive
+#talent #divine #spellcasting
 [[Talent]][[Divine Talent]]

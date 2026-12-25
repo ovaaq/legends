@@ -1,7 +1,7 @@
 **Requirements**:: [[Hasted Actions]]
 **Cost**:: 1 LP
 
-_Flavour._
+_Flavour text._
 
 You gain 1 additional [[Haste Point]].
 

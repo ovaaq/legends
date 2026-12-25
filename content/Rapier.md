@@ -1,6 +1,6 @@
 _[[Common]] [[Sword]]_
 
-_Piercing through._
+_Flavour text._
 
 **Weight**:: 1 kg
 **Cost**:: 1 gp

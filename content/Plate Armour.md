@@ -1,8 +1,6 @@
-![[Pasted image 20260706220234.png|250]]
+_[[Heavy Armour]]_
 
-_[[Heavy Armour]], [[Equipment]]_
-
-_Thrown with a tight spin, it whirls around the enemy's legs and hits with a heavy thump._
+_Flavour text._
 
 **Weight**:: 20 kg
 **Cost**:: 1500 gp
@@ -13,4 +11,5 @@ _Thrown with a tight spin, it whirls around the enemy's legs and hits with a hea
 ---
 
 #heavy #armour #equipment
-[[Armour]]
+
+![[99 - Files/Pasted image 20260706220234.png|250]]

@@ -1,7 +1,7 @@
 **Requirements**:: [[Runecraft Initiate]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Shield Runes.** You have a number of [[Shield Rune|Shield Runes]] equal to 2 + your [[Runecraft]] [[Rank]]. They glow with [[Dim Light]], and you regain all expended [[Shield Rune|Shield Runes]] when you finish a [[Long Rest]].
 

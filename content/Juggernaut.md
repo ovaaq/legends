@@ -1,7 +1,7 @@
 **Requirements**:: [[Explosive Dash]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 can run through someone, str save or prone
 

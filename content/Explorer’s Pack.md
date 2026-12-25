@@ -1,7 +1,7 @@
 _common adventuring gear_
 
 **Description**:: common gear
-**Price**:: 1gp
+**Cost**:: 1 gp
 **Weight**:: 15 kg
 
 Explorer's Pack includes:

@@ -1,7 +1,7 @@
 **Requirements**:: [[Runecraft Initiate]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Choose three [[Rune|Runes]] from the [[Rune List]] and add them to your [[Known Runes List]].
 

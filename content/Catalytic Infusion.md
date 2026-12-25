@@ -1,7 +1,7 @@
 **Requirements**:: [[Revised Experiment]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Catalyst.** You can spend 1 minute mixing an experimental elixir into another [[Potion]] that isn't an experimental elixir. The elixir is used up without effect and the [[Potion]] becomes catalysed until the end of your next [[Long Rest]]. When a catalysed [[Potion]] is drunk, its duration is doubled, or if it has no duration, any dice it rolls are treated as their maximum. A [[Potion]] can be catalysed only once.
 

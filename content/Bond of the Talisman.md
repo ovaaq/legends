@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Boon of the Talisman]] and [[Invocation]] [[Rank]] 5+
 
@@ -8,4 +8,4 @@ As an [[Action]], you can teleport to an unoccupied space within 2 metres of the
 
 ---
 
-#greater_invocation
+#invocation

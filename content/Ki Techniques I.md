@@ -1,7 +1,7 @@
 **Requirements**:: [[Ki Unlocked]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 The following [[1st Level Ki Technique|1st Level Ki techniques]] are unlocked. Select two and add them to your [[Learned Ki Techniques]].
 

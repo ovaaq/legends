@@ -1,7 +1,7 @@
 **Requirements**:: not ready
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Select which [[Creation]], [[Destruction]], [[Transformation]] or [[Preservation]] archangel is related.
 that grants certain options in angelic spells and possibly others.

@@ -1,7 +1,7 @@
 **Requirements**:: [[Ambusher]]
 **Cost**:: 5 LP
 
-_Flavour._
+_Flavour text._
 
 You gain 1 additional [[Haste Point]].
 

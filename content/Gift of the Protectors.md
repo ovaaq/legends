@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Boon of the Tome]] and [[Invocation]] [[Rank]] 5+
 
@@ -8,4 +8,4 @@ A [[Creature]] can use an [[Action]] to write its name in your boon, which can h
 
 ---
 
-#greater_invocation
+#invocation

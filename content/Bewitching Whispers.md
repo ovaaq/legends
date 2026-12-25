@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ You can cast [[Suggestion]] once, and you regain this use when you finish a [[Lo
 
 ---
 
-#greater_invocation
+#invocation

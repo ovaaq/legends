@@ -1,7 +1,7 @@
 **Requirements**:: [[Nature Spells V]] and [[Channelling]] [[Rank]] 6+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -13,5 +13,5 @@ Benefit.
 
 ---
 
-#talent #spiritual #nature #spellcasting #control
+#talent #spiritual #nature #spellcasting
 [[Talent]] [[Spiritual Talent]]

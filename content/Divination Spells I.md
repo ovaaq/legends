@@ -1,9 +1,24 @@
 **Requirements**:: [[Study of Divination]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
+
+##### Cantrips
+
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 ##### 1st Level Spells
 
@@ -24,7 +39,6 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Ice Knife]]
 - [[Identify]]
 - [[Illusory Script]]
--
 - [[Long Strider]]
 - [[Silent Image]]
 - [[Sleep]]
@@ -32,6 +46,7 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 - [[Floating Disk]]
 - [[Thunderwave]]
 - [[Lightning Arc]]
+-
 
 **Tree**:: [[Divination Talent Tree]]
 **Group**:: [[Arcane Talent]]
@@ -39,5 +54,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #divination #spellcasting #control #utility
+#talent #arcane #divination #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

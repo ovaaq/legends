@@ -1,4 +1,4 @@
-_[[Adventuring Item]], [[Equipment]]_
+_[[Tool]]_
 
 _Sometimes you get hurt._
 

@@ -1,7 +1,7 @@
 **Requirements**:: [[Martial Techniques I]] and [[Martial]] [[Rank]] 2+
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 The following [[2nd Level Martial technique|2nd Level Martial techniques]] are unlocked. Select three and add them to your [[Learned Martial Techniques]].
 

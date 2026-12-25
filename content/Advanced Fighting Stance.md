@@ -1,7 +1,7 @@
 **Requirements**:: [[Fighting Stance]]
 **Cost**:: 2 LP
 
-_Lore dump._
+_Flavour text._
 
 Learn two [[Advanced Fighting Stance|Advanced Fighting Stances]] from the list below.
 
@@ -20,6 +20,6 @@ Learn two [[Advanced Fighting Stance|Advanced Fighting Stances]] from the list b
 
 ---
 
-#talent #martial #offensive #defensive
+#talent #martial
 [[Talent]]
 [[Martial Talent]]

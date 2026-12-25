@@ -1,7 +1,7 @@
 **Requirements**:: [[Healer]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Combat Stabilization.** You can perform [[First Aid]] as an [[Action]].
 

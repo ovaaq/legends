@@ -1,7 +1,7 @@
 **Requirements**:: [[Arcane Spells I]] and [[Spellcraft]] [[Rank]] 2+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

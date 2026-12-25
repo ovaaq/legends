@@ -1,4 +1,4 @@
-_[[Greater Invocations]]_
+_[[Eldritch Invocations]]_
 
 **Requirements**:: [[Invocation]] [[Rank]] 3+
 
@@ -8,4 +8,4 @@ When you take damage, you can use your [[Reaction]] to close yourself in ice. Yo
 
 ---
 
-#greater_invocation
+#invocation

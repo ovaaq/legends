@@ -2,12 +2,14 @@ _[[Uncommon]] [[Alchemical Item]]_
 
 _A pouch filled with tiny, delicate, star-shaped ice crystals._
 
-**Execution**:: [[Double Action]]
+**Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**:: [[Double Action]]
+**Duration**:: Instant
 
-As a [[Double Action]], you can sprinkle one dose of [[Freeze Powder]] onto a liquid, instantly freezing up to 1,000 litres of it. Other substances become covered in frost and extremely cold.
+**Effect**:: As a [[Double Action]], you can sprinkle one dose of [[Freeze Powder]] onto a liquid, instantly freezing up to 1,000 litres of it. Other substances become covered in frost and extremely cold.
 
-Alternatively, you can sprinkle the powder at one [[Creature]] within 1 metre of you. The target must make a [[Constitution Saving Throw]].
+Alternatively, you can sprinkle the powder at one [[Creature]] within 1 metre of you. The target must make a [[Constitution Saving Throw]] DC 15.
 
 **Critical Success:** No effect.
 **Success:** The target takes half damage.

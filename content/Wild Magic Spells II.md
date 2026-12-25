@@ -1,7 +1,7 @@
 **Requirements**:: [[Wild Magic Spells I]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 

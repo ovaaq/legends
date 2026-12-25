@@ -1,4 +1,4 @@
-_Fiendish lore._
+_Flavour text._
 
 **Additional**:: 1 LP
 

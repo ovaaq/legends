@@ -1,7 +1,7 @@
 **Requirements**:: [[Necromancy Spells III]] and [[Spellcraft]] [[Rank]] 4+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -10,6 +10,30 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 ##### 4th Level Spells
 
 -
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Necromancy Talent Tree]]
 **Group**:: [[Arcane Talent]]
@@ -17,5 +41,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #necromancy #spellcasting #offensive
+#talent #arcane #necromancy #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

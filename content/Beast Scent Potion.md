@@ -1,5 +1,10 @@
-_[[Potion]], [[Alchemical Item]], [[Equipment]]_
+_[[Common]] [[Potion]]_
 
+_Flavour text._
+
+**Cost**:: 1 gp
+**Weight**:: 0.1 kg
+**Execution**:: [[Action]]
 **Duration**:: 7 days
 
 **Effect**:: Animals won't attack the drinker
@@ -11,4 +16,4 @@ _[[Potion]], [[Alchemical Item]], [[Equipment]]_
 
 ---
 
-#rare #potion #alchemical_item
+#potion

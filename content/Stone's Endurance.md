@@ -1,7 +1,7 @@
 **Requirements**:: [[Dwarven Ancestry]] or [[Giant Ancestry]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you take damage, you can use your [[Reaction]] to roll a d12. Add your [[Constitution]] to the number rolled and reduce the damage by that total.
 

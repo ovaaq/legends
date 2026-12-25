@@ -1,7 +1,7 @@
 **Requirements**:: [[Totem of Mind]]
 **Cost**:: 1 LP
 
-_Flavour text_.
+_Flavour text._
 
 Cat's Grace
 Bear's Strength

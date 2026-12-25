@@ -1,7 +1,7 @@
 **Requirements**:: [[Quick Recovery]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 **Enduring Fortitude.** When you complete a [[Long Rest]], you can remove one [[Minor Injury]] or reduce your [[Exhausted]] level by 1. You also regain additional [[Hit Point|Hit Points]] equal to your [[Constitution]].
 

@@ -1,12 +1,13 @@
-_[[Ingested Poison]]_
+_[[Common]] [[Ingested Poison]]_
 
-_Is it green?_
+_Flavour text._
 
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
+**Execution**::
 **Duration**:: Instant
 
-Neutralises any [[Common]] [[Poison]] currently affecting a [[Creature]].
+**Effect**:: Neutralises any [[Common]] [[Poison]] currently affecting a [[Creature]].
 
 ---
 

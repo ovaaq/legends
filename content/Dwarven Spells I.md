@@ -1,7 +1,7 @@
 **Requirements**:: [[Dwarven Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Innate Spell List]]. Additionally, choose one [[Spell]] or two [[Cantrip|Cantrips]] from this list and add them to your [[Learned Innate Spells]].
 
@@ -33,5 +33,5 @@ These spells are added to your [[Innate Spell List]]. Additionally, choose one [
 
 ---
 
-#talent #dwarven #ancestry #spellcasting #offensive #defensive
+#talent #dwarven #ancestry #spellcasting
 [[Talent]][[Ancestry Talent]]

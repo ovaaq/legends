@@ -1,7 +1,7 @@
 **Requirements**:: [[Fiendish Ancestry]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 You can cast [[Misty Step]] once per [[Long Rest]] without spending [[Mana]]. You can also cast it additional times by spending [[Mana]] as normal.
 

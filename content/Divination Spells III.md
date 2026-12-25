@@ -1,7 +1,7 @@
 **Requirements**:: [[Divination Spells II]] and [[Spellcraft]] [[Rank]] 3+
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 ![[Work in Progress]]
 
@@ -10,6 +10,30 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 ##### 3rd Level Spells
 
 -
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Divination Talent Tree]]
 **Group**:: [[Arcane Talent]]
@@ -17,5 +41,5 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ---
 
-#talent #arcane #divination #spellcasting #utility
+#talent #arcane #divination #spellcasting
 [[Talent]] [[Talent]] [[Arcane Talent]]

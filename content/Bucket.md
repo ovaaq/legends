@@ -1,8 +1,10 @@
-**Cost**: 1 Gold
-**Weight**: 1 kg
+_[[Container]]_
+
+**Cost**:: 1 gp
+**Weight**:: 1 kg
 
 x
 
 ---
 
-[[Equipment]], [[Adventuring Item]], [[Container]]
+#equipment

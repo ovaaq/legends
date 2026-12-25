@@ -11,6 +11,6 @@ _Create your own personal stance by combining two into one._
 
 ---
 
-#talent #martial #offensive #defensive
+#talent #martial
 [[Talent]]
 [[Martial Talent]]

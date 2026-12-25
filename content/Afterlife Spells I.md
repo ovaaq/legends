@@ -1,7 +1,7 @@
 **Requirements**:: [[Path of Afterlife]], [[Spiritual Spellcasting]]
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Spiritual Spell List]].
 
@@ -33,5 +33,5 @@ These spells are added to your [[Spiritual Spell List]].
 
 ---
 
-#talent #spellcasting
+#talent #spiritual #afterlife #spellcasting
 [[Talent]]

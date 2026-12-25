@@ -1,7 +1,7 @@
 **Requirements**:: [[Beast Spells I]] and [[Channelling]] [[Rank]] 2+
 **Cost**:: 4 LP
 
-_Flavour text_.
+_Flavour text._
 
 These spells are added to your [[Spiritual Spell List]].
 

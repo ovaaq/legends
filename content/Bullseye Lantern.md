@@ -1,7 +1,7 @@
-_[[Equipment]]_
+_[[Camping Gear]]_
 
-**Cost**: 1 Gold
-**Weight**: 1 kg
+**Cost**:: 1 gp
+**Weight**:: 1 kg
 
 nice lamp
 

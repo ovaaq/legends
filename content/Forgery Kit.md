@@ -1,6 +1,8 @@
+_[[Tool]]_
+
 _A small, unassuming kit containing carefully prepared inks, parchments, and seals. With a steady hand and the right knowledge, one can replicate nearly any signature or document, though the law frowns upon such talents._
 
-**Price**:: 1gp
+**Cost**:: 1 gp
 **Weight**:: 2 kg
 
 This kit contains:
@@ -18,5 +20,4 @@ This kit contains:
 #equipment #adventuring #kit
 
 [[Equipment]]
-[[Adventuring Item]]
 [[Kit]]

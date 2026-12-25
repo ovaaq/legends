@@ -1,7 +1,7 @@
 **Requirements**:: [[Path of Afterlife]]
 **Cost**:: 3 LP
 
-_Flavour text_.
+_Flavour text._
 
 When you finish a [[Long Rest]], you can recount a tale of someone who has passed into the afterlife. Choose one Tale and one [[Willing]] [[Creature]] that hears it. The [[Creature]] remembers the Tale and can activate it once to gain its effect.
 

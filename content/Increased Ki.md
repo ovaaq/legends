@@ -1,7 +1,7 @@
 **Requirements**:: [[Ki Unlocked]]
 **Cost**:: 2 LP
 
-_Flavour text_.
+_Flavour text._
 
 Increase your [[Ki Point Maximum]] by your [[Sorcery]] (minimum increase of 1).
 
