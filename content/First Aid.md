@@ -1,7 +1,9 @@
 _[[Utility Action]]_
 
 **Execution**:: [[Triple Action]]
+**Stamina**:: 0
 **Target**:: [[Dying]] [[Creature]]
+**Duration**:: Instant
 
 You attempt to stabilize a [[Dying]] [[Creature]]. Make a [[Medicine]] [[Check]] DC 10.
 

@@ -3085,8 +3085,8 @@ stroke: color-mix(in srgb, var(--darkgray) 28%, transparent);
 stroke-width: 1.1;
 }
 #lcc-app .lcc-radshape {
-fill: var(--secondary);
-fill-opacity: 0.18;
+/* not see-through: the grid stays behind the shape */
+fill: color-mix(in srgb, var(--secondary) 18%, var(--light));
 stroke: var(--secondary);
 stroke-width: 2.5;
 stroke-linejoin: round;
@@ -5811,7 +5811,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.27";
+var APP_VERSION = "1.28";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -13781,16 +13781,17 @@ offset += len;
 return arc;
 });
 }
-/* The role radar's scale is the same for every character: 0 is the centre, 50 is halfway and 100
-(every point in one role) is the outer ring, so two profiles can be compared by their shape. */
-var RADAR_MAX = 100;
-var RADAR_RINGS = [25, 50, 75, 100];
+/* The role radar's scale is the same for every character, so two profiles can be compared by their
+shape: 0 is the centre and 75 the outer ring. The roles add up to 100, so few come near it; one
+above 75 stands outside the hexagon, on the same scale. */
+var RADAR_EDGE = 75;
+var RADAR_RINGS = [25, 50, 75];
 /* A radar chart with one spoke per role, starting at the top and going clockwise. */
 function radarGeometry(cx, cy, R) {
 var step = 360 / ANALYSIS.roles.length;
 function at(i, v) {
 var ang = ((-90 + i * step) * Math.PI) / 180,
-d = (v / RADAR_MAX) * R;
+d = (v / RADAR_EDGE) * R;
 return [cx + d * Math.cos(ang), cy + d * Math.sin(ang)];
 }
 function pointsText(valueOf) {
@@ -13821,6 +13822,11 @@ anchor: function (p) {
 return Math.abs(p[0] - cx) < 5 ? "middle" : p[0] > cx ? "start" : "end";
 }
 };
+}
+/* How far a role (by its place among the roles) stands outside a hexagon of radius R: the room a
+drawing must add above it for the first role and below it for the fourth. */
+function radarOver(r, i, R) {
+return (Math.max(0, r.roles.points[ANALYSIS.roles[i] ] - RADAR_EDGE) / RADAR_EDGE) * R;
 }
 /* Role labels: the strongest roles are emphasised, the weakest marked when the profile is lopsided. */
 function roleEmphasis(r, k) {
@@ -13857,19 +13863,34 @@ a.dashoffset +
 .join("");
 }
 /* The role radar: rings, spokes, the shape, its corner dots and the labels.
-o: {cx, cy, R, labelAt (× the radius), labelDy, style}; style holds the attribute text for grid,
-shape, dot and label(emphasis), so the page can use classes and the picture inline colours. */
+o: {cx, cy, R, labelAt (× the radius), labelDy, labelGap (from a dot outside the hexagon to the
+middle of its label), style}; style holds the attribute text for grid, shape, dot and
+label(emphasis), so the page can use classes and the picture inline colours. */
 function radarSvg(r, o) {
 var points = r.roles.points,
 radar = radarGeometry(o.cx, o.cy, o.R),
 style = o.style;
+/* A label stands beside its corner of the hexagon. When the role's dot is outside the hexagon the
+label makes way: above or below the dot. */
+function labelPlace(i, value) {
+var p = radar.at(i, RADAR_EDGE * o.labelAt),
+anchor = radar.anchor(p),
+corner = radar.at(i, RADAR_EDGE),
+dot = radar.at(i, value);
+if (value > RADAR_EDGE) {
+if (anchor === "middle") p[1] += dot[1] - corner[1];
+else
+p = [corner[0] + (anchor === "start" ? -7 : 7), dot[1] + (dot[1] < o.cy ? -o.labelGap : o.labelGap)];
+}
+return { x: p[0], y: p[1] + o.labelDy, anchor: anchor };
+}
 return (
 RADAR_RINGS.map(function (value) {
 return '<polygon points="' + radar.ring(value) + '"' + style.grid + "/>";
 }).join("") +
 ANALYSIS.roles
 .map(function (k, i) {
-var end = radar.at(i, RADAR_MAX);
+var end = radar.at(i, RADAR_EDGE);
 return (
 '<line x1="' +
 o.cx +
@@ -13898,14 +13919,14 @@ return '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '"' + sty
 .join("") +
 ANALYSIS.roles
 .map(function (k, i) {
-var p = radar.at(i, RADAR_MAX * o.labelAt);
+var place = labelPlace(i, points[k]);
 return (
 '<text x="' +
-p[0].toFixed(1) +
+place.x.toFixed(1) +
 '" y="' +
-(p[1] + o.labelDy).toFixed(1) +
+place.y.toFixed(1) +
 '" text-anchor="' +
-radar.anchor(p) +
+place.anchor +
 '"' +
 style.label(roleEmphasis(r, k)) +
 ">" +
@@ -14049,12 +14070,16 @@ return (
 h +
 '<p class="lcc-hint">None of these talents has a role tag (offensive, defensive, support, control, mobility or utility) yet.</p></div>'
 );
+var R = 126,
+over = radarOver(r, 0, R),
+under = radarOver(r, 3, R);
 var svg = radarSvg(r, {
 cx: 160,
 cy: 160,
-R: 126,
+R: R,
 labelAt: 1.14,
 labelDy: 4,
+labelGap: 15,
 style: {
 grid: ' class="lcc-radgrid"',
 shape: ' class="lcc-radshape"',
@@ -14066,7 +14091,11 @@ return ' class="lcc-radlbl ' + emphasis + '"';
 });
 return (
 h +
-'<svg class="lcc-radar" viewBox="-44 0 408 320" role="img" aria-label="Role profile, points out of 100: ' +
+'<svg class="lcc-radar" viewBox="-44 ' +
+(-over).toFixed(1) +
+" 408 " +
+(320 + over + under).toFixed(1) +
+'" role="img" aria-label="Role profile, points out of 100: ' +
 esc(
 ANALYSIS.roles
 .map(function (k) {
@@ -14165,6 +14194,7 @@ ink: "#2b2b2b",
 muted: "#6b665e",
 grid: "#d9d4ca",
 accent: "#8b1e1e",
+shape: "#e8d2cf" /* 18% accent on bg, without letting the grid through */,
 warn: "#8a5a00",
 font: "Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif"
 };
@@ -14389,22 +14419,21 @@ legendSvg(lines, groups.colors, width, legendTop)
 function roleProfileSvg(r) {
 if (!r.roles.total) return null;
 var w = 560,
-h = 420,
+R = 128,
+over = radarOver(r, 0, R),
+h = Math.round(420 + over + radarOver(r, 3, R)),
 LABEL = { top: IMG.ink, low: IMG.warn, "": IMG.muted },
 g = radarSvg(r, {
 cx: 280,
-cy: 238,
-R: 128,
+cy: 238 + over,
+R: R,
 labelAt: 1.17,
 labelDy: 6,
+labelGap: 17,
 style: {
 grid: ' fill="none" stroke="' + IMG.grid + '"',
 shape:
-' fill="' +
-IMG.accent +
-'" fill-opacity="0.18" stroke="' +
-IMG.accent +
-'" stroke-width="2.5" stroke-linejoin="round"',
+' fill="' + IMG.shape + '" stroke="' + IMG.accent + '" stroke-width="2.5" stroke-linejoin="round"',
 dot: ' r="3.5" fill="' + IMG.accent + '" stroke="' + IMG.bg + '" stroke-width="1.5"',
 label: function (emphasis) {
 return (

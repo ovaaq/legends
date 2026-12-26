@@ -7,6 +7,9 @@ On your [[Turn]], you have access to the following resources:
 - **1 Reaction:** Used once per [[Round]] in response to a specific trigger, even outside your turn. You regain your [[Reaction]] at the start of your next [[Turn]].
 - **Free Actions:** Minor activities that cost no actions or resources.
 
+[[Cast a Spell]]
+[[Weapon Attack]]
+
 **Action**
 
 - [[Demoralize]]
@@ -135,6 +138,7 @@ Movement Types
 | [[First Aid.md\|First Aid]]                   | [[Triple Action.md\|Triple Action]] | -                                                           |
 | [[Pick Lock.md\|Pick Lock]]                   | [[Triple Action.md\|Triple Action]] | -                                                           |
 | [[Sprint.md\|Sprint]]                         | [[Triple Action.md\|Triple Action]] | -                                                           |
+| [[Cast a Spell.md\|Cast a Spell]]             | Multiple                                               | -                                                           |
 
 ### Action Lists by Type
 
@@ -170,6 +174,7 @@ Movement Types
 
 | Utility Action                                                   | Action Cost                                            | Description                                                  |
 | ---------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------ |
+| [[Cast a Spell.md\|Cast a Spell]]             | -                                                     | -                                                           |
 | [[Coat Weapon.md\|Coat Weapon]]               | -                                                     | -                                                           |
 | [[Deliver Potion.md\|Deliver Potion]]         | -                                                     | -                                                           |
 | [[Demoralize.md\|Demoralize]]                 | -                                                     | -                                                           |

@@ -20,6 +20,7 @@ Still under work: [[Blinded]], [[Dying]], [[Frightened]]
 | [[Flat-Footed.md\|Flat-Footed]]     |
 | [[Frightened.md\|Frightened]]       |
 | [[Handcuffed.md\|Handcuffed]]       |
+| [[Hidden.md\|Hidden]]               |
 | [[Immobilized.md\|Immobilized]]     |
 | [[Incapacitated.md\|Incapacitated]] |
 | [[Incorporeal.md\|Incorporeal]]     |

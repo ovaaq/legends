@@ -36,6 +36,7 @@
 | [[Camping Gear.md\|Camping Gear]]                                   |
 | [[Cantrip.md\|Cantrip]]                                             |
 | [[Carry.md\|Carry]]                                                 |
+| [[Cast a Spell.md\|Cast a Spell]]                                   |
 | [[Channelling.md\|Channelling]]                                     |
 | [[Character Sheet.md\|Character Sheet]]                             |
 | [[Charging.md\|Charging]]                                           |
@@ -146,6 +147,7 @@
 | [[Haste Point.md\|Haste Point]]                                     |
 | [[Heavy.md\|Heavy]]                                                 |
 | [[Heavy Armour.md\|Heavy Armour]]                                   |
+| [[Hidden.md\|Hidden]]                                               |
 | [[Hide.md\|Hide]]                                                   |
 | [[History.md\|History]]                                             |
 | [[Hit Point.md\|Hit Point]]                                         |

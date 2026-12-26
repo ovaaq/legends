@@ -34,50 +34,50 @@ Alchemical items are divided into four categories: [[Potion|Potions]], [[Poison|
 | [[Venomous Oil.md\|Venomous Oil]]         | 1 gp | 0.1 kg | 1 minute        |
 | [[White Arsenic.md\|White Arsenic]]       | 2 gp | 0.1 kg | -              |
 
-| Potion                                                                             | Cost | Weight | Duration   |
-| ---------------------------------------------------------------------------------- | ---- | ------ | ---------- |
-| [[Amnesia Potion.md\|Amnesia Potion]]                           | 1 gp | 0.1 kg | Instant    |
-| [[Amphibian Potion.md\|Amphibian Potion]]                       | 1 gp | 0.1 kg | Instant    |
-| [[Anti-Potion.md\|Anti-Potion]]                                 | 1 gp | 0.1 kg | 1 week     |
-| [[Beast Scent Potion.md\|Beast Scent Potion]]                   | 1 gp | 0.1 kg | 1 week     |
-| [[Darkvision Potion.md\|Darkvision Potion]]                     | 1 gp | 0.1 kg | 1 week     |
-| [[Elixir of Life.md\|Elixir of Life]]                           | 1 gp | 0.1 kg | Instant    |
-| [[Fire Breath Potion.md\|Fire Breath Potion]]                   | 1 gp | 0.1 kg | 1 week     |
-| [[Flying Potion.md\|Flying Potion]]                             | 1 gp | 0.1 kg | 1 week     |
-| [[General Intelligence Potion.md\|General Intelligence Potion]] | 1 gp | 0.1 kg | 1 week     |
-| [[Ghost Form Potion.md\|Ghost Form Potion]]                     | 1 gp | 0.1 kg | 1 week     |
-| [[Glow Potion.md\|Glow Potion]]                                 | 1 gp | 0.1 kg | 1 week     |
-| [[Greater Growth Potion.md\|Greater Growth Potion]]             | 1 gp | 0.1 kg | 1 week     |
-| [[Greater Healing Potion.md\|Greater Healing Potion]]           | 1 gp | 0.1 kg | Instant    |
-| [[Greater Mana Potion.md\|Greater Mana Potion]]                 | 1 gp | 0.1 kg | Instant    |
-| [[Greater Shrink Potion.md\|Greater Shrink Potion]]             | 1 gp | 0.1 kg | 1 week     |
-| [[Greater Speed Potion.md\|Greater Speed Potion]]               | 1 gp | 0.1 kg | 1 week     |
-| [[Greater Strength Potion.md\|Greater Strength Potion]]         | 1 gp | 0.1 kg | 1 week     |
-| [[Greater Vitality Potion.md\|Greater Vitality Potion]]         | 1 gp | 0.1 kg | Instant    |
-| [[Growth Potion.md\|Growth Potion]]                             | 1 gp | 0.1 kg | 10 minutes |
-| [[Healing Potion.md\|Healing Potion]]                           | 1 gp | 0.1 kg | Instant    |
-| [[Immunity Potion.md\|Immunity Potion]]                         | 1 gp | 0.1 kg | 1 week     |
-| [[Invisibility Potion.md\|Invisibility Potion]]                 | 1 gp | 0.1 kg | Instant    |
-| [[Lifeblood Potion.md\|Lifeblood Potion]]                       | 1 gp | 0.1 kg | Instant    |
-| [[Love Potion.md\|Love Potion]]                                 | 1 gp | 0.1 kg | 1 week     |
-| [[Luck Potion.md\|Luck Potion]]                                 | 1 gp | 0.1 kg | 1 week     |
-| [[Mana Potion.md\|Mana Potion]]                                 | 1 gp | 0.1 kg | Instant    |
-| [[Misty Form Potion.md\|Misty Form Potion]]                     | 1 gp | 0.1 kg | Instant    |
-| [[Panacea.md\|Panacea]]                                         | 1 gp | 0.1 kg | Instant    |
-| [[Recovery Potion.md\|Recovery Potion]]                         | 1 gp | 0.1 kg | Instant    |
-| [[Regeneration Potion.md\|Regeneration Potion]]                 | 1 gp | 0.1 kg | 1 hour     |
-| [[Resistance Potion.md\|Resistance Potion]]                     | 1 gp | 0.1 kg | 1 week     |
-| [[Shapechanging Potion.md\|Shapechanging Potion]]               | 1 gp | 0.1 kg | 1 week     |
-| [[Shrink Potion.md\|Shrink Potion]]                             | 1 gp | 0.1 kg | 10 minutes |
-| [[Speed Potion.md\|Speed Potion]]                               | 1 gp | 0.1 kg | 1 week     |
-| [[Stone Skin Potion.md\|Stone Skin Potion]]                     | 1 gp | 0.1 kg | 1 week     |
-| [[Strength Potion.md\|Strength Potion]]                         | 1 gp | 0.1 kg | 1 hour     |
-| [[Truth Potion.md\|Truth Potion]]                               | 1 gp | 0.1 kg | 10 minutes |
-| [[Vitality Potion.md\|Vitality Potion]]                         | 1 gp | 0.1 kg | Instant    |
-| [[Wakefulness Potion.md\|Wakefulness Potion]]                   | 1 gp | 0.1 kg | Instant    |
-| [[Water Breathing Potion.md\|Water Breathing Potion]]           | 1 gp | 0.1 kg | 1 week     |
-| [[Water Walking Potion.md\|Water Walking Potion]]               | 1 gp | 0.1 kg | Instant    |
-| [[Weightlessness Potion.md\|Weightlessness Potion]]             | 1 gp | 0.1 kg | Instant    |
+| Potion                                                                             | Cost  | Weight | Duration   |
+| ---------------------------------------------------------------------------------- | ----- | ------ | ---------- |
+| [[Amnesia Potion.md\|Amnesia Potion]]                           | 1 gp  | 0.1 kg | Instant    |
+| [[Amphibian Potion.md\|Amphibian Potion]]                       | 1 gp  | 0.1 kg | Instant    |
+| [[Anti-Potion.md\|Anti-Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
+| [[Beast Scent Potion.md\|Beast Scent Potion]]                   | 1 gp  | 0.1 kg | 1 week     |
+| [[Darkvision Potion.md\|Darkvision Potion]]                     | 1 gp  | 0.1 kg | 1 week     |
+| [[Elixir of Life.md\|Elixir of Life]]                           | 1 gp  | 0.1 kg | Instant    |
+| [[Fire Breath Potion.md\|Fire Breath Potion]]                   | 1 gp  | 0.1 kg | 1 week     |
+| [[Flying Potion.md\|Flying Potion]]                             | 1 gp  | 0.1 kg | 1 week     |
+| [[General Intelligence Potion.md\|General Intelligence Potion]] | 1 gp  | 0.1 kg | 1 week     |
+| [[Ghost Form Potion.md\|Ghost Form Potion]]                     | 1 gp  | 0.1 kg | 1 week     |
+| [[Glow Potion.md\|Glow Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
+| [[Greater Growth Potion.md\|Greater Growth Potion]]             | 1 gp  | 0.1 kg | 1 week     |
+| [[Greater Healing Potion.md\|Greater Healing Potion]]           | 1 gp  | 0.1 kg | Instant    |
+| [[Greater Mana Potion.md\|Greater Mana Potion]]                 | 1 gp  | 0.1 kg | Instant    |
+| [[Greater Shrink Potion.md\|Greater Shrink Potion]]             | 1 gp  | 0.1 kg | 1 week     |
+| [[Greater Speed Potion.md\|Greater Speed Potion]]               | 1 gp  | 0.1 kg | 1 week     |
+| [[Greater Strength Potion.md\|Greater Strength Potion]]         | 1 gp  | 0.1 kg | 1 week     |
+| [[Greater Vitality Potion.md\|Greater Vitality Potion]]         | 1 gp  | 0.1 kg | Instant    |
+| [[Growth Potion.md\|Growth Potion]]                             | 1 gp  | 0.1 kg | 10 minutes |
+| [[Healing Potion.md\|Healing Potion]]                           | 50 gp | 0.1 kg | Instant    |
+| [[Immunity Potion.md\|Immunity Potion]]                         | 1 gp  | 0.1 kg | 1 week     |
+| [[Invisibility Potion.md\|Invisibility Potion]]                 | 1 gp  | 0.1 kg | Instant    |
+| [[Lifeblood Potion.md\|Lifeblood Potion]]                       | 1 gp  | 0.1 kg | Instant    |
+| [[Love Potion.md\|Love Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
+| [[Luck Potion.md\|Luck Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
+| [[Mana Potion.md\|Mana Potion]]                                 | 1 gp  | 0.1 kg | Instant    |
+| [[Misty Form Potion.md\|Misty Form Potion]]                     | 1 gp  | 0.1 kg | Instant    |
+| [[Panacea.md\|Panacea]]                                         | 1 gp  | 0.1 kg | Instant    |
+| [[Recovery Potion.md\|Recovery Potion]]                         | 1 gp  | 0.1 kg | Instant    |
+| [[Regeneration Potion.md\|Regeneration Potion]]                 | 1 gp  | 0.1 kg | 1 hour     |
+| [[Resistance Potion.md\|Resistance Potion]]                     | 1 gp  | 0.1 kg | 1 week     |
+| [[Shapechanging Potion.md\|Shapechanging Potion]]               | 1 gp  | 0.1 kg | 1 week     |
+| [[Shrink Potion.md\|Shrink Potion]]                             | 1 gp  | 0.1 kg | 10 minutes |
+| [[Speed Potion.md\|Speed Potion]]                               | 1 gp  | 0.1 kg | 1 week     |
+| [[Stone Skin Potion.md\|Stone Skin Potion]]                     | 1 gp  | 0.1 kg | 1 week     |
+| [[Strength Potion.md\|Strength Potion]]                         | 1 gp  | 0.1 kg | 1 hour     |
+| [[Truth Potion.md\|Truth Potion]]                               | 1 gp  | 0.1 kg | 10 minutes |
+| [[Vitality Potion.md\|Vitality Potion]]                         | 15 gp | 0.1 kg | Instant    |
+| [[Wakefulness Potion.md\|Wakefulness Potion]]                   | 1 gp  | 0.1 kg | Instant    |
+| [[Water Breathing Potion.md\|Water Breathing Potion]]           | 1 gp  | 0.1 kg | 1 week     |
+| [[Water Walking Potion.md\|Water Walking Potion]]               | 1 gp  | 0.1 kg | Instant    |
+| [[Weightlessness Potion.md\|Weightlessness Potion]]             | 1 gp  | 0.1 kg | Instant    |
 
 | Mutagen                                                      | Cost  | Weight | Duration  |
 | ------------------------------------------------------------ | ----- | ------ | --------- |

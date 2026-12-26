@@ -8,9 +8,9 @@ _[[Offensive Action]]_
 You attempt to grapple a [[Creature]]. Make an [[Athletics]] [[Check]]. The target must make an [[Agility Saving Throw]] or [[Strength Saving Throw]] against the result of your [[Athletics]] [[Check]].
 
 **Critical Success:** No effect.
-**Success:** The target becomes [[Stuck]] by you.
-**Failure:** The target becomes [[Restrained]] by you.
-**Critical Failure:** The target becomes [[Immobilized]] by you.
+**Success:** The target's [[Walking Speed]] is halved until the start of your next [[Turn]].
+**Failure:** The target becomes [[Stuck]] by you.
+**Critical Failure:** The target becomes [[Restrained]] by you.
 
 ---
 

@@ -124,7 +124,7 @@ All items listed.
 | [[Handaxe.md\|Handaxe]]                                         | [[Axe.md\|Axe]]                           | 2 gp    | 1 kg   |
 | [[Harpoon.md\|Harpoon]]                                         | [[Polearm.md\|Polearm]]                   | 2 gp    | 2 kg   |
 | [[Healer's Kit.md\|Healer's Kit]]                               | [[Tool.md\|Tool]]                         | 2 gp    | 1.5 kg |
-| [[Healing Potion.md\|Healing Potion]]                           | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
+| [[Healing Potion.md\|Healing Potion]]                           | [[Potion.md\|Potion]]                     | 50 gp   | 0.1 kg |
 | [[Healing Salve.md\|Healing Salve]]                             | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
 | [[Heavy Crossbow.md\|Heavy Crossbow]]                           | [[Crossbow.md\|Crossbow]]                 | 100 gp  | 7 kg   |
 | [[Heavy Flail.md\|Heavy Flail]]                                 | [[Hammer.md\|Hammer]]                     | 25 gp   | 3 kg   |
@@ -238,7 +238,7 @@ All items listed.
 | [[Tripwire.md\|Tripwire]]                                       | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 0.5 kg |
 | [[Truth Potion.md\|Truth Potion]]                               | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Venomous Oil.md\|Venomous Oil]]                               | [[Wound Poison.md\|Wound Poison]]         | 1 gp    | 0.1 kg |
-| [[Vitality Potion.md\|Vitality Potion]]                         | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
+| [[Vitality Potion.md\|Vitality Potion]]                         | [[Potion.md\|Potion]]                     | 15 gp   | 0.1 kg |
 | [[Wakefulness Potion.md\|Wakefulness Potion]]                   | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[War Axe.md\|War Axe]]                                         | [[Axe.md\|Axe]]                           | 30 gp   | 2 kg   |
 | [[War Pickaxe.md\|War Pickaxe]]                                 | [[Hammer.md\|Hammer]]                     | 15 gp   | 1.5 kg |
