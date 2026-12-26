@@ -1,4 +1,4 @@
-_[[Potion]]_
+_[[Rare]] [[Potion]]_
 
 _Flavour text._
 

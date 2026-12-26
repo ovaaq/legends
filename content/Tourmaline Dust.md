@@ -1,4 +1,4 @@
-_[[Spell Component]]_ [[Tourmaline]]
+_[[Spell Component]] & [[Gemstone Dust]]_
 
 _Flavour text._
 
@@ -9,4 +9,4 @@ Description.
 
 ---
 
-#adventuring_item  #equipment
+#equipment

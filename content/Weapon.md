@@ -3,6 +3,7 @@ _[[Equipment]]_
 _Some times you need to hurt someone, real bad..._
 
 Weapons have [[Weapon Property]], they consist of damage types typically [[Physical Damage]]. They have 1-3 actions to attack. and they belong at least one [[Weapon Category]].
+
 | Weapon                                                       | Category                                         | Attack                                                 | Damage                | Type                                                                 | Properties                                                                                                                                                                               |
 | ------------------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------------ | --------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [[Battleaxe.md\|Battleaxe]]               | [[Axe.md\|Axe]]               | [[Double Action.md\|Double Action]] | 1d10 + [[Strength]]   | [[Slashing Damage.md\|Slashing]]                  | [[Versatile]] (3d6 + [[Strength]])                                                                                                                                                       |

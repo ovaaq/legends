@@ -5,14 +5,9 @@ _Flavour text._
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
 **Execution**:: [[Action]]
-**Duration**:: 7 days
+**Duration**:: 1 hour
 
-**Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 20
-
-**Critical Success:** No effect.
-**Success:** z
-**Failure:** y
-**Critical Failure:** x
+**Effect**:: Start of each minute you gain 1 [[Hit Point]]. If you stay full hp the full duration you regain one lost limb.
 
 ---
 

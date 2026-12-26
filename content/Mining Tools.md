@@ -9,7 +9,7 @@ This kit contains:
 
 - [[Pickaxe]]
 - [[Shovel]]
-- [[Gold Panning]]
+- [[Gold Pan]]
 - [[Smithing Hammer]]
 - [[Chisel]]
 

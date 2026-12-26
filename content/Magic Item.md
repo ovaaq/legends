@@ -1,1 +1,7 @@
-_[[Treasure]]_
+_[[Equipment]]_
+
+**Description**::
+
+---
+
+#keyword #equipment #group

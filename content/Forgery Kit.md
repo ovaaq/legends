@@ -11,7 +11,7 @@ This kit contains:
 - [[Quill]]
 - [[Metal Spoon]]
 - 3 [[Ink Bottle|Ink Bottles]]
-- 5 [[Wax Seal Stamp|Wax Seal Stamps]]
+- 5 [[Seal Stamp|Wax Seal Stamps]]
 - 20 [[Wax Beads]]
 - 30 [[Parchment Sheet|Parchment Sheets]]
 

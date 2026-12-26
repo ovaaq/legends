@@ -5,14 +5,9 @@ _Flavour text._
 **Cost**:: 1 gp
 **Weight**:: 0.1 kg
 **Execution**:: [[Action]]
-**Duration**:: 7 days
+**Duration**:: Instant
 
-**Effect**:: 2d4 +2
-
-**Critical Success:** No effect.
-**Success:** z
-**Failure:** y
-**Critical Failure:** x
+**Effect**:: You gain 2d4 +2 [[Hit Point|Hit Points]].
 
 ---
 

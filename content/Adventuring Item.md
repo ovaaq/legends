@@ -1,3 +1,63 @@
+_[[Equipment]]_
+
+| Name                                                         | Price | Weight |
+| ------------------------------------------------------------ | ----- | ------ |
+| [[Backpack.md\|Backpack]]                 | 5 sp  | 3 kg   |
+| [[Ball Bearings.md\|Ball Bearings]]       | 1 gp  | 1 kg   |
+| [[Bedroll.md\|Bedroll]]                   | 2 sp  | 3 kg   |
+| [[Bell.md\|Bell]]                         | 2 gp  | 0.1 kg |
+| [[Caltrops.md\|Caltrops]]                 | 1 gp  | 0.1 kg |
+| [[Candle.md\|Candle]]                     | 2 gp  | 0.1 kg |
+| [[Chain.md\|Chain]]                       | 1 gp  | 3 kg   |
+| [[Chalk.md\|Chalk]]                       | 2 gp  | 0.1 kg |
+| [[Charcoal Stick.md\|Charcoal Stick]]     | 2 gp  | 0.1 kg |
+| [[Chisel.md\|Chisel]]                     | 1 gp  | 4 kg   |
+| [[Compass.md\|Compass]]                   | 2 gp  | 0.1 kg |
+| [[Crowbar.md\|Crowbar]]                   | 2 gp  | 2.5 kg |
+| [[Glue.md\|Glue]]                         | 1 gp  | 0.1 kg |
+| [[Gold Pan.md\|Gold Pan]]                 | 1 gp  | 4 kg   |
+| [[Grappling Hook.md\|Grappling Hook]]     | 2 gp  | 2 kg   |
+| [[Grease Jar.md\|Grease Jar]]             | 5 sp  | 0.5 kg |
+| [[Healer's Kit.md\|Healer's Kit]]         | 2 gp  | 1.5 kg |
+| [[Hunting Trap.md\|Hunting Trap]]         | 1 gp  | 4 kg   |
+| [[Ink Bottle.md\|Ink Bottle]]             | 1 gp  | 0.1 kg |
+| [[Lantern.md\|Lantern]]                   | 2 gp  | 1 kg   |
+| [[Lock.md\|Lock]]                         | 1 gp  | 0.5 kg |
+| [[Magnifying Glass.md\|Magnifying Glass]] | 1 gp  | 0.1 kg |
+| [[Manacles.md\|Manacles]]                 | 1 gp  | 1 kg   |
+| [[Mess Kit.md\|Mess Kit]]                 | 1 sp  | 0.2 kg |
+| [[Mirror.md\|Mirror]]                     | 1 gp  | 2 kg   |
+| [[Parchment Sheet.md\|Parchment Sheet]]   | 2 gp  | 0.1 kg |
+| [[Pickaxe.md\|Pickaxe]]                   | 1 gp  | 3 kg   |
+| [[Pitons.md\|Pitons]]                     | 1 gp  | 2.5 kg |
+| [[Portable Ram.md\|Portable Ram]]         | 1 gp  | 15 kg  |
+| [[Quill.md\|Quill]]                       | 1 gp  | 0.1 kg |
+| [[Rations.md\|Rations]]                   | 5 sp  | 0.5 kg |
+| [[Rope.md\|Rope]]                         | 2 gp  | 3 kg   |
+| [[Scroll Case.md\|Scroll Case]]           | 2 gp  | 0.5 kg |
+| [[Seal Stamp.md\|Seal Stamp]]             | 1 gp  | 4 kg   |
+| [[Shovel.md\|Shovel]]                     | 1 gp  | 4 kg   |
+| [[Small Mirror.md\|Small Mirror]]         | 2 gp  | 0.5 kg |
+| [[Smithing Hammer.md\|Smithing Hammer]]   | 1 gp  | 1 kg   |
+| [[Solvent.md\|Solvent]]                   | 1 gp  | 0.1 kg |
+| [[Spyglass.md\|Spyglass]]                 | 2 gp  | 0.5 kg |
+| [[Tent.md\|Tent]]                         | 2 gp  | 10 kg  |
+| [[Tinderbox.md\|Tinderbox]]               | 1 sp  | 20 g   |
+| [[Tome.md\|Tome]]                         | 2 gp  | 2 kg   |
+| [[Torch.md\|Torch]]                       | 2 cp  | 0.1 kg |
+| [[Trapwire.md\|Trapwire]]                 | 2 gp  | 0.5 kg |
+| [[Tripwire.md\|Tripwire]]                 | 2 gp  | 0.5 kg |
+| [[Waterskin.md\|Waterskin]]               | 2 sp  | 0.5 kg |
+| [[Wax Beads.md\|Wax Beads]]               | 1 gp  | 0.1 kg |
+| [[Whetstone.md\|Whetstone]]               | 2 gp  | 0.5 kg |
+| [[Whistle.md\|Whistle]]                   | 2 gp  | 0.1 kg |
+
+---
+
+#keyword #equipment #group
+
+**Description**:: General gear needed for exploration, survival, and travel.
+
 - [[Object]]
   - [[Adventuring Item]]
     - [[Armour]]
@@ -66,8 +126,6 @@
 - [[Coin]]
 - [[Currency]]
 
-**Description**:: General gear needed for exploration, survival, and travel.
-
 [[Equipment]]
 
 | Item | Weight | Cost |
@@ -77,19 +135,99 @@
 | ----------------------------------------------------------------------------------------------- | ------ | ---- |
 | [[Adventuring Item.md\|Adventuring Item]]                                    | -     | -   |
 | [[98 - Meta/Templates/Adventuring Item Template.md\|Adventuring Item Template]]                 | -     | -   |
+| [[Backpack.md\|Backpack]]                                                    | -     | -   |
+| [[Ball Bearings.md\|Ball Bearings]]                                          | -     | -   |
+| [[Bell.md\|Bell]]                                                            | -     | -   |
+| [[Caltrops.md\|Caltrops]]                                                    | -     | -   |
+| [[Camping Gear.md\|Camping Gear]]                                            | -     | -   |
+| [[Chain.md\|Chain]]                                                          | -     | -   |
+| [[Chalk.md\|Chalk]]                                                          | -     | -   |
 | [[98 - Meta/Archive/Legends Old/Character Creation Guide.md\|Character Creation Guide]]         | -     | -   |
+| [[Charcoal Stick.md\|Charcoal Stick]]                                        | -     | -   |
+| [[Chisel.md\|Chisel]]                                                        | -     | -   |
+| [[Compass.md\|Compass]]                                                      | -     | -   |
+| [[Crowbar.md\|Crowbar]]                                                      | -     | -   |
+| [[Glue.md\|Glue]]                                                            | -     | -   |
+| [[Gold Pan.md\|Gold Pan]]                                                    | -     | -   |
+| [[Grappling Hook.md\|Grappling Hook]]                                        | -     | -   |
+| [[Grease Jar.md\|Grease Jar]]                                                | -     | -   |
+| [[Hunting Trap.md\|Hunting Trap]]                                            | -     | -   |
+| [[Ink Bottle.md\|Ink Bottle]]                                                | -     | -   |
+| [[Lock.md\|Lock]]                                                            | -     | -   |
+| [[Magnifying Glass.md\|Magnifying Glass]]                                    | -     | -   |
+| [[Manacles.md\|Manacles]]                                                    | -     | -   |
+| [[Mirror.md\|Mirror]]                                                        | -     | -   |
+| [[Musical Instrument.md\|Musical Instrument]]                                | -     | -   |
 | [[Object.md\|Object]]                                                        | -     | -   |
+| [[Parchment Sheet.md\|Parchment Sheet]]                                      | -     | -   |
+| [[Pickaxe.md\|Pickaxe]]                                                      | -     | -   |
+| [[Pitons.md\|Pitons]]                                                        | -     | -   |
 | [[05 - Claude/Research/Legends Analysis/player_problems_analysis.md\|player_problems_analysis]] | -     | -   |
+| [[Portable Ram.md\|Portable Ram]]                                            | -     | -   |
+| [[Quill.md\|Quill]]                                                          | -     | -   |
 | [[05 - Claude/Notes/Legends Design Course/Rewrite Checklist.md\|Rewrite Checklist]]             | -     | -   |
+| [[Rope.md\|Rope]]                                                            | -     | -   |
+| [[Seal Stamp.md\|Seal Stamp]]                                                | -     | -   |
+| [[Shovel.md\|Shovel]]                                                        | -     | -   |
+| [[Small Mirror.md\|Small Mirror]]                                            | -     | -   |
+| [[Smithing Hammer.md\|Smithing Hammer]]                                      | -     | -   |
+| [[Solvent.md\|Solvent]]                                                      | -     | -   |
+| [[Spyglass.md\|Spyglass]]                                                    | -     | -   |
+| [[Tome.md\|Tome]]                                                            | -     | -   |
+| [[Trapwire.md\|Trapwire]]                                                    | -     | -   |
+| [[Tripwire.md\|Tripwire]]                                                    | -     | -   |
+| [[Wax Beads.md\|Wax Beads]]                                                  | -     | -   |
+| [[Whetstone.md\|Whetstone]]                                                  | -     | -   |
+| [[Whistle.md\|Whistle]]                                                      | -     | -   |
 
 | List of People                                                                                  |
 | ----------------------------------------------------------------------------------------------- |
 | [[Adventuring Item.md\|Adventuring Item]]                                    |
 | [[98 - Meta/Templates/Adventuring Item Template.md\|Adventuring Item Template]]                 |
+| [[Backpack.md\|Backpack]]                                                    |
+| [[Ball Bearings.md\|Ball Bearings]]                                          |
+| [[Bell.md\|Bell]]                                                            |
+| [[Caltrops.md\|Caltrops]]                                                    |
+| [[Camping Gear.md\|Camping Gear]]                                            |
+| [[Chain.md\|Chain]]                                                          |
+| [[Chalk.md\|Chalk]]                                                          |
 | [[98 - Meta/Archive/Legends Old/Character Creation Guide.md\|Character Creation Guide]]         |
+| [[Charcoal Stick.md\|Charcoal Stick]]                                        |
+| [[Chisel.md\|Chisel]]                                                        |
+| [[Compass.md\|Compass]]                                                      |
+| [[Crowbar.md\|Crowbar]]                                                      |
+| [[Glue.md\|Glue]]                                                            |
+| [[Gold Pan.md\|Gold Pan]]                                                    |
+| [[Grappling Hook.md\|Grappling Hook]]                                        |
+| [[Grease Jar.md\|Grease Jar]]                                                |
+| [[Hunting Trap.md\|Hunting Trap]]                                            |
+| [[Ink Bottle.md\|Ink Bottle]]                                                |
+| [[Lock.md\|Lock]]                                                            |
+| [[Magnifying Glass.md\|Magnifying Glass]]                                    |
+| [[Manacles.md\|Manacles]]                                                    |
+| [[Mirror.md\|Mirror]]                                                        |
+| [[Musical Instrument.md\|Musical Instrument]]                                |
 | [[Object.md\|Object]]                                                        |
+| [[Parchment Sheet.md\|Parchment Sheet]]                                      |
+| [[Pickaxe.md\|Pickaxe]]                                                      |
+| [[Pitons.md\|Pitons]]                                                        |
 | [[05 - Claude/Research/Legends Analysis/player_problems_analysis.md\|player_problems_analysis]] |
+| [[Portable Ram.md\|Portable Ram]]                                            |
+| [[Quill.md\|Quill]]                                                          |
 | [[05 - Claude/Notes/Legends Design Course/Rewrite Checklist.md\|Rewrite Checklist]]             |
+| [[Rope.md\|Rope]]                                                            |
+| [[Seal Stamp.md\|Seal Stamp]]                                                |
+| [[Shovel.md\|Shovel]]                                                        |
+| [[Small Mirror.md\|Small Mirror]]                                            |
+| [[Smithing Hammer.md\|Smithing Hammer]]                                      |
+| [[Solvent.md\|Solvent]]                                                      |
+| [[Spyglass.md\|Spyglass]]                                                    |
+| [[Tome.md\|Tome]]                                                            |
+| [[Trapwire.md\|Trapwire]]                                                    |
+| [[Tripwire.md\|Tripwire]]                                                    |
+| [[Wax Beads.md\|Wax Beads]]                                                  |
+| [[Whetstone.md\|Whetstone]]                                                  |
+| [[Whistle.md\|Whistle]]                                                      |
 
 | Name                  | Weight     | Price  | Description                                            |
 | --------------------- | ---------- | ------ | ------------------------------------------------------ |

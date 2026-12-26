@@ -1,4 +1,4 @@
-_[[Container]]_
+[[Adventuring Item]]
 
 _Flavour text._
 

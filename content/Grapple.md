@@ -3,6 +3,7 @@ _[[Offensive Action]]_
 **Execution**:: [[Double Action]]
 **Stamina**:: 1
 **Target**:: [[Creature]]
+**Duration**:: [[Concentration]], 1 hour
 
 You attempt to grapple a [[Creature]]. Make an [[Athletics]] [[Check]]. The target must make an [[Agility Saving Throw]] or [[Strength Saving Throw]] against the result of your [[Athletics]] [[Check]].
 

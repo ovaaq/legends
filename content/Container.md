@@ -1,7 +1,9 @@
 _[[Equipment]]_
 
-**Description**::
+x
 
 ---
 
 #keyword #equipment #group
+
+**Description**::

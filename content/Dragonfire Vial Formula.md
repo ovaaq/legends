@@ -1,6 +1,6 @@
 _[[3rd Level Alchemical Formula]]_
 
-**Creates**:: [[Dragonfire Vial]]
+**Creates**:: [[Dragonfire]]
 **DC**:: 19
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]

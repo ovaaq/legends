@@ -1,4 +1,4 @@
-_[[Alchemical Item]]_
+_[[Rare]] [[Alchemical Item]]_
 
 _Flavour text._
 

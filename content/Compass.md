@@ -1,4 +1,4 @@
-_[[Adventuring Gear]]_
+_[[Adventuring Item]]_
 
 _Get lost or what?_
 

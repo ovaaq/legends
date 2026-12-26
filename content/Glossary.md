@@ -4,7 +4,6 @@
 | [[Acid Damage.md\|Acid Damage]]                                     |
 | [[Action.md\|Action]]                                               |
 | [[Advantage.md\|Advantage]]                                         |
-| [[Adventuring Gear.md\|Adventuring Gear]]                           |
 | [[Adventuring Item.md\|Adventuring Item]]                           |
 | [[Agility Saving Throw.md\|Agility Saving Throw]]                   |
 | [[Alchemical Formula.md\|Alchemical Formula]]                       |
@@ -55,6 +54,7 @@
 | [[Common Reagent.md\|Common Reagent]]                               |
 | [[Common Volatile Reagent.md\|Common Volatile Reagent]]             |
 | [[Conceal the Camp.md\|Conceal the Camp]]                           |
+| [[Concentration.md\|Concentration]]                                 |
 | [[Condition.md\|Condition]]                                         |
 | [[Conducting.md\|Conducting]]                                       |
 | [[Confused.md\|Confused]]                                           |
@@ -191,6 +191,7 @@
 | [[Loading.md\|Loading]]                                             |
 | [[Long Rest.md\|Long Rest]]                                         |
 | [[Loud.md\|Loud]]                                                   |
+| [[Magic Item.md\|Magic Item]]                                       |
 | [[Magical.md\|Magical]]                                             |
 | [[Magical Action.md\|Magical Action]]                               |
 | [[03 - Game Master/Magical Essence.md\|Magical Essence]]                               |
@@ -199,7 +200,7 @@
 | [[Mana Maximum.md\|Mana Maximum]]                                   |
 | [[Martial.md\|Martial]]                                             |
 | [[Martial Technique.md\|Martial Technique]]                         |
-| [[00 - Inbox/Material.md\|Material]]                                                   |
+| [[Material.md\|Material]]                                           |
 | [[Medicine.md\|Medicine]]                                           |
 | [[Medium.md\|Medium]]                                               |
 | [[Medium Armour.md\|Medium Armour]]                                 |

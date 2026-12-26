@@ -1,4 +1,4 @@
-_[[Adventuring Gear]]_
+_[[Adventuring Item]]_
 
 _Have you ever counted how many balls once pouch contains?_
 

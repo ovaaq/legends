@@ -1,4 +1,4 @@
-_[[Common]] [[Adventuring Gear]]_
+_[[Common]] [[Adventuring Item]]_
 
 **Execution**:: [[Action]]
 **Weight**:: 0.1 kg

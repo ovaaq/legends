@@ -1,4 +1,4 @@
-_[[Adventuring Gear]]_
+_[[Adventuring Item]]_
 
 _Flavour text._
 

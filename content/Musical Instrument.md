@@ -1,7 +1,7 @@
-_[[Equipment]]_
+[[Adventuring Item]]
 
 **Description**::
 
 ---
 
-#keyword #equipment #group
+#keyword #equipment

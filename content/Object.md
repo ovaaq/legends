@@ -45,7 +45,7 @@
     - [[Medium Armour]]
     - [[Heavy Armour]]
   - [[Shield]]
-  - [[Adventuring Gear]]
+  - [[Adventuring Item]]
   - [[Camping Gear]]
   - [[Container]]
   - [[Tool]]

@@ -1,4 +1,4 @@
-_[[Common]] [[Alchemical Item]]_
+_[[Common]] [[Adventuring Item]]_
 
 _Flavour text._
 
@@ -11,4 +11,4 @@ _Flavour text._
 
 ---
 
-#alchemical_item
+#adventuring_item
