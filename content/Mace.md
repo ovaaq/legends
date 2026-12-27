@@ -7,7 +7,7 @@ _Armour dents; bones break._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Deadly]]
+**Properties**:: [[Deadly]], [[Metallic]]
 
 ---
 

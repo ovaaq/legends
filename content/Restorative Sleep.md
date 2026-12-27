@@ -1,5 +1,5 @@
 **Requirements**:: [[Quick Recovery]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour text._
 

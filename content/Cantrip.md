@@ -142,7 +142,6 @@ ideas
 | [[Ignite.md\|Ignite]]                                 |
 | [[Infestation.md\|Infestation]]                       |
 | [[Innate Spellcasting.md\|Innate Spellcasting]]       |
-| [[Learn Innate Spell.md\|Learn Innate Spell]]         |
 | [[Lightning Lure.md\|Lightning Lure]]                 |
 | [[Mage Hand.md\|Mage Hand]]                           |
 | [[Magic Stone.md\|Magic Stone]]                       |

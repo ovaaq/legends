@@ -13,6 +13,7 @@ A [[Weapon]] can have multiple properties that influence how it is used and what
 | [[Intricate.md\|Intricate]]     |
 | [[Light.md\|Light]]             |
 | [[Loading.md\|Loading]]         |
+| [[Metallic.md\|Metallic]]       |
 | [[Penetrating.md\|Penetrating]] |
 | [[Quickdraw.md\|Quickdraw]]     |
 | [[Ranged.md\|Ranged]]           |

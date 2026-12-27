@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d10 + [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Heavy]] (2), [[Penetrating]]
+**Properties**:: [[Heavy]] (2), [[Penetrating]], [[Metallic]]
 
 ---
 

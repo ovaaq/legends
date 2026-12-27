@@ -12,6 +12,8 @@
   - [[Heavy Weapon Master]]
 - [[Polearmist]]
   - [[Polearm Master]]
+- [[Pugilist]]
+  - [[Martial Art Master]]
 - [[Sharpshooter]]
   - [[Marksman Master]]
 - [[Swordman]]

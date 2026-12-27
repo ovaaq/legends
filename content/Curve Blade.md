@@ -7,7 +7,7 @@ _Long, light and patient._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d8 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Two-Handed]], [[Finesse]], [[Vicious]], [[Accurate]]
+**Properties**:: [[Two-Handed]], [[Finesse]], [[Vicious]], [[Accurate]], [[Metallic]]
 
 ---
 

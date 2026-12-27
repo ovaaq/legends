@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Finesse]], [[Vicious]], [[Quickdraw]]
+**Properties**:: [[Finesse]], [[Vicious]], [[Quickdraw]], [[Metallic]]
 
 ---
 

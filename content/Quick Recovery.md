@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-**Quick Recovery.** When you finish a [[Short Rest]], gain additional [[Hit Point]] equal to your [[Constitution]].
+**Quick Recovery.** When you finish a [[Short Rest]], gain additional [[Hit Point]] equal to your [[Constitution]] + 5.
 
 **Tree**:: [[Vitality Talent Tree]]
 **Group**:: [[General Talent]]

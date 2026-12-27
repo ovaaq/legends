@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Light]], [[Finesse]]
+**Properties**:: [[Light]], [[Finesse]], [[Metallic]]
 
 ---
 

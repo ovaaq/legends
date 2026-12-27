@@ -7,7 +7,7 @@ _Swings around a shield and into the face behind it._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Entangling]], [[Vicious]]
+**Properties**:: [[Entangling]], [[Vicious]], [[Metallic]]
 
 ---
 

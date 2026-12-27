@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Two-Handed]], [[Finesse]], [[Defensive]], [[Vicious]]
+**Properties**:: [[Two-Handed]], [[Finesse]], [[Defensive]], [[Vicious]], [[Metallic]]
 
 ---
 

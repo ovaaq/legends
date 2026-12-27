@@ -5,7 +5,7 @@ _[[1st Level Ki Technique]]_
 **Range**:: Self
 **Duration**:: Instant
 
-**Effect**:: You regain [[Hit Point|Hit Points]] equal to 3d8.
+**Effect**:: You regain [[Hit Point|Hit Points]] equal to 3d6.
 
 ---
 

@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Intricate]], [[Accurate]]
+**Properties**:: [[Intricate]], [[Accurate]], [[Metallic]]
 
 ---
 

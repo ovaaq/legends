@@ -7,7 +7,7 @@ _Hammer for war._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d8 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]] or [[Piercing Damage|Piercing]]
-**Properties**:: [[Penetrating]], [[Versatile]] (2d8 + [[Strength]])
+**Properties**:: [[Penetrating]], [[Versatile]] (2d8 + [[Strength]]), [[Metallic]]
 
 ---
 

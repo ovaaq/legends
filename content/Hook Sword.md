@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Double Action]]
 **Damage**:: 1d6 + [[Precision]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Light]], [[Intricate]], [[Entangling]]
+**Properties**:: [[Light]], [[Intricate]], [[Entangling]], [[Metallic]]
 
 ---
 

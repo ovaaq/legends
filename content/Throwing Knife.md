@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Finesse]], [[Thrown]] (6 m), [[Quickdraw]], [[Vicious]]
+**Properties**:: [[Finesse]], [[Thrown]] (6 m), [[Quickdraw]], [[Vicious]], [[Metallic]]
 
 ---
 

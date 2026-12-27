@@ -5,7 +5,7 @@ _Flavour text._
 **Weight**:: 4 kg
 **Cost**:: 25 gp
 **Armour**:: +2
-**Properties**:: [[Heavy]] (1)
+**Properties**:: [[Heavy]] (1), [[Metallic]]
 
 ---
 

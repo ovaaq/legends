@@ -1,5 +1,5 @@
 ---
 
-#armour #property #keyword
+#weapon #armour #property #keyword
 
 [[Armour Property]]

@@ -7,7 +7,7 @@ _Catches the blade you didn't see coming._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Finesse]], [[Defensive]]
+**Properties**:: [[Finesse]], [[Defensive]], [[Metallic]]
 
 ---
 

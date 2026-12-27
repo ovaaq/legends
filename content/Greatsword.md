@@ -7,7 +7,7 @@ _A blade as tall as its owner._
 **Attack**:: [[Triple Action]]
 **Damage**:: 2d10 + [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]]
-**Properties**:: [[Two-Handed]], [[Heavy]] (2), [[Vicious]]
+**Properties**:: [[Two-Handed]], [[Heavy]] (2), [[Vicious]], [[Metallic]]
 
 ---
 

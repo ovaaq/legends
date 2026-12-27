@@ -1,9 +1,9 @@
 **Requirements**:: [[Innate Spellcasting]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour text._
 
-Choose either two [[Cantrip|Cantrips]] or one [[Spell]] from the [[Innate Spell List]] and add them to your [[Learned Spell List]].
+Choose one [[Spell]] from the [[Innate Spell List]] and add it to your [[Learned Innate Spells]].
 
 You can take this [[Talent]] multiple times.
 

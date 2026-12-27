@@ -8,7 +8,7 @@ _[[1st Level Martial Technique]]_
 
 _\*When you make a [[Melee Attack]]._
 
-**Effect**:: Before the Attack, you can move up to 2 metres in any direction. If you moved at least 2 metres in a straight line toward the target this [[Turn]], add 1d6 to the [[Damage Roll]] on a hit.
+**Effect**:: Before the [[Attack]], you can move up to 2 metres in any direction. If you moved at least 2 metres in a straight line toward the target this [[Turn]], add 1d6 to the [[Damage Roll]] on a hit. You can do this [[Martial Technique]] once per [[Turn]].
 
 **Type**:: [[Offensive Technique]]
 

@@ -7,7 +7,7 @@ _A ball, a chain and bad intentions._
 **Attack**:: [[Triple Action]]
 **Damage**:: 3d6 + [[Strength]]
 **Type**:: [[Bludgeoning Damage|Bludgeoning]]
-**Properties**:: [[Two-Handed]], [[Heavy]] (2), [[Entangling]], [[Vicious]]
+**Properties**:: [[Two-Handed]], [[Heavy]] (2), [[Entangling]], [[Vicious]], [[Metallic]]
 
 ---
 
