@@ -4350,14 +4350,11 @@ var HEALTH = [
 { minCon: 6, hp: 8 }
 ];
 /* Pages the rules renamed: a saved character with the old name loads under the new one. Only
-pages whose rules stayed the same; a page that became something else is dropped as before. */
+pages whose rules stayed the same; a page that became something else is dropped as before. The
+old Servitude talents are not here: the owner wants talents the rules dropped to be removed
+(2026-12-27), so they go with the "No longer in the rules" message. */
 var RENAMED = [
 ["Greater Metamagic Options", "Greater Metamagic"],
-["Demonic Servitude", "Pact of the Demon"],
-["Draconic Servitude", "Pact of the Dragon"],
-["Celestial Servitude", "Pact of the Angel"],
-["Fey Servitude", "Pact of the Archfey"],
-["Symbiotic Servitude", "Pact of the Symbiote"],
 ["Runic Shield", "Shield Runes"],
 ["Runic Mantle", "Runeplate"],
 ["Rune of Health", "Rune of Healing"],
@@ -4423,6 +4420,10 @@ var NOT_STATED = "not stated";
 var DEFAULT_COIN_KG = 0.03;
 /* How long a notification stays (milliseconds); afterHover = once the pointer or focus has left it. */
 var TOAST_MS = { short: 6000, normal: 10000, long: 20000, afterHover: 4000 };
+/* How often an open page asks the site whether the rules or the creator changed (also each time
+the player comes back to the tab, at most every UPDATE_MIN_GAP_MS) */
+var UPDATE_EVERY_MS = 5 * 60 * 1000,
+UPDATE_MIN_GAP_MS = 30 * 1000;
 var CASTING_EXCLUDE = { Martial: 1, Alchemy: 1, Runecraft: 1, Artifice: 1 };
 /* GM copy: every export is also POSTed to this endpoint (Apps Script web app) so a copy lands in the GM's
 Drive. Empty string = off. */
@@ -4504,11 +4505,26 @@ return p;
 published a plain fetch (or Quartz's own fetchData) can give the old rules: "no-cache" asks the site
 each time, and an unchanged index costs only a short "not modified" answer. Quartz's copy is the
 fallback when that request fails. */
+/* What identifies a published version of a file: its ETag, else its date and size. INDEX_TAG is
+that of the rules index last read (see app/20-updates.js, which checks it again later). */
+var INDEX_TAG = "";
+function responseTag(r) {
+return (
+r.headers.get("etag") || [r.headers.get("last-modified"), r.headers.get("content-length")].join("|")
+);
+}
+function indexUrl() {
+return rootPath() + "static/contentIndex.json";
+}
 function loadIndex() {
-return fetch(rootPath() + "static/contentIndex.json", { cache: "no-cache" })
+return fetch(indexUrl(), { cache: "no-cache" })
 .then(function (r) {
 if (!r.ok) throw new Error("The site index answered " + r.status + ".");
-return r.json();
+var tag = responseTag(r);
+return r.json().then(function (idx) {
+INDEX_TAG = tag;
+return idx;
+});
 })
 .catch(function (err) {
 try {
@@ -5811,7 +5827,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.28";
+var APP_VERSION = "1.29";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -6917,7 +6933,7 @@ var ENTRY = { size: 9.5, lead: 12, above: 5.5, metaSize: 7.5, metaGap: 7, head: 
 less) is set again. Usually its pages are made equally full, so no page looks forgotten.
 When a page less means a sheet of paper less (see layoutCheat), the entries get less space
 above them instead, step by step down to tightest, until those lines fit on the page before. */
-SQUEEZE = { lastPage: 0.2, step: 0.5, tightest: 3, balanceStep: 6 },
+SQUEEZE = { lastPage: 0.2, balanceBelow: 0.6, step: 0.5, tightest: 3, balanceStep: 6 },
 squeeze = 0;
 function entry(e) {
 var first = e.blocks.length ? Math.min(blockHeight(e.blocks[0], SMALL), 2 * SMALL.lead + SMALL.after) : 0,
@@ -6958,6 +6974,7 @@ var start = { pages: pages.length, ops: ops.length, y: y },
 room = P.h - M.top - M.bottom,
 /* sets the entries with that much less space above each and that much less room at the
 foot of each page; true when the last page is nearly empty */
+lastFill = 1,
 setEntries = function (less, lift) {
 squeeze = less;
 sectionLift = lift;
@@ -6966,7 +6983,8 @@ ops = pages[start.pages - 1];
 ops.length = start.ops;
 y = start.y;
 sec.entries.forEach(entry);
-return pages.length > start.pages && (P.h - M.top - y) / room <= SQUEEZE.lastPage;
+lastFill = pages.length > start.pages ? (P.h - M.top - y) / room : 1;
+return lastFill <= SQUEEZE.lastPage;
 },
 less = 0,
 nearlyEmpty = setEntries(0, 0);
@@ -6974,7 +6992,9 @@ while (savePaper && nearlyEmpty && ENTRY.above - less - SQUEEZE.step >= SQUEEZE.
 less += SQUEEZE.step;
 nearlyEmpty = setEntries(less, 0);
 }
-if (nearlyEmpty) {
+/* a last page less than balanceBelow full looks forgotten too (more actions in the rules
+made it 40 % full on 2026-12-27) */
+if (nearlyEmpty || lastFill < SQUEEZE.balanceBelow) {
 /* the same number of pages, equally full: what is free on the last page is shared out
 among all of them, then taken back step by step if that needs one page more */
 if (less) setEntries(0, 0);
@@ -12691,15 +12711,21 @@ add(t.title, t.entry.text());
 Object.keys(S.picks).forEach(function (k) {
 (S.picks[k].items || []).forEach(function (slug) {
 var e = D.bySlug[slug];
-if (e) add(e.title, e.text());
+/* techniques (Ki Strike) are cards of their own, not part of the strike */
+if (e && !isTechnique(e)) add(e.title, e.text());
 });
 });
 return out;
 }
+function isTechnique(e) {
+return (e.tags || []).some(function (tag) {
+return /_technique$/.test(tag);
+});
+}
 /* The Unarmed Strike page gives the action, the attack (Strength + Martial Rank) and the damage
 (equal to Strength, minimum 1). Talents may change the action ("as an Action instead of a Double
-Action": Rapid Punches) or the damage ("deal 1d4 + Strength damage": Iron Fists); a technique that
-adds damage on a hit (Ki Strike) is listed under the damage. */
+Action") or the damage ("deal 1d6 + Strength Bludgeoning Damage": Pugilist). Techniques (Ki
+Strike: "Make an Unarmed Strike. On a hit, ...") are not listed: they are cards of their own. */
 function addUnarmedStats(st) {
 var page = D.byTitle["unarmed strike"],
 sources = unarmedSources();
@@ -12734,17 +12760,6 @@ changed = true;
 var d = attrSub(m[1] + (m[3] ? " " + (m[2] || "+") + " " + m[3] : ""));
 dice = d.txt;
 dcalc = src.title + (d.calc ? ": " + d.calc : "");
-}
-/* Ki Strike: "Make an Unarmed Strike. On a hit, it deals an additional 2d8 damage" */
-m = /Make an Unarmed Strike\. On a hit, it deals an additional (\d+d\d+) damage/i.exec(src.text);
-if (m) {
-changed = true;
-/* a technique of its own: say what it costs ("Double Action, 1 Ki") so it does not read as a
-bonus on every strike */
-var cost = [field(src.text, "Execution"), field(src.text, "Ki") ? field(src.text, "Ki") + " Ki" : ""]
-.filter(Boolean)
-.join(", ");
-extras.push({ title: src.title, text: (cost ? "(" + cost + ") " : "") + "+" + m[1] + " on a hit" });
 }
 /* Demon Claws: "Once per Turn, your Unarmed Strikes deal additional 1d4 Shadow Damage" */
 m =
@@ -17578,6 +17593,8 @@ level drops copies over the limit). */
 var lastGoodState = null;
 /* The level before the last Level Up, for the Undo in its message */
 var undoLevel = null;
+/* Said once by the next commit (the rules were updated: app/20-updates.js) */
+var updateNotice = "";
 function snapshotWithoutPortrait() {
 return JSON.stringify(S, function (k, v) {
 return k === "portrait" ? undefined : v;
@@ -17589,11 +17606,18 @@ enforce();
 renderAll();
 syncLevel();
 lastGoodState = snapshotWithoutPortrait();
-if (!fixLines().length) return;
-var canUndo = before && fixRemoved();
+var notice = updateNotice;
+updateNotice = "";
+if (!fixLines().length) {
+if (notice) toast(esc(notice));
+return;
+}
+/* talents the new rules dropped cannot come back, so no Undo then */
+var canUndo = before && fixRemoved() && !notice;
 if (canUndo) undoState = before;
 toast(
 '<div class="lcc-fixes">' +
+(notice ? '<div class="lcc-fixline">' + esc(notice) + "</div>" : "") +
 fixHtml() +
 "</div>" +
 (canUndo ? '<button type="button" class="lcc-linkbtn" data-act="undoRemoval">Undo</button>' : ""),
@@ -18473,6 +18497,127 @@ root.addEventListener("dragleave", onDragLeave);
 root.addEventListener("drop", onDrop);
 window.addEventListener("resize", growAll);
 }
+/* Keeping an open page up to date. Part of App(root); shared state in app/01-main.js.
+Players keep the creator open for a long time, but the rules and the creator itself only load
+when the page opens. So an open page asks the site every UPDATE_EVERY_MS, and whenever the player
+comes back to the tab, whether either changed:
+- the rules index (static/contentIndex.json): a request that the browser answers from its cache
+when nothing changed (the 3 MB file only downloads when it did). New rules are read and the
+form is redrawn with the same character, and a message says so (the rules check tells any
+talent renamed or removed, as always);
+- this page: when the published page holds a newer APP_VERSION, the page reloads by itself, at
+once when the tab is hidden, else the next time the player comes back to it, never while they
+type. The character is kept in the browser, so nothing is lost.
+The site's server may take up to 10 minutes to hand out a file after it is published.
+A page the site's router navigated away from stops checking (root no longer in the document). */
+var lastUpdateCheck = 0,
+updateTimer = null,
+reloadPending = false,
+checkingUpdates = false;
+function startUpdateWatch() {
+updateTimer = setInterval(checkForUpdates, UPDATE_EVERY_MS);
+document.addEventListener("visibilitychange", onReturnToPage);
+window.addEventListener("focus", onReturnToPage);
+lastUpdateCheck = Date.now();
+}
+function stopUpdateWatch() {
+clearInterval(updateTimer);
+document.removeEventListener("visibilitychange", onReturnToPage);
+window.removeEventListener("focus", onReturnToPage);
+}
+function onReturnToPage() {
+if (document.hidden) return;
+if (reloadPending && !playerIsTyping()) return location.reload();
+if (Date.now() - lastUpdateCheck >= UPDATE_MIN_GAP_MS) checkForUpdates();
+}
+/* A text field, a select or a written section of the form has the focus */
+function playerIsTyping() {
+var a = document.activeElement;
+return !!(a && root.contains(a) && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable));
+}
+function checkForUpdates() {
+if (!root.isConnected) return stopUpdateWatch();
+if (checkingUpdates || exporting) return;
+checkingUpdates = true;
+lastUpdateCheck = Date.now();
+checkPage()
+.then(function (reloading) {
+return reloading ? null : checkRules();
+})
+.catch(function () {
+/* offline or the site is busy: try again next time */
+})
+.then(function () {
+checkingUpdates = false;
+});
+}
+/* The published page: reload when it holds a newer creator. Resolves true when a reload is due. */
+var pageTag = "";
+function checkPage() {
+var url = location.href.split("#")[0];
+return fetch(url, { cache: "no-cache" }).then(function (r) {
+if (!r.ok) return false;
+var tag = responseTag(r);
+if (tag === pageTag) return false;
+return r.text().then(function (html) {
+pageTag = tag;
+var m = /APP_VERSION = &quot;([\d.]+)&quot;|APP_VERSION = "([\d.]+)"/.exec(html);
+if (!m || !newerVersion(m[1] || m[2], APP_VERSION)) return false;
+reloadPending = true;
+if (document.hidden || !document.hasFocus()) location.reload();
+return true;
+});
+});
+}
+/* "1.30" is newer than "1.29" and than "1.3" */
+function newerVersion(a, b) {
+var x = String(a).split("."),
+y = String(b).split(".");
+for (var i = 0; i < Math.max(x.length, y.length); i++) {
+var p = +(x[i] || 0),
+q = +(y[i] || 0);
+if (p !== q) return p > q;
+}
+return false;
+}
+/* The rules index: read it again when it changed, then redraw with the same character. */
+function checkRules() {
+return fetch(indexUrl(), { cache: "no-cache" }).then(function (r) {
+if (!r.ok) return;
+var tag = responseTag(r);
+if (!INDEX_TAG || tag === INDEX_TAG) return;
+return r.json().then(function (idx) {
+var next = buildData(idx);
+if (!next.talents.length) return;
+INDEX_TAG = tag;
+if (playerIsTyping()) return waitThenApply(next);
+applyNewRules(next);
+});
+});
+}
+/* New rules that arrived while the player typed: put in once they leave the field */
+var waitingRules = null;
+function waitThenApply(next) {
+waitingRules = next;
+root.addEventListener("focusout", function applyLater() {
+setTimeout(function () {
+if (!waitingRules || playerIsTyping()) return;
+root.removeEventListener("focusout", applyLater);
+var rules = waitingRules;
+waitingRules = null;
+applyNewRules(rules);
+}, 0);
+});
+}
+function applyNewRules(next) {
+var y = window.scrollY;
+D = next;
+clampPb();
+updateNotice = "The rules on the site were updated; the creator now uses them.";
+rebuildForm();
+window.scrollTo(0, y);
+refinePointBuyFromPage();
+}
 /* Start-up: runs last, after every table and function of App is defined. Loads the rules from the
 site index, then draws the form. Part of App(root); shared state in app/01-main.js. */
 setLoadBox("idle");
@@ -18487,6 +18632,7 @@ attachEvents();
 skeleton();
 commit();
 refinePointBuyFromPage();
+startUpdateWatch();
 })
 .catch(function (err) {
 if (window.console) console.error(err);
