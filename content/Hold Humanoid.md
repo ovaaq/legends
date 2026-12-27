@@ -21,6 +21,7 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
+| [[Arcane Spells II.md\|Arcane Spells II]]   |
 | [[Harmony Spells II.md\|Harmony Spells II]] |
 
 ---

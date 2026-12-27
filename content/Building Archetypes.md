@@ -23,7 +23,7 @@ These are the martial masters that now how to use weapons and armour to the maxi
 - [[Martial Techniques I]]
 - [[Increased Stamina]]
 - [[Extra Attack]]
-- [[Improved Critical]]
+- [[Brutal Critical]]
 
 ### Priest
 

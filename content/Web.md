@@ -25,6 +25,7 @@ A [[Restrained]] [[Creature]] can use a [[Double Action]] to make a [[Strength]]
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
+| [[Arcane Spells II.md\|Arcane Spells II]]     |
 | [[Beast Spells II.md\|Beast Spells II]]       |
 | [[Nature Spells II.md\|Nature Spells II]]     |
 | [[Symbiote Spells II.md\|Symbiote Spells II]] |

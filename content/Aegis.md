@@ -16,8 +16,9 @@ When the last of these [[Temporary Hit Point|Temporary Hit Points]] are lost, th
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
 
 ---
 

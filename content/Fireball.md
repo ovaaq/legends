@@ -21,6 +21,7 @@ A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[War Spells III.md\|War Spells III]]             |
 

@@ -18,8 +18,9 @@ The walls have an [[Armour Class]] of 15, and each 2-metre section has 30 [[Hit 
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
 
 ---
 

@@ -1,17 +1,16 @@
-**Requirements**:: [[Savage Might]]
+**Requirements**:: [[Painful Critical]]
 **Cost**:: 2 LP
 
-_Flavour text._
+_Critical hits, are indeed critical._
 
-You gain 1 additional [[Rage Point]].
+When you kill a [[Creature]] with a [[Critical Hit]] with a [[Weapon Attack]] or [[Unarmed Strike]], you can deal overflow damage to a second target. Overflow damage is your [[Damage Roll]] minus the [[Hit Point|Hit Points]] that the killed [[Creature]] had. If you made a [[Melee Attack]], it must be a target within your reach. If you made a [[Ranged Attack]], it travels past the killed [[Creature]] within the same line.
 
-**Overkill.** Once per [[Turn]] while raging, when you hit a [[Creature]] with a [[Melee Attack]] using [[Strength]], you can spend 2 [[Rage Point|Rage Points]] to make that hit a [[Critical Hit]].
-
-**Tree**:: [[Rage Talent Tree]]
+**Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
 **Following**::
 
 ---
 
-#talent #martial #rage #offensive
+#talent #martial #offensive
 [[Talent]]
+[[Martial Talent]]

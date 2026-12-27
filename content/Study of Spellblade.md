@@ -1,5 +1,5 @@
 **Requirements**:: [[Arcane Spellcasting]]
-**Cost**:: 3 LP
+**Cost**:: 2 LP
 
 _Your inspiration from martial weaponry has lead to study of spellblade, branch of arcane study where  mana become extension of your arms._
 

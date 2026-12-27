@@ -25,6 +25,7 @@ A [[Creature]] that opens the vial experiences the memory as if it had been ther
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Knowledge Spells III.md\|Knowledge Spells III]] |
 
 ---

@@ -18,6 +18,7 @@ As an [[Action]], you can point at one illusion or [[Invisible]] [[Creature]] yo
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Knowledge Spells III.md\|Knowledge Spells III]] |
 
 ---

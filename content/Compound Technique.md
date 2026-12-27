@@ -1,5 +1,5 @@
 **Requirements**:: [[Learn Martial Techniques]] and [[Martial]] [[Rank]] 2+
-**Cost**:: 2 LP
+**Cost**:: 3 LP
 
 _Flavour text._
 

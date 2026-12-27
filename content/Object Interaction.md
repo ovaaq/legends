@@ -2,10 +2,10 @@ _[[Utility Action]]_
 
 **Execution**:: [[Action]]
 **Stamina**:: 0
-**Target**:: [[Creature|Creatures]]
+**Target**:: [[Object]]
 **Duration**:: Instant
 
-Light a [[Torch]], [[Lantern]], fireplace, or similar [[Object]] using a [[Tinderbox]]. Pick up [[Object]]. etc.
+You quickly interact with one [[Object]]. This could be lighting a [[Torch]], picking up a [[Key]] or opening an unlocked door.
 
 ---
 

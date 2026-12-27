@@ -15,6 +15,7 @@ _[[3rd Level Spell]]_
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |

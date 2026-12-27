@@ -21,8 +21,9 @@ The ground is slippery [[Difficult Terrain]] until the spell ends, and water in 
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
 
 ---
 

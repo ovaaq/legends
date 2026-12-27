@@ -16,9 +16,10 @@ The steed disappears when it drops to 0 [[Hit Point|Hit Points]] or when you dis
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                        |
-| ------------------------------------------------------ |
-| [[War Spells II.md\|War Spells II]] |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]] |
+| [[War Spells II.md\|War Spells II]]       |
 
 ---
 

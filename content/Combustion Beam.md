@@ -16,8 +16,9 @@ A [[Flammable]] [[Object]] hit by the beam ignites if it isn't being worn or car
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
 
 ---
 

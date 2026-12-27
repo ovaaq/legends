@@ -1,7 +1,7 @@
 _[[Defensive Action]]_
 
 **Execution**:: [[Double Action]]
-**Stamina**:: 0
+**Stamina**:: 1
 **Target**:: Self
 **Duration**:: Until the start of your next [[Turn]]
 

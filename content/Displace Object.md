@@ -18,6 +18,7 @@ If a [[Creature]] is wearing or carrying the [[Object]], that [[Creature]] can m
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 
 ---

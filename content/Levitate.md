@@ -21,6 +21,7 @@ As an [[Action]], you can move the target up to 6 metres up or down while it is 
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Beast Spells II.md\|Beast Spells II]]         |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 

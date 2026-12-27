@@ -14,6 +14,7 @@ _[[2nd Level Spell]]_
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Archfey Spells II.md\|Archfey Spells II]]     |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |

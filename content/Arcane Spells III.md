@@ -9,7 +9,31 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### 3rd Level Spells
 
--
+- [[Chain Lightning]]
+- [[Clairvoyance]]
+- [[Combustion Beam]]
+- [[Counterspell]]
+- [[Dispel Magic]]
+- [[Duplicate]]
+- [[Extract Memory]]
+- [[Fireball]]
+- [[Fly]]
+- [[Freeze Area]]
+- [[Greater Familiar]]
+- [[Haste]]
+- [[Immovable Object]]
+- [[Major Illusion]]
+- [[Reveal Magic]]
+- [[Sending]]
+- [[Summon Greater Familiar]]
+- [[Thunder Step]]
+- [[Water Breathing]]
+- [[Wind Wall]]
+- [[Aegis]]
+- [[Blink]]
+- [[Conjure Building]]
+- [[Magic Limb]]
+- [[Repulsion]]
 
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]

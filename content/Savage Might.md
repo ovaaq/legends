@@ -9,7 +9,7 @@ You gain 1 additional [[Rage Point]].
 
 **Tree**:: [[Rage Talent Tree]]
 **Group**:: [[Martial Talent]]
-**Following**:: [[Overkill]]
+**Following**:: [[Furious Blow]]
 
 ---
 

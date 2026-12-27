@@ -25,6 +25,7 @@ As an [[Action]], you can roll the sphere up to 10 metres. If you ram it into a 
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
 
 ---

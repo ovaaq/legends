@@ -1,6 +1,6 @@
 _[[1st Level Martial Technique]]_
 
-**Execution**:: [[Action]]
+**Execution**:: [[Double Action]]
 **Stamina**:: 1
 **Range**:: Melee
 **Weapon**:: Slashing

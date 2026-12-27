@@ -18,8 +18,9 @@ An arm of light can hold and use [[Object|Objects]], and it reaches 1 metre furt
 
 **Type**:: [[Restoration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
 
 ---
 

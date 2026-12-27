@@ -18,8 +18,9 @@ You can also set a password. Speaking it within 1 metre of the [[Object]] opens 
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]] |
 
 ---
 

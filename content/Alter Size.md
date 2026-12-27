@@ -16,6 +16,7 @@ you can alter its [[Creature Size]] by one so [[Medium]] to [[Small]], or [[Medi
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |
 
 ---

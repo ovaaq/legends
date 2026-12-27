@@ -18,6 +18,7 @@ A [[Creature]] that examines the target with the [[Identify Magic]] action disco
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
+| [[Arcane Spells II.md\|Arcane Spells II]]   |
 | [[Archfey Spells II.md\|Archfey Spells II]] |
 
 ---

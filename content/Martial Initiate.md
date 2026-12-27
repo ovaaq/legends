@@ -26,7 +26,7 @@ Choose two [[Martial Technique|Martial Techniques]] from the following list and 
 
 **Tree**:: [[Martial Talent Tree]]
 **Group**:: [[Martial Talent]]
-**Following**:: [[Martial Practice]], [[Learn Martial Techniques]], [[Increased Stamina]], [[Fighting Stance]], [[Improved Critical]], [[Martial Techniques I]]
+**Following**:: [[Martial Practice]], [[Learn Martial Techniques]], [[Increased Stamina]], [[Fighting Stance]], [[Brutal Critical]], [[Martial Techniques I]]
 
 ---
 

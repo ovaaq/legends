@@ -16,6 +16,7 @@ _[[3rd Level Spell]]_
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]   |
 | [[Harmony Spells III.md\|Harmony Spells III]] |
 
 ---

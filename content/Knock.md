@@ -16,8 +16,9 @@ The spell is anything but quiet. A loud knock rings out from the [[Object]] and 
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]] |
 
 ---
 

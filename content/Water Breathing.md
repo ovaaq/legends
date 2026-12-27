@@ -16,6 +16,7 @@ _[[3rd Level Spell]]_
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[Symbiote Spells III.md\|Symbiote Spells III]]   |

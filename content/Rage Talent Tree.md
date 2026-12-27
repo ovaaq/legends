@@ -4,7 +4,7 @@
       - [[Terrifying Cry]]
   - [[Reckless Attack]]
     - [[Savage Might]]
-      - [[Overkill]]
+      - [[Furious Blow]]
   - [[Feel No Pain]]
     - [[Relentless Rage]]
       - [[Rage Beyond Death]]

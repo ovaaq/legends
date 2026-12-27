@@ -21,6 +21,7 @@ _[[2nd Level Spell]]_
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
 
 ---

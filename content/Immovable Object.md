@@ -18,6 +18,7 @@ A [[Creature]] can use a [[Triple Action]] to make a [[Strength]] [[Check]] agai
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Nature Spells III.md\|Nature Spells III]]       |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 

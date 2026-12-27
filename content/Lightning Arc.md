@@ -16,6 +16,7 @@ A beam of crackling, blue energy lances out toward a creature within range, form
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]]         |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |

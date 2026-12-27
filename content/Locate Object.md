@@ -18,6 +18,7 @@ A thin sheet of lead between you and the [[Object]] blocks the spell.
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 
 ---

@@ -18,8 +18,9 @@ Casting [[Summon Familiar]] again does not create another familiar. Instead, it 
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
 
 ---
 

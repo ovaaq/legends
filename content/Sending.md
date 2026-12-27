@@ -18,6 +18,7 @@ You can reach any distance and even other planes. If the target is on another pl
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 
 ---

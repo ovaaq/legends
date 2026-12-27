@@ -18,6 +18,7 @@ The dome is transparent like glass. It is immune to [[Necrotic Damage|Necrotic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Dwarven Spells II.md\|Dwarven Spells II]]     |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Spacetime Spells II.md\|Spacetime Spells II]] |

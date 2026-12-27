@@ -18,6 +18,7 @@ _\*When you are hit by an [[Attack]] or caught in an area effect that causes dam
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Dwarven Spells II.md\|Dwarven Spells II]]     |
 | [[Innate Spells I.md\|Innate Spells I]]         |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |

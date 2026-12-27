@@ -23,6 +23,7 @@ The wind keeps out fog, smoke, gas and loose materials. [[Small]] flying [[Creat
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 
 ---

@@ -22,5 +22,5 @@
 | [[Stealth Attack.md\|Stealth Attack]]     | [[Free Action]]\*                                       | 2       | Any     | Any                                    | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Sweeping Attack.md\|Sweeping Attack]]   | [[Free Action]]\*                                       | 2       | Melee   | Melee                                  | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Trick Shot.md\|Trick Shot]]             | [[Free Action]]\*                                       | 1       | Any     | [[Ranged]] or [[Thrown]]               | [[Offensive Technique.md\|Offensive Technique]] |
-| [[Whirlwind Strike.md\|Whirlwind Strike]] | [[Action.md\|Action]]               | 1       | Melee   | Slashing                               | [[Offensive Technique.md\|Offensive Technique]] |
+| [[Whirlwind Strike.md\|Whirlwind Strike]] | [[Double Action.md\|Double Action]] | 1       | Melee   | Slashing                               | [[Offensive Technique.md\|Offensive Technique]] |
 | [[Wounding Strike.md\|Wounding Strike]]   | [[Free Action]]\*                                       | 1       | Any     | Slashing or Piercing                   | [[Offensive Technique.md\|Offensive Technique]] |

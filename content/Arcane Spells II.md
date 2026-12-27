@@ -3,13 +3,35 @@
 
 _Flavour text._
 
-![[Work in Progress]]
-
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
 ##### 2nd Level Spells
 
--
+- [[Air Bubble]]
+- [[Arcane Lock]]
+- [[Arcane Shield]]
+- [[Augury]]
+- [[Blur]]
+- [[Borrowed Knowledge]]
+- [[Conceal Magic]]
+- [[Detect Thoughts]]
+- [[Flaming Sphere]]
+- [[Icewind]]
+- [[Knock]]
+- [[Levitate]]
+- [[Lightning Arc]]
+- [[Locate Object]]
+- [[Mind Whip]]
+- [[Protective Dome]]
+- [[Scorching Ray]]
+- [[Silence]]
+- [[Summon Steed]]
+- [[Web]]
+- [[Invisibility]]
+- [[Earthbind]]
+- [[Alter Size]]
+- [[Displace Object]]
+- [[Hold Humanoid]]
 
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]

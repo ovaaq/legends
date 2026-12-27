@@ -23,6 +23,7 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Dwarven Spells II.md\|Dwarven Spells II]]     |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
 | [[Nature Spells II.md\|Nature Spells II]]       |

@@ -16,6 +16,7 @@ You have [[Advantage]] against [[Creature|Creatures]] wearing [[Metallic]] [[Arm
 
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 
 ---

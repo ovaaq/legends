@@ -21,9 +21,10 @@ Until the spell ends, a 2-metre [[Aura]] around you keeps pushing. A [[Hostile]]
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Warding Spells I.md\|Warding Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells III.md\|Arcane Spells III]] |
+| [[Warding Spells I.md\|Warding Spells I]]   |
 
 ---
 
