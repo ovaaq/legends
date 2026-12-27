@@ -1,6 +1,6 @@
 _[[Eldritch Invocations]]_
 
-**Requirements**:: ([[Boon of the Blade]] or [[Boon of the Bow]]) and [[Invocation]] [[Rank]] 5+
+**Requirements**:: [[Boon of the Weapon]] and [[Invocation]] [[Rank]] 5+
 
 ![[Work in Progress]]
 

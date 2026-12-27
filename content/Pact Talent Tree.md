@@ -1,17 +1,11 @@
 - [[Invocation Practice]]
-
 - [[Pact Spellcasting]]
   - [[Learn Pact Spell]]
   - [[Increased Spell Slots]]
-
+  - [[Bargain Power]]
+    - [[Improved Bargain]]
 - [[Eldritch Invocations]]
-
 - [[Pact Boon]]
-
-- [[Bargain Power]]
-  - [[Improved Bargain]]
-
-- [[Forbidden Knowledge]]
 
 **Theme**:: General pact talents.
 **Group**:: [[Pact Talent]]

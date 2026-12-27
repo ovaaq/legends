@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-Choose one [[Spell]] from the [[Pact Spell List]] and add it to your [[Learned Spell List]].
+Choose one [[Spell]] from the [[Pact Spell List]] and add it to your [[Learned Pact Spells]].
 
 You can take this [[Talent]] multiple times.
 
@@ -13,5 +13,5 @@ You can take this [[Talent]] multiple times.
 
 ---
 
-#talent #pact #spellcasting #utility
+#talent #pact #spellcasting
 [[Talent]] [[Pact Talent]]
