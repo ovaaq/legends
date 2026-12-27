@@ -1,5 +1,5 @@
 **Requirements**:: [[Pact Spellcasting]]
-**Cost**:: 2 LP
+**Cost**:: 4 LP
 
 _You can sacrifice a lot for power._
 

@@ -1,5 +1,5 @@
 **Requirements**:: [[Elusive]]
-**Cost**:: 3 LP
+**Cost**:: 5 LP
 
 _No hit please._
 

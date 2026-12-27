@@ -1,5 +1,5 @@
 **Requirements**:: [[Martial]] [[Rank]] 2+
-**Cost**:: 4 LP
+**Cost**:: 5 LP
 
 _Flavour text._
 

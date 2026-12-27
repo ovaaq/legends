@@ -1,5 +1,5 @@
 **Requirements**:: [[Increased Evasion]]
-**Cost**:: 3 LP
+**Cost**:: 4 LP
 
 _Dodging._
 

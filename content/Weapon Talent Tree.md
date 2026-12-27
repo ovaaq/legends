@@ -13,7 +13,7 @@
 - [[Polearmist]]
   - [[Polearm Master]]
 - [[Pugilist]]
-  - [[Martial Art Master]]
+  - [[Brawler Master]]
 - [[Sharpshooter]]
   - [[Marksman Master]]
 - [[Swordman]]

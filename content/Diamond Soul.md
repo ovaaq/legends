@@ -1,5 +1,5 @@
 **Requirements**:: [[Stillness of Mind]] and [[Martial]] [[Rank]] 3+
-**Cost**:: 3 LP
+**Cost**:: 4 LP
 
 _Flavour text._
 

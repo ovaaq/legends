@@ -1,5 +1,5 @@
 **Requirements**:: [[Arcane Spellcasting]] or [[Divine Spellcasting]] or [[Spiritual Spellcasting]] or [[Innate Spellcasting]]
-**Cost**:: 4 LP
+**Cost**:: 3 LP
 
 _You reshape your spells to suit your needs._
 

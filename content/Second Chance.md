@@ -1,5 +1,5 @@
 **Requirements**:: [[Shared Luck]]
-**Cost**:: 3 LP
+**Cost**:: 5 LP
 
 _Flavour text._
 

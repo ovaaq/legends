@@ -1,5 +1,5 @@
 **Requirements**:: [[Bargain Power]] and [[Invocation]] [[Rank]] 4+
-**Cost**:: 2 LP
+**Cost**:: 4 LP
 
 _Your patron has learned that you always come back for more._
 

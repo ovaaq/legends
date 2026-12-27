@@ -1,5 +1,5 @@
 **Requirements**:: [[Axeman]] and [[Martial]] [[Rank]] 3+
-**Cost**:: 2 LP
+**Cost**:: 3 LP
 
 \*In your hands, axes are exceptionally lethal.
 

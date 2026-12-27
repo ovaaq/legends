@@ -7,7 +7,7 @@ Your [[Unarmed Strike|Unarmed Strikes]] deal 1d6 + [[Strength]] [[Bludgeoning Da
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]
-**Following**:: [[Martial Art Master]]
+**Following**:: [[Brawler Master]]
 
 ---
 
