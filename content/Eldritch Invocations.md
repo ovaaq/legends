@@ -1,4 +1,4 @@
-**Requirements**:: Any Pact
+**Requirements**:: [[Invocation]] [[Rank]] 1+
 **Cost**:: 2 LP
 
 _Flavour text._
@@ -6,8 +6,6 @@ _Flavour text._
 ![[Work in Progress]]
 
 Your patron teaches you a secret that few mortals ever learn. Choose one invocation from the table below. You must meet its requirements. When an invocation lets you cast a [[Spell]], you cast it at its lowest level as a pact spell, without expending a [[Spell Slot]] or consuming materials, and you can't upcast it.
-
-##### Invocations
 
 | Invocation                                                                               | Requirements                                                                  |
 | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |

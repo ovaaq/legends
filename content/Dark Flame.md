@@ -14,8 +14,9 @@ _[[Cantrip]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Pact Spellcasting.md\|Pact Spellcasting]] |
 
 ---
 

@@ -20,6 +20,7 @@ _[[1st Level Spell]]_
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
 | [[Afterlife Spells I.md\|Afterlife Spells I]] |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]   |
 | [[Vampire Spells I.md\|Vampire Spells I]]     |
 | [[War Spells I.md\|War Spells I]]             |
 

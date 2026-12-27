@@ -1,5 +1,5 @@
 **Requirements**:: [[Steady Concentration]] and [[Spellcasting]] [[Rank]] 3+
-**Cost**:: 4 LP
+**Cost**:: 3 LP
 
 _Flavour text._
 

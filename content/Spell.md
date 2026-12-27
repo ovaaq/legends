@@ -10,7 +10,7 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | Spell Level                                                | Spell Count |
 | ---------------------------------------------------------- | ----------- |
 | [[Cantrip.md\|Cantrip]]                 | 68          |
-| [[1st Level Spell.md\|1st Level Spell]] | 104         |
+| [[1st Level Spell.md\|1st Level Spell]] | 105         |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 87          |
 | [[3rd Level Spell.md\|3rd Level Spell]] | 77          |
 | [[4th Level Spell.md\|4th Level Spell]] | 47          |
@@ -23,7 +23,7 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | -------------------------------------------------------------- | ----------- |
 | [[Enchantment Magic.md\|Enchantment Magic]] | 59          |
 | [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
-| [[Evocation Magic.md\|Evocation Magic]]     | 50          |
+| [[Evocation Magic.md\|Evocation Magic]]     | 51          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 47          |
 | [[Warding Magic.md\|Warding Magic]]         | 41          |
 | [[Revelation Magic.md\|Revelation Magic]]   | 31          |
@@ -370,6 +370,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[See Invisibility.md\|See Invisibility]]                                                       | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self                | 1 hour                                                             |
 | [[Sending.md\|Sending]]                                                                         | [[Triple Action.md\|Triple Action]] | V, S        | 3    | Unlimited           | Instant                                                            |
 | [[Sense Spirits.md\|Sense Spirits]]                                                             | [[Triple Action.md\|Triple Action]] | F, S        | 1    | Self                | [[Concentration.md\|Concentration]], 10 minutes |
+| [[Shadow Bolt.md\|Shadow Bolt]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres           | Instant                                                            |
 | [[Shadow Cloak.md\|Shadow Cloak]]                                                               | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self                | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Shadow of Moil.md\|Shadow of Moil]]                                                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Shadow Veil.md\|Shadow Veil]]                                                                 | [[Action.md\|Action]]               | S           | 0    | Self                | [[Concentration.md\|Concentration]], 1 minute   |

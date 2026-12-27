@@ -310,6 +310,7 @@
 | [[Searing Smite.md\|Searing Smite]]                               | [[Reaction]]\*                                          | V, S        | 1    | Self                | Instant                                                            |
 | [[See Invisibility.md\|See Invisibility]]                         | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self                | 1 hour                                                             |
 | [[Sending.md\|Sending]]                                           | [[Triple Action.md\|Triple Action]] | V, S        | 3    | Unlimited           | Instant                                                            |
+| [[Shadow Bolt.md\|Shadow Bolt]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres           | Instant                                                            |
 | [[Shadow Cloak.md\|Shadow Cloak]]                                 | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self                | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Shadow of Moil.md\|Shadow of Moil]]                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Shape Earth.md\|Shape Earth]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |

@@ -3,11 +3,7 @@
 
 _Flavour text._
 
-When you make an [[Agility Saving Throw]], your result counts as one tier better than rolled:
-
-- A [[Critical Failure]] becomes a [[Failure]].
-- A [[Failure]] becomes a [[Success]].
-- A [[Success]] becomes a [[Critical Success]].
+When you make an [[Agility Saving Throw]], you improve the saving throw result by one category, turning a [[Critical Failure]] into a [[Failure]], a [[Failure]] into a [[Success]], and a [[Success]] into a [[Critical Success]].
 
 You lose this benefit while you're [[Incapacitated]] or [[Restrained]], or while you're wearing [[Armour]] with the [[Restricting]] property.
 

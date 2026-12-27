@@ -24,6 +24,7 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Archfey Spells I.md\|Archfey Spells I]]       |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 
 ---

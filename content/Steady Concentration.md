@@ -1,5 +1,5 @@
 **Requirements**:: [[Increased Mana]] and [[Spellcasting]] [[Rank]] 2+
-**Cost**:: 3 LP
+**Cost**:: 2 LP
 
 _Flavour text._
 

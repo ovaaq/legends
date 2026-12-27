@@ -1,5 +1,5 @@
 **Requirements**:: [[Survival Instinct]]
-**Cost**:: 3 LP
+**Cost**:: 1 LP
 
 _Flavour text._
 

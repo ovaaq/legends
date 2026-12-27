@@ -1,5 +1,5 @@
 **Requirements**:: [[Martial Initiate]]
-**Cost**:: 4 LP
+**Cost**:: 5 LP
 
 _Critical hits, are indeed critical._
 

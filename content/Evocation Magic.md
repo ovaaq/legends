@@ -32,6 +32,7 @@ _Flavour text._
 | [[Hellish rebuke.md\|Hellish rebuke]]     | [[Reaction]]\*                                          | V, S        | 1    | 20 metres  | Instant                                                          |
 | [[Lightning Arc.md\|Lightning Arc]]       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 10 metres  | [[Concentration.md\|Concentration]], 1 minute |
 | [[Quick Bolt.md\|Quick Bolt]]             | [[Action.md\|Action]]               | F, V, S     | 1    | 10 metres  | Instant                                                          |
+| [[Shadow Bolt.md\|Shadow Bolt]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres  | Instant                                                          |
 | [[Shockwave.md\|Shockwave]]               | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Self       | Instant                                                          |
 | [[Thunderwave.md\|Thunderwave]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres  | Instant                                                          |
 | [[Icewind.md\|Icewind]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres  | Instant                                                          |

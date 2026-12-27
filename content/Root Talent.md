@@ -55,9 +55,8 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 ### Pact Talent
 
-|Root Talent5|Tree|Cost|Unlocks|
+|Root Talent4|Tree|Cost|Unlocks|
 |---|---|---|---|
-|[[Pact Boon\|Pact Boon]]|[[Pact Talent Tree\|Pact Talent Tree]]|2 LP|—|
 |[[Pact of the Archfey\|Pact of the Archfey]]|[[Archfey Talent Tree\|Archfey Talent Tree]]|1 LP|• [[Fey Step\|Fey Step]]<br>• [[Archfey Spells I\|Archfey Spells I]]|
 |[[Pact of the Demon\|Pact of the Demon]]|[[Demon Talent Tree\|Demon Talent Tree]]|1 LP|• [[dem1\|dem1]]<br>• [[Demonic Spells I\|Demonic Spells I]]|
 |[[Pact of the Dragon\|Pact of the Dragon]]|[[Dragon Talent Tree\|Dragon Talent Tree]]|1 LP|• [[dr1\|dr1]]<br>• [[Draconic Spells I\|Draconic Spells I]]|

@@ -1,5 +1,5 @@
 **Requirements**:: [[Heavy Hitter]] and [[Martial]] [[Rank]] 3+
-**Cost**:: 2 LP
+**Cost**:: 3 LP
 
 _Flavour text._
 

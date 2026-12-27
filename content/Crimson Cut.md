@@ -21,6 +21,7 @@ _[[Cantrip]]_
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Angelic Spells I.md\|Angelic Spells I]]       |
 | [[Innate Spells I.md\|Innate Spells I]]         |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 
 ---

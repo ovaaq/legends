@@ -17,6 +17,7 @@ _[[1st Level Spell]]_
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]       |
 | [[Life Spells I.md\|Life Spells I]]             |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]     |
 | [[War Spells I.md\|War Spells I]]               |

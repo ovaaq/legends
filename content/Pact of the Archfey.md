@@ -3,21 +3,17 @@
 
 _Flavour text._
 
-![[Work in Progress]]
-
 Increase your [[Invocation]] [[Rank]] by 1.
 
-**Archfey Mark.** Your patron leaves a visible mark upon you, such as flowers growing through your hair, skin resembling bark, frost upon your breath, an unnatural scent, or another feature appropriate to the fey.
+**Archfey's Mark.** Your patron leaves a visible mark upon you, such as flowers growing through your hair, skin resembling bark, frost upon your breath, an unnatural scent, or another feature appropriate to the fey.
 
-**Regeneration.** You cannot be [[Charmed]] by [[Fey]] [[Creature|Creatures]].
+**Fey Cunning.** When you make a [[Charisma Saving Throw]] against being [[Charmed]], you improve the saving throw result by one category, turning a [[Critical Failure]] into a [[Failure]], a [[Failure]] into a [[Success]], and a [[Success]] into a [[Critical Success]].
 
-**Archfey Favours.** Your patron expects regular favours appropriate to its nature, such as keeping unusual promises, observing ancient customs, delivering messages, collecting memories, preserving natural places, creating mischief, or performing acts of service. Determine the nature of this obligation with your [[Game Master]] when you gain this talent.
+**Archfey's Favours.** Your patron expects regular favours, appropriate to its nature and with deadlines, such as keeping unusual promises, observing ancient customs, delivering messages, collecting memories, preserving natural places, creating mischief, or performing acts of service. If you are overdue, each of your [[Long Rest|Long Rests]] is filled with nightmares and is in Bad Conditions. Determine the nature of these favours with your [[Game Master]] when you gain this talent.
 
 When any of your pact talents requires a [[Creature]] to make a [[Saving Throw]], it uses your [[Pact Save DC]].
 
 ![[Pact Save DC]]
-
-This [[Talent]] can be taken once, and you can't form a pact with any other entity.
 
 **Tree**:: [[Archfey Talent Tree]]
 **Group**:: [[Pact Talent]]

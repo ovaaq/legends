@@ -81,6 +81,7 @@
 | [[Sanctuary.md\|Sanctuary]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 minute                                                           |
 | [[Searing Smite.md\|Searing Smite]]                               | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
 | [[Sense Spirits.md\|Sense Spirits]]                               | [[Triple Action.md\|Triple Action]] | F, S        | 1    | Self      | [[Concentration.md\|Concentration]], 10 minutes |
+| [[Shadow Bolt.md\|Shadow Bolt]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres | Instant                                                            |
 | [[Shadow Cloak.md\|Shadow Cloak]]                                 | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Shape World.md\|Shape World]]                                   | 1 minute                                               | F, V, S     | 1    | Touch     | 10 minutes                                                         |
 | [[Shared Health.md\|Shared Health]]                               | [[Double Action.md\|Double Action]] | F, S        | 1    | 10 metres | Instant                                                            |

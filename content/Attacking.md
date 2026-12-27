@@ -50,14 +50,11 @@ For example:
 
 #### Critical Hit
 
-You score a [[Critical Hit]]:
-
-- When you [[Attack Roll]] is 10 higher than the [[Armour Class]] / [[Evasion Class]].
-- You roll [[Natural 20]] and hit the target.
+![[Critical Hit]]
 
 #### Damage Roll
 
-[[Damage Roll]]
+![[Damage Roll]]
 
 - [[Damage Type]]
 
@@ -72,10 +69,8 @@ For example:
 
 #### Damage Roll with Critical Hit
 
-Normal [[Damage Roll]] + maximum from the Damage Dice.
-
 For example:
 
-- Critical Hit with Mace = 1d8 + 3([[Strength]]) + 8(1d8 Maxed) [[Bludgeoning Damage]]
-- Critical Hit with a Dagger = 1d4 + 2([[Precision]]) + 4(1d4 Maxed) [[Piercing Damage]]
-- Critical Hit Fire Bolt = 3d4 + 12(3d4 Maxed) [[Fire Damage]]
+- Critical Hit with Mace = ? [[Bludgeoning Damage]]
+- Critical Hit with a Dagger = ? [[Piercing Damage]]
+- Critical Hit Fire Bolt = ? [[Fire Damage]]
