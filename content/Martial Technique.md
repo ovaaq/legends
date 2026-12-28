@@ -2,7 +2,6 @@
 | --------------------------------------------------------------------------------- |
 | [[Aimed Strike.md\|Aimed Strike]]                              |
 | [[Backstab.md\|Backstab]]                                      |
-| [[Battle Shout.md\|Battle Shout]]                              |
 | [[Blockade.md\|Blockade]]                                      |
 | [[Brute Strike.md\|Brute Strike]]                              |
 | [[Charging Strike.md\|Charging Strike]]                        |
@@ -22,7 +21,6 @@
 | [[Pinning Strike.md\|Pinning Strike]]                          |
 | [[Pushing Attack.md\|Pushing Attack]]                          |
 | [[Quick Coating.md\|Quick Coating]]                            |
-| [[Rally.md\|Rally]]                                            |
 | [[Reposition.md\|Reposition]]                                  |
 | [[Slowing Strike.md\|Slowing Strike]]                          |
 | [[Spring Up.md\|Spring Up]]                                    |

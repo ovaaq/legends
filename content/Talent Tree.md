@@ -55,6 +55,7 @@ A [[Talent Tree]] is a structured group of [[Talent|Talents]] arranged in a prog
 - [[Ki Talent Tree|Ki Talent Tree]] - Harnessing Ki to enhance martial prowess.
 - [[Martial Talent Tree|Martial Talent Tree]] - Martial masters with [[Martial Technique|Martial Techniques]].
 - [[Rage Talent Tree|Rage Talent Tree]] - Fighting with pure rage.
+- [[Tactician Talent Tree|Tactician Talent Tree]] - Leading with smarts.
 - [[Weapon Talent Tree|Weapon Talent Tree]] - Highest level of [[Weapon|Weapon]] use.
 
 ### Pact Talent Trees

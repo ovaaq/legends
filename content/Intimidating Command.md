@@ -1,7 +1,7 @@
-_[[2nd Level Martial technique]]_
+_[[2nd Level Tactic]]_
 
 **Execution**:: [[Double Action]]
-**Stamina**:: 2
+**Command**:: 2
 **Range**:: 10 metres
 **Weapon**:: None
 **Duration**:: 1 [[Turn]]
@@ -13,9 +13,9 @@ _[[2nd Level Martial technique]]_
 **Failure:** The target obeys your command to the best of its ability on its next [[Turn]], provided doing so would not directly harm it.
 **Critical Failure:** As Failure, and the target is also [[Frightened]] of you until the end of its next [[Turn]].
 
-**Type**:: [[Control Technique]]
+**Type**:: [[Control Tactic]]
 
 ---
 
-#martial_technique #2nd #control\
-[[Martial Technique]]
+#tactic #2nd #control\
+[[Tactic]]

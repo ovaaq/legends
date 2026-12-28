@@ -1,16 +1,16 @@
-_[[2nd Level Martial technique]]_
+_[[2nd Level Tactic]]_
 
 **Execution**:: [[Action]]
-**Stamina**:: 0
+**Command**:: 2
 **Range**:: 10 metres
 **Weapon**:: None
 **Duration**:: Instant
 
 **Effect**:: Choose up to three allies within range who can see or hear you. Each of them can use its [[Reaction]] to move up to half its [[Walking Speed]].
 
-**Type**:: [[Support Technique]]
+**Type**:: [[Support Tactic]]
 
 ---
 
-#martial_technique #2nd #support #mobility\
-[[Martial Technique]]
+#tactic #2nd #support #mobility\
+[[Tactic]]

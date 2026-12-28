@@ -176,6 +176,7 @@
 | [[Known Spell.md\|Known Spell]]                                     |
 | [[Learned Martial Techniques.md\|Learned Martial Techniques]]       |
 | [[Learned Metamagic Options.md\|Learned Metamagic Options]]         |
+| [[Learned Tactics.md\|Learned Tactics]]                             |
 | [[Legend Point.md\|Legend Point]]                                   |
 | [[Legendary Curative Reagent.md\|Legendary Curative Reagent]]       |
 | [[Legendary Essence.md\|Legendary Essence]]                         |
@@ -328,6 +329,7 @@
 | [[Summon Magic.md\|Summon Magic]]                                   |
 | [[Swimming.md\|Swimming]]                                           |
 | [[Sword.md\|Sword]]                                                 |
+| [[Tactic.md\|Tactic]]                                               |
 | [[Take Cover.md\|Take Cover]]                                       |
 | [[Talent.md\|Talent]]                                               |
 | [[Talent Group.md\|Talent Group]]                                   |
