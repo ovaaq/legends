@@ -16,7 +16,7 @@
 [[Ki Protection Form]]
 
 [[multimissile]]
-[[inflate muscles]]
+[[Inflate Muscles]]
 
 [[two more arms]]
 [[self explode]]

@@ -1,7 +1,5 @@
 _[[2nd Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Triple Action]]
 **Components**:: F, V, S
 **Mana**:: 2

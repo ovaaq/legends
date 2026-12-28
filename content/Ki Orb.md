@@ -1,13 +1,11 @@
 _[[1st Level Ki Technique]]_
 
-![[Work in Progress]]
-
 **Execution**:: [[Double Action]]
 **Ki**:: 1
 **Range**:: 20 metres
-**Duration**:: Instant
+**Duration**:: [[Concentration]], 1 minute
 
-**Effect**:: You blast Ki at a [[Creature]] within range. Make a [[Ranged Attack]] against the target. On a hit, the target takes 3d8 [[Bludgeoning Damage]].
+**Effect**:: You create orb that you can control as an [[Action]] each of you turns. It time you move it it deals 2d6 [[Lightning Damage]].
 
 ---
 

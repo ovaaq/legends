@@ -1,4 +1,4 @@
-_[[1st Level Ki Technique]]_
+_[[3rd Level Ki Technique]]_
 
 ![[Work in Progress]]
 
@@ -11,7 +11,7 @@ _[[1st Level Ki Technique]]_
 
 ---
 
-#ki_technique #1st
+#ki_technique #3rd
 [[Martial Technique]]
 
 any amount ki health to make bigger attack
@@ -21,5 +21,5 @@ Trade HP/resources for power
 
 ---
 
-#ki_technique #1st
+#ki_technique #3rd
 [[Martial Technique]]

@@ -8,7 +8,7 @@
   - [[Feel No Pain]]
     - [[Relentless Rage]]
       - [[Rage Beyond Death]]
-  - [[Rage Spellcasting]]
+  - [[Focused Rage]]
 
 **Theme**:: Fighting with pure rage.
 **Group**:: [[Martial Talent]]

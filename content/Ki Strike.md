@@ -5,7 +5,7 @@ _[[1st Level Ki Technique]]_
 **Range**:: Touch
 **Duration**:: Instant
 
-**Effect**:: Make an [[Unarmed Strike]]. On a hit, it deals an additional 2d8 damage.
+**Effect**:: Make an [[Unarmed Strike]]. On a hit, it deals an additional 3d6 damage.
 
 ---
 

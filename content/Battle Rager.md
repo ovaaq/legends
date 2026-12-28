@@ -9,7 +9,7 @@ _You stop holding back, and rage against the world._
 
 - You have [[Advantage]] on [[Strength]] [[Check|Checks]] and [[Strength Saving Throw|Strength Saving Throws]].
 - Your [[Strength]] is temporarily increased by 1.
-- You can't cast [[Spell|Spells]] or maintain [[Concentration]] on them.
+- You can't cast [[Spell|Spells]], perform [[Ki Technique|Ki Techniques]], or maintain [[Concentration]] on them.
 
 Your rage lasts for 10 minutes. It ends early if you become [[Unconscious]] or if you end your [[Turn]] without doing at least one of the following since the end of your previous [[Turn]]:
 
@@ -18,11 +18,11 @@ Your rage lasts for 10 minutes. It ends early if you become [[Unconscious]] or i
 - Take damage.
 - Use an [[Action]] to maintain your rage.
 
-You can also end your rage on your [[Turn]] as an [[Triple Action]].
+You can also end your rage on your [[Turn]] as a [[Triple Action]].
 
 **Tree**:: [[Rage Talent Tree]]
 **Group**:: [[Martial Talent]]
-**Following**:: [[Explosive Rage]], [[Reckless Attack]], [[Feel No Pain]], [[Rage Spellcasting]]
+**Following**:: [[Explosive Rage]], [[Reckless Attack]], [[Feel No Pain]], [[Focused Rage]]
 
 ---
 

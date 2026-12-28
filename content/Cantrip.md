@@ -14,7 +14,7 @@
 | [[Corrosive Shot.md\|Corrosive Shot]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 10 metres  | Instant                                                                                      |
 | [[Crimson Cut.md\|Crimson Cut]]                 | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 10 metres  | Instant                                                                                      |
 | [[Dancing Lights.md\|Dancing Lights]]           | [[Action.md\|Action]]               | F, V, S     | 0    | 20 metres  | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
-| [[Dark Flame.md\|Dark Flame]]                   | [[Double Action.md\|Double Action]] | F, V, S, M\* | 0    | 40 metres  | Instant                                                                                      |
+| [[Dark Flame.md\|Dark Flame]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 10 metres  | Instant                                                                                      |
 | [[Druidcraft.md\|Druidcraft]]                   | [[Triple Action.md\|Triple Action]] | S, V        | 0    | 2 metres   | 1 hour                                                                                       |
 | [[Eldritch Blast.md\|Eldritch Blast]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 40 metres  | Instant                                                                                      |
 | [[Erase.md\|Erase]]                             | [[Action.md\|Action]]               | V, S        | 0    | 20 metres  | Instant                                                                                      |

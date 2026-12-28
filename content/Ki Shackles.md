@@ -1,4 +1,4 @@
-_[[1st Level Ki Technique]]_
+_[[2nd Level Ki Technique]]_
 
 ![[Work in Progress]]
 
@@ -11,7 +11,7 @@ _[[1st Level Ki Technique]]_
 
 ---
 
-#ki_technique #1st
+#ki_technique #2nd
 [[Martial Technique]]
 
 Ki Shackles
@@ -21,5 +21,5 @@ binding energy ring
 
 ---
 
-#ki_technique #1st
+#ki_technique #2nd
 [[Martial Technique]]

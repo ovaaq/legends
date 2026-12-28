@@ -1,11 +1,11 @@
 _[[1st Level Ki Technique]]_
 
-**Execution**:: [[Double Action]]
+**Execution**:: [[Action]]
 **Ki**:: 1
-**Range**:: 10 metres
+**Range**:: Self
 **Duration**:: Instant
 
-**Effect**:: Teleport to an unoccupied space you can see within range.
+**Effect**:: You teleport up to 6 metres to an unoccupied space you can see.
 
 ---
 

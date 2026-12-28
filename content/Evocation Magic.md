@@ -5,7 +5,7 @@ _Flavour text._
 | [[Arcane Blast.md\|Arcane Blast]]         | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 minutes | Instant                                                          |
 | [[Chaos Burst.md\|Chaos Burst]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres  | Instant                                                          |
 | [[Chill Touch.md\|Chill Touch]]           | [[Double Action.md\|Double Action]] | V, S        | 0    | Touch      | Instant                                                          |
-| [[Dark Flame.md\|Dark Flame]]             | [[Double Action.md\|Double Action]] | F, V, S, M\* | 0    | 40 metres  | Instant                                                          |
+| [[Dark Flame.md\|Dark Flame]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 10 metres  | Instant                                                          |
 | [[Eldritch Blast.md\|Eldritch Blast]]     | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 40 metres  | Instant                                                          |
 | [[Fire Bolt.md\|Fire Bolt]]               | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres  | Instant                                                          |
 | [[Flame Burst.md\|Flame Burst]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 1 metre    | Instant                                                          |

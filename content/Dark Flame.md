@@ -1,16 +1,16 @@
 _[[Cantrip]]_
 
-![[Work in Progress]]
-
-**Casting**:: [[Double Action]]
-**Components**:: F, V, S, M\*
+**Casting**:: [[Triple Action]]
+**Components**:: F, V, S
 **Mana**:: 0
-**Range**:: 40 metres
+**Range**:: 10 metres
 **Duration**:: Instant
 
-**Effect**:: You conjure a slashing wind at a creature within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 2d4 [[Slashing Damage]].
+**Effect**:: You shoot dark flame at a [[Creature]] within range. Make a [[Ranged Spell Attack]] against the target. On a hit, the target takes 1d6 [[Fire Damage]] and 1d6 [[Shadow Damage]]. On a [[Critical Hit]], the target gains [[Burning]] (1).
 
-**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
+A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or carried.
+
+**Upcasting**:: For each additional 1 mana spent, increase the damage of the type of your choice by 1d6.
 
 **Type**:: [[Evocation Magic]]
 
