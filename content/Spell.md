@@ -12,7 +12,7 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | [[Cantrip.md\|Cantrip]]                 | 68          |
 | [[1st Level Spell.md\|1st Level Spell]] | 105         |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 87          |
-| [[3rd Level Spell.md\|3rd Level Spell]] | 77          |
+| [[3rd Level Spell.md\|3rd Level Spell]] | 78          |
 | [[4th Level Spell.md\|4th Level Spell]] | 47          |
 | [[5th Level Spell.md\|5th Level Spell]] | 29          |
 | [[6th Level Spell.md\|6th Level Spell]] | 19          |
@@ -30,8 +30,8 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | [[Decay Magic.md\|Decay Magic]]             | 29          |
 | [[Alteration Magic.md\|Alteration Magic]]   | 27          |
 | [[Summon Magic.md\|Summon Magic]]           | 27          |
+| [[Projection Magic.md\|Projection Magic]]   | 25          |
 | [[Restoration Magic.md\|Restoration Magic]] | 25          |
-| [[Projection Magic.md\|Projection Magic]]   | 24          |
 | [[Removal Magic.md\|Removal Magic]]         | 16          |
 
 Below are all [[Spell|Spells]] listed in alphabetical order.
@@ -245,6 +245,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Hold Humanoid.md\|Hold Humanoid]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Holy Arrow.md\|Holy Arrow]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 40 metres           | Instant                                                            |
 | [[Holy Light.md\|Holy Light]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |
+| [[Horrifying Visage.md\|Horrifying Visage]]                                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 4 metres            | Instant                                                            |
 | [[Hunter's Mark.md\|Hunter's Mark]]                                                             | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
 | [[Hypnotic Pattern.md\|Hypnotic Pattern]]                                                       | [[Triple Action.md\|Triple Action]] | S           | 4    | 40 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Ice Knife.md\|Ice Knife]]                                                                     | [[Triple Action.md\|Triple Action]] | V, S        | 1    | 20 metres           | Instant                                                            |

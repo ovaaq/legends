@@ -1,8 +1,8 @@
 _[[Pact Boon]]_
 
-![[Work in Progress]]
+You receive a small chain that also functions as your [[Pact Charm]]. While holding it, you can cast [[Summon Familiar]] once per [[Short Rest]] without expending [[Spell Slot|Spell Slots]] or material components. Additionally, the familiar can take the form of any creature with a maximum [[Threat Level]] of 1 appropriate to your [[Patron]].
 
-Your boon is a servant bound to you by a chain that only you can see. It follows the rules of a familiar from [[Summon Familiar]], but you don't need to cast the [[Spell]], and it can look like a small creature of your patron's kind. It has additional [[Hit Point|Hit Points]] equal to 5 times your [[Invocation]] [[Rank]]. Once per [[Turn]], you can use an [[Action]] to command it to [[Attack]], using your [[Pact Spell Attack Modifier]] and dealing [[Shadow Damage]] equal to 1d6 + half of your [[Invocation]] [[Rank]]. If it drops to 0 [[Hit Point|Hit Points]], it returns when you finish a [[Short Rest]].
+While holding the chain, you can, once per [[Round]] as an [[Action]], command your familiar to [[Attack]] once.
 
 ---
 

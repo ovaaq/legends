@@ -195,6 +195,7 @@
 | [[Hold Humanoid.md\|Hold Humanoid]]                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Holy Arrow.md\|Holy Arrow]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 40 metres           | Instant                                                            |
 | [[Holy Light.md\|Holy Light]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |
+| [[Horrifying Visage.md\|Horrifying Visage]]                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 4 metres            | Instant                                                            |
 | [[Hunter's Mark.md\|Hunter's Mark]]                               | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres           | Instant                                                            |
 | [[Ice Knife.md\|Ice Knife]]                                       | [[Triple Action.md\|Triple Action]] | V, S        | 1    | 20 metres           | Instant                                                            |
 | [[Ice Spear.md\|Ice Spear]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |

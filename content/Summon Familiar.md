@@ -8,7 +8,7 @@ _[[1st Level Spell]]_
 
 _\*One gram of [[Incense]] consumed by the spell._
 
-**Effect**:: You summon a familiar in an unoccupied space within range, taking the form and statistics of a [[Natural Beast]] with [[Threat Level]] 0. Its creature type is [[Spirit]], and its [[Intelligence]] is -1.
+**Effect**:: You summon a familiar in an unoccupied space within range, taking the form and statistics of a [[Natural Beast]] with [[Threat Level]] 0. Its creature type is [[Spirit]], and its [[Intelligence]] is -1 and it cannot [[Attack]].
 
 While within 20 metres, you can communicate telepathically, and it can deliver your touch abilities using its [[Reaction]].
 

@@ -19,6 +19,7 @@ _Strand of magic that creates observable experiences._
 | [[Projection.md\|Projection]]                       | [[Double Action.md\|Double Action]] | V, S       | 2    | 20 metres  | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Echo.md\|Echo]]                                   | [[Action.md\|Action]]               | V, S       | 3    | Self       | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Fear.md\|Fear]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S    | 3    | Self       | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Horrifying Visage.md\|Horrifying Visage]]         | [[Triple Action.md\|Triple Action]] | F, V, S    | 3    | 4 metres   | Instant                                                            |
 | [[Major Illusion.md\|Major Illusion]]               | [[Triple Action.md\|Triple Action]] | F, V, S    | 3    | 40 metres  | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Sky Projection.md\|Sky Projection]]               | 1 minute                                               | F, V, S    | 3    | Self       | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Greater Invisibility.md\|Greater Invisibility]]   | [[Triple Action.md\|Triple Action]] | F, V, S    | 4    | Touch      | [[Concentration.md\|Concentration]], 1 minute   |

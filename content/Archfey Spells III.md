@@ -3,21 +3,19 @@
 
 _Flavour text._
 
-![[Work in Progress]]
-
-These spells are added to your [[Pact Spell List]]. Additionally, choose one [[Spell]] from this list and add it to your [[Learned Pact Spells]].
+These spells are added to your [[Pact Spell List]]. Additionally, choose two [[Spell]] from this list and add it to your [[Learned Pact Spells]].
 
 ##### 3rd Level Spells
 
--
--
--
--
--
--
--
--
--
+- [[Summon Spirit]]
+- [[Blink]]
+- [[Counterspell]]
+- [[Fast Friends]]
+- [[Fear]]
+- [[Horrifying Visage]]
+- [[Major Illusion]]
+- [[Slow]]
+- [[Wall of Vines]]
 
 **Tree**:: [[Archfey Talent Tree]]
 **Group**:: [[Pact Talent]]

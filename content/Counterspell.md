@@ -17,6 +17,7 @@ _\*You see or hear a [[Creature]] within range casting a [[Spell]]._
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
 | [[Arcane Spells III.md\|Arcane Spells III]]   |
+| [[Archfey Spells III.md\|Archfey Spells III]] |
 | [[Harmony Spells III.md\|Harmony Spells III]] |
 
 ---

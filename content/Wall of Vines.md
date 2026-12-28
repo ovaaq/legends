@@ -25,6 +25,7 @@ Each 2-metre section has an [[Armour Class]] of 12 and 20 [[Hit Point|Hit Points
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Archfey Spells III.md\|Archfey Spells III]]   |
 | [[Nature Spells III.md\|Nature Spells III]]     |
 | [[Symbiote Spells III.md\|Symbiote Spells III]] |
 

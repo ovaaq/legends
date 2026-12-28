@@ -23,6 +23,7 @@ Each time you ask for something risky, the target repeats the [[Saving Throw]], 
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
+| [[Archfey Spells III.md\|Archfey Spells III]] |
 | [[Harmony Spells III.md\|Harmony Spells III]] |
 
 ---

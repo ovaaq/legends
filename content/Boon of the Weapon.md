@@ -1,8 +1,10 @@
 _[[Pact Boon]]_
 
-![[Work in Progress]]
+_Flavour text._
 
-Your boon is a melee weapon of any form you choose, and you can change its form when you finish a [[Long Rest]]. You can call it to your hand or send it away as a [[Free Action]]. When you [[Attack]] with it, you can use your [[Pact Spell Attack Modifier]] instead of your [[Weapon Attack Modifier]], and add 3 to the damage instead of your [[Attribute]]. When you finish a [[Long Rest]], you can bond with a magic weapon you own, which then becomes your boon.
+You receive a [[Pact Weapon]] in the form of any [[Weapon]]. It works as a [[Pact Charm]] and receives a +1 bonus to [[Attack Roll|Attack Rolls]] you make with it. As an [[Action]], you can summon it to your free hand or dismiss it. It also disappears if it's more than 4 metres away from you for longer than 1 minute. As part of a [[Long Rest]], you can alter the form of the [[Pact Weapon]].
+
+Optionally, as part of a [[Long Rest]], you can turn any [[Non-magical]] or [[Magical]] [[Weapon]] to take the place of your [[Pact Weapon]]. The only limitation is that you cannot transform the weapon in any way. You can remove this connection as a [[Free Action]], and the weapon ceases to be your [[Pact Weapon]].
 
 ---
 

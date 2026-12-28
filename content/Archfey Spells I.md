@@ -18,7 +18,7 @@ These spells are added to your [[Pact Spell List]]. Additionally, choose two [[C
 - [[Animal Friendship]]
 - [[Cause Fear]]
 - [[Charm Humanoid]]
--
+- [[Disguise Self]]
 - [[Fog Cloud]]
 - [[Hex]]
 - [[Influence Emotion]]

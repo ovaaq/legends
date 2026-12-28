@@ -23,6 +23,7 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 | Related Talents                                                      |
 | -------------------------------------------------------------------- |
 | [[Afterlife Spells III.md\|Afterlife Spells III]] |
+| [[Archfey Spells III.md\|Archfey Spells III]]     |
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Symbiote Spells III.md\|Symbiote Spells III]]   |
 
