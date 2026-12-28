@@ -14,9 +14,10 @@ _[[1st Level Spell]]_
 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
-| [[Archfey Spells I.md\|Archfey Spells I]]     |
+| [[Fey Step.md\|Fey Step]]                     |
 | [[Shadow Step.md\|Shadow Step]]               |
 | [[Spacetime Spells I.md\|Spacetime Spells I]] |
+| [[Stolen Look.md\|Stolen Look]]               |
 
 ---
 

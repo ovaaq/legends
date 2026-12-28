@@ -1,15 +1,15 @@
 **Requirements**:: [[Pact of the Archfey]]
-**Cost**:: 3 LP
+**Cost**:: 2 LP
 
 _Flavour text._
 
-![[Work in Progress]]
+Add [[Misty Step]] to your [[Learned Pact Spells]]. Additionally, you can cast [[Misty Step]] a number of times equal to your [[Invocation]] [[Rank]] per [[Long Rest]] without expending a [[Spell Slot]] or using the [[Somatic Component]].
 
 **Tree**:: [[Archfey Talent Tree]]
 **Group**:: [[Pact Talent]]
-**Following**:: [[Fey Presence]]
+**Following**:: [[Stolen Look]]
 
 ---
 
-#talent #pact #archfey
+#talent #pact #archfey #mobility
 [[Talent]]

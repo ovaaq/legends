@@ -14,6 +14,7 @@ _[[1st Level Spell]]_
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Archfey Spells I.md\|Archfey Spells I]]       |
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Elemental Spells I.md\|Elemental Spells I]]   |
 | [[Elven Spells I.md\|Elven Spells I]]           |

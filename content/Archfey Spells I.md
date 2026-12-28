@@ -22,7 +22,7 @@ These spells are added to your [[Pact Spell List]]. Additionally, choose two [[C
 - [[Fog Cloud]]
 - [[Hex]]
 - [[Influence Emotion]]
-- [[Misty Step]]
+- [[Wind Step]]
 - [[Shadow Cloak]]
 - [[Sleep]]
 

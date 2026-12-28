@@ -25,6 +25,7 @@ To discern that you are disguised, a [[Creature]] must take the [[Inspect]] acti
 | [[Elven Spells I.md\|Elven Spells I]]           |
 | [[False Reflection.md\|False Reflection]]       |
 | [[Innate Spells I.md\|Innate Spells I]]         |
+| [[Stolen Look.md\|Stolen Look]]                 |
 | [[Vampire Spells I.md\|Vampire Spells I]]       |
 
 ---
