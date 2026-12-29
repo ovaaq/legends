@@ -5,7 +5,6 @@ _Flavour text._
 | [[Blade Ward.md\|Blade Ward]]                                     | [[Action.md\|Action]]               | V, S        | 0    | Self      | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Absorb Elements.md\|Absorb Elements]]                           | [[Reaction]]\*                                          | F, S        | 1    | 4 metres  | Instant                                                            |
 | [[Anti Teleport Aura.md\|Anti Teleport Aura]]                     | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | [[Concentration.md\|Concentration]], 10 minutes |
-| [[Binding Smite.md\|Binding Smite]]                               | [[Action.md\|Action]]               | V, S        | 1    | Self      | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Bless.md\|Bless]]                                               | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 10 metres | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Deflect.md\|Deflect]]                                           | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
 | [[Frost Armour.md\|Frost Armour]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self      | 1 hour                                                             |
@@ -17,10 +16,8 @@ _Flavour text._
 | [[Protection from Spirits.md\|Protection from Spirits]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | Touch     | 1 hour                                                             |
 | [[Resistance spell.md\|Resistance spell]]                         | [[Double Action.md\|Double Action]] | V, S        | 1    | Touch     | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Sanctuary.md\|Sanctuary]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 minute                                                           |
-| [[Searing Smite.md\|Searing Smite]]                               | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
 | [[Shield of Faith.md\|Shield of Faith]]                           | [[Double Action.md\|Double Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Temporal Life.md\|Temporal Life]]                               | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 hour                                                             |
-| [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
 | [[Aid.md\|Aid]]                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 10 metres | 8 hours                                                            |
 | [[Arcane Lock.md\|Arcane Lock]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | Touch     | Permanent                                                          |
 | [[Arcane Shield.md\|Arcane Shield]]                               | [[Reaction]]\*                                          | V, S        | 2    | Self      | Instant                                                            |

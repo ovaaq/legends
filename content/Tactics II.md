@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+![[Work in Progress]]
+
 The following [[2nd Level Tactic|2nd Level Tactics]] are unlocked. Select three and add them to your [[Learned Tactics]].
 
 | 2nd Level Tactics                                                    | Execution                                              | Command | Range     | Weapon | Type                                                     |

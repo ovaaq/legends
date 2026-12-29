@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+![[Work in Progress]]
+
 The following [[1st Level Tactic|1st Level Tactics]] are unlocked. Select three and add them to your [[Learned Tactics]].
 
 | 1st Level Tactics                                    | Execution                                | Command | Range     | Weapon | Type                                                     |

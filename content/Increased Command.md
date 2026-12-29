@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+![[Work in Progress]]
+
 Increase your [[Command Point Maximum]] by 2 + ½ [[Intelligence]], minimum of 1.
 
 Once gained, this increase to your [[Command Point Maximum]] does not change if your [[Intelligence]] later increases or decreases.

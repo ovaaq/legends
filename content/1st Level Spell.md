@@ -12,7 +12,7 @@
 | [[Aurora Burst.md\|Aurora Burst]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres | Instant                                                            |
 | [[Bane.md\|Bane]]                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Bark Armour.md\|Bark Armour]]                                   | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | 1 minute                                                           |
-| [[Binding Smite.md\|Binding Smite]]                               | [[Action.md\|Action]]               | V, S        | 1    | Self      | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Binding Smite.md\|Binding Smite]]                               | [[Action]]\*                                            | F, V        | 1    | Self      | Instant                                                            |
 | [[Bless.md\|Bless]]                                               | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 10 metres | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Burning Hands.md\|Burning Hands]]                               | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Self      | Instant                                                            |
 | [[Call Object.md\|Call Object]]                                   | [[Double Action.md\|Double Action]] | V, S        | 1    | 20 metres | Instant                                                            |
@@ -79,7 +79,7 @@
 | [[Repair.md\|Repair]]                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 4 metres  | Instant                                                            |
 | [[Resistance spell.md\|Resistance spell]]                         | [[Double Action.md\|Double Action]] | V, S        | 1    | Touch     | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Sanctuary.md\|Sanctuary]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 minute                                                           |
-| [[Searing Smite.md\|Searing Smite]]                               | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
+| [[Searing Smite.md\|Searing Smite]]                               | [[Action]]\*                                            | F, V        | 1    | Self      | Instant                                                            |
 | [[Sense Spirits.md\|Sense Spirits]]                               | [[Triple Action.md\|Triple Action]] | F, S        | 1    | Self      | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Shadow Bolt.md\|Shadow Bolt]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres | Instant                                                            |
 | [[Shadow Cloak.md\|Shadow Cloak]]                                 | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | [[Concentration.md\|Concentration]], 1 hour     |
@@ -99,12 +99,13 @@
 | [[Tailwind Strike.md\|Tailwind Strike]]                           | [[Action.md\|Action]]               | S           | 1    | Self      | Instant                                                            |
 | [[Telepathy.md\|Telepathy]]                                       | [[Double Action.md\|Double Action]] | S           | 1    | Self      | 10 minutes                                                         |
 | [[Temporal Life.md\|Temporal Life]]                               | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 hour                                                             |
-| [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Reaction]]\*                                          | V, S        | 1    | Self      | Instant                                                            |
+| [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Action]]\*                                            | F, V        | 1    | Self      | Instant                                                            |
 | [[Thunderwave.md\|Thunderwave]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | Instant                                                            |
 | [[Unearthly Chorus.md\|Unearthly Chorus]]                         | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Unseen Servant.md\|Unseen Servant]]                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 hour                                                             |
 | [[Wind Step.md\|Wind Step]]                                       | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 [[Turn]]                                                         |
 | [[Wither.md\|Wither]]                                             | [[Triple Action.md\|Triple Action]] | V, S        | 1    | 10 metres | Instant                                                            |
+| [[Wrathful Smite.md\|Wrathful Smite]]                             | [[Action]]\*                                            | F, V        | 1    | Self      | 1 minute                                                           |
 
 ---
 

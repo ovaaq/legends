@@ -5,7 +5,7 @@ _[[Utility Action]]_
 **Target**:: [[Creature]]
 **Duration**:: 1 [[Turn]]
 
-You attempt to demoralize an enemy within 10 metres that can hear and understand you. Make an [[Intimidation]] [[Check]]. The target must make a [[Charisma Saving Throw]] against the result of your [[Intimidation]] [[Check]].
+Once per [[Encounter]], you attempt to demoralize an enemy within 10 metres that can hear and understand you. Make an [[Intimidation]] [[Check]]. The target must make a [[Charisma Saving Throw]] against the result of your [[Intimidation]] [[Check]].
 
 **Critical Success:** The target becomes immune to your [[Demoralize|Demoralizing]] until its next [[Long Rest]].
 **Success:** No effect.

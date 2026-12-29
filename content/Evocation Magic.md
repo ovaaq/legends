@@ -22,6 +22,7 @@ _Flavour text._
 | [[Venom Fang.md\|Venom Fang]]             | [[Double Action.md\|Double Action]] | F, V, S     | 0    | Melee      | Instant                                                          |
 | [[Word of Radiance.md\|Word of Radiance]] | [[Triple Action.md\|Triple Action]] | F, V        | 0    | 1 metre    | Instant                                                          |
 | [[Aurora Burst.md\|Aurora Burst]]         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres  | Instant                                                          |
+| [[Binding Smite.md\|Binding Smite]]       | [[Action]]\*                                            | F, V        | 1    | Self       | Instant                                                          |
 | [[Burning Hands.md\|Burning Hands]]       | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Self       | Instant                                                          |
 | [[Chromatic Orb.md\|Chromatic Orb]]       | [[Triple Action.md\|Triple Action]] | V, S, M\*    | 1    | 20 metres  | Instant                                                          |
 | [[Earth Tremor.md\|Earth Tremor]]         | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Self       | Instant                                                          |
@@ -32,8 +33,10 @@ _Flavour text._
 | [[Hellish rebuke.md\|Hellish rebuke]]     | [[Reaction]]\*                                          | V, S        | 1    | 20 metres  | Instant                                                          |
 | [[Lightning Arc.md\|Lightning Arc]]       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 10 metres  | [[Concentration.md\|Concentration]], 1 minute |
 | [[Quick Bolt.md\|Quick Bolt]]             | [[Action.md\|Action]]               | F, V, S     | 1    | 10 metres  | Instant                                                          |
+| [[Searing Smite.md\|Searing Smite]]       | [[Action]]\*                                            | F, V        | 1    | Self       | Instant                                                          |
 | [[Shadow Bolt.md\|Shadow Bolt]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres  | Instant                                                          |
 | [[Shockwave.md\|Shockwave]]               | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Self       | Instant                                                          |
+| [[Thunderous Smite.md\|Thunderous Smite]] | [[Action]]\*                                            | F, V        | 1    | Self       | Instant                                                          |
 | [[Thunderwave.md\|Thunderwave]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres  | Instant                                                          |
 | [[Icewind.md\|Icewind]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres  | Instant                                                          |
 | [[Moonbeam.md\|Moonbeam]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 40 metres  | [[Concentration.md\|Concentration]], 1 minute |

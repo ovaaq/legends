@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-Increase your [[Ki Point Maximum]] by your 2 + ½ [[Sorcery]], minimum of 1.
+Increase your [[Ki Point Maximum]] by 2 + ½ [[Sorcery]], minimum of 1.
 
 Once gained, this increase to your [[Ki Point Maximum]] does not change if your [[Sorcery]] later increases or decreases.
 

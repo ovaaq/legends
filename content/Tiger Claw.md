@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Strength]]
 **Type**:: [[Slashing Damage|Slashing]] or [[Piercing Damage|Piercing]]
-**Properties**:: [[Light]], [[Finesse]], [[Vicious]]
+**Properties**:: [[Light]], [[Finesse]], [[Vicious]], [[Metallic]]
 
 ---
 

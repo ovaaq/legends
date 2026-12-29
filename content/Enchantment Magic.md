@@ -28,6 +28,7 @@ _Flavour text._
 | [[Telepathy.md\|Telepathy]]                         | [[Double Action.md\|Double Action]] | S           | 1    | Self      | 10 minutes                                                         |
 | [[Unearthly Chorus.md\|Unearthly Chorus]]           | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Wind Step.md\|Wind Step]]                         | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 [[Turn]]                                                         |
+| [[Wrathful Smite.md\|Wrathful Smite]]               | [[Action]]\*                                            | F, V        | 1    | Self      | 1 minute                                                           |
 | [[Animal Messenger.md\|Animal Messenger]]           | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 2    | 10 metres | 1 day                                                              |
 | [[Calm Emotions.md\|Calm Emotions]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Confusion.md\|Confusion]]                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 10 metres | [[Concentration.md\|Concentration]], 1 minute   |

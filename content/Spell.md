@@ -10,7 +10,7 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | Spell Level                                                | Spell Count |
 | ---------------------------------------------------------- | ----------- |
 | [[Cantrip.md\|Cantrip]]                 | 68          |
-| [[1st Level Spell.md\|1st Level Spell]] | 105         |
+| [[1st Level Spell.md\|1st Level Spell]] | 106         |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 87          |
 | [[3rd Level Spell.md\|3rd Level Spell]] | 78          |
 | [[4th Level Spell.md\|4th Level Spell]] | 47          |
@@ -21,11 +21,11 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 
 | Type                                                           | Spell Count |
 | -------------------------------------------------------------- | ----------- |
-| [[Enchantment Magic.md\|Enchantment Magic]] | 59          |
+| [[Enchantment Magic.md\|Enchantment Magic]] | 60          |
+| [[Evocation Magic.md\|Evocation Magic]]     | 54          |
 | [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
-| [[Evocation Magic.md\|Evocation Magic]]     | 51          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 47          |
-| [[Warding Magic.md\|Warding Magic]]         | 41          |
+| [[Warding Magic.md\|Warding Magic]]         | 38          |
 | [[Revelation Magic.md\|Revelation Magic]]   | 31          |
 | [[Decay Magic.md\|Decay Magic]]             | 29          |
 | [[Alteration Magic.md\|Alteration Magic]]   | 27          |
@@ -78,7 +78,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Barkskin.md\|Barkskin]]                                                                       | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Touch               | 1 hour                                                             |
 | [[Beast Sense.md\|Beast Sense]]                                                                 | [[Triple Action.md\|Triple Action]] | S           | 2    | Touch               | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Bestow Curse.md\|Bestow Curse]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 10 metres           | Permanent                                                          |
-| [[Binding Smite.md\|Binding Smite]]                                                             | [[Action.md\|Action]]               | V, S        | 1    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Binding Smite.md\|Binding Smite]]                                                             | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[Black Tentacles.md\|Black Tentacles]]                                                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Blade Ward.md\|Blade Ward]]                                                                   | [[Action.md\|Action]]               | V, S        | 0    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Blazing Step.md\|Blazing Step]]                                                               | [[Double Action.md\|Double Action]] | V, S        | 3    | 20 metres           | Instant                                                            |
@@ -367,7 +367,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Sapping Sting.md\|Sapping Sting]]                                                             | [[Double Action.md\|Double Action]] | F, V, S     | 0    | 40 metres           | Instant                                                            |
 | [[Scorching Ray.md\|Scorching Ray]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | Instant                                                            |
 | [[Scrying.md\|Scrying]]                                                                         | 10 minutes                                             | F, V, S, M\* | 5    | Self                | [[Concentration.md\|Concentration]], 10 minutes |
-| [[Searing Smite.md\|Searing Smite]]                                                             | [[Reaction]]\*                                          | V, S        | 1    | Self                | Instant                                                            |
+| [[Searing Smite.md\|Searing Smite]]                                                             | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[See Invisibility.md\|See Invisibility]]                                                       | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self                | 1 hour                                                             |
 | [[Sending.md\|Sending]]                                                                         | [[Triple Action.md\|Triple Action]] | V, S        | 3    | Unlimited           | Instant                                                            |
 | [[Sense Spirits.md\|Sense Spirits]]                                                             | [[Triple Action.md\|Triple Action]] | F, S        | 1    | Self                | [[Concentration.md\|Concentration]], 10 minutes |
@@ -434,7 +434,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Thunder Step.md\|Thunder Step]]                                                               | [[Double Action.md\|Double Action]] | V, S        | 3    | 20 metres           | Instant                                                            |
 | [[Thunderbolt.md\|Thunderbolt]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |
 | [[Thunderclap.md\|Thunderclap]]                                                                 | [[Triple Action.md\|Triple Action]] | S           | 0    | 20 metres           | Instant                                                            |
-| [[Thunderous Smite.md\|Thunderous Smite]]                                                       | [[Reaction]]\*                                          | V, S        | 1    | Self                | Instant                                                            |
+| [[Thunderous Smite.md\|Thunderous Smite]]                                                       | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[Thunderwave.md\|Thunderwave]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | Instant                                                            |
 | [[Tidal Wave.md\|Tidal Wave]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |
 | [[Time Skip Spell.md\|Time Skip Spell]]                                                         | [[Double Action.md\|Double Action]] | F, V, S     | 3    | 20 metres           | Instant                                                            |
@@ -469,6 +469,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Wither.md\|Wither]]                                                                           | [[Triple Action.md\|Triple Action]] | V, S        | 1    | 10 metres           | Instant                                                            |
 | [[Withering Touch.md\|Withering Touch]]                                                         | [[Triple Action.md\|Triple Action]] | F, S        | 0    | Touch               | Instant                                                            |
 | [[Word of Radiance.md\|Word of Radiance]]                                                       | [[Triple Action.md\|Triple Action]] | F, V        | 0    | 1 metre             | Instant                                                            |
+| [[Wrathful Smite.md\|Wrathful Smite]]                                                           | [[Action]]\*                                            | F, V        | 1    | Self                | 1 minute                                                           |
 | [[Xray vision spell.md\|Xray vision spell]]                                                     | [[Double Action.md\|Double Action]] | V, S        | 2    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Zone of Truth.md\|Zone of Truth]]                                                             | [[Triple Action.md\|Triple Action]] | V, S        | 2    | 10 metres           | [[Concentration.md\|Concentration]], 10 minutes |
 

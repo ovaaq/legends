@@ -35,7 +35,7 @@
 | [[Bark Armour.md\|Bark Armour]]                                   | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self                | 1 minute                                                           |
 | [[Barkskin.md\|Barkskin]]                                         | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Touch               | 1 hour                                                             |
 | [[Bestow Curse.md\|Bestow Curse]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 3    | 10 metres           | Permanent                                                          |
-| [[Binding Smite.md\|Binding Smite]]                               | [[Action.md\|Action]]               | V, S        | 1    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
+| [[Binding Smite.md\|Binding Smite]]                               | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[Black Tentacles.md\|Black Tentacles]]                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Blade Ward.md\|Blade Ward]]                                     | [[Action.md\|Action]]               | V, S        | 0    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Blazing Step.md\|Blazing Step]]                                 | [[Double Action.md\|Double Action]] | V, S        | 3    | 20 metres           | Instant                                                            |
@@ -308,7 +308,7 @@
 | [[Sapping Sting.md\|Sapping Sting]]                               | [[Double Action.md\|Double Action]] | F, V, S     | 0    | 40 metres           | Instant                                                            |
 | [[Scorching Ray.md\|Scorching Ray]]                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | Instant                                                            |
 | [[Scrying.md\|Scrying]]                                           | 10 minutes                                             | F, V, S, M\* | 5    | Self                | [[Concentration.md\|Concentration]], 10 minutes |
-| [[Searing Smite.md\|Searing Smite]]                               | [[Reaction]]\*                                          | V, S        | 1    | Self                | Instant                                                            |
+| [[Searing Smite.md\|Searing Smite]]                               | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[See Invisibility.md\|See Invisibility]]                         | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self                | 1 hour                                                             |
 | [[Sending.md\|Sending]]                                           | [[Triple Action.md\|Triple Action]] | V, S        | 3    | Unlimited           | Instant                                                            |
 | [[Shadow Bolt.md\|Shadow Bolt]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres           | Instant                                                            |
@@ -365,7 +365,7 @@
 | [[Thaumaturgy.md\|Thaumaturgy]]                                   | [[Double Action.md\|Double Action]] | V           | 0    | 10 metres           | 1 minute                                                           |
 | [[Thunder Step.md\|Thunder Step]]                                 | [[Double Action.md\|Double Action]] | V, S        | 3    | 20 metres           | Instant                                                            |
 | [[Thunderbolt.md\|Thunderbolt]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |
-| [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Reaction]]\*                                          | V, S        | 1    | Self                | Instant                                                            |
+| [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[Thunderwave.md\|Thunderwave]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | Instant                                                            |
 | [[Tidal Wave.md\|Tidal Wave]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |
 | [[Time Skip Spell.md\|Time Skip Spell]]                           | [[Double Action.md\|Double Action]] | F, V, S     | 3    | 20 metres           | Instant                                                            |
@@ -399,5 +399,6 @@
 | [[Wither.md\|Wither]]                                             | [[Triple Action.md\|Triple Action]] | V, S        | 1    | 10 metres           | Instant                                                            |
 | [[Wither and Bloom.md\|Wither and Bloom]]                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 10 metres           | Instant                                                            |
 | [[Word of Radiance.md\|Word of Radiance]]                         | [[Triple Action.md\|Triple Action]] | F, V        | 0    | 1 metre             | Instant                                                            |
+| [[Wrathful Smite.md\|Wrathful Smite]]                             | [[Action]]\*                                            | F, V        | 1    | Self                | 1 minute                                                           |
 | [[Xray vision spell.md\|Xray vision spell]]                       | [[Double Action.md\|Double Action]] | V, S        | 2    | Self                | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Zone of Truth.md\|Zone of Truth]]                               | [[Triple Action.md\|Triple Action]] | V, S        | 2    | 10 metres           | [[Concentration.md\|Concentration]], 10 minutes |

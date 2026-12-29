@@ -1,18 +1,18 @@
 _[[1st Level Spell]]_
 
-**Casting**:: [[Reaction]]\*
-**Components**:: V, S
+**Casting**:: [[Action]]\*
+**Components**:: F, V
 **Mana**:: 1
 **Range**:: Self
 **Duration**:: Instant
 
-_\*When someone makes an [[Attack]] towards you._
+_\*When your [[Melee Weapon Attack]] hits a [[Creature]]._
 
-**Effect**:: A magical barrier surrounds you, protecting you from harm. Reduce the incoming [[Attack Roll]] by an amount equal to your [[Sorcery]] Score.
+**Effect**:: Deal an additional 2d4 [[Fire Damage]] to the target. The target must make an [[Agility Saving Throw]]. On a [[Failure]], it gains [[Burning]] (2).
 
-**Upcasting**:: For each additional 1 mana spent, the [[Attack Roll]] reduction increases by 1.
+**Upcasting**:: For each additional 1 mana spent, increase the damage by 1d6.
 
-**Type**:: [[Warding Magic]]
+**Type**:: [[Evocation Magic]]
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |

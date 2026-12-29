@@ -10,7 +10,7 @@ This item has its own rule, written in its note.
 | [[Harpoon.md\|Harpoon]]                 | [[Polearm.md\|Polearm]]       | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]    | [[Piercing Damage.md\|Piercing]]                  | [[Thrown]] (6 m), [[Special]]                                                                                                    |
 | [[Lance.md\|Lance]]                     | [[Polearm.md\|Polearm]]       | [[Triple Action.md\|Triple Action]] | 2d8 + [[Strength]]    | [[Piercing Damage.md\|Piercing]]                  | [[Reach]] (2 m), [[Heavy]] (3), [[Charging]], [[Special]]                                                                        |
 | [[Net.md\|Net]]                         | [[Snare.md\|Snare]]           | [[Double Action.md\|Double Action]] | -                    | -                                                                   | [[Thrown]] (3 m), [[Special]]                                                                                                    |
-| [[Spiked Gauntlet.md\|Spiked Gauntlet]] | [[Hammer.md\|Hammer]]         | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]    | [[Bludgeoning Damage\|Bludgeoning]] or [[Piercing Damage\|Piercing]] | [[Light.md\|Light]], [[Special.md\|Special]]                                               |
+| [[Spiked Gauntlet.md\|Spiked Gauntlet]] | [[Hammer.md\|Hammer]]         | [[Double Action.md\|Double Action]] | 1d8 + [[Strength]]    | [[Bludgeoning Damage\|Bludgeoning]] or [[Piercing Damage\|Piercing]] | [[Light.md\|Light]], [[Special.md\|Special]], [[Metallic.md\|Metallic]] |
 
 ---
 

@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+![[Work in Progress]]
+
 **Scent of Blood.** You perfectly remember any scent of blood you’ve tasted or smelled. You gain [[Advantage]] on [[Awareness]] [[Perception]] [[Check]] to find blood.
 
 **Predator's Vision.** You gain [[Darkvision]] X.

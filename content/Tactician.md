@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+![[Work in Progress]]
+
 **Command Points.** Your [[Command Point Maximum]] equals 2 + your [[Intelligence]] (minimum of 1). You expend [[Command Point|Command Points]] to perform [[Tactic|Tactics]] and regain all expended [[Command Point|Command Points]] when you complete a [[Short Rest]].
 
 Choose two [[Tactic|Tactics]] from the following list and add them to your [[Learned Tactics]].

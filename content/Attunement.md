@@ -1,1 +1,1 @@
-Each [[Creature]] has four [[Attunement Slot|Attunement Slots]].
+Each [[Creature]] has four [[Attunement Slot|Attunement Slots]]. you can use your [[Short Rest]] to attune to [[Magic Item]] that requires attunement. You can dismiss the attunement in 1 minute. If the item is [[Cursed]] there is possibility that attunement is not possible without intervention like [[Remove Curse]].

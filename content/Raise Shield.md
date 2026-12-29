@@ -5,7 +5,7 @@ _[[Defensive Action]]_
 **Target**:: Self
 **Duration**:: Until the start of your next [[Turn]]
 
-While holding a [[Shield]] you can increase your [[Armour Class]] by 5 until the start of your next [[Turn]]. You lose this benefit if you [[Incapacitated]] or if you loose your [[Shield]].
+While holding a [[Shield]] you can increase your [[Armour Class]] by 5 until the start of your next [[Turn]]. You lose this benefit if you are [[Incapacitated]] or if you lose your [[Shield]].
 
 ---
 
