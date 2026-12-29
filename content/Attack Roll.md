@@ -1,3 +1,5 @@
+_[[Check]]_
+
 [[Attack]]
 
 - [[Spell Attack]]
@@ -20,10 +22,7 @@ For example:
 
 #### Critical Hit
 
-You score a [[Critical Hit]]:
-
-- When you [[Attack Roll]] is 10 higher than the [[Armour Class]] / [[Evasion Class]].
-- You roll [[Natural 20]] and hit the target.
+You score a [[Critical Hit]] when you get a [[Critical Success]] on the hit.
 
 ---
 

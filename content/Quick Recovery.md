@@ -1,9 +1,9 @@
 **Requirements**:: [[Healthy Body]]
-**Cost**:: 2 LP
+**Cost**:: 1 LP
 
 _Flavour text._
 
-**Quick Recovery.** When you finish a [[Short Rest]], gain additional [[Hit Point]] equal to your [[Constitution]] + 5.
+**Quick Recovery.** When you finish a [[Short Rest]], regain an additional 2d4 [[Hit Point|Hit Points]].
 
 **Tree**:: [[Vitality Talent Tree]]
 **Group**:: [[General Talent]]

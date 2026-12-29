@@ -1,20 +1,20 @@
-A Long Rest lasts 8 hours. During this time, you must sleep for at least 6 hours. You can spend up to 2 hours performing [[Camp Action|Camp Actions]]. Sleep can be interrupted.
+Once per day you can have a [[Long Rest]] that lasts 8 hours. During this time, you must sleep for at least 6 hours. You can spend the remaining 2 hours performing [[Downtime Activity|Downtime Activities]].
 
 When you complete a [[Long Rest]], you gain the following benefits:
 
-**Hit Points.** Recover [[Hit Point|Hit Points]] equal to one-third of your [[Hit Point Maximum]] + your [[Constitution]].
+**Hit Points.** Recover [[Hit Point|Hit Points]] equal to [[Constitution]] + one-third of your [[Hit Point Maximum]].
 
-**Hit Dice.** Regain half your maximum [[Hit Die|Hit Dice]] (rounded down).
+**Talent Resources.** Recover the normal amounts of all applicable [[Resource|Resources]], such as [[Mana]], [[Stamina Point|Stamina Points]], [[Spirit Point|Spirit Points]], and [[Faith Point|Faith Points]].
 
-**Talent Resources.** Recover the normal amounts of all applicable [[Resource|Resources]], such as such as [[Mana]], [[Stamina Point|Stamina Points]], [[Spirit Point|Spirit Points]], and [[Faith Point|Faith Points]].
+If a [[Long Rest]] is interrupted for less than 1 hour, you can continue where you left off. Otherwise you must start the [[Long Rest]] again.
 
 #### Resting Conditions
 
-The [[Game Master]] determines whether your sleeping conditions grant **Good Conditions** or impose **Bad Conditions**. Normally, sleeping in a comfortable, sheltered, and reasonably warm place, such as a tavern, inn, or home, provides neither. Particularly good or poor sleeping conditions can modify your Long Rest.
+In addition to a normal [[Long Rest]], some environmental things can make a [[Long Rest]] a [[Good Rest]] and some others a [[Bad Rest]]. Typically sleeping in a tavern, inn, or home provides a [[Good Rest]], while resting in the wilderness without shelter provides a [[Bad Rest]].
 
-**Good Conditions.** Your [[Exhausted]] level decreases by one.
+![[Good Rest#^rule]]
 
-**Bad Conditions.** You recover only half the normal amounts of [[Hit Point|Hit Points]], [[Hit Die|Hit Dice]], and Talent [[Resource|Resources]].
+![[Bad Rest#^rule]]
 
 ---
 

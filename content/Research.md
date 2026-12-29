@@ -1,6 +1,6 @@
-[[Camp Action]]
+[[Downtime Activity]]
 
-**Duration**:: 1 hour
+**Duration**:: 1+ hour
 **Description**:: Study text, objects and mysteries you have gathered.
 
 ---

@@ -223,7 +223,7 @@ All items listed.
 | [[Stone Skin Potion.md\|Stone Skin Potion]]                     | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Strength Potion.md\|Strength Potion]]                         | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Studded Leather Armour.md\|Studded Leather Armour]]           | [[Light Armour.md\|Light Armour]]         | 45 gp   | 6 kg   |
-| [[Tent.md\|Tent]]                                               | [[Camping Gear.md\|Camping Gear]]         | 2 gp    | 10 kg  |
+| [[Tent.md\|Tent]]                                               | [[Camping Gear.md\|Camping Gear]]         | 2 gp    | 12 kg  |
 | [[Thieves' Tools.md\|Thieves' Tools]]                           | [[Tool.md\|Tool]]                         | 1 gp    | 0.5 kg |
 | [[Throwing Knife.md\|Throwing Knife]]                           | [[Sword.md\|Sword]]                       | 1 gp    | -     |
 | [[Thunderboom Stick.md\|Thunderboom Stick]]                     | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |

@@ -1,9 +1,9 @@
-_[[Camp Action]]_
+_[[Downtime Activity]]_
 
 **Duration**:: 2 hours
 **Description**:: Tend to injuries and accelerate natural healing.
 
-You treat [[Creature|Creature's]] wounds. Make a [[Medicine]] [[Check]] DC 15:
+You treat a [[Bloodied]] [[Creature|Creature's]] wounds. Make a [[Medicine]] [[Check]] DC 15:
 
 **Critical Success:** The target regains [[Hit Point|Hit Points]]  equal to 2d4 + [[Medicine]] [[Rank]].
 **Success:** The target regains [[Hit Point|Hit Points]]  equal to 1d4 + [[Medicine]] [[Rank]].

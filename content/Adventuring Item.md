@@ -41,7 +41,7 @@ _[[Equipment]]_
 | [[Smithing Hammer.md\|Smithing Hammer]]   | 1 gp  | 1 kg   |
 | [[Solvent.md\|Solvent]]                   | 1 gp  | 0.1 kg |
 | [[Spyglass.md\|Spyglass]]                 | 2 gp  | 0.5 kg |
-| [[Tent.md\|Tent]]                         | 2 gp  | 10 kg  |
+| [[Tent.md\|Tent]]                         | 2 gp  | 12 kg  |
 | [[Tinderbox.md\|Tinderbox]]               | 1 sp  | 20 g   |
 | [[Tome.md\|Tome]]                         | 2 gp  | 2 kg   |
 | [[Torch.md\|Torch]]                       | 2 cp  | 0.1 kg |

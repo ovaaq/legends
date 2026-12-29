@@ -24,6 +24,7 @@
 | [[Attribute.md\|Attribute]]                                         |
 | [[Axe.md\|Axe]]                                                     |
 | [[98 - Meta/Archive/Legends Old/Background.md\|Background]]                            |
+| [[Bad Rest.md\|Bad Rest]]                                           |
 | [[Bleeding.md\|Bleeding]]                                           |
 | [[Blinded.md\|Blinded]]                                             |
 | [[Blood Dice.md\|Blood Dice]]                                       |
@@ -32,7 +33,6 @@
 | [[Bolt.md\|Bolt]]                                                   |
 | [[Bow.md\|Bow]]                                                     |
 | [[Burning.md\|Burning]]                                             |
-| [[Camp Action.md\|Camp Action]]                                     |
 | [[Camping Gear.md\|Camping Gear]]                                   |
 | [[Cantrip.md\|Cantrip]]                                             |
 | [[Carry.md\|Carry]]                                                 |
@@ -100,6 +100,7 @@
 | [[Divine Spell List.md\|Divine Spell List]]                         |
 | [[Dodge.md\|Dodge]]                                                 |
 | [[Double Action.md\|Double Action]]                                 |
+| [[Downtime Activity.md\|Downtime Activity]]                         |
 | [[Draw Weapons.md\|Draw Weapons]]                                   |
 | [[Drink Potion.md\|Drink Potion]]                                   |
 | [[Drop Object.md\|Drop Object]]                                     |
@@ -296,6 +297,7 @@
 | [[Short Rest.md\|Short Rest]]                                       |
 | [[Shove.md\|Shove]]                                                 |
 | [[Skill.md\|Skill]]                                                 |
+| [[Skill Check.md\|Skill Check]]                                     |
 | [[Slashing Damage.md\|Slashing Damage]]                             |
 | [[Small.md\|Small]]                                                 |
 | [[Snare.md\|Snare]]                                                 |
