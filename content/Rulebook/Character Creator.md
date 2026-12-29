@@ -5044,11 +5044,15 @@ primary: e.has("common"),
 size: size,
 speed: isNaN(speed) ? null : speed,
 lifespan: field(t, "Lifespan"),
-/* its "Additional" field ("3 LP"): what taking it as the additional ancestry costs; null uses the
-Choose an Ancestry rule (RULES.extraAncestryLp) */
+/* its "Additional" field ("1 LP"): what taking it as the additional ancestry costs; null uses the
+Choose an Ancestry rule (RULES.extraAncestryLp). extraLpLarge is the price when it makes the
+character Large ("1 LP normally, 4 LP only if you become Large"), null when the field has none */
 extraLp: (function (m) {
 return m ? +m[1] : null;
 })(/Additional:{2}\s*(\d+)\s*LP/i.exec(t)),
+extraLpLarge: (function (m) {
+return m ? +m[1] : null;
+})(/Additional:{2}[^\n]*?(\d+)\s*LP(?: only)? if you become Large/i.exec(t)),
 sizeStep: 0,
 speedBonus: 0,
 penalty: null /* Giant Ancestry's Clumsy: { name, amount, skills } */
@@ -8354,8 +8358,12 @@ unlocked = unlocked.concat(t.pickLinks);
 return { lists: lists, unlocked: uniq(unlocked) };
 }
 function characterSize() {
+return sizeWithExtra(S.extra);
+}
+/* The character's size if the ancestry extraTitle were the additional one. */
+function sizeWithExtra(extraTitle) {
 var p = anc(S.primary),
-e = anc(S.extra);
+e = anc(extraTitle);
 var s = (p && p.size) || "Medium",
 i = SIZES.indexOf(s);
 if (e && e.sizeStep && i >= 0) s = SIZES[Math.min(SIZES.length - 1, i + e.sizeStep)];
@@ -8440,9 +8448,11 @@ if (!known) c.resMax.push(r);
 });
 }
 /* What taking an ancestry as the additional one costs: its own "Additional" field, else the
-rule's cost. */
+rule's cost. An ancestry with a price for becoming Large costs that when it makes the character
+Large. */
 function extraLpOf(title) {
 var a = anc(title);
+if (a && a.extraLpLarge != null && sizeWithExtra(title) === "Large") return a.extraLpLarge;
 return a && a.extraLp != null ? a.extraLp : RULES.extraAncestryLp;
 }
 /* LP spent in all (lpSpent), on ancestry (ancLp, the additional ancestry included) and on the rest. */

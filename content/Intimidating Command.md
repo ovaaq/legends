@@ -6,7 +6,7 @@ _[[2nd Level Tactic]]_
 **Weapon**:: None
 **Duration**:: 1 [[Turn]]
 
-**Effect**:: You shout a one-word command at a [[Creature]] within range that can hear you. It makes a [[Charisma Saving Throw]] against your [[Martial Save DC]].
+**Effect**:: You shout a one-word command at a [[Creature]] within range that can hear you. It makes a [[Charisma Saving Throw]] against your [[Tactician Save DC]].
 
 **Critical Success:** No effect.
 **Success:** The target loses 1 [[Reaction]].

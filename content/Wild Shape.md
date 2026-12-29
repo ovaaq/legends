@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+![[Work in Progress]]
+
 You gain 2 additional [[Spirit Point|Spirit Points]].
 
 **Wild Shape.** The power of nature allows you to assume the form of an animal. As an [[Action]], you can spend 1 [[Spirit Point]] to shape-shift into a [[Natural Beast]] form that you have learned for this feature (see “Known Forms” below). You stay in that form for two hours or until you use Wild Shape again, have the Incapacitated condition, or die. You can also leave the form early as an [[Action]].

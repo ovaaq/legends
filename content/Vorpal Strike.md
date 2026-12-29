@@ -1,3 +1,5 @@
+![[Work in Progress]]
+
 _Prerequisites: 17th-level, Strength or Dexterity of 19_\
 When you hit a creature with a melee weapon attack, you can expend one Exploit Die to strike with legendary force, dealing bonus damage equal to four Exploit Dice.
 

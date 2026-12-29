@@ -1,3 +1,5 @@
+![[Work in Progress]]
+
 - [[Ki Unlocked]]
   - [[Increased Ki]]
   - [[Learn Ki Techniques]]

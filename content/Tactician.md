@@ -12,9 +12,9 @@ Choose two [[Tactic|Tactics]] from the following list and add them to your [[Lea
 - [[Battle Shout]]
 - [[Rally]]
 
-**Perform Tactic.** You can perform any of your [[Learned Tactics]] by spending its [[Command Point]] cost. When any of your tactics requires a [[Creature]] to make a [[Saving Throw]], it uses your [[Tactical Save DC]].
+**Perform Tactic.** You can perform any of your [[Learned Tactics]] by spending its [[Command Point]] cost. When any of your tactics requires a [[Creature]] to make a [[Saving Throw]], it uses your [[Tactician Save DC]].
 
-![[Tactical Save DC]]
+![[Tactician Save DC]]
 
 **Tree**:: [[Tactician Talent Tree]]
 **Group**:: [[Martial Talent]]

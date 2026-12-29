@@ -35,7 +35,6 @@ For example, you can use your [[Reaction]] to wait until a [[Creature]] enters y
 |     [[Disarm]]     | Make an [[Athletics]] or [[Sleight of Hand]] [[Check]] to disarm a [[Creature]]. |
 |     [[Dodge]]      | Increase your [[Evasion Class]] by 5 until the start of your next [[Turn]].      |
 |     [[Escape]]     | Make an [[Athletics]] or [[Acrobatics]] [[Check]] to escape being [[Stuck]].  |
-|   [[First Aid]]    | Make a DC 10 [[Medicine]] [[Check]] to help a [[Dying]] [[Creature]].            |
 |    [[Grapple]]     | Make an [[Athletics]] [[Check]] to [[Grapple]] a [[Creature]].                   |
 |      [[Hide]]      | Make a [[Stealth]] [[Check]] to become hidden.                                   |
 |  [[Raise Shield]]  | Increase your [[Armour Class]] by 5 until the start of your next [[Turn]].       |
@@ -47,6 +46,7 @@ For example, you can use your [[Reaction]] to wait until a [[Creature]] enters y
 |     Action      | Description                                                                                                                               |
 | :-------------: | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | [[Disarm Trap]] | Make [[Sleight of Hand]] ([[Thieves' Tools]]) [[Check]] to disarm a [[Trap]].                                                             |
+|  [[First Aid]]  | Make a DC 10 [[Medicine]] [[Check]] to help a [[Dying]] [[Creature]].                                                                     |
 |  [[Pick Lock]]  | Make [[Sleight of Hand]] ([[Thieves' Tools]]) [[Check]] to open a [[Lock]].                                                               |
 |   [[Sprint]]    | Gain additional movement equal to 3x your [[Walking Speed]], then make a DC 15 [[Constitution Saving Throw]] to avoid gaining [[Winded]]. |
 

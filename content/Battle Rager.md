@@ -1,5 +1,5 @@
 **Requirements**:: [[Martial Initiate]]
-**Cost**:: 2 LP
+**Cost**:: 3 LP
 
 _You stop holding back, and rage against the world._
 

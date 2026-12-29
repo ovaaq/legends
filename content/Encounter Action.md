@@ -29,7 +29,6 @@ On your [[Turn]], you have access to the following resources:
 - [[Disarm]]
 - [[Dodge]]
 - [[Escape]]
-- [[First Aid]]
 - [[Grapple]]
 - [[Hide]]
 - [[Raise Shield]]
@@ -40,6 +39,7 @@ On your [[Turn]], you have access to the following resources:
 **Triple Action**
 
 - [[Disarm Trap]]
+- [[First Aid]]
 - [[Pick Lock]]
 - [[Sprint]]
 
@@ -77,7 +77,6 @@ Preparing an action costs 1 [[Reaction]] and the [[Action|Actions]] required to 
 - [[Dodge]]
 - [[Raise Shield]]
 - [[Hide]]
-- [[First Aid]]
 - [[Deliver Potion]]
 -
 
@@ -86,6 +85,7 @@ Preparing an action costs 1 [[Reaction]] and the [[Action|Actions]] required to 
 - [[Sprint]]
 - [[Disarm Trap]]
 - [[Pick Lock]]
+- [[First Aid]]
 -
 
 **Free Action ( O )**
