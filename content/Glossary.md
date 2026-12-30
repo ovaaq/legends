@@ -27,7 +27,7 @@
 | [[Bad Rest.md\|Bad Rest]]                                           |
 | [[Bleeding.md\|Bleeding]]                                           |
 | [[Blinded.md\|Blinded]]                                             |
-| [[Blood Dice.md\|Blood Dice]]                                       |
+| [[Blood Die.md\|Blood Die]]                                         |
 | [[Bloodied.md\|Bloodied]]                                           |
 | [[Bludgeoning Damage.md\|Bludgeoning Damage]]                       |
 | [[Bolt.md\|Bolt]]                                                   |

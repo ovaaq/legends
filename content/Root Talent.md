@@ -36,9 +36,9 @@ Root Talents are starting Talents that have no prerequisites. Each [[Root Talent
 
 |Root Talent5|Tree|Cost|Unlocks|
 |---|---|---|---|
-|[[Instinct Practice\|Instinct Practice]]|[[Innate Talent Tree\|Innate Talent Tree]]|2 LP|—|
 |[[Mutant Gift\|Mutant Gift]]|[[Mutant Talent Tree\|Mutant Talent Tree]]|1 LP|• [[mm1\|mm1]]<br>• [[ma2\|ma2]]<br>• [[mz1\|mz1]]<br>• [[Innate Spellcasting\|Innate Spellcasting]]<br>• [[Mutant Spells I\|Mutant Spells I]]|
 |[[Psionic Gift\|Psionic Gift]]|[[Psionic Talent Tree\|Psionic Talent Tree]]|1 LP|• [[mm1\|mm1]]<br>• [[ma2\|ma2]]<br>• [[mz1\|mz1]]<br>• [[Innate Spellcasting\|Innate Spellcasting]]<br>• [[Psionic Spells I\|Psionic Spells I]]|
+|[[Sorcerous Gift\|Sorcerous Gift]]|[[Innate Talent Tree\|Innate Talent Tree]]|2 LP|—|
 |[[Vampiric Gift\|Vampiric Gift]]|[[Vampire Talent Tree\|Vampire Talent Tree]]|1 LP|• [[Vampiric Bite\|Vampiric Bite]]<br>• [[Heightened Senses\|Heightened Senses]]<br>• [[Vampiric Shapeshift\|Vampiric Shapeshift]]<br>• [[Innate Spellcasting\|Innate Spellcasting]]<br>• [[Vampire Spells I\|Vampire Spells I]]|
 |[[Wild Magic Gift\|Wild Magic Gift]]|[[Wild Magic Talent Tree\|Wild Magic Talent Tree]]|1 LP|• [[Wild Magic Surge\|Wild Magic Surge]]<br>• [[wa1\|wa1]]<br>• [[Twisted Body\|Twisted Body]]<br>• [[Innate Spellcasting\|Innate Spellcasting]]<br>• [[Wild Magic Spells I\|Wild Magic Spells I]]|
 

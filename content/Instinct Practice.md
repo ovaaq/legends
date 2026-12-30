@@ -1,4 +1,4 @@
-**Requirements**::
+**Requirements**:: [[Instinct]] [[Rank]] 1+
 **Cost**:: 2 LP
 
 _Flavour text._
@@ -13,5 +13,5 @@ You can take this [[Talent]] a number of times equal to half of your [[Level]], 
 
 ---
 
-#talent #innate #utility
+#talent #innate
 [[Talent]] [[Innate Talent]]

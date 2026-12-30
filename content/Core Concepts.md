@@ -38,7 +38,7 @@ Represents how much damage you can withstand. When you reach 0 [[Hit Point|Hit P
 
 ##### [[Resource]]
 
-A pool spent to fuel your abilities. Resources include [[Mana]], [[Stamina Point|Stamina Points]], [[Blood Dice]], [[Haste Point|Haste Points]], [[Faith Point|Faith Points]], and others.
+A pool spent to fuel your abilities. Resources include [[Mana]], [[Stamina Point|Stamina Points]], [[Blood Die]], [[Haste Point|Haste Points]], [[Faith Point|Faith Points]], and others.
 
 ##### [[Speed]]
 

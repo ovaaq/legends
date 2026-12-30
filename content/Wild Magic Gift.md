@@ -3,7 +3,7 @@
 
 _The wild currents of magic swirl within you, restless and unpredictable. Each spell you cast hangs on the edge of chaos, eager to break free of your control._
 
-![[Work in Progress]]
+Increase your [[Instinct]] [[Rank]] by 1.
 
 **Unstable Spellcasting.** Whenever you cast a [[1st Level Spell]] or higher, roll a d20. On a roll of 1, wild magic affects your spell. Roll a d100 and consult the [[Wild Magic Surge Table]] to determine the effect. If the effect is a spell that normally requires [[Concentration]], it instead lasts for its full duration without requiring [[Concentration]].
 

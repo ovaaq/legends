@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-x
+Increase your [[Instinct]] [[Rank]] by 1.
 
 **Tree**:: [[Mutant Talent Tree]]
 **Group**:: [[Innate Talent]]

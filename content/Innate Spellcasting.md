@@ -1,9 +1,7 @@
-**Requirements**:: [[Learned Innate Spells]] has [[Spell|Spells]]
+**Requirements**:: [[Instinct]] [[Rank]] 1+
 **Cost**:: 4 LP
 
 _Magic flows in your blood._
-
-Increase your [[Instinct]] [[Rank]] by 1.
 
 **Innate Ability.** Select two [[Cantrip|Cantrips]] and one [[1st Level Spell]] from your [[Innate Spell List]] and add them to your [[Learned Innate Spells]] list.
 

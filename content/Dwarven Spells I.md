@@ -1,4 +1,4 @@
-**Requirements**:: [[Dwarven Ancestry]]
+**Requirements**:: [[Dwarven Ancestry]] and [[Instinct]] [[Rank]] 1+
 **Cost**:: 2 LP
 
 _Flavour text._

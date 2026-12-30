@@ -11,7 +11,7 @@ Having a human ancestry you unlock multiple [[Ancestry Talent|Ancestry Talents]]
 
 | Talent Name                                                          | Cost | Requirements                                                 | Following Talents                                            |
 | -------------------------------------------------------------------- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [[Human Spells I.md\|Human Spells I]]             | 2 LP | [[Human Ancestry.md\|Human Ancestry]]     | [[Human Spells II.md\|Human Spells II]]   |
+| [[Human Spells I.md\|Human Spells I]]             | 2 LP | [[Human Ancestry]] and [[Instinct]] [[Rank]] 1+              | [[Human Spells II.md\|Human Spells II]]   |
 | [[Human Spells II.md\|Human Spells II]]           | 2 LP | [[Human Spells I.md\|Human Spells I]]     | [[Human Spells III.md\|Human Spells III]] |
 | [[Human Spells III.md\|Human Spells III]]         | 2 LP | [[Human Spells II.md\|Human Spells II]]   | [[Human Spells IV.md\|Human Spells IV]]   |
 | [[Human Spells IV.md\|Human Spells IV]]           | 2 LP | [[Human Spells III.md\|Human Spells III]] | [[Human Spells V.md\|Human Spells V]]     |

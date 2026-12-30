@@ -3,6 +3,8 @@
 
 _The bite awakens your body. Thirst rises, and blood calls to you._
 
+Increase your [[Instinct]] [[Rank]] by 1.
+
 **Altered Physiology.** You no longer require air or food to sustain yourself.
 
 **Hunger of Blood.** You must consume fresh blood from a living, warm-blooded [[Creature]] at least once every 7 days.

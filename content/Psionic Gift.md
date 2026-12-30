@@ -3,6 +3,8 @@
 
 _Flavour text._
 
+Increase your [[Instinct]] [[Rank]] by 1.
+
 When you cast spells you do not ever need [[Somatic Component]] as its fulfilled.
 
 **Tree**:: [[Psionic Talent Tree]]

@@ -12,7 +12,7 @@ Having a dwarven ancestry you unlock [[Ancestry Talent|Ancestry Talents]] that s
 | Talent Name                                                      | Cost | Requirements                                                 | Following Talents                                                |
 | ---------------------------------------------------------------- | ---- | ------------------------------------------------------------ | ---------------------------------------------------------------- |
 | [[Dwarven Resilience.md\|Dwarven Resilience]] | 2 LP | [[Dwarven Ancestry.md\|Dwarven Ancestry]] | -                                                               |
-| [[Dwarven Spells I.md\|Dwarven Spells I]]     | 2 LP | [[Dwarven Ancestry.md\|Dwarven Ancestry]] | [[Dwarven Spells II.md\|Dwarven Spells II]]   |
+| [[Dwarven Spells I.md\|Dwarven Spells I]]     | 2 LP | [[Dwarven Ancestry]] and [[Instinct]] [[Rank]] 1+            | [[Dwarven Spells II.md\|Dwarven Spells II]]   |
 | [[Dwarven Spells II.md\|Dwarven Spells II]]   | 2 LP | [[Dwarven Spells I]] and [[Instinct]] [[Rank]] 2+            | [[Dwarven Spells III.md\|Dwarven Spells III]] |
 | [[Dwarven Spells III.md\|Dwarven Spells III]] | 2 LP | [[Dwarven Spells II]] and [[Instinct]] [[Rank]] 3+           | [[Dwarven Spells IV.md\|Dwarven Spells IV]]   |
 | [[Dwarven Spells IV.md\|Dwarven Spells IV]]   | 2 LP | [[Dwarven Spells III]] and [[Instinct]] [[Rank]] 4+          | [[Dwarven Spells V.md\|Dwarven Spells V]]     |
