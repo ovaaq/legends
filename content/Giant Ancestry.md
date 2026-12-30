@@ -12,7 +12,7 @@ Having a giant ancestry you unlock multiple [[Ancestry Talent|Ancestry Talents]]
 
 | Talent Name                                                  | Cost | Requirements                                                 | Following Talents                                            |
 | ------------------------------------------------------------ | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| [[Giant Spells I.md\|Giant Spells I]]     | 2 LP | [[Giant Ancestry]] and [[Instinct]] [[Rank]] 1+              | [[Giant Spells II.md\|Giant Spells II]]   |
+| [[Giant Spells I.md\|Giant Spells I]]     | 2 LP | [[Giant Ancestry]] and [[Innate Spellcasting]]               | [[Giant Spells II.md\|Giant Spells II]]   |
 | [[Giant Spells II.md\|Giant Spells II]]   | 2 LP | [[Giant Spells I.md\|Giant Spells I]]     | [[Giant Spells III.md\|Giant Spells III]] |
 | [[Giant Spells III.md\|Giant Spells III]] | 2 LP | [[Giant Spells II.md\|Giant Spells II]]   | [[Giant Spells IV.md\|Giant Spells IV]]   |
 | [[Giant Spells IV.md\|Giant Spells IV]]   | 2 LP | [[Giant Spells III.md\|Giant Spells III]] | [[Giant Spells V.md\|Giant Spells V]]     |

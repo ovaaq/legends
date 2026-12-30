@@ -17,6 +17,7 @@ _\*When your [[Melee Weapon Attack]] hits a [[Creature]]._
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[Vampire Spells I.md\|Vampire Spells I]]       |
 
 ---
 

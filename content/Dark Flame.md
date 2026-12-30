@@ -17,6 +17,7 @@ A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or
 | Related Talents                                                |
 | -------------------------------------------------------------- |
 | [[Pact Spellcasting.md\|Pact Spellcasting]] |
+| [[Vampire Spells I.md\|Vampire Spells I]]   |
 
 ---
 

@@ -1,4 +1,4 @@
-**Requirements**:: [[Fiendish Ancestry]] and [[Instinct]] [[Rank]] 1+
+**Requirements**:: [[Fiendish Ancestry]] and [[Innate Spellcasting]]
 **Cost**:: 2 LP
 
 _Flavour text._

@@ -3,6 +3,8 @@
 
 _Cold and eternal, your body knows no decay. With a taste of your blood, even the strongest mind can fall under your sway._
 
+![[Work in Progress]]
+
 **Finalised Transformation**
 
 - You become creature type [[Undead]], [[Vampire]].

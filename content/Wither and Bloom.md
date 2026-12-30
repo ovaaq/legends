@@ -22,6 +22,7 @@ In addition, one [[Creature]] of your choice in that area regains [[Hit Point|Hi
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Afterlife Spells II.md\|Afterlife Spells II]] |
+| [[Vampire Spells II.md\|Vampire Spells II]]     |
 
 ---
 

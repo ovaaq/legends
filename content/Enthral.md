@@ -22,6 +22,7 @@ The [[Spell]] ends if you become [[Incapacitated]], [[Muted]], or if the target 
 | [[Archfey Spells II.md\|Archfey Spells II]]     |
 | [[Harmony Spells II.md\|Harmony Spells II]]     |
 | [[Nature Spells II.md\|Nature Spells II]]       |
+| [[Vampire Spells II.md\|Vampire Spells II]]     |
 | [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---

@@ -21,6 +21,7 @@ _[[Cantrip]]_
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Necromancy Spells I.md\|Necromancy Spells I]] |
 | [[Pact Spellcasting.md\|Pact Spellcasting]]     |
+| [[Vampire Spells I.md\|Vampire Spells I]]       |
 
 ---
 

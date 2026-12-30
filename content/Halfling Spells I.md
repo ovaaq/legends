@@ -1,4 +1,4 @@
-**Requirements**:: [[Halfling Ancestry]] and [[Instinct]] [[Rank]] 1+
+**Requirements**:: [[Halfling Ancestry]] and [[Innate Spellcasting]]
 **Cost**:: 2 LP
 
 _Flavour text._

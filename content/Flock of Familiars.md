@@ -19,6 +19,7 @@ While they are within 1 kilometre, you can speak to them telepathically and use 
 | Related Talents                                                  |
 | ---------------------------------------------------------------- |
 | [[Beast Spells II.md\|Beast Spells II]]       |
+| [[Vampire Spells II.md\|Vampire Spells II]]   |
 | [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---

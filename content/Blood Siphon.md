@@ -1,11 +1,11 @@
-**Requirements**:: [[Blood Frenzy]]
-**Cost**:: 2 LP
+**Requirements**:: [[Blood Frenzy]] and [[Instinct]] [[Rank]] 3+
+**Cost**:: 3 LP
 
-_With a deliberate pull, you command the blood to leave its body_.
+_With a deliberate pull, you command the blood to leave its body._
 
-**Empowerment.** Your Blood Dice become d10 instead of d8.
+**Empowerment.** Your [[Blood Die|Blood Dice]] become d10 instead of d8.
 
-**Crimson Blade**. Once per turn, when you hit a living creature with a [[Melee Attack]], you may spend [[Action]] to siphon its blood directly. If you do, you gain 1 Blood Die.
+**Blood Siphon.** When a living [[Creature]] is hit within 2 metres of you, you can spend a [[Reaction]] to siphon its blood directly. The target makes a [[Constitution Saving Throw]] against your [[Instinct Save DC]]. On a [[Failure]], the target takes [[Necrotic Damage]] equal to the size of your [[Blood Die|Blood Dice]] and you gain 1 [[Blood Die]].
 
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]
@@ -13,4 +13,4 @@ _With a deliberate pull, you command the blood to leave its body_.
 
 ---
 
-#talent #innate #vampire #offensive
+#talent #innate #vampire #offensive #defensive

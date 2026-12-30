@@ -12,7 +12,7 @@ Having a celestial ancestry you unlock multiple [[Ancestry Talent|Ancestry Talen
 
 | Talent Name                                                                | Cost | Requirements                                                         | Following Talents                                                    |
 | -------------------------------------------------------------------------- | ---- | -------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| [[Celestial Spells I.md\|Celestial Spells I]]           | 2 LP | [[Celestial Ancestry]] and [[Instinct]] [[Rank]] 1+                  | [[Celestial Spells II.md\|Celestial Spells II]]   |
+| [[Celestial Spells I.md\|Celestial Spells I]]           | 2 LP | [[Celestial Ancestry]] and [[Innate Spellcasting]]                   | [[Celestial Spells II.md\|Celestial Spells II]]   |
 | [[Celestial Spells II.md\|Celestial Spells II]]         | 2 LP | [[Celestial Spells I.md\|Celestial Spells I]]     | [[Celestial Spells III.md\|Celestial Spells III]] |
 | [[Celestial Spells III.md\|Celestial Spells III]]       | 2 LP | [[Celestial Spells II.md\|Celestial Spells II]]   | [[Celestial Spells IV.md\|Celestial Spells IV]]   |
 | [[Celestial Spells IV.md\|Celestial Spells IV]]         | 2 LP | [[Celestial Spells III.md\|Celestial Spells III]] | [[Celestial Spells V.md\|Celestial Spells V]]     |

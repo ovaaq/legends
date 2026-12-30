@@ -18,11 +18,13 @@ Soothe calms fear, hostility, and agitation, while Riot heightens anger, aggress
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Archfey Spells I.md\|Archfey Spells I]] |
-| [[Elven Spells I.md\|Elven Spells I]]     |
-| [[Harmony Spells I.md\|Harmony Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Archfey Spells I.md\|Archfey Spells I]]   |
+| [[Elven Spells I.md\|Elven Spells I]]       |
+| [[Harmony Spells I.md\|Harmony Spells I]]   |
+| [[Vampire Spells I.md\|Vampire Spells I]]   |
+| [[Vampire Spells II.md\|Vampire Spells II]] |
 
 ---
 

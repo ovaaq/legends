@@ -11,7 +11,7 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | ---------------------------------------------------------- | ----------- |
 | [[Cantrip.md\|Cantrip]]                 | 68          |
 | [[1st Level Spell.md\|1st Level Spell]] | 107         |
-| [[2nd Level Spell.md\|2nd Level Spell]] | 87          |
+| [[2nd Level Spell.md\|2nd Level Spell]] | 88          |
 | [[3rd Level Spell.md\|3rd Level Spell]] | 78          |
 | [[4th Level Spell.md\|4th Level Spell]] | 47          |
 | [[5th Level Spell.md\|5th Level Spell]] | 29          |
@@ -22,7 +22,7 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | Type                                                           | Spell Count |
 | -------------------------------------------------------------- | ----------- |
 | [[Enchantment Magic.md\|Enchantment Magic]] | 60          |
-| [[Evocation Magic.md\|Evocation Magic]]     | 55          |
+| [[Evocation Magic.md\|Evocation Magic]]     | 56          |
 | [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 47          |
 | [[Warding Magic.md\|Warding Magic]]         | 38          |
@@ -313,6 +313,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Necrosis.md\|Necrosis]]                                                                       | [[Double Action.md\|Double Action]] | V, S        | 3    | Touch               | 1 minute                                                           |
 | [[Necrotic Bolt.md\|Necrotic Bolt]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 40 metres           | Instant                                                            |
 | [[Negate Strike.md\|Negate Strike]]                                                             | [[Reaction]]\*                                          | F, V, S     | 3    | Self                | Instant                                                            |
+| [[Night Raid.md\|Night Raid]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self                | 8 hours                                                            |
 | [[Nightmare.md\|Nightmare]]                                                                     | 10 minutes                                             | F, V, S     | 4    | Unlimited           | 8 hours                                                            |
 | [[Obscure Senses.md\|Obscure Senses]]                                                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Parasite.md\|Parasite]]                                                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 10 metres           | [[Concentration.md\|Concentration]], 1 minute   |

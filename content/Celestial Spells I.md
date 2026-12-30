@@ -1,4 +1,4 @@
-**Requirements**:: [[Celestial Ancestry]] and [[Instinct]] [[Rank]] 1+
+**Requirements**:: [[Celestial Ancestry]] and [[Innate Spellcasting]]
 **Cost**:: 2 LP
 
 _Flavour text._

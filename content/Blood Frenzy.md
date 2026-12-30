@@ -1,11 +1,11 @@
-**Requirements**:: [[Vampiric Bite]]
+**Requirements**:: [[Vampiric Bite]] and [[Instinct]] [[Rank]] 2+
 **Cost**:: 2 LP
 
 _Your body grows stronger and more responsive to blood, empowering your attacks with stolen vitality._
 
-**Empowerment.** Your Blood Dice become d8 instead of d6.
+**Empowerment.** Your [[Blood Die|Blood Dice]] become d8 instead of d6.
 
-**Bloody Strike**. Once per turn, when you hit with a [[Melee Attack]], you may add 1 Blood Die to the damage roll.
+**Bloody Strike.** Once per [[Turn]], when you hit with a [[Melee Attack]], as a [[Free Action]] you can spend 1 [[Blood Die]] and add it to the [[Damage Roll]].
 
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]

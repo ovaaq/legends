@@ -186,6 +186,7 @@ ideas
 | [[Thunderbolt.md\|Thunderbolt]]                       |
 | [[Thunderclap.md\|Thunderclap]]                       |
 | [[Toxic Torrent.md\|Toxic Torrent]]                   |
+| [[Vampire Spells I.md\|Vampire Spells I]]             |
 | [[Venom Fang.md\|Venom Fang]]                         |
 | [[Vine Lash.md\|Vine Lash]]                           |
 | [[Water Bolt.md\|Water Bolt]]                         |

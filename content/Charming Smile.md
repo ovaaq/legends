@@ -20,6 +20,7 @@ _[[Cantrip]]_
 | [[Archfey Spells I.md\|Archfey Spells I]] |
 | [[Harmony Spells I.md\|Harmony Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]]   |
+| [[Vampire Spells I.md\|Vampire Spells I]] |
 
 ---
 

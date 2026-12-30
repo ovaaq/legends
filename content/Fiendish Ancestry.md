@@ -14,7 +14,7 @@ Having a Fiendish Ancestry you unlock multiple [[Ancestry Talent|Ancestry Talent
 | -------------------------------------------------------------------------- | ---- | -------------------------------------------------------------- | ------------------------------------------------------------ |
 | [[Demon Claws.md\|Demon Claws]]                         | 2 LP | [[Fiendish Ancestry.md\|Fiendish Ancestry]] | -                                                           |
 | [[False Reflection.md\|False Reflection]]               | 2 LP | [[Fiendish Ancestry.md\|Fiendish Ancestry]] | -                                                           |
-| [[Fiend Spells I.md\|Fiend Spells I]]                   | 2 LP | [[Fiendish Ancestry]] and [[Instinct]] [[Rank]] 1+             | [[Fiend Spells II.md\|Fiend Spells II]]   |
+| [[Fiend Spells I.md\|Fiend Spells I]]                   | 2 LP | [[Fiendish Ancestry]] and [[Innate Spellcasting]]              | [[Fiend Spells II.md\|Fiend Spells II]]   |
 | [[Fiend Spells II.md\|Fiend Spells II]]                 | 2 LP | [[Fiend Spells I.md\|Fiend Spells I]]       | [[Fiend Spells III.md\|Fiend Spells III]] |
 | [[Fiend Spells III.md\|Fiend Spells III]]               | 2 LP | [[Fiend Spells II.md\|Fiend Spells II]]     | [[Fiend Spells IV.md\|Fiend Spells IV]]   |
 | [[Fiend Spells IV.md\|Fiend Spells IV]]                 | 2 LP | [[Fiend Spells III.md\|Fiend Spells III]]   | [[Fiend Spells V.md\|Fiend Spells V]]     |

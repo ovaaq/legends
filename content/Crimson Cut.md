@@ -23,6 +23,7 @@ _[[Cantrip]]_
 | [[Innate Spells I.md\|Innate Spells I]]         |
 | [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[Vampire Spells I.md\|Vampire Spells I]]       |
 
 ---
 

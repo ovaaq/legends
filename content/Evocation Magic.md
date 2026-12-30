@@ -42,6 +42,7 @@ _Flavour text._
 | [[Icewind.md\|Icewind]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres  | Instant                                                          |
 | [[Moonbeam.md\|Moonbeam]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 40 metres  | [[Concentration.md\|Concentration]], 1 minute |
 | [[Moonfire.md\|Moonfire]]                 | [[Double Action.md\|Double Action]] | F, V, S     | 2    | 20 metres  | 1 minute                                                         |
+| [[Night Raid.md\|Night Raid]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self       | 8 hours                                                          |
 | [[Scorching Ray.md\|Scorching Ray]]       | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres  | Instant                                                          |
 | [[Shatter.md\|Shatter]]                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres  | Instant                                                          |
 | [[Chain Lightning.md\|Chain Lightning]]   | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 20 metres  | Instant                                                          |

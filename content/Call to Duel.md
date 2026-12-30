@@ -20,6 +20,7 @@ The spell ends if you attack any other creature, if you cast a spell that target
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
+| [[Vampire Spells I.md\|Vampire Spells I]]   |
 | [[War Spells I.md\|War Spells I]]           |
 | [[Wildlore Spells I.md\|Wildlore Spells I]] |
 

@@ -56,6 +56,7 @@
 | [[Mirror Image.md\|Mirror Image]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self      | 1 minute                                                                                     |
 | [[Moonbeam.md\|Moonbeam]]                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 40 metres | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
 | [[Moonfire.md\|Moonfire]]                     | [[Double Action.md\|Double Action]] | F, V, S     | 2    | 20 metres | 1 minute                                                                                     |
+| [[Night Raid.md\|Night Raid]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self      | 8 hours                                                                                      |
 | [[Obscure Senses.md\|Obscure Senses]]         | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
 | [[Pass Without Trace.md\|Pass Without Trace]] | [[Double Action.md\|Double Action]] | F, V, S     | 2    | Self      | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 hour</li></ul>     |
 | [[Past Visions.md\|Past Visions]]             | 10 minutes                                             | F, V, S     | 2    | Touch     | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |

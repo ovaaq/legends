@@ -3,22 +3,14 @@
 
 _Flavour text._
 
-![[Work in Progress]]
+**Scent of Blood.** You perfectly remember any scent of blood you’ve tasted or smelled. You gain [[Advantage]] on [[Awareness]] ([[Perception]]) [[Check|Checks]] to find or identify blood.
 
-**Scent of Blood.** You perfectly remember any scent of blood you’ve tasted or smelled. You gain [[Advantage]] on [[Awareness]] [[Perception]] [[Check]] to find blood.
-
-**Predator's Vision.** You gain [[Darkvision]] X.
+**Predator's Vision.** You gain [[Darkvision]] of 10 metres.
 
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]
-**Following Abilities**:: [[Bat Form]]
+**Following**:: [[Supernatural Speed]]
 
 ---
 
 #talent #innate #vampire #utility
-
----
-
-Following Talents: [[Supernatural Speed]]
-
-Part of [[Vampire Talent Tree]]

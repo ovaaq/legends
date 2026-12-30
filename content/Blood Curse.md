@@ -1,16 +1,16 @@
-**Requirements**:: [[Blood Siphon]]
+**Requirements**:: [[Blood Siphon]] and [[Instinct]] [[Rank]] 4+
 **Cost**:: 2 LP
 
 _You don’t just cut them. You teach their blood how to escape._
 
-**Empowerment.** Your Blood Dice become d12 instead of d10.
+**Empowerment.** Your [[Blood Die|Blood Dice]] become d12 instead of d10.
 
-**Blood Curse**. When you hit a creature with a [[Melee Attack]], you may expend 1 Blood Die to invoke a Blood Curse. The target must attempt a [[Constitution Saving Throw]].
+**Blood Curse.** When you hit a [[Creature]] with a [[Vampiric Bite]], you can spend 1 [[Blood Die]] to invoke a Blood Curse. The target must make a [[Constitution Saving Throw]] against your [[Instinct Save DC]].
 
-**Critical Success:** The creature is immune to Blood Curse for 24 hours.
+**Critical Success:** The [[Creature]] gains [[Immunity]] to [[Blood Curse]] for 24 hours.
 **Success:** No effect.
-**Failure:** The creature gains [[Bleeding]] (3).
-**Critical Failure:** The creature gains [[Bleeding]] (3) and is [[Stunned]] for 1 round.
+**Failure:** The [[Creature]] gains [[Bleeding]] (3).
+**Critical Failure:** The [[Creature]] gains [[Bleeding]] (3) and is [[Dazed]] until the start of your next [[Turn]].
 
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]
@@ -18,4 +18,4 @@ _You don’t just cut them. You teach their blood how to escape._
 
 ---
 
-#talent #innate #vampire #offensive #control #utility
+#talent #innate #vampire #offensive #control

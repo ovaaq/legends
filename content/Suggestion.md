@@ -22,6 +22,7 @@ The [[Spell]] ends when the suggestion is completed or if you or your allies dam
 | -------------------------------------------------------------- |
 | [[Archfey Spells II.md\|Archfey Spells II]] |
 | [[Harmony Spells II.md\|Harmony Spells II]] |
+| [[Vampire Spells II.md\|Vampire Spells II]] |
 
 ---
 

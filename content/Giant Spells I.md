@@ -1,4 +1,4 @@
-**Requirements**:: [[Giant Ancestry]] and [[Instinct]] [[Rank]] 1+
+**Requirements**:: [[Giant Ancestry]] and [[Innate Spellcasting]]
 **Cost**:: 2 LP
 
 _Flavour text._
