@@ -25,6 +25,8 @@ If the ground in the area is loose earth or stone, it becomes [[Difficult Terrai
 | ------------------------------------------------------------------ |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]       |
 | [[Elemental Spells I.md\|Elemental Spells I]]   |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Spacetime Spells I.md\|Spacetime Spells I]]   |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 
 ---

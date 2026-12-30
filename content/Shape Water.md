@@ -21,8 +21,9 @@ Lasting changes end after 1 hour. You can have up to two lasting effects active 
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

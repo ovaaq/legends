@@ -7,10 +7,8 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### Cantrips
 
--
--
--
--
+- [[Blade Ward]]
+- [[Close Wounds]]
 -
 -
 -
@@ -22,32 +20,31 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### 1st Level Spells
 
-- [[Bindin Smite]]
-- [[Frost Armour]]
 - [[Absorb Elements]]
-- [[Alarm]]
 - [[Bark Armour]]
-- [[Command]]
-- [[Ensnairing Strike]]
-- [[Temporal Life]]
+- [[Binding Smite]]
+- [[Bless]]
+- [[Frost Armour]]
+- [[Hellish rebuke]]
 - [[Heroism]]
 - [[Mindward]]
+- [[Protect]]
+- [[Protection from Poison]]
 - [[Protection from Spirits]]
 - [[Resistance spell]]
-- [[Bless]]
-- [[Compelled Duel]]
-- [[Fog Cloud]]
 - [[Sanctuary]]
-- [[Protective Ward]]
-- [[Repulsion]]
-- [[Endure Elements]]
-- [[Grease]]
-- [[Magnify Gravity]]
-- [[Protection from Poison]]
-- [[Entangle]]
-- [[Longstrider]]
-- [[Colour Spray]]
-- [[Hellish rebuke]]
+- [[Shield of Faith]]
+- [[Temporal Life]]
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Warding Talent Tree]]
 **Group**:: [[Arcane Talent]]

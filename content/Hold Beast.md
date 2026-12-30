@@ -19,13 +19,12 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Beast Spells I.md\|Beast Spells I]]           |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Beast Spells I.md\|Beast Spells I]]         |
+| [[Innate Spells I.md\|Innate Spells I]]       |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]   |
 
 ---
 

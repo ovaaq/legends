@@ -17,12 +17,12 @@ _[[1st Level Spell]]_
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
 | [[Dwarven Spells I.md\|Dwarven Spells I]]       |
 | [[Life Spells I.md\|Life Spells I]]             |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
 | [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]     |
 | [[War Spells I.md\|War Spells I]]               |
 | [[Warding Spells I.md\|Warding Spells I]]       |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

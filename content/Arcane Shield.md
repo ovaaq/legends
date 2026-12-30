@@ -16,14 +16,13 @@ _\*When you are hit by an [[Attack]] or caught in an area effect that causes dam
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells II.md\|Arcane Spells II]]       |
-| [[Dwarven Spells II.md\|Dwarven Spells II]]     |
-| [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[War Spells II.md\|War Spells II]]             |
-| [[Warding Spells II.md\|Warding Spells II]]     |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Arcane Spells II.md\|Arcane Spells II]]   |
+| [[Dwarven Spells II.md\|Dwarven Spells II]] |
+| [[Innate Spells I.md\|Innate Spells I]]     |
+| [[War Spells II.md\|War Spells II]]         |
+| [[Warding Spells II.md\|Warding Spells II]] |
 
 ---
 

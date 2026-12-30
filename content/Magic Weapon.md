@@ -14,10 +14,9 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[War Spells II.md\|War Spells II]]             |
+| Related Talents                                        |
+| ------------------------------------------------------ |
+| [[War Spells II.md\|War Spells II]] |
 
 ---
 

@@ -16,9 +16,10 @@ The bush blocks sight, and its space is [[Difficult Terrain]]. A [[Creature]] fu
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Nature Spells I.md\|Nature Spells I]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Nature Spells I.md\|Nature Spells I]]       |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

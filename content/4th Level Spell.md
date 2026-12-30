@@ -45,6 +45,7 @@
 | [[Shadow of Moil.md\|Shadow of Moil]]                                                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | Self       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
 | [[Sickening Radiance.md\|Sickening Radiance]]                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 20 metres  | <ul><li>[[Concentration.md\|Concentration]]</li><li>10 minutes</li></ul> |
 | [[Spirit of Death.md\|Spirit of Death]]                                                         | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 4    | 20 metres  | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
+| [[Telepathy.md\|Telepathy]]                                                                     | [[Double Action.md\|Double Action]] | S           | 1    | Self       | 10 minutes                                                                                   |
 | [[Vanish.md\|Vanish]]                                                                           | [[Reaction.md\|Reaction]]           | F, V, S     | 4    | Self       | 1 [[Turn]]                                                                                   |
 | [[Wall of Fire.md\|Wall of Fire]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 40 metres  | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
 

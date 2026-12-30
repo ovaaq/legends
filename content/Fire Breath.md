@@ -22,6 +22,7 @@ _[[2nd Level Spell]]_
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
+| [[Natural Lecture.md\|Natural Lecture]]         |
 | [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---

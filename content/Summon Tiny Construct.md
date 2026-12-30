@@ -18,8 +18,10 @@ The construct shares your [[Turn]], and you can use an [[Action]] to command it.
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]]       |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

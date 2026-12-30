@@ -20,6 +20,7 @@ _[[1st Level Spell]]_
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]]     |
 | [[Draconic Spells I.md\|Draconic Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]] |
 

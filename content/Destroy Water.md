@@ -22,9 +22,10 @@ For each additional mana spent, you create or destroy 40 additional liters of wa
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Angelic Spells I.md\|Angelic Spells I]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Angelic Spells I.md\|Angelic Spells I]]     |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

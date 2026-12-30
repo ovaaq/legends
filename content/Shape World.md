@@ -16,8 +16,9 @@ Worked shapes are as rough or as fine as your own craft allows. The spell doesn'
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

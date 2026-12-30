@@ -18,13 +18,12 @@ If you roll the same number on the d8s, the orb leaps to a different target of y
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Angelic Spells I.md\|Angelic Spells I]]       |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Dwarven Spells I.md\|Dwarven Spells I]]       |
-| [[Innate Spells I.md\|Innate Spells I]]         |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Angelic Spells I.md\|Angelic Spells I]] |
+| [[Arcane Spells I.md\|Arcane Spells I]]   |
+| [[Dwarven Spells I.md\|Dwarven Spells I]] |
+| [[Innate Spells I.md\|Innate Spells I]]   |
 
 ---
 

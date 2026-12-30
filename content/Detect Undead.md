@@ -18,6 +18,7 @@ The spell is blocked by 30 centimetres of stone, dirt, or wood; 2 centimetres of
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Afterlife Spells I.md\|Afterlife Spells I]]   |
+| [[Divination Spells I.md\|Divination Spells I]] |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Knowledge Spells I.md\|Knowledge Spells I]]   |
 | [[Life Spells I.md\|Life Spells I]]             |

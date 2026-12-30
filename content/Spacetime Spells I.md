@@ -7,12 +7,10 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### Cantrips
 
--
--
--
--
--
--
+- [[Force Wave]]
+- [[Gravity Slam]]
+- [[Telekinetic Throw]]
+- [[Pull cantrip]]
 -
 -
 -
@@ -22,26 +20,26 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### 1st Level Spells
 
-- [[Misty Step]]
-- [[Gentle Repose]]
-- [[Feather Fall]]
+- [[Anti Teleport Aura]]
 - [[Call Object]]
-- [[Deflect]]
 - [[Longstrider]]
 - [[Magnify Gravity]]
-- [[Repair]]
-- [[Thunderwave]]
+- [[Misty Step]]
 - [[Wind Step]]
+- [[Floating Disk]]
+- [[Everfire]]
 -
+- [[Repair]]
+- [[Aurora Burst]]
+- [[Binding Smite]]
+- [[Destroy Water]]
+- [[Earth Tremor]]
+- [[Grow bush spell]]
+- [[Hold Beast]]
 -
--
--
--
--
--
--
--
--
+- [[Quick Bolt]]
+- [[Summon Tiny Construct]]
+- [[Boost inititative spell]]
 -
 -
 -

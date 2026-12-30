@@ -16,10 +16,10 @@ The disk stays still while you are within 4 metres of it and otherwise follows y
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]]       |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

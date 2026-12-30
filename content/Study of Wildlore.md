@@ -7,7 +7,7 @@ _Flavour text._
 
 **Tree**:: [[Wildlore Talent Tree]]
 **Group**:: [[Arcane Talent]]
-**Following**:: [[wl1]], [[Wildlore Spells I]]
+**Following**:: [[Natural Lecture]], [[Wildlore Spells I]]
 
 ---
 

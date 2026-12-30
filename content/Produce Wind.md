@@ -19,8 +19,9 @@ _[[Cantrip]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

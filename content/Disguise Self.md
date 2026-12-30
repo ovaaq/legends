@@ -17,16 +17,15 @@ To discern that you are disguised, a [[Creature]] must take the [[Inspect]] acti
 
 **Type**:: [[Projection Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Archfey Spells I.md\|Archfey Spells I]]       |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Elven Spells I.md\|Elven Spells I]]           |
-| [[False Reflection.md\|False Reflection]]       |
-| [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Stolen Look.md\|Stolen Look]]                 |
-| [[Vampire Spells I.md\|Vampire Spells I]]       |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]   |
+| [[Archfey Spells I.md\|Archfey Spells I]] |
+| [[Elven Spells I.md\|Elven Spells I]]     |
+| [[False Reflection.md\|False Reflection]] |
+| [[Innate Spells I.md\|Innate Spells I]]   |
+| [[Stolen Look.md\|Stolen Look]]           |
+| [[Vampire Spells I.md\|Vampire Spells I]] |
 
 ---
 

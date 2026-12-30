@@ -12,9 +12,10 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Pact Spellcasting.md\|Pact Spellcasting]] |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 
 ---
 

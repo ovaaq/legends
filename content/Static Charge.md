@@ -14,8 +14,9 @@ _[[Cantrip]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Spellblade Spells I.md\|Spellblade Spells I]] |
 
 ---
 

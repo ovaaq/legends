@@ -21,8 +21,9 @@ If one linked [[Creature]] becomes [[Frightened]], the other must succeed on a [
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Divination Spells I.md\|Divination Spells I]] |
 
 ---
 

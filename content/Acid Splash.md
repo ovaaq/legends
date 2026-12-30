@@ -20,7 +20,6 @@ _[[Cantrip]]_
 | ------------------------------------------------------------------ |
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

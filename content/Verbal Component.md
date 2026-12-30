@@ -255,7 +255,7 @@
 | [[Necrosis.md\|Necrosis]]                                         | [[Double Action.md\|Double Action]] | V, S        | 3    | Touch               | 1 minute                                                           |
 | [[Necrotic Bolt.md\|Necrotic Bolt]]                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 40 metres           | Instant                                                            |
 | [[Negate Strike.md\|Negate Strike]]                               | [[Reaction]]\*                                          | F, V, S     | 3    | Self                | Instant                                                            |
-| [[Night Raid.md\|Night Raid]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self                | 8 hours                                                            |
+| [[Night Raid.md\|Night Raid]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self                | Instant                                                            |
 | [[Nightmare.md\|Nightmare]]                                       | 10 minutes                                             | F, V, S     | 4    | Unlimited           | 8 hours                                                            |
 | [[Obscure Senses.md\|Obscure Senses]]                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Parasite.md\|Parasite]]                                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 10 metres           | [[Concentration.md\|Concentration]], 1 minute   |
@@ -368,7 +368,7 @@
 | [[Thunder Step.md\|Thunder Step]]                                 | [[Double Action.md\|Double Action]] | V, S        | 3    | 20 metres           | Instant                                                            |
 | [[Thunderbolt.md\|Thunderbolt]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |
 | [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
-| [[Thunderwave.md\|Thunderwave]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | Instant                                                            |
+| [[Thunderwave.md\|Thunderwave]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self                | Instant                                                            |
 | [[Tidal Wave.md\|Tidal Wave]]                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |
 | [[Time Skip Spell.md\|Time Skip Spell]]                           | [[Double Action.md\|Double Action]] | F, V, S     | 3    | 20 metres           | Instant                                                            |
 | [[Time Stuff.md\|Time Stuff]]                                     | [[Triple Action.md\|Triple Action]] | V           | 6    | Self                | Instant                                                            |

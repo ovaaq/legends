@@ -19,8 +19,9 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

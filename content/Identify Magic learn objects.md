@@ -16,8 +16,10 @@ If the [[Object]] is [[Cursed]], you sense that something is wrong with it, but 
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]         |
+| [[Divination Spells I.md\|Divination Spells I]] |
 
 ---
 

@@ -18,8 +18,9 @@ A [[Creature]] that enters the fire or starts its [[Turn]] in it gains [[Burning
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

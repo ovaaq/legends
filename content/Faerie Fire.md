@@ -16,11 +16,12 @@ Any attack roll against an affected creature or object has advantage if the atta
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                  |
-| ---------------------------------------------------------------- |
-| [[Elven Spells I.md\|Elven Spells I]]         |
-| [[Knowledge Spells I.md\|Knowledge Spells I]] |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]   |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Divination Spells I.md\|Divination Spells I]] |
+| [[Elven Spells I.md\|Elven Spells I]]           |
+| [[Knowledge Spells I.md\|Knowledge Spells I]]   |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

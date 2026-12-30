@@ -17,10 +17,9 @@ The spell lasts until the rope is destroyed or the spell ends, at which point th
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

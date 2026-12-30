@@ -20,7 +20,6 @@ _[[1st Level Spell]]_
 | [[Necromancy Spells I.md\|Necromancy Spells I]] |
 | [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]     |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

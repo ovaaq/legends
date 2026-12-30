@@ -7,52 +7,44 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### Cantrips
 
+- [[Blade Ward]]
 - [[Chill Touch]]
-- [[Crimson Cut]]
 - [[Ethereal Blade]]
-- [[Feral Claw]]
 - [[Flame Blade]]
 - [[Flame Burst]]
 - [[Guiding Strike]]
 - [[Lightning Lure]]
-- [[Shocking Grasp]]
-- [[Solar Flare]]
-- [[Venom Fang]]
-- [[Withering Touch]]
+- [[Shillelagh]]
+- [[Static Charge]]
+- [[Sword Burst]]
 
 ##### 1st Level Spells
 
-- [[Searing Smite]]
-- [[Wrathful Smite]]
-- [[Thunderous Smite]]
-- [[Freezing Smite]]
-- [[Absorb Elements]]
-- [[Arcane Arrow]]
-- [[Arcane Shield]]
-- [[Cause Fear]]
-- [[Colour Spray]]
-- [[Compelled Duel]]
+- [[Binding Smite]]
+- [[Call to Duel]]
 - [[Earth Tremor]]
-- [[Expeditious Retreat]]
-- [[Temporal Life]]
-- [[Fog Cloud]]
-- [[Frost Armour]]
-- [[Grease]]
-- [[Ice Knife]]
-- [[Wind Step]]
-- [[Long Strider]]
-- [[Magic Weapon]]
-- [[Protection from Spirits]]
-- [[Searing Blade]]
-- [[Shadow Blade]]
-- [[Deflect]]
-- [[Snare]]
-- [[Summon Weapon]]
-- [[Lightning Arc]]
+- [[Freezing Smite]]
+- [[Hunter's Mark]]
+- [[Searing Smite]]
+- [[Shockwave]]
 - [[Tailwind Strike]]
-- [[Thunderwave]]
-- [[Magic Missile]]
-- [[Resistance spell]]
+- [[Temporal Life]]
+- [[Thunderous Smite]]
+- [[Wrathful Smite]]
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Spellblade Talent Tree]]
 **Group**:: [[Arcane Talent]]

@@ -16,6 +16,7 @@ A [[Creature]] can make an [[Arcana]] [[Check]] against your [[Spell Save DC]] t
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]         |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 
 ---

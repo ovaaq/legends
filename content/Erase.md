@@ -16,8 +16,9 @@ _[[Cantrip]]_
 
 **Type**:: [[Removal Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 
 ---
 

@@ -14,12 +14,11 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Dwarven Spells I.md\|Dwarven Spells I]]       |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[War Spells I.md\|War Spells I]]               |
-| [[Warding Spells I.md\|Warding Spells I]]       |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Dwarven Spells I.md\|Dwarven Spells I]] |
+| [[War Spells I.md\|War Spells I]]         |
+| [[Warding Spells I.md\|Warding Spells I]] |
 
 ---
 

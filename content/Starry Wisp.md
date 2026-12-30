@@ -14,6 +14,7 @@ _[[Cantrip]]_
 
 | Related Talents                                                          |
 | ------------------------------------------------------------------------ |
+| [[Divination Spells I.md\|Divination Spells I]]       |
 | [[Elven Spells I.md\|Elven Spells I]]                 |
 | [[Innate Spells I.md\|Innate Spells I]]               |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |

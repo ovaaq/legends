@@ -14,9 +14,10 @@ _\*100 grams of [[Gold Dust]], consumed by the spell_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Wildlore Spells I.md\|Wildlore Spells I]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]   |
 
 ---
 

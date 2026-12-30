@@ -16,8 +16,9 @@ _\*When another [[Creature]] within range that you can see takes damage._
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Warding Spells I.md\|Warding Spells I]] |
 
 ---
 

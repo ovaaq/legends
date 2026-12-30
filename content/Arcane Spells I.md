@@ -5,33 +5,46 @@ _Flavour text._
 
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
+##### Cantrips
+
+- [[Chaos Burst]]
+- [[Charming Smile]]
+- [[Control Flames]]
+- [[Mocking Taunt]]
+- [[Produce Flame]]
+- [[Produce Wind]]
+- [[Shadow Veil]]
+- [[Shape Earth]]
+- [[Shape Water]]
+- [[Solar Flare]]
+
 ##### 1st Level Spells
 
 - [[Absorb Elements]]
-- [[Alarm]]
+- [[Alter Object]]
+- [[Alter Self]]
 - [[Animate Rope]]
-- [[Arcane Arrow]]
-- [[Call Object]]
 - [[Charm Humanoid]]
 - [[Chromatic Orb]]
 - [[Colour Spray]]
+- [[Command]]
 - [[Comprehend Languages]]
+- [[Continual Flame]]
 - [[Disguise Self]]
+- [[Fire Blast]]
+- [[Floating Disk]]
 - [[Fog Cloud]]
 - [[Frost Armour]]
 - [[Grease]]
-- [[Hold Beast]]
 - [[Ice Knife]]
-- [[Identify]]
-- [[Illusory Script]]
-- [[Long Strider]]
+- [[Identify Magic learn objects]]
+- [[Minor Conjuration]]
+- [[Repair]]
+- [[Shape World]]
 - [[Silent Image]]
-- [[Sleep]]
-- [[Summon Weapon]]
-- [[Floating Disk]]
+- [[Skywrite]]
+- [[Summon Tiny Construct]]
 - [[Thunderwave]]
--
--
 
 **Tree**:: [[Arcane Talent Tree]]
 **Group**:: [[Arcane Talent]]

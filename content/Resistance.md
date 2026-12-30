@@ -1,4 +1,4 @@
-After damage reductions, you halve the rest of the damage you have [[Resistance]] to.
+After damage reductions, you halve the rest of the [[Damage]] you have [[Resistance]] to.
 
 ---
 

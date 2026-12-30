@@ -16,11 +16,11 @@ _[[Cantrip]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Harmony Spells I.md\|Harmony Spells I]]       |
-| [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| Related Talents                                              |
+| ------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]   |
+| [[Harmony Spells I.md\|Harmony Spells I]] |
+| [[Innate Spells I.md\|Innate Spells I]]   |
 
 ---
 

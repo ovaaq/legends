@@ -14,10 +14,11 @@ A [[Flammable]] [[Object]] hit by this spell ignites if it isn’t being worn or
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Pact Spellcasting.md\|Pact Spellcasting]] |
-| [[Vampire Spells I.md\|Vampire Spells I]]   |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
+| [[Vampire Spells I.md\|Vampire Spells I]]       |
 
 ---
 

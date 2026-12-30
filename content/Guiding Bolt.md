@@ -15,6 +15,7 @@ _[[1st Level Spell]]_
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Angelic Spells I.md\|Angelic Spells I]]       |
+| [[Divination Spells I.md\|Divination Spells I]] |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 
 ---

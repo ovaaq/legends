@@ -18,12 +18,12 @@ The [[Object]] is restored to its original, undamaged state. Tears seal without 
 
 **Type**:: [[Restoration Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
-| [[Dwarven Spells I.md\|Dwarven Spells I]]       |
-| [[Harmony Spells I.md\|Harmony Spells I]]       |
-| [[Spacetime Spells I.md\|Spacetime Spells I]]   |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]]       |
+| [[Dwarven Spells I.md\|Dwarven Spells I]]     |
+| [[Harmony Spells I.md\|Harmony Spells I]]     |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

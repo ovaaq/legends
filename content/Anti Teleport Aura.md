@@ -1,4 +1,4 @@
-_[[1st Level Spell]]_
+_[[3rd Level Spell]]_
 
 ![[Work in Progress]]
 
@@ -19,9 +19,11 @@ You can choose [[Creature|Creatures]] that the [[Aura]] doesn't affect. The spel
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Spacetime Spells I.md\|Spacetime Spells I]]   |
+| [[Spellthief Spells I.md\|Spellthief Spells I]] |
 
 ---
 
-#spell #1st #control
+#spell #3rd #control

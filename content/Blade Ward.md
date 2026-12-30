@@ -14,8 +14,10 @@ _[[Cantrip]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[Warding Spells I.md\|Warding Spells I]]       |
 
 ---
 

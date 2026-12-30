@@ -21,12 +21,10 @@ Hit or miss, the ice then bursts. The target and each [[Creature]] within 1 metr
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
+| [[Innate Spells I.md\|Innate Spells I]] |
 
 ---
 

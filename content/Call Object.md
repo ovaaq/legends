@@ -18,9 +18,8 @@ The object must weigh no more than 5 kg, must be able to fit in one hand, and ca
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
 | [[Spacetime Spells I.md\|Spacetime Spells I]]   |
+| [[Spellthief Spells I.md\|Spellthief Spells I]] |
 
 ---
 

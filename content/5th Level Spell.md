@@ -16,6 +16,7 @@
 | [[Flamestrike.md\|Flamestrike]]             | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | Instant                                                                                      |
 | [[Greater Heal.md\|Greater Heal]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 20 metres       | Instant                                                                                      |
 | [[Hallow.md\|Hallow]]                       | 1 hour                                                 | F, V, S, M\* | 5    | Touch           | Permanent                                                                                    |
+| [[Harvest Soul.md\|Harvest Soul]]           | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 10 metres       | 1 minute                                                                                     |
 | [[Legend Lore.md\|Legend Lore]]             | 10 minutes                                             | F, V, S, M\* | 5    | Self            | Instant                                                                                      |
 | [[Maelstrom.md\|Maelstrom]]                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 5    | 40 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |
 | [[Modify Memory.md\|Modify Memory]]         | [[Triple Action.md\|Triple Action]] | V, S        | 5    | 10 metres       | <ul><li>[[Concentration.md\|Concentration]]</li><li>1 minute</li></ul>   |

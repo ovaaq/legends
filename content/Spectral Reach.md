@@ -14,8 +14,9 @@ _[[Cantrip]]_
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
 
 ---
 

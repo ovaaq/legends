@@ -26,7 +26,6 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 | [[Archfey Spells I.md\|Archfey Spells I]]       |
 | [[Necromancy Spells I.md\|Necromancy Spells I]] |
 | [[Pact Spellcasting.md\|Pact Spellcasting]]     |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
 | [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---

@@ -4,7 +4,7 @@ _[[2nd Level Spell]]_
 **Components**:: F, V, S
 **Mana**:: 2
 **Range**:: Self
-**Duration**:: 8 hours
+**Duration**:: Instant
 
 **Effect**:: A dark powers fly from your hands. Each [[Creature]] in a 4-metre [[Cone]] must make an [[Agility Saving Throw]].
 

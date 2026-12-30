@@ -31,6 +31,7 @@ Choose one of the d12s rolled. The number on that die determines the attack's [[
 
 | Related Talents                                            |
 | ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]] |
 
 ---

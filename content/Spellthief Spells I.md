@@ -19,13 +19,11 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 -
 -
 -
--
--
 
 ##### 1st Level Spells
 
--
--
+- [[Anti Teleport Aura]]
+- [[Call Object]]
 -
 -
 -

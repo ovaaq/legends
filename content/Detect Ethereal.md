@@ -16,8 +16,8 @@ The spell is blocked by 30 centimetres of stone, dirt, or wood; 2.5 centimetres 
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Divination Spells I.md\|Divination Spells I]] |
 | [[Knowledge Spells I.md\|Knowledge Spells I]]   |
-| [[Necromancy Spells I.md\|Necromancy Spells I]] |
 
 ---
 

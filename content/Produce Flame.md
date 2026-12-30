@@ -16,6 +16,7 @@ When you cast this spell, and as a [[Double Action]] on a later [[Turn]] before 
 
 | Related Talents                                                          |
 | ------------------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]               |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |
 
 ---

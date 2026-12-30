@@ -17,6 +17,7 @@ _A [[Weapon]], not consumed by the spell._
 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
+| [[Divination Spells I.md\|Divination Spells I]] |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 

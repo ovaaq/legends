@@ -19,8 +19,9 @@ While animated, a piece of parchment can:
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 
 ---
 

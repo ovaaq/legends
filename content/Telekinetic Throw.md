@@ -14,10 +14,10 @@ _\*Small Object_
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
-| [[Dwarven Spells I.md\|Dwarven Spells I]]       |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Dwarven Spells I.md\|Dwarven Spells I]]     |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

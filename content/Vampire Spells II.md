@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-These spells are added to your [[Innate Spell List]]. Additionally, choose two [[1st Level Spell]] from this list and add them to your [[Learned Innate Spells]].
+These spells are added to your [[Innate Spell List]]. Additionally, choose two [[2nd Level Spell]] from this list and add them to your [[Learned Innate Spells]].
 
 ##### 2nd Level Spells
 

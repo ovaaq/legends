@@ -14,18 +14,15 @@ _\*When a [[Creature]] you can see within range takes [[Elemental Damage]]._
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Draconic Spells I.md\|Draconic Spells I]]     |
-| [[Elemental Spells I.md\|Elemental Spells I]]   |
-| [[Innate Spells I.md\|Innate Spells I]]         |
-| [[Life Spells I.md\|Life Spells I]]             |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[Symbiote Spells I.md\|Symbiote Spells I]]     |
-| [[Warding Spells I.md\|Warding Spells I]]       |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]]       |
+| [[Draconic Spells I.md\|Draconic Spells I]]   |
+| [[Elemental Spells I.md\|Elemental Spells I]] |
+| [[Innate Spells I.md\|Innate Spells I]]       |
+| [[Life Spells I.md\|Life Spells I]]           |
+| [[Symbiote Spells I.md\|Symbiote Spells I]]   |
+| [[Warding Spells I.md\|Warding Spells I]]     |
 
 ---
 

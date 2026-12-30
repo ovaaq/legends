@@ -19,7 +19,6 @@ If you score a [[Critical Hit]], the target’s [[Walking Speed]] is reduced by 
 | [[Draconic Spells I.md\|Draconic Spells I]]           |
 | [[Elemental Spells I.md\|Elemental Spells I]]         |
 | [[Innate Spells I.md\|Innate Spells I]]               |
-| [[Necromancy Spells I.md\|Necromancy Spells I]]       |
 | [[Spellblade Spells I.md\|Spellblade Spells I]]       |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |
 

@@ -7,7 +7,7 @@ _You have learned to siphon vitality from living creatures, turning their essenc
 
 **Vampiric Bite.** As a [[Double Action]], make a [[Melee Attack]] with [[Instinct]] [[Rank]] + [[Precision]] or [[Strength]]. On a hit, deal 1d8 + [[Precision]] or [[Strength]] [[Piercing Damage]]. Additionally, if the target is a living [[Creature]], you gain 1 [[Blood Die]].
 
-**Vital Surge.** As an [[Action]], you can spend a number of [[Blood Die|Blood Dice]] up to [[Instinct]] [[Rank]] to regain a number of [[Hit Point|Hit Points]] equal to the total rolled.
+**Vital Surge.** As a [[Double Action]], you can spend a number of [[Blood Die|Blood Dice]] up to [[Instinct]] [[Rank]] to regain a number of [[Hit Point|Hit Points]] equal to the total rolled.
 
 **Tree**:: [[Vampire Talent Tree]]
 **Group**:: [[Innate Talent]]
@@ -15,4 +15,4 @@ _You have learned to siphon vitality from living creatures, turning their essenc
 
 ---
 
-#talent #innate #vampire #offensive #support
+#talent #innate #vampire #offensive #defensive

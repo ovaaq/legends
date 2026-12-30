@@ -12,15 +12,14 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Archfey Spells I.md\|Archfey Spells I]]       |
-| [[Beast Spells I.md\|Beast Spells I]]           |
-| [[Elemental Spells I.md\|Elemental Spells I]]   |
-| [[Elven Spells I.md\|Elven Spells I]]           |
-| [[Spacetime Spells I.md\|Spacetime Spells I]]   |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Archfey Spells I.md\|Archfey Spells I]]     |
+| [[Beast Spells I.md\|Beast Spells I]]         |
+| [[Elemental Spells I.md\|Elemental Spells I]] |
+| [[Elven Spells I.md\|Elven Spells I]]         |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]   |
 
 ---
 

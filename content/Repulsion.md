@@ -24,7 +24,6 @@ Until the spell ends, a 2-metre [[Aura]] around you keeps pushing. A [[Hostile]]
 | Related Talents                                                |
 | -------------------------------------------------------------- |
 | [[Arcane Spells III.md\|Arcane Spells III]] |
-| [[Warding Spells I.md\|Warding Spells I]]   |
 
 ---
 

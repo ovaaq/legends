@@ -20,6 +20,7 @@ The flame can be covered or hidden, but not smothered. You can dismiss it by tou
 
 | Related Talents                                                |
 | -------------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]]     |
 | [[Dwarven Spells II.md\|Dwarven Spells II]] |
 
 ---

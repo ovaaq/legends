@@ -1,5 +1,5 @@
 - [[Study of Wildlore]]
-  - [[wl1]]
+  - [[Natural Lecture]]
     - [[wl2]]
       - [[wl3]]
         - [[wl4]]

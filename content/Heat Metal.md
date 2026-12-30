@@ -23,6 +23,7 @@ A [[Creature]] holding or wearing the [[Object]] must make a [[Constitution Savi
 | ------------------------------------------------------------------ |
 | [[Dwarven Spells II.md\|Dwarven Spells II]]     |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
+| [[Natural Lecture.md\|Natural Lecture]]         |
 
 ---
 

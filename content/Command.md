@@ -24,8 +24,8 @@ _[[1st Level Spell]]_
 
 | Related Talents                                              |
 | ------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]   |
 | [[Vampire Spells I.md\|Vampire Spells I]] |
-| [[Warding Spells I.md\|Warding Spells I]] |
 
 ---
 

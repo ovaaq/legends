@@ -8,7 +8,6 @@
 | [[Alter Sky.md\|Alter Sky]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self      | 1 hour                                                             |
 | [[Animal Friendship.md\|Animal Friendship]]                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 day                                                              |
 | [[Animate Rope.md\|Animate Rope]]                                 | [[Double Action.md\|Double Action]] | F, V, S, M\* | 1    | 10 metres | [[Concentration.md\|Concentration]], 10 minutes |
-| [[Anti Teleport Aura.md\|Anti Teleport Aura]]                     | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | [[Concentration.md\|Concentration]], 10 minutes |
 | [[Aurora Burst.md\|Aurora Burst]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 20 metres | Instant                                                            |
 | [[Bane.md\|Bane]]                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Bark Armour.md\|Bark Armour]]                                   | [[Double Action.md\|Double Action]] | F, V, S     | 1    | Self      | 1 minute                                                           |
@@ -51,7 +50,6 @@
 | [[Guidance.md\|Guidance]]                                         | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Touch     | 8 hours                                                            |
 | [[Guiding Bolt.md\|Guiding Bolt]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres | Instant                                                            |
 | [[Hail of Thorns.md\|Hail of Thorns]]                             | [[Triple Action.md\|Triple Action]] | F, S        | 1    | 2 metres  | Instant                                                            |
-| [[Harvest Soul.md\|Harvest Soul]]                                 | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 10 metres | 1 minute                                                           |
 | [[Healing Word.md\|Healing Word]]                                 | [[Action.md\|Action]]               | V           | 1    | 20 metres | Instant                                                            |
 | [[Hellish rebuke.md\|Hellish rebuke]]                             | [[Reaction]]\*                                          | V, S        | 1    | 20 metres | Instant                                                            |
 | [[Heroism.md\|Heroism]]                                           | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Touch     | [[Concentration.md\|Concentration]], 1 minute   |
@@ -98,10 +96,9 @@
 | [[Summon Tiny Construct.md\|Summon Tiny Construct]]               | [[Triple Action.md\|Triple Action]] | F, V, S, M\* | 1    | 4 metres  | 1 hour                                                             |
 | [[Summon Tiny Elemental.md\|Summon Tiny Elemental]]               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 4 metres  | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Tailwind Strike.md\|Tailwind Strike]]                           | [[Action.md\|Action]]               | S           | 1    | Self      | Instant                                                            |
-| [[Telepathy.md\|Telepathy]]                                       | [[Double Action.md\|Double Action]] | S           | 1    | Self      | 10 minutes                                                         |
 | [[Temporal Life.md\|Temporal Life]]                               | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 hour                                                             |
 | [[Thunderous Smite.md\|Thunderous Smite]]                         | [[Action]]\*                                            | F, V        | 1    | Self      | Instant                                                            |
-| [[Thunderwave.md\|Thunderwave]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | Instant                                                            |
+| [[Thunderwave.md\|Thunderwave]]                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self      | Instant                                                            |
 | [[Unearthly Chorus.md\|Unearthly Chorus]]                         | [[Triple Action.md\|Triple Action]] | V           | 1    | 20 metres | [[Concentration.md\|Concentration]], 1 hour     |
 | [[Unseen Servant.md\|Unseen Servant]]                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 hour                                                             |
 | [[Wind Step.md\|Wind Step]]                                       | [[Action.md\|Action]]               | V, S        | 1    | Self      | 1 [[Turn]]                                                         |

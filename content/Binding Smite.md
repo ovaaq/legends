@@ -21,8 +21,11 @@ A [[Creature]] bound this way can't teleport.
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Spacetime Spells I.md\|Spacetime Spells I]]   |
+| [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[Warding Spells I.md\|Warding Spells I]]       |
 
 ---
 

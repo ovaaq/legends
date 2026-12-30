@@ -10,11 +10,11 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | Spell Level                                                | Spell Count |
 | ---------------------------------------------------------- | ----------- |
 | [[Cantrip.md\|Cantrip]]                 | 68          |
-| [[1st Level Spell.md\|1st Level Spell]] | 107         |
+| [[1st Level Spell.md\|1st Level Spell]] | 104         |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 88          |
-| [[3rd Level Spell.md\|3rd Level Spell]] | 78          |
-| [[4th Level Spell.md\|4th Level Spell]] | 47          |
-| [[5th Level Spell.md\|5th Level Spell]] | 29          |
+| [[3rd Level Spell.md\|3rd Level Spell]] | 79          |
+| [[4th Level Spell.md\|4th Level Spell]] | 48          |
+| [[5th Level Spell.md\|5th Level Spell]] | 30          |
 | [[6th Level Spell.md\|6th Level Spell]] | 19          |
 
 Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spell|Spells]] by the type of magic they use.
@@ -313,7 +313,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Necrosis.md\|Necrosis]]                                                                       | [[Double Action.md\|Double Action]] | V, S        | 3    | Touch               | 1 minute                                                           |
 | [[Necrotic Bolt.md\|Necrotic Bolt]]                                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 40 metres           | Instant                                                            |
 | [[Negate Strike.md\|Negate Strike]]                                                             | [[Reaction]]\*                                          | F, V, S     | 3    | Self                | Instant                                                            |
-| [[Night Raid.md\|Night Raid]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self                | 8 hours                                                            |
+| [[Night Raid.md\|Night Raid]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | Self                | Instant                                                            |
 | [[Nightmare.md\|Nightmare]]                                                                     | 10 minutes                                             | F, V, S     | 4    | Unlimited           | 8 hours                                                            |
 | [[Obscure Senses.md\|Obscure Senses]]                                                           | [[Triple Action.md\|Triple Action]] | F, V, S     | 2    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Parasite.md\|Parasite]]                                                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 10 metres           | [[Concentration.md\|Concentration]], 1 minute   |
@@ -437,7 +437,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Thunderbolt.md\|Thunderbolt]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres           | Instant                                                            |
 | [[Thunderclap.md\|Thunderclap]]                                                                 | [[Triple Action.md\|Triple Action]] | S           | 0    | 20 metres           | Instant                                                            |
 | [[Thunderous Smite.md\|Thunderous Smite]]                                                       | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
-| [[Thunderwave.md\|Thunderwave]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres           | Instant                                                            |
+| [[Thunderwave.md\|Thunderwave]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self                | Instant                                                            |
 | [[Tidal Wave.md\|Tidal Wave]]                                                                   | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 40 metres           | Instant                                                            |
 | [[Time Skip Spell.md\|Time Skip Spell]]                                                         | [[Double Action.md\|Double Action]] | F, V, S     | 3    | 20 metres           | Instant                                                            |
 | [[Time Stuff.md\|Time Stuff]]                                                                   | [[Triple Action.md\|Triple Action]] | V           | 6    | Self                | Instant                                                            |
@@ -487,19 +487,23 @@ Innervate
 [[Living Flame]]
 Eruption
 
-| Spell                                                                      | Casting                                                | Components  | Mana | Range     | Duration |
-| -------------------------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | --------- | -------- |
-| [[Frostbite.md\|Frostbite]]                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres | Instant  |
-| [[Poison Spray.md\|Poison Spray]]                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 4 metres  | Instant  |
-| [[Protective Ward.md\|Protective Ward]]                 | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant  |
-| [[Shadow Tendril.md\|Shadow Tendril]]                   | [[Triple Action.md\|Triple Action]] | F, V        | 0    | 20 metres | Instant  |
-| [[Shocking Grasp.md\|Shocking Grasp]]                   | [[Double Action.md\|Double Action]] | V, S,       | 0    | Touch     | Instant  |
-| [[98 - Meta/Templates/Spell Template.md\|Spell Template]]                  | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant  |
-| [[Thorn Dart.md\|Thorn Dart]]                           | [[Triple Action.md\|Triple Action]] | F, S, M\*    | 0    | 10 metres | Instant  |
-| [[Toxic Torrent.md\|Toxic Torrent]]                     | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 4 metres  | Instant  |
-| [[Transposition.md\|Transposition]]                     | [[Double Action.md\|Double Action]] | F, V, S     | 2    | 10 metres | Instant  |
-| [[Nearest Summoning Stone.md\|Nearest Summoning Stone]] | 1 minute                                               | F, V, S, M\* | 3    | 20 metres | Instant  |
-| [[Ray of Enfeeblement.md\|Ray of Enfeeblement]]         | [[Double Action.md\|Double Action]] | F, V, S     | 3    | 10 metres | Instant  |
+| Spell                                                                      | Casting                                                | Components  | Mana | Range     | Duration                                                           |
+| -------------------------------------------------------------------------- | ------------------------------------------------------ | ----------- | ---- | --------- | ------------------------------------------------------------------ |
+| [[Cause Pain.md\|Cause Pain]]                           | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
+| [[Frostbite.md\|Frostbite]]                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 20 metres | Instant                                                            |
+| [[Poison Spray.md\|Poison Spray]]                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 0    | 4 metres  | Instant                                                            |
+| [[Protective Ward.md\|Protective Ward]]                 | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
+| [[Shadow Tendril.md\|Shadow Tendril]]                   | [[Triple Action.md\|Triple Action]] | F, V        | 0    | 20 metres | Instant                                                            |
+| [[Shocking Grasp.md\|Shocking Grasp]]                   | [[Double Action.md\|Double Action]] | V, S,       | 0    | Touch     | Instant                                                            |
+| [[98 - Meta/Templates/Spell Template.md\|Spell Template]]                  | **▶▶▶⚡〇**                                              | F, V, S, M\* | 0    | 20 metres | Instant                                                            |
+| [[Thorn Dart.md\|Thorn Dart]]                           | [[Triple Action.md\|Triple Action]] | F, S, M\*    | 0    | 10 metres | Instant                                                            |
+| [[Toxic Torrent.md\|Toxic Torrent]]                     | [[Triple Action.md\|Triple Action]] | V, S        | 0    | 4 metres  | Instant                                                            |
+| [[Destroy Light.md\|Destroy Light]]                     | **▶▶▶⚡〇**                                              | F, V, S, M\* | 1    | 20 metres | Instant                                                            |
+| [[Eavesdrop.md\|Eavesdrop]]                             | **▶▶▶⚡〇**                                              | F, V, S, M\* | 1    | 10 metres | [[Concentration.md\|Concentration]], 10 minutes |
+| [[Past Magic.md\|Past Magic]]                           | **▶▶▶⚡〇**                                              | F, V, S, M\* | 1    | 20 metres | Instant                                                            |
+| [[Transposition.md\|Transposition]]                     | [[Double Action.md\|Double Action]] | F, V, S     | 2    | 10 metres | Instant                                                            |
+| [[Nearest Summoning Stone.md\|Nearest Summoning Stone]] | 1 minute                                               | F, V, S, M\* | 3    | 20 metres | Instant                                                            |
+| [[Ray of Enfeeblement.md\|Ray of Enfeeblement]]         | [[Double Action.md\|Double Action]] | F, V, S     | 3    | 10 metres | Instant                                                            |
 
 [[Stasis]]
 

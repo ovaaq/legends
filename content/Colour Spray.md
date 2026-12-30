@@ -19,13 +19,9 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Projection Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[Warding Spells I.md\|Warding Spells I]]       |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

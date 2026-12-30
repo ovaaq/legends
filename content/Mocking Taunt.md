@@ -18,6 +18,7 @@ _[[Cantrip]]_
 
 | Related Talents                                            |
 | ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]] |
 
 ---

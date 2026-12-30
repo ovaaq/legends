@@ -7,11 +7,9 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### Cantrips
 
--
--
--
--
--
+- [[Guiding Strike]]
+- [[Psychic Shock]]
+- [[Starry Wisp]]
 -
 -
 -
@@ -22,30 +20,30 @@ These spells are added to your [[Arcane Spell List]]. Additionally, choose two [
 
 ##### 1st Level Spells
 
-- [[Absorb Elements]]
-- [[Alarm]]
-- [[Animate Rope]]
-- [[Arcane Arrow]]
-- [[Call Object]]
-- [[Charm Humanoid]]
-- [[Chromatic Orb]]
-- [[Colour Spray]]
 - [[Comprehend Languages]]
-- [[Disguise Self]]
-- [[Fog Cloud]]
-- [[Frost Armour]]
-- [[Grease]]
-- [[Hold Beast]]
-- [[Ice Knife]]
-- [[Identify]]
-- [[Illusory Script]]
-- [[Long Strider]]
-- [[Silent Image]]
-- [[Sleep]]
-- [[Summon Weapon]]
-- [[Floating Disk]]
-- [[Thunderwave]]
-- [[Lightning Arc]]
+- [[Detect Ethereal]]
+- [[Detect Undead]]
+- [[Empathetic Connection]]
+- [[Faerie Fire]]
+- [[Guidance]]
+- [[Identify Magic learn objects]]
+- [[Sense Spirits]]
+- [[Past Magic]]
+- [[Guiding Bolt]]
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 -
 
 **Tree**:: [[Divination Talent Tree]]

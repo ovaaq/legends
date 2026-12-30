@@ -16,9 +16,10 @@ _[[Cantrip]]_
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Dwarven Spells I.md\|Dwarven Spells I]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Dwarven Spells I.md\|Dwarven Spells I]]     |
+| [[Spacetime Spells I.md\|Spacetime Spells I]] |
 
 ---
 

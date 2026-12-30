@@ -17,7 +17,7 @@ _[[Cantrip]]_
 | ------------------------------------------------------------------ |
 | [[Divine Spellcasting.md\|Divine Spellcasting]] |
 | [[Life Spells I.md\|Life Spells I]]             |
-| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Warding Spells I.md\|Warding Spells I]]       |
 
 ---
 

@@ -15,14 +15,13 @@ On a hit, the target takes 1d8 [[Piercing Damage]] or [[Slashing Damage]] (your 
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Beast Spells I.md\|Beast Spells I]]           |
-| [[Draconic Spells I.md\|Draconic Spells I]]     |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[Symbiote Spells I.md\|Symbiote Spells I]]     |
-| [[Vampire Spells I.md\|Vampire Spells I]]       |
-| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Beast Spells I.md\|Beast Spells I]]       |
+| [[Draconic Spells I.md\|Draconic Spells I]] |
+| [[Symbiote Spells I.md\|Symbiote Spells I]] |
+| [[Vampire Spells I.md\|Vampire Spells I]]   |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

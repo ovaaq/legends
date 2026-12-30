@@ -14,6 +14,7 @@ _[[Cantrip]]_
 
 | Related Talents                                              |
 | ------------------------------------------------------------ |
+| [[Arcane Spells I.md\|Arcane Spells I]]   |
 | [[Dwarven Spells I.md\|Dwarven Spells I]] |
 
 ---

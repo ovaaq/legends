@@ -14,12 +14,9 @@ When the grease appears, each creature standing in its area must succeed on a [[
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                                    |
-| ------------------------------------------------------------------ |
-| [[Arcane Spells I.md\|Arcane Spells I]]         |
-| [[Divination Spells I.md\|Divination Spells I]] |
-| [[Spellblade Spells I.md\|Spellblade Spells I]] |
-| [[Warding Spells I.md\|Warding Spells I]]       |
+| Related Talents                                            |
+| ---------------------------------------------------------- |
+| [[Arcane Spells I.md\|Arcane Spells I]] |
 
 ---
 

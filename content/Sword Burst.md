@@ -18,8 +18,9 @@ _[[Cantrip]]_
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Spellblade Spells I.md\|Spellblade Spells I]] |
 
 ---
 

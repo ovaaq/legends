@@ -1,4 +1,4 @@
-_[[1st Level Spell]]_
+_[[5th Level Spell]]_
 
 ![[Work in Progress]]
 
@@ -19,4 +19,4 @@ _[[1st Level Spell]]_
 
 ---
 
-#spell #1st #offensive #support
+#spell #5th #offensive #support

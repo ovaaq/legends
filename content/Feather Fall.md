@@ -1,7 +1,5 @@
 _[[1st Level Spell]]_
 
-![[Work in Progress]]
-
 **Casting**:: [[Reaction]]\*
 **Components**:: F, V
 **Mana**:: 1
@@ -23,7 +21,6 @@ _\*When a [[Creature]] within range of you falls._
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |
 | [[Elemental Spells I.md\|Elemental Spells I]]   |
-| [[Spacetime Spells I.md\|Spacetime Spells I]]   |
 
 ---
 
