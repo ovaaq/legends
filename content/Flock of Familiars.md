@@ -16,9 +16,10 @@ While they are within 1 kilometre, you can speak to them telepathically and use 
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Beast Spells II.md\|Beast Spells II]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Beast Spells II.md\|Beast Spells II]]       |
+| [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---
 

@@ -4,7 +4,7 @@ There are also additional conditions which add rules to the [[Frightened]] condi
 
 **Fight.** You must move toward the source of your fear and, if possible, use your Actions to attack it. You cannot willingly move farther away from the source.
 
-**Flight.** You must move away from the source of your fear by the safest available route. If possible, you must use your Actions to [[Dash]], [[Sprint]] or otherwise increase the distance between you and the source.
+**Flight.** You must move away from the source of your fear by the safest available route. If possible, you must use your Actions to [[Dash]] or otherwise increase the distance between you and the source.
 
 **Freeze.** You are [[Immobilized]] by the fear.
 

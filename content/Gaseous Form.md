@@ -16,8 +16,9 @@ The target has [[Resistance]] to [[Physical Damage]], can't fall [[Prone]], and 
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Wildlore Spells III.md\|Wildlore Spells III]] |
 
 ---
 

@@ -16,8 +16,10 @@ _[[Cantrip]]_
 | ------------------------------------------------------------------ |
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]     |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

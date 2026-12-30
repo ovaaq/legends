@@ -12,9 +12,10 @@ _[[Cantrip]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Innate Spells I.md\|Innate Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Innate Spells I.md\|Innate Spells I]]     |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

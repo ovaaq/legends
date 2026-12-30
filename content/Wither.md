@@ -21,8 +21,9 @@ If the target is a [[Plant]], increase the damage by 1d6. Ordinary plants in the
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
 
 ---
 

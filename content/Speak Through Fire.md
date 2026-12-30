@@ -19,6 +19,7 @@ Until the spell ends, sounds near one fire can be heard at the other, and faces 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

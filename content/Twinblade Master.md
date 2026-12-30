@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-You gain a +1 bonus to [[Evasion Class]] while you are wielding a separate melee weapon in each hand.
+something else
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

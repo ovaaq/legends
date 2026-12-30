@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-As an [[Action]], you can make a quick punch that is an [[Unarmed Strike]], but it deals 1d4 + ½ [[Strength]] [[Bludgeoning Damage]].
+As an [[Action]], you can make a quick punch that is an [[Unarmed Strike]], but it deals 1d8 + ½ [[Strength]] [[Bludgeoning Damage]].
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

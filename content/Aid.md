@@ -12,11 +12,12 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Beast Spells II.md\|Beast Spells II]]     |
-| [[Harmony Spells II.md\|Harmony Spells II]] |
-| [[Life Spells II.md\|Life Spells II]]       |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Beast Spells II.md\|Beast Spells II]]       |
+| [[Harmony Spells II.md\|Harmony Spells II]]   |
+| [[Life Spells II.md\|Life Spells II]]         |
+| [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---
 

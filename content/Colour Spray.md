@@ -25,6 +25,7 @@ _[[1st Level Spell]]_
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 | [[Warding Spells I.md\|Warding Spells I]]       |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

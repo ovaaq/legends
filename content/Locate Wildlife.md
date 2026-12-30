@@ -18,6 +18,7 @@ _[[2nd Level Spell]]_
 | ------------------------------------------------------------------ |
 | [[Beast Spells II.md\|Beast Spells II]]         |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

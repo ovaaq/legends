@@ -16,9 +16,10 @@ Choose sight or hearing. You use that sense as if you stood where the sensor is,
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Arcane Spells III.md\|Arcane Spells III]] |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Arcane Spells III.md\|Arcane Spells III]]     |
+| [[Wildlore Spells III.md\|Wildlore Spells III]] |
 
 ---
 

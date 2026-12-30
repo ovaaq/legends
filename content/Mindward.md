@@ -20,6 +20,7 @@ _\*1 gram of [[Topaz Dust]], consumed by the spell._
 | [[Knowledge Spells I.md\|Knowledge Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]   |
 | [[Warding Spells I.md\|Warding Spells I]]     |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]   |
 
 ---
 

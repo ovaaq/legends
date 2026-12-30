@@ -25,6 +25,7 @@ When the spell ends, weariness catches up with the target. It has 1 fewer [[Acti
 | [[Arcane Spells III.md\|Arcane Spells III]]       |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
 | [[War Spells III.md\|War Spells III]]             |
+| [[Wildlore Spells III.md\|Wildlore Spells III]]   |
 
 ---
 

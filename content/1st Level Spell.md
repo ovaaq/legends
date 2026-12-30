@@ -43,6 +43,7 @@
 | [[Fire Blast.md\|Fire Blast]]                                     | [[Action.md\|Action]]               | V, S        | 1    | 10 metres | Instant                                                            |
 | [[Floating Disk.md\|Floating Disk]]                               | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 10 metres | 1 hour                                                             |
 | [[Fog Cloud.md\|Fog Cloud]]                                       | [[Double Action.md\|Double Action]] | F, V, S     | 1    | 40 metres | [[Concentration.md\|Concentration]], 1 hour     |
+| [[Freezing Smite.md\|Freezing Smite]]                             | [[Action]]\*                                            | F, V        | 1    | Self      | Instant                                                            |
 | [[Frost Armour.md\|Frost Armour]]                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self      | 1 hour                                                             |
 | [[Frostbolt.md\|Frostbolt]]                                       | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres | Instant                                                            |
 | [[Grease.md\|Grease]]                                             | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres | 1 minute                                                           |

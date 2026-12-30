@@ -16,8 +16,9 @@ A target that is underwater when you cast the spell rises to the surface at a sp
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---
 

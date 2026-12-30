@@ -25,6 +25,7 @@ _\*When a [[Creature]] you can see within range takes [[Elemental Damage]]._
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
 | [[Symbiote Spells I.md\|Symbiote Spells I]]     |
 | [[Warding Spells I.md\|Warding Spells I]]       |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

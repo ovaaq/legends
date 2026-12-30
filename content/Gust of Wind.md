@@ -24,6 +24,7 @@ Moving towards you inside the [[Line]] costs double movement. The wind scatters 
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

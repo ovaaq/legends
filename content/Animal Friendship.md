@@ -17,12 +17,13 @@ While the target is [[Charmed]], you have [[Advantage]] on [[Animal Handling]] [
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Angelic Spells I.md\|Angelic Spells I]] |
-| [[Archfey Spells I.md\|Archfey Spells I]] |
-| [[Beast Spells I.md\|Beast Spells I]]     |
-| [[Harmony Spells I.md\|Harmony Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Angelic Spells I.md\|Angelic Spells I]]   |
+| [[Archfey Spells I.md\|Archfey Spells I]]   |
+| [[Beast Spells I.md\|Beast Spells I]]       |
+| [[Harmony Spells I.md\|Harmony Spells I]]   |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

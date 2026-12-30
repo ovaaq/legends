@@ -19,6 +19,7 @@ The change is only an illusion. It creates no weather, and the amount of light d
 | Related Talents                                                |
 | -------------------------------------------------------------- |
 | [[Draconic Spells I.md\|Draconic Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

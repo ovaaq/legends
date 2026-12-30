@@ -14,10 +14,11 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Alteration Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Beast Spells II.md\|Beast Spells II]]     |
-| [[Symbiote Spells I.md\|Symbiote Spells I]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Beast Spells II.md\|Beast Spells II]]       |
+| [[Symbiote Spells I.md\|Symbiote Spells I]]   |
+| [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---
 

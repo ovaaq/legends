@@ -9,7 +9,7 @@ _[[2nd Level Spell]]_
 **Effect**:: Choose a [[Humanoid]] that you can see within range. The target must make a [[Charisma Saving Throw]].
 
 **Critical Success:** No effect.
-**Success:** The target is [[Dazed]] until the start of your [[Turn]].
+**Success:** The target is [[Stuck]] until the start of your next [[Turn]].
 **Failure:** The target is [[Immobilized]].
 **Critical Failure:** The target is [[Immobilized]] and has [[Disadvantage]] on its first [[Saving Throw]] to end the [[Spell]].
 

@@ -15,6 +15,7 @@ _[[Cantrip]]_
 | Related Talents                                                          |
 | ------------------------------------------------------------------------ |
 | [[Innate Spells I.md\|Innate Spells I]]               |
+| [[Necromancy Spells I.md\|Necromancy Spells I]]       |
 | [[Spiritual Spellcasting.md\|Spiritual Spellcasting]] |
 
 ---

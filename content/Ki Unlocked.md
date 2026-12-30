@@ -12,9 +12,9 @@ Select two [[Ki Technique|Ki Techniques]] from the following list and add them t
 ##### 1st Level Ki Techniques
 
 - [[Ki Blast]]
-- [[Ki Recovery]]
 - [[Ki Strike]]
 - [[Ki Step]]
+- [[Ki-Infused Weapon]]
 
 **Perform Technique.** You can perform any of your [[Learned Ki Techniques]] by paying its [[Ki Point]] cost.
 

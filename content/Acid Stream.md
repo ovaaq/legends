@@ -16,8 +16,9 @@ While the spell lasts, the stream keeps flowing from your hand. As a [[Double Ac
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

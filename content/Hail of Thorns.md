@@ -17,10 +17,11 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Elven Spells I.md\|Elven Spells I]]   |
-| [[Nature Spells I.md\|Nature Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Elven Spells I.md\|Elven Spells I]]       |
+| [[Nature Spells I.md\|Nature Spells I]]     |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

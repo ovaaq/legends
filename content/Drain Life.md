@@ -21,6 +21,7 @@ On [[Critical Hit]] target also becomes [[Feeble]] until the start of your next 
 | [[Nature Spells III.md\|Nature Spells III]]       |
 | [[Symbiote Spells III.md\|Symbiote Spells III]]   |
 | [[Vampire Spells III.md\|Vampire Spells III]]     |
+| [[Wildlore Spells III.md\|Wildlore Spells III]]   |
 
 ---
 

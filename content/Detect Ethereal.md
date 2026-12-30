@@ -14,9 +14,10 @@ The spell is blocked by 30 centimetres of stone, dirt, or wood; 2.5 centimetres 
 
 **Type**:: [[Revelation Magic]]
 
-| Related Talents                                                  |
-| ---------------------------------------------------------------- |
-| [[Knowledge Spells I.md\|Knowledge Spells I]] |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Knowledge Spells I.md\|Knowledge Spells I]]   |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
 
 ---
 

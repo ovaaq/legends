@@ -20,6 +20,7 @@ _[[3rd Level Spell]]_
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[Symbiote Spells III.md\|Symbiote Spells III]]   |
+| [[Wildlore Spells III.md\|Wildlore Spells III]]   |
 
 ---
 

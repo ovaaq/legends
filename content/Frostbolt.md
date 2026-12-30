@@ -14,8 +14,9 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Evocation Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

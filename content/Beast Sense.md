@@ -21,6 +21,7 @@ While you use the beast's senses, you are [[Blinded]] and [[Deafened]] to your o
 | [[Beast Spells II.md\|Beast Spells II]]         |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 | [[Symbiote Spells II.md\|Symbiote Spells II]]   |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

@@ -18,10 +18,11 @@ The familiar shares your [[Turn]] and can [[Attack]]. It can speak one [[Languag
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                                |
-| -------------------------------------------------------------- |
-| [[Arcane Spells III.md\|Arcane Spells III]] |
-| [[Beast Spells III.md\|Beast Spells III]]   |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Arcane Spells III.md\|Arcane Spells III]]     |
+| [[Beast Spells III.md\|Beast Spells III]]       |
+| [[Wildlore Spells III.md\|Wildlore Spells III]] |
 
 ---
 

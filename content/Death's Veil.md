@@ -14,9 +14,10 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Vampire Spells I.md\|Vampire Spells I]] |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Vampire Spells I.md\|Vampire Spells I]]       |
 
 ---
 

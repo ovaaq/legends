@@ -10,6 +10,7 @@ You gain 2 additional [[Spirit Point|Spirit Points]].
 While in [[Ghost Form]]:
 
 - Your [[Walking Speed]] is halved.
+- [[Evasion Class]] gets -2 penalty.
 - You have [[Resistance]] to [[Physical Damage]].
 - [[Armour]] you wear loses its [[Protective]] property.
 - You can't become [[Stuck]], [[Restrained]] or [[Immobilized]].

@@ -16,10 +16,11 @@ While on the Ethereal Plane, you can see and hear the plane you originated from,
 
 **Type**:: [[Distortion Magic]]
 
-| Related Talents                                                  |
-| ---------------------------------------------------------------- |
-| [[Arcane Spells III.md\|Arcane Spells III]]   |
-| [[Archfey Spells III.md\|Archfey Spells III]] |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Arcane Spells III.md\|Arcane Spells III]]     |
+| [[Archfey Spells III.md\|Archfey Spells III]]   |
+| [[Wildlore Spells III.md\|Wildlore Spells III]] |
 
 ---
 

@@ -21,6 +21,7 @@ Until the spell ends, you know the direction and distance to the mark while it i
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Knowledge Spells II.md\|Knowledge Spells II]] |
 | [[Symbiote Spells II.md\|Symbiote Spells II]]   |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

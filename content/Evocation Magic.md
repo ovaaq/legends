@@ -28,6 +28,7 @@ _Flavour text._
 | [[Earth Tremor.md\|Earth Tremor]]         | [[Triple Action.md\|Triple Action]] | V, S        | 1    | Self       | Instant                                                          |
 | [[Faerie Fire.md\|Faerie Fire]]           | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 20 metres  | [[Concentration.md\|Concentration]], 1 minute |
 | [[Fire Blast.md\|Fire Blast]]             | [[Action.md\|Action]]               | V, S        | 1    | 10 metres  | Instant                                                          |
+| [[Freezing Smite.md\|Freezing Smite]]     | [[Action]]\*                                            | F, V        | 1    | Self       | Instant                                                          |
 | [[Frostbolt.md\|Frostbolt]]               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres  | Instant                                                          |
 | [[Guiding Bolt.md\|Guiding Bolt]]         | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres  | Instant                                                          |
 | [[Hellish rebuke.md\|Hellish rebuke]]     | [[Reaction]]\*                                          | V, S        | 1    | 20 metres  | Instant                                                          |

@@ -6,10 +6,10 @@ _[[2nd Level Spell]]_
 **Range**:: 10 metres
 **Duration**:: [[Concentration]], 1 minute
 
-**Effect**:: Choose a [[Creature]] that you can see within range. The target must make a [[Intelligence Saving Throw]].
+**Effect**:: Choose a [[Creature]] that you can see within range. The target must make an [[Intelligence Saving Throw]].
 
 **Critical Success:** No effect.
-**Success:** The target is [[Dazed]] until the start of your next [[Turn]].
+**Success:** The target has [[Disadvantage]] on all [[Intelligence]] [[Check|Checks]] until the start of your next [[Turn]].
 **Failure:** The target is [[Confused]].
 **Critical Failure:** The target is [[Confused]] and has [[Disadvantage]] on its first [[Saving Throw]] to end the [[Spell]].
 

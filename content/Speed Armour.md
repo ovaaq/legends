@@ -18,6 +18,7 @@ _[[2nd Level Spell]]_
 | ---------------------------------------------------------------- |
 | [[Symbiote Spells II.md\|Symbiote Spells II]] |
 | [[War Spells II.md\|War Spells II]]           |
+| [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---
 

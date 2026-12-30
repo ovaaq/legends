@@ -14,9 +14,10 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                          |
-| -------------------------------------------------------- |
-| [[Beast Spells I.md\|Beast Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Beast Spells I.md\|Beast Spells I]]       |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

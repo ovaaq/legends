@@ -25,6 +25,7 @@ The area becomes [[Difficult Terrain]] until someone clears it. Clearing a 1-met
 | -------------------------------------------------------------------- |
 | [[Dwarven Spells III.md\|Dwarven Spells III]]     |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
+| [[Wildlore Spells III.md\|Wildlore Spells III]]   |
 
 ---
 

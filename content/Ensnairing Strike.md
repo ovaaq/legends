@@ -19,12 +19,13 @@ The target, or a [[Creature]] that can reach it, can use a [[Double Action]] to 
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Dwarven Spells I.md\|Dwarven Spells I]] |
-| [[Nature Spells I.md\|Nature Spells I]]   |
-| [[War Spells I.md\|War Spells I]]         |
-| [[Warding Spells I.md\|Warding Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Dwarven Spells I.md\|Dwarven Spells I]]   |
+| [[Nature Spells I.md\|Nature Spells I]]     |
+| [[War Spells I.md\|War Spells I]]           |
+| [[Warding Spells I.md\|Warding Spells I]]   |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

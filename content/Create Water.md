@@ -17,9 +17,10 @@ _[[2nd Level Spell]]_
 
 **Type**:: [[Conjuration Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Nature Spells II.md\|Nature Spells II]] |
+| Related Talents                                                  |
+| ---------------------------------------------------------------- |
+| [[Nature Spells II.md\|Nature Spells II]]     |
+| [[Wildlore Spells II.md\|Wildlore Spells II]] |
 
 ---
 

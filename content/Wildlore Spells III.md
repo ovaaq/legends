@@ -3,24 +3,22 @@
 
 _Flavour text._
 
-![[Work in Progress]]
-
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
 ##### 3rd Level Spells
 
--
--
--
--
--
--
--
--
--
--
--
--
+- [[Blink]]
+- [[Clairvoyance]]
+- [[Destroy Mana]]
+- [[Drain Life]]
+- [[Erupting Earth]]
+- [[Fly]]
+- [[Gaseous Form]]
+- [[Greater Familiar]]
+- [[Haste]]
+- [[Lightning Steed]]
+- [[Slow]]
+- [[Water Breathing]]
 -
 -
 -

@@ -25,6 +25,7 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Innate Spells I.md\|Innate Spells I]]         |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

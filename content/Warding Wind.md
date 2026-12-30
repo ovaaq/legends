@@ -25,6 +25,7 @@ _[[2nd Level Spell]]_
 | [[Life Spells II.md\|Life Spells II]]           |
 | [[Spell Runes.md\|Spell Runes]]                 |
 | [[War Spells II.md\|War Spells II]]             |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

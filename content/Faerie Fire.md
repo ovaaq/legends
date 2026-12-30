@@ -20,6 +20,7 @@ Any attack roll against an affected creature or object has advantage if the atta
 | ---------------------------------------------------------------- |
 | [[Elven Spells I.md\|Elven Spells I]]         |
 | [[Knowledge Spells I.md\|Knowledge Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]   |
 
 ---
 

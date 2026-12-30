@@ -3,38 +3,36 @@
 
 _Flavour text._
 
-![[Work in Progress]]
-
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
 ##### Cantrips
 
--
--
--
--
--
--
--
--
--
--
+- [[Chill Touch]]
+- [[Close Wounds]]
+- [[Infestation]]
+- [[Mind Sliver]]
+- [[Mortal Dread]]
+- [[Sapping Sting]]
+- [[Spectral Grasp]]
+- [[Venom Fang]]
+- [[Witchcraft]]
+- [[Withering Touch]]
 -
 -
 
 ##### 1st Level Spells
 
--
--
--
--
--
--
--
--
--
--
--
+- [[Bane]]
+- [[Cause Fear]]
+- [[Death's Veil]]
+- [[Detect Ethereal]]
+- [[Detect Undead]]
+- [[Protection from Spirits]]
+- [[Ray of Sickness]]
+- [[Shadow Cloak]]
+- [[Silent Image]]
+- [[Summon Lesser Spirit]]
+- [[Wither]]
 -
 -
 -

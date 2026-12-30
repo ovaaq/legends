@@ -20,6 +20,7 @@ _[[1st Level Spell]]_
 | [[Elven Spells I.md\|Elven Spells I]]           |
 | [[Spacetime Spells I.md\|Spacetime Spells I]]   |
 | [[Spellblade Spells I.md\|Spellblade Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

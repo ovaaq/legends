@@ -17,12 +17,13 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                  |
-| ---------------------------------------------------------------- |
-| [[Afterlife Spells I.md\|Afterlife Spells I]] |
-| [[Pact Spellcasting.md\|Pact Spellcasting]]   |
-| [[Vampire Spells I.md\|Vampire Spells I]]     |
-| [[War Spells I.md\|War Spells I]]             |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Afterlife Spells I.md\|Afterlife Spells I]]   |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
+| [[Vampire Spells I.md\|Vampire Spells I]]       |
+| [[War Spells I.md\|War Spells I]]               |
 
 ---
 

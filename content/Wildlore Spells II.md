@@ -3,37 +3,35 @@
 
 _Flavour text._
 
-![[Work in Progress]]
-
 These spells are added to your [[Arcane Spell List]]. Additionally, choose two [[Spell|Spells]] from this list and add them to your [[Spellbook]].
 
 ##### 2nd Level Spells
 
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
--
+- [[Aid]]
+- [[Air Bubble]]
+- [[Animal Messenger]]
+- [[Beast Sense]]
+- [[Create Water]]
+- [[Darkness]]
+- [[Earthbind]]
+- [[Enhance Ability]]
+- [[Enthral]]
+- [[Flock of Familiars]]
+- [[Icewind]]
+- [[Invisibility]]
+- [[Levitate]]
+- [[Locate Wildlife]]
+- [[Pass Without Trace]]
+- [[Speak Through Fire]]
+- [[Speed Armour]]
+- [[Spider Climb]]
+- [[Summon Beast]]
+- [[Trace]]
+- [[Warding Wind]]
+- [[Water Walk]]
+- [[Web]]
+- [[Fire Breath]]
+- [[Gust of Wind]]
 
 **Tree**:: [[Wildlore Talent Tree]]
 **Group**:: [[Arcane Talent]]

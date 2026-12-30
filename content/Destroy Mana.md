@@ -24,6 +24,7 @@ A [[Creature]] that uses [[Spell Slot|Spell Slots]] instead of [[Mana]] loses it
 | Related Talents                                                    |
 | ------------------------------------------------------------------ |
 | [[Symbiote Spells III.md\|Symbiote Spells III]] |
+| [[Wildlore Spells III.md\|Wildlore Spells III]] |
 
 ---
 

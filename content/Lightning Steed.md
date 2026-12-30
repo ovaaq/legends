@@ -16,8 +16,9 @@ When the steed moves through the space of another [[Creature]] or passes within 
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents |
-| --------------- |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Wildlore Spells III.md\|Wildlore Spells III]] |
 
 ---
 

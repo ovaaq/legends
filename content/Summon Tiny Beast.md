@@ -16,9 +16,10 @@ The [[Creature]] shares your [[Turn]], and you can mentally command it to act. I
 
 **Type**:: [[Summon Magic]]
 
-| Related Talents                                          |
-| -------------------------------------------------------- |
-| [[Beast Spells I.md\|Beast Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Beast Spells I.md\|Beast Spells I]]       |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

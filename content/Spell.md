@@ -10,7 +10,7 @@ Spells are divided into seven levels, from [[Cantrip]] to [[6th Level Spell]].
 | Spell Level                                                | Spell Count |
 | ---------------------------------------------------------- | ----------- |
 | [[Cantrip.md\|Cantrip]]                 | 68          |
-| [[1st Level Spell.md\|1st Level Spell]] | 106         |
+| [[1st Level Spell.md\|1st Level Spell]] | 107         |
 | [[2nd Level Spell.md\|2nd Level Spell]] | 87          |
 | [[3rd Level Spell.md\|3rd Level Spell]] | 78          |
 | [[4th Level Spell.md\|4th Level Spell]] | 47          |
@@ -22,7 +22,7 @@ Each [[Spell]] is also associated with a [[Strand of Magic]], which groups [[Spe
 | Type                                                           | Spell Count |
 | -------------------------------------------------------------- | ----------- |
 | [[Enchantment Magic.md\|Enchantment Magic]] | 60          |
-| [[Evocation Magic.md\|Evocation Magic]]     | 54          |
+| [[Evocation Magic.md\|Evocation Magic]]     | 55          |
 | [[Conjuration Magic.md\|Conjuration Magic]] | 51          |
 | [[Distortion Magic.md\|Distortion Magic]]   | 47          |
 | [[Warding Magic.md\|Warding Magic]]         | 38          |
@@ -208,6 +208,7 @@ Below are all [[Spell|Spells]] listed in alphabetical order.
 | [[Frailty.md\|Frailty]]                                                                         | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | 20 metres           | [[Concentration.md\|Concentration]], 1 minute   |
 | [[Freedom of Movement.md\|Freedom of Movement]]                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 4    | Touch               | 1 hour                                                             |
 | [[Freeze Area.md\|Freeze Area]]                                                                 | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | 20 metres           | 1 minute                                                           |
+| [[Freezing Smite.md\|Freezing Smite]]                                                           | [[Action]]\*                                            | F, V        | 1    | Self                | Instant                                                            |
 | [[Frost Armour.md\|Frost Armour]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | Self                | 1 hour                                                             |
 | [[Frostbolt.md\|Frostbolt]]                                                                     | [[Triple Action.md\|Triple Action]] | F, V, S     | 1    | 40 metres           | Instant                                                            |
 | [[Gaseous Form.md\|Gaseous Form]]                                                               | [[Triple Action.md\|Triple Action]] | F, V, S     | 3    | Touch               | [[Concentration.md\|Concentration]], 1 hour     |

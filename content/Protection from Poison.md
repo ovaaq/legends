@@ -14,9 +14,10 @@ _[[1st Level Spell]]_
 
 **Type**:: [[Warding Magic]]
 
-| Related Talents                                              |
-| ------------------------------------------------------------ |
-| [[Warding Spells I.md\|Warding Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Warding Spells I.md\|Warding Spells I]]   |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

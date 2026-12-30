@@ -17,6 +17,7 @@ _[[Cantrip]]_
 | -------------------------------------------------------------- |
 | [[Nature Spells I.md\|Nature Spells I]]     |
 | [[Symbiote Spells I.md\|Symbiote Spells I]] |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

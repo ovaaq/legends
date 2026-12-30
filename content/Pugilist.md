@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-Your [[Unarmed Strike|Unarmed Strikes]] deal 1d6 + [[Strength]] [[Bludgeoning Damage]].
+Your [[Unarmed Strike|Unarmed Strikes]] deal 1d8 + [[Strength]] [[Bludgeoning Damage]].
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

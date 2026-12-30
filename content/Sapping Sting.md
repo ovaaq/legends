@@ -12,10 +12,12 @@ _[[Cantrip]]_
 
 **Type**:: [[Decay Magic]]
 
-| Related Talents                                                  |
-| ---------------------------------------------------------------- |
-| [[Afterlife Spells I.md\|Afterlife Spells I]] |
-| [[Symbiote Spells I.md\|Symbiote Spells I]]   |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Afterlife Spells I.md\|Afterlife Spells I]]   |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Symbiote Spells I.md\|Symbiote Spells I]]     |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

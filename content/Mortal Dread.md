@@ -16,10 +16,11 @@ _[[Cantrip]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                                  |
-| ---------------------------------------------------------------- |
-| [[Afterlife Spells I.md\|Afterlife Spells I]] |
-| [[Pact Spellcasting.md\|Pact Spellcasting]]   |
+| Related Talents                                                    |
+| ------------------------------------------------------------------ |
+| [[Afterlife Spells I.md\|Afterlife Spells I]]   |
+| [[Necromancy Spells I.md\|Necromancy Spells I]] |
+| [[Pact Spellcasting.md\|Pact Spellcasting]]     |
 
 ---
 

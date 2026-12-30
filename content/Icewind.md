@@ -23,6 +23,7 @@ _[[2nd Level Spell]]_
 | ------------------------------------------------------------------ |
 | [[Arcane Spells II.md\|Arcane Spells II]]       |
 | [[Elemental Spells II.md\|Elemental Spells II]] |
+| [[Wildlore Spells II.md\|Wildlore Spells II]]   |
 
 ---
 

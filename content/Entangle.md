@@ -26,6 +26,7 @@ A [[Restrained]] [[Creature]] can use a [[Double Action]] to make a [[Strength]]
 | [[Nature Spells I.md\|Nature Spells I]]     |
 | [[Symbiote Spells I.md\|Symbiote Spells I]] |
 | [[Warding Spells I.md\|Warding Spells I]]   |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

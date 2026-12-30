@@ -22,6 +22,7 @@ _[[1st Level Spell]]_
 | [[Symbiote Spells I.md\|Symbiote Spells I]]     |
 | [[War Spells I.md\|War Spells I]]               |
 | [[Warding Spells I.md\|Warding Spells I]]       |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

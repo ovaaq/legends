@@ -12,10 +12,11 @@ _[[Cantrip]]_
 
 **Type**:: [[Enchantment Magic]]
 
-| Related Talents                                            |
-| ---------------------------------------------------------- |
-| [[Beast Spells I.md\|Beast Spells I]]   |
-| [[Innate Spells I.md\|Innate Spells I]] |
+| Related Talents                                                |
+| -------------------------------------------------------------- |
+| [[Beast Spells I.md\|Beast Spells I]]       |
+| [[Innate Spells I.md\|Innate Spells I]]     |
+| [[Wildlore Spells I.md\|Wildlore Spells I]] |
 
 ---
 

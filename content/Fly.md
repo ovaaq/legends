@@ -19,6 +19,7 @@ _[[3rd Level Spell]]_
 | [[Beast Spells III.md\|Beast Spells III]]         |
 | [[Elemental Spells III.md\|Elemental Spells III]] |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
+| [[Wildlore Spells III.md\|Wildlore Spells III]]   |
 
 ---
 

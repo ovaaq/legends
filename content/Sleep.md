@@ -27,6 +27,7 @@ A [[Creature]] affected by this spell wakes up if it takes damage, or if another
 | [[Divination Spells I.md\|Divination Spells I]] |
 | [[Elven Spells I.md\|Elven Spells I]]           |
 | [[Harmony Spells I.md\|Harmony Spells I]]       |
+| [[Wildlore Spells I.md\|Wildlore Spells I]]     |
 
 ---
 

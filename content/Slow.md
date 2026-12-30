@@ -26,6 +26,7 @@ At the end of each of its [[Turn|Turns]], the target repeats the [[Saving Throw]
 | [[Archfey Spells III.md\|Archfey Spells III]]     |
 | [[Harmony Spells III.md\|Harmony Spells III]]     |
 | [[Spacetime Spells III.md\|Spacetime Spells III]] |
+| [[Wildlore Spells III.md\|Wildlore Spells III]]   |
 
 ---
 
