@@ -50,8 +50,9 @@ On your [[Turn]], you have access to the following resources:
 - [[Drop Object]]
 - [[Fall Prone]]
 
-**Prepare an Action**
-Preparing an action costs 1 [[Reaction]] and the [[Action|Actions]] required to complete it. When it is triggered, you can use up to half your [[Walking Speed]] that you did not use during your turn.
+### Prepared Action
+
+![[Prepared Action]]
 
 ---
 

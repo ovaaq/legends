@@ -1,6 +1,10 @@
-has [[Turn]] for each participant
+An [[Encounter]] has a [[Turn]] for each participant.
 
-at the beginning order is determined by [[Initiative]] [[Check]].
+At the beginning, the order is determined by an [[Initiative]] [[Check]].
+
+### Ambush
+
+If some [[Creature|Creatures]] that are [[Hidden]] have [[Prepared Action|prepared actions]] and they launch them, it happens before the [[Initiative]] [[Check]].
 
 ---
 

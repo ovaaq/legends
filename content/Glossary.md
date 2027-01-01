@@ -63,6 +63,7 @@
 | [[Contact Poison.md\|Contact Poison]]                               |
 | [[Container.md\|Container]]                                         |
 | [[Cook Meals.md\|Cook Meals]]                                       |
+| [[Cover.md\|Cover]]                                                 |
 | [[Craft Items.md\|Craft Items]]                                     |
 | [[Crafting.md\|Crafting]]                                           |
 | [[Crawling.md\|Crawling]]                                           |
@@ -92,6 +93,7 @@
 | [[Destruction Magic.md\|Destruction Magic]]                         |
 | [[Difficult Terrain.md\|Difficult Terrain]]                         |
 | [[Difficulty Class.md\|Difficulty Class]]                           |
+| [[Disadvantage.md\|Disadvantage]]                                   |
 | [[Disarm.md\|Disarm]]                                               |
 | [[Disarm Trap.md\|Disarm Trap]]                                     |
 | [[Dismiss Spell.md\|Dismiss Spell]]                                 |
@@ -103,6 +105,7 @@
 | [[Draw Weapons.md\|Draw Weapons]]                                   |
 | [[Drink Potion.md\|Drink Potion]]                                   |
 | [[Drop Object.md\|Drop Object]]                                     |
+| [[Drowning.md\|Drowning]]                                           |
 | [[Drowsy.md\|Drowsy]]                                               |
 | [[Dying.md\|Dying]]                                                 |
 | [[Elemental Damage.md\|Elemental Damage]]                           |
@@ -139,9 +142,11 @@
 | [[03 - Game Master/Gemstones of Magic.md\|Gemstones of Magic]]                         |
 | [[General Skill.md\|General Skill]]                                 |
 | [[General Skill Modifier.md\|General Skill Modifier]]               |
+| [[Good Cover.md\|Good Cover]]                                       |
 | [[Good Rest.md\|Good Rest]]                                         |
 | [[Grapple.md\|Grapple]]                                             |
 | [[Greater Resistance.md\|Greater Resistance]]                       |
+| [[Half Cover.md\|Half Cover]]                                       |
 | [[Hammer.md\|Hammer]]                                               |
 | [[Handcuffed.md\|Handcuffed]]                                       |
 | [[Haste Point.md\|Haste Point]]                                     |
@@ -246,6 +251,7 @@
 | [[Potion.md\|Potion]]                                               |
 | [[Prayer.md\|Prayer]]                                               |
 | [[Prepare.md\|Prepare]]                                             |
+| [[Prepared Action.md\|Prepared Action]]                             |
 | [[Prepared Spell.md\|Prepared Spell]]                               |
 | [[Preservation Magic.md\|Preservation Magic]]                       |
 | [[Projectile.md\|Projectile]]                                       |
@@ -329,6 +335,7 @@
 | [[Success.md\|Success]]                                             |
 | [[Summon Magic.md\|Summon Magic]]                                   |
 | [[Swimming.md\|Swimming]]                                           |
+| [[Swimming Speed.md\|Swimming Speed]]                               |
 | [[Sword.md\|Sword]]                                                 |
 | [[Tactic.md\|Tactic]]                                               |
 | [[Take Cover.md\|Take Cover]]                                       |
@@ -340,6 +347,7 @@
 | [[Thrown.md\|Thrown]]                                               |
 | [[Too Heavy Penalty.md\|Too Heavy Penalty]]                         |
 | [[Tool.md\|Tool]]                                                   |
+| [[Total Cover.md\|Total Cover]]                                     |
 | [[Touch Attack.md\|Touch Attack]]                                   |
 | [[Touch Spell Attack.md\|Touch Spell Attack]]                       |
 | [[Touch Weapon Attack.md\|Touch Weapon Attack]]                     |

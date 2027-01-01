@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-When you make a [[Ranged Attack]] with a [[Weapon]], including a [[Thrown]] one, attacking beyond its normal range doesn't impose [[Disadvantage]] on your [[Attack Roll]], and the [[Attack]] ignores half and three-quarters [[Cover]].
+When you make a [[Ranged Attack]] with a [[Weapon]], including a [[Thrown]] one, attacking beyond its normal range doesn't impose [[Disadvantage]] on your [[Attack Roll]], and the [[Attack]] ignores [[Half Cover]] and [[Good Cover]].
 
 **Tree**:: [[Weapon Talent Tree]]
 **Group**:: [[Martial Talent]]

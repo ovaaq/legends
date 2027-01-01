@@ -40,7 +40,7 @@ Alchemical items are divided into four categories: [[Potion|Potions]], [[Poison|
 | [[Amphibian Potion.md\|Amphibian Potion]]                       | 1 gp  | 0.1 kg | Instant    |
 | [[Anti-Potion.md\|Anti-Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
 | [[Beast Scent Potion.md\|Beast Scent Potion]]                   | 1 gp  | 0.1 kg | 1 week     |
-| [[Darkvision Potion.md\|Darkvision Potion]]                     | 15 gp | 0.1 kg | 1 week     |
+| [[Darkvision Potion.md\|Darkvision Potion]]                     | 15 gp | 0.1 kg | 8 hours    |
 | [[Elixir of Life.md\|Elixir of Life]]                           | 1 gp  | 0.1 kg | Instant    |
 | [[Fire Breath Potion.md\|Fire Breath Potion]]                   | 1 gp  | 0.1 kg | 1 week     |
 | [[Flying Potion.md\|Flying Potion]]                             | 1 gp  | 0.1 kg | 1 week     |

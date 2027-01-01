@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-When you cast a [[Spell]] that makes a [[Ranged Spell Attack]], its range is doubled and the attack ignores half and three-quarters [[Cover]].
+When you cast a [[Spell]] that makes a [[Ranged Spell Attack]], its range is doubled and the attack ignores [[Half Cover]] and [[Good Cover]].
 
 **Tree**:: [[Spellcasting Talent Tree]]
 **Group**:: [[Spellcasting Talent]]

@@ -5,14 +5,9 @@ _Flavour text._
 **Cost**:: 15 gp
 **Weight**:: 0.1 kg
 **Execution**:: [[Action]]
-**Duration**:: 7 days
+**Duration**:: 8 hours
 
-**Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 12
-
-**Critical Success:** No effect.
-**Success:** z
-**Failure:** y
-**Critical Failure:** x
+**Effect**:: You gain [[Darkvision]] of 10 metres for the duration.
 
 ---
 

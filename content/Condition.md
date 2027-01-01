@@ -13,6 +13,7 @@ Still under work: [[Blinded]], [[Dying]], [[Frightened]]
 | [[Dazed.md\|Dazed]]                 |
 | [[Dead.md\|Dead]]                   |
 | [[Deafened.md\|Deafened]]           |
+| [[Drowning.md\|Drowning]]           |
 | [[Drowsy.md\|Drowsy]]               |
 | [[Dying.md\|Dying]]                 |
 | [[Exhausted.md\|Exhausted]]         |
