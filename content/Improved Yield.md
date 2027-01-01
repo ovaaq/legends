@@ -3,7 +3,7 @@
 
 _Flavour text._
 
-When you get a [[Success]] or [[Critical Success]] on a [[Crafting]] ([[Alchemy]]) [[Check]] for an [[Alchemical Formula]] whose level is lower than your [[Alchemy]] [[Rank]], you create one additional item.
+When you get a [[Success]] or [[Critical Success]] on an [[Alchemy]] [[Check]] for an [[Alchemical Formula]] whose level is lower than your [[Alchemy]] [[Rank]], you create one additional item.
 
 **Tree**:: [[Alchemy Talent Tree]]
 **Group**:: [[General Talent]]

@@ -1,4 +1,4 @@
-Make a [[Crafting]] ([[Alchemy]]) [[Check]] against the formula's DC.
+Make an [[Alchemy]] [[Check]] against the formula's DC.
 
 **Critical Success:** You create two of the item.
 **Success:** You create one of the item.

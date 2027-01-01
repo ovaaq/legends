@@ -9,7 +9,6 @@
 | [[Alchemical Formula.md\|Alchemical Formula]]                       |
 | [[Alchemical Item.md\|Alchemical Item]]                             |
 | [[Alteration Magic.md\|Alteration Magic]]                           |
-| [[Ammo.md\|Ammo]]                                                   |
 | [[Ammunition.md\|Ammunition]]                                       |
 | [[Ancestry.md\|Ancestry]]                                           |
 | [[Arcana.md\|Arcana]]                                               |
@@ -337,6 +336,7 @@
 | [[Talent Group.md\|Talent Group]]                                   |
 | [[Talent Tree.md\|Talent Tree]]                                     |
 | [[Temporary Hit Point.md\|Temporary Hit Point]]                     |
+| [[Throw an Object.md\|Throw an Object]]                             |
 | [[Thrown.md\|Thrown]]                                               |
 | [[Too Heavy Penalty.md\|Too Heavy Penalty]]                         |
 | [[Tool.md\|Tool]]                                                   |

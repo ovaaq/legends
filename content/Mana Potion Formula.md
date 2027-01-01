@@ -1,10 +1,10 @@
 _[[2nd Level Alchemical Formula]]_
 
 **Creates**:: [[Mana Potion]]
-**DC**:: 17
+**DC**:: 13
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
-**Ingredients**:: 1 [[Common]] [[Volatile Reagent]], 1 [[Uncommon]] [[Curative Reagent]], [[Glass Vial]]
+**Ingredients**:: 1 [[Uncommon]] [[Volatile Reagent]], 1 [[Uncommon]] [[Curative Reagent]], [[Glass Vial]]
 **Range**:: Touch
 **Duration**:: Instant
 

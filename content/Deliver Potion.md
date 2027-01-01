@@ -5,7 +5,7 @@ _[[Utility Action]]_
 **Target**:: [[Creature]]
 **Duration**:: Instant
 
-You feed one [[Potion]] in your possession to another [[Willing]] [[Creature]] within reach.
+You feed one [[Potion]] in your possession to another [[Willing]] or [[Unconscious]] [[Creature]] within reach.
 
 ---
 

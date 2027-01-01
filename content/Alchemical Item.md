@@ -7,32 +7,32 @@ Alchemical items are divided into four categories: [[Potion|Potions]], [[Poison|
 | Alchemical Item                                                | Cost  | Weight | Duration |
 | -------------------------------------------------------------- | ----- | ------ | -------- |
 | [[Alchemist's Fire.md\|Alchemist's Fire]]   | 15 gp | 0.1 kg | Instant  |
-| [[Alchemist's Frost.md\|Alchemist's Frost]] | 1 gp  | 0.1 kg | Instant  |
+| [[Alchemist's Frost.md\|Alchemist's Frost]] | 15 gp | 0.1 kg | Instant  |
 | [[Alkahest.md\|Alkahest]]                   | 1 gp  | 0.1 kg | Instant  |
-| [[Common Acid.md\|Common Acid]]             | 1 gp  | 0.1 kg | 1 minute |
+| [[Common Acid.md\|Common Acid]]             | 15 gp | 0.1 kg | Instant  |
 | [[Dragonfire.md\|Dragonfire]]               | 1 gp  | 0.1 kg | Instant  |
 | [[Flame Oil.md\|Flame Oil]]                 | 1 gp  | 0.1 kg | 1 minute |
 | [[Foam bomb.md\|Foam bomb]]                 | 1 gp  | 0.1 kg | Instant  |
-| [[Freeze Powder.md\|Freeze Powder]]         | 1 gp  | 0.1 kg | Instant  |
+| [[Freeze Powder.md\|Freeze Powder]]         | 30 gp | 0.1 kg | Instant  |
 | [[Healing Salve.md\|Healing Salve]]         | 1 gp  | 0.1 kg | 8 hours  |
 | [[Leidenfrost.md\|Leidenfrost]]             | 1 gp  | 0.1 kg | Instant  |
 | [[Liquid Lightning.md\|Liquid Lightning]]   | 1 gp  | 0.1 kg | Instant  |
 | [[Magical Ink.md\|Magical Ink]]             | 25 gp | 0.1 kg | -       |
 | [[Oil Flask.md\|Oil Flask]]                 | 1 gp  | 0.1 kg | Instant  |
 | [[Skyflare.md\|Skyflare]]                   | 1 gp  | 0.1 kg | Instant  |
-| [[Smoke Powder.md\|Smoke Powder]]           | 1 gp  | 0.1 kg | Instant  |
+| [[Smoke Powder.md\|Smoke Powder]]           | 15 gp | 0.2 kg | Instant  |
 | [[Thunderboom Stick.md\|Thunderboom Stick]] | 1 gp  | 0.1 kg | Instant  |
 
-| Poison & Antidote                                            | Cost | Weight | Duration        |
-| ------------------------------------------------------------ | ---- | ------ | --------------- |
-| [[Common Antidote.md\|Common Antidote]]   | 1 gp | 0.1 kg | Instant         |
-| [[Common Poison.md\|Common Poison]]       | 1 gp | 0.1 kg | Instant         |
-| [[Dreamdust.md\|Dreamdust]]               | 1 gp | 0.1 kg | 2 days, 4 hours |
-| [[Knockout Drops.md\|Knockout Drops]]     | 1 gp | 0.1 kg | 2 Hours         |
-| [[Oil of Confusion.md\|Oil of Confusion]] | 1 gp | 0.1 kg | Instant         |
-| [[Sightbane.md\|Sightbane]]               | 1 gp | 0.1 kg | Instant         |
-| [[Venomous Oil.md\|Venomous Oil]]         | 1 gp | 0.1 kg | 1 minute        |
-| [[White Arsenic.md\|White Arsenic]]       | 2 gp | 0.1 kg | -              |
+| Poison & Antidote                                            | Cost  | Weight | Duration        |
+| ------------------------------------------------------------ | ----- | ------ | --------------- |
+| [[Common Antidote.md\|Common Antidote]]   | 15 gp | 0.1 kg | Instant         |
+| [[Common Poison.md\|Common Poison]]       | 1 gp  | 0.1 kg | Instant         |
+| [[Dreamdust.md\|Dreamdust]]               | 15 gp | 0.1 kg | 2 days, 4 hours |
+| [[Knockout Drops.md\|Knockout Drops]]     | 30 gp | 0.1 kg | 2 hours         |
+| [[Oil of Confusion.md\|Oil of Confusion]] | 1 gp  | 0.1 kg | Instant         |
+| [[Sightbane.md\|Sightbane]]               | 15 gp | 0.1 kg | Instant         |
+| [[Venomous Oil.md\|Venomous Oil]]         | 15 gp | 0.1 kg | 1 minute        |
+| [[White Arsenic.md\|White Arsenic]]       | 15 gp | 0.1 kg | 1 day, 12 hours |
 
 | Potion                                                                             | Cost  | Weight | Duration   |
 | ---------------------------------------------------------------------------------- | ----- | ------ | ---------- |
@@ -40,7 +40,7 @@ Alchemical items are divided into four categories: [[Potion|Potions]], [[Poison|
 | [[Amphibian Potion.md\|Amphibian Potion]]                       | 1 gp  | 0.1 kg | Instant    |
 | [[Anti-Potion.md\|Anti-Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
 | [[Beast Scent Potion.md\|Beast Scent Potion]]                   | 1 gp  | 0.1 kg | 1 week     |
-| [[Darkvision Potion.md\|Darkvision Potion]]                     | 1 gp  | 0.1 kg | 1 week     |
+| [[Darkvision Potion.md\|Darkvision Potion]]                     | 15 gp | 0.1 kg | 1 week     |
 | [[Elixir of Life.md\|Elixir of Life]]                           | 1 gp  | 0.1 kg | Instant    |
 | [[Fire Breath Potion.md\|Fire Breath Potion]]                   | 1 gp  | 0.1 kg | 1 week     |
 | [[Flying Potion.md\|Flying Potion]]                             | 1 gp  | 0.1 kg | 1 week     |
@@ -61,10 +61,10 @@ Alchemical items are divided into four categories: [[Potion|Potions]], [[Poison|
 | [[Lifeblood Potion.md\|Lifeblood Potion]]                       | 1 gp  | 0.1 kg | Instant    |
 | [[Love Potion.md\|Love Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
 | [[Luck Potion.md\|Luck Potion]]                                 | 1 gp  | 0.1 kg | 1 week     |
-| [[Mana Potion.md\|Mana Potion]]                                 | 1 gp  | 0.1 kg | Instant    |
+| [[Mana Potion.md\|Mana Potion]]                                 | 60 gp | 0.1 kg | Instant    |
 | [[Misty Form Potion.md\|Misty Form Potion]]                     | 1 gp  | 0.1 kg | Instant    |
 | [[Panacea.md\|Panacea]]                                         | 1 gp  | 0.1 kg | Instant    |
-| [[Recovery Potion.md\|Recovery Potion]]                         | 1 gp  | 0.1 kg | Instant    |
+| [[Recovery Potion.md\|Recovery Potion]]                         | 15 gp | 0.1 kg | Instant    |
 | [[Regeneration Potion.md\|Regeneration Potion]]                 | 1 gp  | 0.1 kg | 1 hour     |
 | [[Resistance Potion.md\|Resistance Potion]]                     | 1 gp  | 0.1 kg | 1 week     |
 | [[Shapechanging Potion.md\|Shapechanging Potion]]               | 1 gp  | 0.1 kg | 1 week     |

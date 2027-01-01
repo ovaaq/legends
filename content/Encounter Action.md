@@ -33,6 +33,7 @@ On your [[Turn]], you have access to the following resources:
 - [[Hide]]
 - [[Raise Shield]]
 - [[Shove]]
+- [[Throw an Object]]
 - [[Unarmed Strike]]
 - [[Trip]]
 
@@ -78,6 +79,7 @@ Preparing an action costs 1 [[Reaction]] and the [[Action|Actions]] required to 
 - [[Raise Shield]]
 - [[Hide]]
 - [[Deliver Potion]]
+- [[Throw an Object]]
 -
 
 **Triple Action ( ▶▶▶)**
@@ -129,6 +131,7 @@ Movement Types
 | [[Hide.md\|Hide]]                             | [[Double Action.md\|Double Action]] | -                                                           |
 | [[Raise Shield.md\|Raise Shield]]             | [[Double Action.md\|Double Action]] | -                                                           |
 | [[Shove.md\|Shove]]                           | [[Double Action.md\|Double Action]] | -                                                           |
+| [[Throw an Object.md\|Throw an Object]]       | [[Double Action.md\|Double Action]] | -                                                           |
 | [[Trip.md\|Trip]]                             | [[Double Action.md\|Double Action]] | -                                                           |
 | [[Unarmed Strike.md\|Unarmed Strike]]         | [[Double Action.md\|Double Action]] | -                                                           |
 | [[Dismiss Spell.md\|Dismiss Spell]]           | [[Free Action.md\|Free Action]]     | -                                                           |
@@ -188,6 +191,7 @@ Movement Types
 | [[Pick Lock.md\|Pick Lock]]                   | -                                                     | -                                                           |
 | [[Recall Knowledge.md\|Recall Knowledge]]     | -                                                     | -                                                           |
 | [[Search.md\|Search]]                         | -                                                     | -                                                           |
+| [[Throw an Object.md\|Throw an Object]]       | -                                                     | -                                                           |
 
 ---
 

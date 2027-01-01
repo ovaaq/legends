@@ -7,7 +7,7 @@ _Flavour text._
 **Attack**:: [[Action]]
 **Damage**:: 1d4 + ½ [[Precision]]
 **Type**:: [[Piercing Damage|Piercing]]
-**Properties**:: [[Intricate]], [[Ranged]] (20 m), [[Ammunition]], [[Loading]]
+**Properties**:: [[Intricate]], [[Ranged]] (20 m), [[Loading]]
 
 ---
 

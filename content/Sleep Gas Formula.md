@@ -1,7 +1,7 @@
 _[[4th Level Alchemical Formula]]_
 
 **Creates**:: [[Sleep Gas]]
-**DC**:: 21
+**DC**:: 15
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
 **Ingredients**:: 1 [[Uncommon]] [[Volatile Reagent]], 1 [[Rare]] [[Poisonous Reagent]], [[Glass Vial]]

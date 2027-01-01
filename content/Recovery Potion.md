@@ -2,7 +2,7 @@ _[[Common]] [[Potion]]_
 
 _Flavour text._
 
-**Cost**:: 1 gp
+**Cost**:: 15 gp
 **Weight**:: 0.1 kg
 **Execution**:: [[Action]]
 **Duration**:: Instant

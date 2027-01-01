@@ -2,12 +2,12 @@ _[[Uncommon]] [[Inhaled Poison]]_
 
 _Flavour text._
 
-**Cost**:: 1 gp
+**Cost**:: 30 gp
 **Weight**:: 0.1 kg
 **Execution**:: [[Double Action]]
-**Duration**:: 2 Hours
+**Duration**:: 2 hours
 
-**Effect**:: As a [[Double Action]], you can pour the drops onto a cloth and press it over the nose and mouth of an adjacent [[Creature]], forcing it to make a [[Constitution Saving Throw]] DC 15.
+**Effect**:: As a [[Double Action]], you can pour the drops onto a cloth and press it over the nose and mouth of an adjacent [[Creature]], forcing it to make a [[Constitution Saving Throw]] DC 13.
 
 **Critical Success:** No effect.
 **Success:** The target becomes [[Dazed]] for 1 [[Turn]].

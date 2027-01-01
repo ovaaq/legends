@@ -29,7 +29,7 @@ All items listed.
 | Item                                                                               | Group                                                        | Cost    | Weight |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------- | ------ |
 | [[Alchemist's Fire.md\|Alchemist's Fire]]                       | [[Alchemical Item.md\|Alchemical Item]]   | 15 gp   | 0.1 kg |
-| [[Alchemist's Frost.md\|Alchemist's Frost]]                     | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
+| [[Alchemist's Frost.md\|Alchemist's Frost]]                     | [[Alchemical Item.md\|Alchemical Item]]   | 15 gp   | 0.1 kg |
 | [[Alchemist’s Supplies.md\|Alchemist’s Supplies]]               | [[Tool.md\|Tool]]                         | 1 gp    | 4 kg   |
 | [[Alkahest.md\|Alkahest]]                                       | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
 | [[Amnesia Potion.md\|Amnesia Potion]]                           | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
@@ -68,19 +68,19 @@ All items listed.
 | [[Chest.md\|Chest]]                                             | [[Container.md\|Container]]               | 1 gp    | 10 kg  |
 | [[Chisel.md\|Chisel]]                                           | [[Adventuring Item.md\|Adventuring Item]] | 1 gp    | 4 kg   |
 | [[Club.md\|Club]]                                               | [[Hammer.md\|Hammer]]                     | 1 gp    | 1 kg   |
-| [[Common Acid.md\|Common Acid]]                                 | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
-| [[Common Antidote.md\|Common Antidote]]                         | [[Ingested Poison.md\|Ingested Poison]]   | 1 gp    | 0.1 kg |
+| [[Common Acid.md\|Common Acid]]                                 | [[Alchemical Item.md\|Alchemical Item]]   | 15 gp   | 0.1 kg |
+| [[Common Antidote.md\|Common Antidote]]                         | [[Antidote.md\|Antidote]]                 | 15 gp   | 0.1 kg |
 | [[Common Poison.md\|Common Poison]]                             | [[Ingested Poison.md\|Ingested Poison]]   | 1 gp    | 0.1 kg |
 | [[Compass.md\|Compass]]                                         | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 0.1 kg |
 | [[Cook’s Kit.md\|Cook’s Kit]]                                   | [[Tool.md\|Tool]]                         | 1 gp    | 4 kg   |
 | [[Crowbar.md\|Crowbar]]                                         | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 2.5 kg |
 | [[Curve Blade.md\|Curve Blade]]                                 | [[Sword.md\|Sword]]                       | 80 gp   | 2 kg   |
 | [[Dagger.md\|Dagger]]                                           | [[Sword.md\|Sword]]                       | 2 gp    | 0.5 kg |
-| [[Darkvision Potion.md\|Darkvision Potion]]                     | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
+| [[Darkvision Potion.md\|Darkvision Potion]]                     | [[Potion.md\|Potion]]                     | 15 gp   | 0.1 kg |
 | [[Dart.md\|Dart]]                                               | [[Projectile.md\|Projectile]]             | 2 gp    | 0.1 kg |
 | [[Dragon Scale Mail.md\|Dragon Scale Mail]]                     | [[Medium Armour.md\|Medium Armour]]       | 1000 gp | 15 kg  |
 | [[Dragonfire.md\|Dragonfire]]                                   | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
-| [[Dreamdust.md\|Dreamdust]]                                     | [[Inhaled Poison.md\|Inhaled Poison]]     | 1 gp    | 0.1 kg |
+| [[Dreamdust.md\|Dreamdust]]                                     | [[Inhaled Poison.md\|Inhaled Poison]]     | 15 gp   | 0.1 kg |
 | [[Dual-Blade.md\|Dual-Blade]]                                   | [[Sword.md\|Sword]]                       | 25 gp   | 2 kg   |
 | [[Elixir of Life.md\|Elixir of Life]]                           | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Exorcism Supplies.md\|Exorcism Supplies]]                     | [[Tool.md\|Tool]]                         | 1 gp    | 1.5 kg |
@@ -94,7 +94,7 @@ All items listed.
 | [[Foam bomb.md\|Foam bomb]]                                     | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
 | [[Folding Spear.md\|Folding Spear]]                             | [[Polearm.md\|Polearm]]                   | 20 gp   | 2 kg   |
 | [[Forgery Kit.md\|Forgery Kit]]                                 | [[Tool.md\|Tool]]                         | 1 gp    | 2 kg   |
-| [[Freeze Powder.md\|Freeze Powder]]                             | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
+| [[Freeze Powder.md\|Freeze Powder]]                             | [[Alchemical Item.md\|Alchemical Item]]   | 30 gp   | 0.1 kg |
 | [[Gambeson.md\|Gambeson]]                                       | [[Light Armour.md\|Light Armour]]         | 5 gp    | 2 kg   |
 | [[Gauntlet.md\|Gauntlet]]                                       | [[Hammer.md\|Hammer]]                     | 10 gp   | 1 kg   |
 | [[General Intelligence Potion.md\|General Intelligence Potion]] | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
@@ -138,7 +138,7 @@ All items listed.
 | [[Invisibility Potion.md\|Invisibility Potion]]                 | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Javelin.md\|Javelin]]                                         | [[Polearm.md\|Polearm]]                   | 2 gp    | 1 kg   |
 | [[Kite Shield.md\|Kite Shield]]                                 | [[Shield.md\|Shield]]                     | 25 gp   | 4 kg   |
-| [[Knockout Drops.md\|Knockout Drops]]                           | [[Inhaled Poison.md\|Inhaled Poison]]     | 1 gp    | 0.1 kg |
+| [[Knockout Drops.md\|Knockout Drops]]                           | [[Inhaled Poison.md\|Inhaled Poison]]     | 30 gp   | 0.1 kg |
 | [[Knuckle-dusters.md\|Knuckle-dusters]]                         | [[Hammer.md\|Hammer]]                     | 2 gp    | 0.5 kg |
 | [[Lance.md\|Lance]]                                             | [[Polearm.md\|Polearm]]                   | 10 gp   | 5 kg   |
 | [[Lantern.md\|Lantern]]                                         | [[Camping Gear.md\|Camping Gear]]         | 2 gp    | 1 kg   |
@@ -159,7 +159,7 @@ All items listed.
 | [[Mace.md\|Mace]]                                               | [[Hammer.md\|Hammer]]                     | 2 gp    | 2 kg   |
 | [[Magical Ink.md\|Magical Ink]]                                 | [[Alchemical Item.md\|Alchemical Item]]   | 25 gp   | 0.1 kg |
 | [[Magnifying Glass.md\|Magnifying Glass]]                       | [[Adventuring Item.md\|Adventuring Item]] | 1 gp    | 0.1 kg |
-| [[Mana Potion.md\|Mana Potion]]                                 | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
+| [[Mana Potion.md\|Mana Potion]]                                 | [[Potion.md\|Potion]]                     | 60 gp   | 0.1 kg |
 | [[Manacles.md\|Manacles]]                                       | [[Adventuring Item.md\|Adventuring Item]] | 1 gp    | 1 kg   |
 | [[Masonry Kit.md\|Masonry Kit]]                                 | [[Tool.md\|Tool]]                         | 1 gp    | 4 kg   |
 | [[Maul.md\|Maul]]                                               | [[Hammer.md\|Hammer]]                     | 30 gp   | 5 kg   |
@@ -186,7 +186,7 @@ All items listed.
 | [[Quill.md\|Quill]]                                             | [[Adventuring Item.md\|Adventuring Item]] | 1 gp    | 0.1 kg |
 | [[Rapier.md\|Rapier]]                                           | [[Sword.md\|Sword]]                       | 1 gp    | 1 kg   |
 | [[Rations.md\|Rations]]                                         | [[Food.md\|Food]]                         | 5 sp    | 0.5 kg |
-| [[Recovery Potion.md\|Recovery Potion]]                         | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
+| [[Recovery Potion.md\|Recovery Potion]]                         | [[Potion.md\|Potion]]                     | 15 gp   | 0.1 kg |
 | [[Regeneration Potion.md\|Regeneration Potion]]                 | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Resistance Potion.md\|Resistance Potion]]                     | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Ring Blade.md\|Ring Blade]]                                   | [[Projectile.md\|Projectile]]             | 5 gp    | 0.5 kg |
@@ -204,13 +204,13 @@ All items listed.
 | [[Shovel.md\|Shovel]]                                           | [[Adventuring Item.md\|Adventuring Item]] | 1 gp    | 4 kg   |
 | [[Shrink Potion.md\|Shrink Potion]]                             | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Sickle.md\|Sickle]]                                           | [[Axe.md\|Axe]]                           | 2 gp    | 0.5 kg |
-| [[Sightbane.md\|Sightbane]]                                     | [[Contact Poison.md\|Contact Poison]]     | 1 gp    | 0.1 kg |
+| [[Sightbane.md\|Sightbane]]                                     | [[Contact Poison.md\|Contact Poison]]     | 15 gp   | 0.1 kg |
 | [[Skyflare.md\|Skyflare]]                                       | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
 | [[Sling.md\|Sling]]                                             | [[Projectile.md\|Projectile]]             | 2 gp    | 0.1 kg |
 | [[Small Mirror.md\|Small Mirror]]                               | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 0.5 kg |
 | [[Smithing Hammer.md\|Smithing Hammer]]                         | [[Adventuring Item.md\|Adventuring Item]] | 1 gp    | 1 kg   |
 | [[Smithing Tools.md\|Smithing Tools]]                           | [[Tool.md\|Tool]]                         | 1 gp    | 8 kg   |
-| [[Smoke Powder.md\|Smoke Powder]]                               | [[Alchemical Item.md\|Alchemical Item]]   | 1 gp    | 0.1 kg |
+| [[Smoke Powder.md\|Smoke Powder]]                               | [[Alchemical Item.md\|Alchemical Item]]   | 15 gp   | 0.2 kg |
 | [[Spear.md\|Spear]]                                             | [[Polearm.md\|Polearm]]                   | 20 gp   | 1.5 kg |
 | [[Speed Potion.md\|Speed Potion]]                               | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[Spiked Armour.md\|Spiked Armour]]                             | [[Medium Armour.md\|Medium Armour]]       | 75 gp   | 12 kg  |
@@ -237,7 +237,7 @@ All items listed.
 | [[Trident.md\|Trident]]                                         | [[Polearm.md\|Polearm]]                   | 5 gp    | 2 kg   |
 | [[Tripwire.md\|Tripwire]]                                       | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 0.5 kg |
 | [[Truth Potion.md\|Truth Potion]]                               | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
-| [[Venomous Oil.md\|Venomous Oil]]                               | [[Wound Poison.md\|Wound Poison]]         | 1 gp    | 0.1 kg |
+| [[Venomous Oil.md\|Venomous Oil]]                               | [[Wound Poison.md\|Wound Poison]]         | 15 gp   | 0.1 kg |
 | [[Vitality Potion.md\|Vitality Potion]]                         | [[Potion.md\|Potion]]                     | 15 gp   | 0.1 kg |
 | [[Wakefulness Potion.md\|Wakefulness Potion]]                   | [[Potion.md\|Potion]]                     | 1 gp    | 0.1 kg |
 | [[War Axe.md\|War Axe]]                                         | [[Axe.md\|Axe]]                           | 30 gp   | 2 kg   |
@@ -252,7 +252,7 @@ All items listed.
 | [[Whetstone.md\|Whetstone]]                                     | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 0.5 kg |
 | [[Whip.md\|Whip]]                                               | [[Snare.md\|Snare]]                       | 2 gp    | 0.5 kg |
 | [[Whistle.md\|Whistle]]                                         | [[Adventuring Item.md\|Adventuring Item]] | 2 gp    | 0.1 kg |
-| [[White Arsenic.md\|White Arsenic]]                             | [[Ingested Poison.md\|Ingested Poison]]   | 2 gp    | 0.1 kg |
+| [[White Arsenic.md\|White Arsenic]]                             | [[Ingested Poison.md\|Ingested Poison]]   | 15 gp   | 0.1 kg |
 | [[Wooden Box.md\|Wooden Box]]                                   | [[Container.md\|Container]]               | 1 gp    | -     |
 
 ---

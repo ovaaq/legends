@@ -2,12 +2,12 @@ _[[Common]] [[Potion]]_
 
 _Flavour text._
 
-**Cost**:: 1 gp
+**Cost**:: 15 gp
 **Weight**:: 0.1 kg
 **Execution**:: [[Action]]
 **Duration**:: 7 days
 
-**Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 20
+**Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 12
 
 **Critical Success:** No effect.
 **Success:** z

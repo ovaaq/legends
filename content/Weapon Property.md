@@ -5,7 +5,6 @@ A [[Weapon]] can have multiple properties that influence how it is used and what
 | Weapon Property                                    |
 | -------------------------------------------------- |
 | [[Accurate.md\|Accurate]]       |
-| [[Ammunition.md\|Ammunition]]   |
 | [[Charging.md\|Charging]]       |
 | [[Deadly.md\|Deadly]]           |
 | [[Defensive.md\|Defensive]]     |

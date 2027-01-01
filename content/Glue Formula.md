@@ -1,7 +1,7 @@
 _[[1st Level Alchemical Formula]]_
 
 **Creates**:: [[Vial of Glue]]
-**DC**:: 15
+**DC**:: 12
 **Preparation Time**:: 1 hour
 **Equipment**:: [[Alchemist’s Supplies]]
 **Ingredients**:: 2 [[Common]] [[Inert Reagent]], [[Glass Vial]]

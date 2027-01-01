@@ -1,13 +1,13 @@
-_[[Common]] [[Ingested Poison]]_
+_[[Common]] [[Antidote]]_
 
 _Flavour text._
 
-**Cost**:: 1 gp
+**Cost**:: 15 gp
 **Weight**:: 0.1 kg
-**Execution**::
+**Execution**:: [[Action]]
 **Duration**:: Instant
 
-**Effect**:: Neutralises any [[Common]] [[Poison]] currently affecting a [[Creature]].
+**Effect**:: You drink it and it neutralises any [[Common]] [[Poison]] currently affecting you. Alternatively, you can use a [[Double Action]] to administer it to some other [[Willing]] or [[Unconscious]] [[Creature]].
 
 ---
 

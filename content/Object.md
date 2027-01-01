@@ -39,7 +39,7 @@
   - [[Weapon]]
     - [[Melee Weapon]]
     - [[Ranged Weapon]]
-    - [[Ammo]]
+    - [[Ammunition]]
   - [[Armour]]
     - [[Light Armour]]
     - [[Medium Armour]]

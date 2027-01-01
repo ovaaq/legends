@@ -7,7 +7,7 @@ _Flavour text._
 **Execution**:: [[Action]]
 **Duration**:: 7 days
 
-**Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 20
+**Effect**:: Love drinker makes [[Charisma Saving Throw]] DC 13
 
 **Critical Success:** No effect.
 **Success:** z

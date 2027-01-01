@@ -1,7 +1,7 @@
 **Requirements**::
 **Cost**:: 2 LP
 
-_You now understand basics of alchemy._
+_You now understand the basics of alchemy._
 
 Increase your [[Alchemy]] [[Rank]] by 1.
 
@@ -21,11 +21,11 @@ These [[Alchemical Formula|Alchemical Formulas]] are added to your [[Alchemical 
 
 **Alchemy Book.** You gain an [[Alchemy Book]], which is used to record your [[Alchemical Formula|Alchemical Formulas]]. Choose four [[1st Level Alchemical Formula|1st Level Alchemical Formulas]] from your [[Alchemical Formula List]] and add them to your [[Alchemy Book]].
 
-**Alchemy Check.** When an [[Alchemical Formula]] calls for a [[Crafting]] ([[Alchemy]]) [[Check]], roll 1d20 + [[Intelligence]] + [[Crafting]] [[Rank]] + [[Alchemy]] [[Rank]].
+**Alchemy Check.** When an [[Alchemical Formula]] calls for an [[Alchemy]] [[Check]], roll 1d20 + [[Intelligence]] + [[Alchemy]] [[Rank]].
 
 **Copying Alchemical Formulas.** You can copy an [[Alchemical Formula]] you are free to study into your [[Alchemy Book]]. Copying takes 1 hour per level of the [[Alchemical Formula]].
 
-When any of your alchemy talents requires a [[Creature]] to make a [[Saving Throw]], it uses your [[Alchemy Save DC]].
+When any of your alchemy talents or an [[Alchemical Item]] you created requires a [[Creature]] to make a [[Saving Throw]], it uses your [[Alchemy Save DC]].
 
 ![[Alchemy Save DC]]
 
