@@ -5831,7 +5831,7 @@ return x.name;
 }
 /* ---------- state ---------- */
 /* written into every saved zip; set it to the new version number with every release */
-var APP_VERSION = "1.29";
+var APP_VERSION = "1.30";
 /* The saved character, S: everything the player chose and nothing that is computed.
 v                 version of this save format
 name, player, level
@@ -13299,7 +13299,8 @@ return '<small class="lcc-wextra">' + linkHtml(x.title, x.title) + ": " + esc(x.
 /* The Character Analysis step (same rules as the Character Analyzer). Part of App(root); shared state in
 app/01-main.js. */
 /* The analysis works on LP: every talent spreads its cost over its tags (see lpByTag), and the
-shares below are percentages of the LP that carry such a tag. */
+shares below are percentages of the LP that carry such a tag. For the roles, what was spent on
+learning techniques, spells and the like counts by what was learned (see roleEntries). */
 var ANALYSIS = {
 /* power types: where the character's power comes from (the Source of Power bar) */
 types: [
@@ -13334,9 +13335,31 @@ bands: [
 { min: 65, focus: "heavily", neglect: "largely" },
 { min: 50, focus: "mainly", neglect: "somewhat" }
 ],
-/* Each picked spell, technique, rune, formula or schema counts as this many LP of its own tags
-(a talent costs 3-5 LP and grants several picks, so a pick weighs a small part of it). */
+/* For the power types, each picked spell, technique, rune, formula or schema counts as this many LP
+of its own tags (a talent costs 3-5 LP and grants several picks, so a pick weighs a small part of it). */
 itemWeight: 0.2,
+/* Talents that teach nothing themselves but make what was learned better or usable more often: their
+LP joins that of the talents that teach it. A spell tradition is named as in sources, the rest by
+the tag of what is learned. "mana" is for every tradition. A Martial Rank also makes ordinary
+attacks better, so Martial Practice is not here: it counts by its own tags. */
+poolTalents: {
+"Increased Mana": "mana",
+"Spellcraft Practice": "arcane",
+"Arcane Spell Memory": "arcane",
+"Prayer Practice": "divine",
+"Divine Spell Memory": "divine",
+"Channelling Practice": "spiritual",
+"Spiritual Spell Memory": "spiritual",
+"Invocation Practice": "pact",
+"Increased Spell Slots": "pact",
+"Instinct Practice": "innate",
+"Increased Stamina": "martial_technique",
+"Increased Ki": "ki_technique",
+"Increased Metamagic": "metamagic",
+"Alchemy Practice": "alchemical_formula",
+"Runecraft Practice": "rune",
+"Artifice Practice": "schema"
+},
 /* A second role counts as a focus too when it has at least this share of the top role's points. */
 secondRoleRatio: 0.5,
 /* Classification: below minorShare the second power source doesn't count (pure); at hybridShare
@@ -13490,15 +13513,97 @@ return POWER_TYPE_KEYS.indexOf(g) >= 0;
 })
 .concat(analysedPicks());
 }
-/* Spreads every analysed talent's LP (cost × copies) evenly over those of its tags that are in
-keys; talents with none of them are left out. only(entry) limits which talents count.
-Returns { totals: LP per key, percent: share per key, total }. */
-function lpByTag(keys, only) {
+/* What a pick belongs to: a spell to its tradition (by the list or the book it stands in), anything
+else to its own kind. "" when that is not known. */
+function learnedPool(tag, list) {
+if (tag && tag !== "spell") return tag;
+if (/spellbook/i.test(list)) return "arcane";
+return (
+ANALYSIS.sources.filter(function (source) {
+return String(list).toLowerCase().indexOf(source) >= 0;
+})[0] || ""
+);
+}
+function talentPool(t) {
+if (ANALYSIS.poolTalents[t.title]) return ANALYSIS.poolTalents[t.title];
+var pick = t.picks[0];
+return itemGiver(t) ? learnedPool(pick && pick.alts[0][0].kind.tag, t.addsLists[0] || (pick && pick.dest) || "") : "";
+}
+/* What the character has learned, by pool: { pool: [the role tags of each] }. Who prepares from the list
+of a tradition can have any spell of it, so the whole list counts. Without a role tag it says nothing
+about a role, and is left out. */
+function learnedRoles() {
+var items = {},
+pools = {};
+var add = function (pool, slugs) {
+if (pool) items[pool] = uniq((items[pool] || []).concat(slugs));
+};
+Object.keys(S.picks).forEach(function (k) {
+var spec = pickSpec(k);
+if (!spec || /^prepared /i.test(spec.dest)) return;
+add(learnedPool(spec.alts[0][0].kind.tag, spec.dest), S.picks[k].items || []);
+});
+preparedSpecs().forEach(function (ps) {
+if (/spell list$/i.test(ps.from)) add(learnedPool("spell", ps.from), preparedPool(ps));
+});
+Object.keys(items).forEach(function (pool) {
+pools[pool] = items[pool]
+.map(function (slug) {
+var e = D.bySlug[slug];
+return ANALYSIS.roles.filter(function (role) {
+return e && e.tags.indexOf(role) >= 0;
+});
+})
+.filter(function (roles) {
+return roles.length;
+});
+});
+return pools;
+}
+/* For the roles: the LP of all talents for one kind of learning (Martial Initiate, Martial Techniques I,
+Increased Stamina) is one pool, and everything learned from it has the same share of that pool: with
+10 LP, one offensive and one defensive technique, 5 LP are offensive and 5 defensive. Increased Mana goes
+to the character's spell traditions, by the LP of each. Talents of a pool in which nothing learned has
+a role tag count by their own tags, as all others do. */
+function roleEntries() {
+var learned = learnedRoles(),
+lp = {},
+mana = 0,
+out = [];
+analysedTalents().forEach(function (p) {
+var pool = talentPool(p.t),
+cost = p.t.cost * p.copies;
+if (pool === "mana") mana += cost;
+else if (learned[pool] && learned[pool].length) lp[pool] = (lp[pool] || 0) + cost;
+else out.push(p);
+});
+var spells = ANALYSIS.sources.filter(function (source) {
+return lp[source];
+}),
+all = sum(
+spells.map(function (source) {
+return lp[source];
+})
+);
+spells.forEach(function (source) {
+lp[source] += (mana * lp[source]) / all;
+});
+Object.keys(lp).forEach(function (pool) {
+learned[pool].forEach(function (roles) {
+out.push({ t: { cost: lp[pool] / learned[pool].length, item: true }, copies: 1, tags: roles });
+});
+});
+return out;
+}
+/* Spreads every entry's LP (cost × copies) evenly over those of its tags that are in keys; entries
+with none of them are left out. only(entry) limits which count; entries are the analysisEntries
+unless others are given. Returns { totals: LP per key, percent: share per key, total }. */
+function lpByTag(keys, only, entries) {
 var totals = {};
 keys.forEach(function (k) {
 totals[k] = 0;
 });
-analysisEntries().forEach(function (p) {
+(entries || analysisEntries()).forEach(function (p) {
 if (only && !only(p)) return;
 var hits = keys.filter(function (k) {
 return p.tags.indexOf(k) >= 0;
@@ -13656,7 +13761,7 @@ return p.tags.indexOf("spellcasting") >= 0;
 var magic = lpByTag(ANALYSIS.sources, function (p) {
 return p.tags.indexOf("magical") >= 0;
 });
-var roles = lpByTag(ANALYSIS.roles);
+var roles = lpByTag(ANALYSIS.roles, null, roleEntries());
 var key = types.total ? classifyPowerType(types.percent) : null,
 flavour = magicFlavour(magic),
 source = spellSourceWord(sources);
