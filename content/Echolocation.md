@@ -1,0 +1,1 @@
+While you are not [[Deafened]], you can sense your surroundings without an issue. So you are not considered [[Blinded]] in full darkness, nor do you receive penalties in [[Dim Light]]. You can also see [[Invisible]] [[Creature|Creatures]]. You cannot discern any colour.

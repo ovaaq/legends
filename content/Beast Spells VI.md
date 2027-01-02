@@ -7,8 +7,19 @@ _Flavour text._
 
 These spells are added to your [[Spiritual Spell List]].
 
-##### 5th Level Spells
+##### 6th Level Spells
 
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 -
 
 **Tree**:: [[Beast Talent Tree]]

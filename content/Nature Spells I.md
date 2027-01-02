@@ -24,6 +24,8 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Plant Growth]]
 - [[Shared Health]]
 -
+-
+-
 
 **Tree**:: [[Nature Talent Tree]]
 **Group**:: [[Spiritual Talent]]

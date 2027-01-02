@@ -1,3 +1,1 @@
-A creature with Tremorsense can pinpoint the location of creatures and moving objects within a specific range, provided that the creature with Tremorsense and anything it is detecting are both in contact with the same surface (such as the ground, a wall, or a ceiling) or the same liquid.
-
-Tremorsense can’t detect creatures or objects in the air.
+With [[Tremorsense]], you can pinpoint the location of [[Creature|Creatures]] and moving [[Object|Objects]] within range, provided you are both in contact with the same surface, such as the ground, even in another room behind a closed door. You are not considered [[Blinded]] in full darkness, nor do you receive penalties in [[Dim Light]] when interacting with pinpointed targets. You can also pinpoint [[Invisible]] [[Creature|Creatures]]. [[Tremorsense]] can't detect [[Creature|Creatures]] or [[Object|Objects]] in the air.

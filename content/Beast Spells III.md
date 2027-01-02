@@ -16,6 +16,9 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Fly]]
 - [[Water Breathing]]
 -
+-
+-
+-
 
 **Tree**:: [[Beast Talent Tree]]
 **Group**:: [[Spiritual Talent]]

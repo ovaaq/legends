@@ -13,6 +13,12 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Call Lightning]]
 - [[Living Flame]]
 -
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Elemental Talent Tree]]
 **Group**:: [[Spiritual Talent]]

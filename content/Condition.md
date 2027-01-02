@@ -1,5 +1,3 @@
-Still under work: [[Blinded]], [[Dying]], [[Frightened]]
-
 | Conditions                                             |
 | ------------------------------------------------------ |
 | [[Asleep.md\|Asleep]]               |

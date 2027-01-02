@@ -25,6 +25,7 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Searing Smite]]
 - [[Thunderous Smite]]
 - [[Thunderwave]]
+-
 
 **Tree**:: [[Elemental Talent Tree]]
 **Group**:: [[Spiritual Talent]]

@@ -9,6 +9,16 @@ These spells are added to your [[Spiritual Spell List]].
 
 - [[Maelstrom]]
 -
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Elemental Talent Tree]]
 **Group**:: [[Spiritual Talent]]

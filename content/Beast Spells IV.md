@@ -12,6 +12,13 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Mislead]]
 - [[Parasite]]
 -
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Beast Talent Tree]]
 **Group**:: [[Spiritual Talent]]

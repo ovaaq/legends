@@ -5,7 +5,22 @@ _Flavour text._
 
 ![[Work in Progress]]
 
-Benefit.
+These spells are added to your [[Spiritual Spell List]].
+
+##### 6th Level Spells
+
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Nature Talent Tree]]
 **Group**:: [[Spiritual Talent]]

@@ -14,6 +14,11 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Sunlight]]
 - [[Wall of Vines]]
 -
+-
+-
+-
+-
+-
 
 **Tree**:: [[Nature Talent Tree]]
 **Group**:: [[Spiritual Talent]]

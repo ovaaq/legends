@@ -11,6 +11,14 @@ These spells are added to your [[Spiritual Spell List]].
 - [[Consume Soul]]
 - [[Commune with Dead]]
 -
+-
+-
+-
+-
+-
+-
+-
+-
 
 **Tree**:: [[Afterlife Talent Tree]]
 **Group**:: [[Spiritual Talent]]

@@ -1,6 +1,6 @@
 **Modifier**:: [[Agility]]
 
-An **Initiative** [[Check]] covers who goes first in an [[Encounter]].
+An [[Initiative]] [[Check]] covers the [[Initiative Order]] determining who goes first in an [[Encounter]].
 
 ---
 

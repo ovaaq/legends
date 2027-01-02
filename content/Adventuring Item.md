@@ -164,6 +164,7 @@ _[[Equipment]]_
 | [[Pitons.md\|Pitons]]                                                        | -     | -   |
 | [[05 - Claude/Research/Legends Analysis/player_problems_analysis.md\|player_problems_analysis]] | -     | -   |
 | [[Portable Ram.md\|Portable Ram]]                                            | -     | -   |
+| [[05 - Claude/Research/Spellwater Playtest 4/Problems 4.md\|Problems 4]]                        | -     | -   |
 | [[Quill.md\|Quill]]                                                          | -     | -   |
 | [[05 - Claude/Notes/Legends Design Course/Rewrite Checklist.md\|Rewrite Checklist]]             | -     | -   |
 | [[Rope.md\|Rope]]                                                            | -     | -   |
@@ -213,6 +214,7 @@ _[[Equipment]]_
 | [[Pitons.md\|Pitons]]                                                        |
 | [[05 - Claude/Research/Legends Analysis/player_problems_analysis.md\|player_problems_analysis]] |
 | [[Portable Ram.md\|Portable Ram]]                                            |
+| [[05 - Claude/Research/Spellwater Playtest 4/Problems 4.md\|Problems 4]]                        |
 | [[Quill.md\|Quill]]                                                          |
 | [[05 - Claude/Notes/Legends Design Course/Rewrite Checklist.md\|Rewrite Checklist]]             |
 | [[Rope.md\|Rope]]                                                            |

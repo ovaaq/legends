@@ -23,7 +23,6 @@ Casting [[Summon Familiar]] again does not create another familiar. Instead, it 
 | [[Arcane Spellcasting.md\|Arcane Spellcasting]] |
 | [[Beast Spells I.md\|Beast Spells I]]           |
 | [[Draconic Spells I.md\|Draconic Spells I]]     |
-| [[Path of Beast.md\|Path of Beast]]             |
 | [[Study of Wildlore.md\|Study of Wildlore]]     |
 
 ---
